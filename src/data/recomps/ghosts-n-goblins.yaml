@@ -1,0 +1,21 @@
+name: "Ghosts'n Goblins"
+games: [ghosts-n-goblins]
+console: arcade
+status: playable
+repo: alexgbor/Makaimura-Recomp
+author: alexgbor
+originalDeveloper: "Capcom"
+year: 1985
+desc:
+  es: "Makaimura Recomp: port nativo para Windows y Linux de Makaimura (Ghosts'n Goblins en Occidente), el recreativo de Capcom de 1985, en su revisión G japonesa. Traduce a C, instrucción a instrucción, el programa MC6809 de la placa y su programa de sonido en Z80, y los ejecuta sobre un modelo del hardware, sin emulador, con los dos YM2203 de la placa. Según su README, coincide con MAME 0.289 en cada fotograma comprobado: el bus de la CPU en cada VBLANK e interrupción, la imagen píxel a píxel y el sonido muestra a muestra. También decompila el programa a C legible, con todas las funciones y variables con nombre y comprobado fotograma a fotograma; las versiones usan esa decompilación desde la 0.3.0 y conservan la traducción como «makaimura_translated». Ese C y el código generado se hacen en tu ordenador a partir de tu ROM y nunca están en el repositorio ni en las descargas. Tiene dos modos de precisión (el de MAME y el de la placa real, que es la meta), los ajustes DIP de la recreativa, estados guardados, práctica desde cualquier zona del primer bucle, cronómetro de speedrun, repeticiones fotograma a fotograma, aspecto de monitor CRT, paneles laterales, grabación de vídeo con F12 y actualización desde el propio juego. Licencia BSD-3-Clause. La v0.4.1 es del 27 de noviembre; la primera versión es del 20. 99 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Makaimura Recomp: a native Windows and Linux port of Makaimura (Ghosts'n Goblins in the West), Capcom’s 1985 arcade game, in its Japanese revision G. It translates the board’s MC6809 program and its Z80 sound program to C one instruction at a time and runs them on a model of the hardware, with no emulator, using the board’s two YM2203 chips. According to its README, it matches MAME 0.289 at every frame checked: the CPU bus at every VBLANK and interrupt, the picture pixel for pixel, and the sound sample for sample. It also decompiles the program into readable C, with every function and variable named and checked frame by frame; the releases use that decompilation from 0.3.0 and keep the translation as “makaimura_translated”. That C and the generated code are made on your PC from your ROM and are never in the repository or the downloads. It has two accuracy modes (MAME’s, and the real board’s, which is the goal), the arcade’s DIP switch settings, save states, practice from any area of the first loop, a speedrun timer, frame-for-frame replays, a CRT monitor look, side panels, video recording on F12, and updates from inside the game. BSD-3-Clause license. v0.4.1 is from November 27; the first release is from the 20th. 99 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tus propios juegos de MAME «makaimurg.zip» (Makaimura, revisión G) y su padre «gng.zip», que se arrastran sobre la ventana la primera vez (valen los juegos fusionados y los separados). Windows de 64 bits, o Linux x86-64 con glibc 2.35 o posterior."
+  en: "Your own MAME sets “makaimurg.zip” (Makaimura, revision G) and its parent “gng.zip”, dragged onto the window on first launch (merged and split sets both work). 64-bit Windows, or x86-64 Linux with glibc 2.35 or newer."
+tags:
+  - "6809"
+  - z80
+  - arcade
+  - static-recomp
+  - decomp
+  - ai-assisted

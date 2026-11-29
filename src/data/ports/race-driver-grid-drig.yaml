@@ -1,0 +1,22 @@
+name: "Race Driver: GRID (DRIG)"
+games: [race-driver-grid]
+category: fan-remake
+console: pc
+status: experimental
+repo: PipeKnight/drig-race-driver
+author: PipeKnight
+originalDeveloper: "Codemasters"
+engine: "Rust + Bevy"
+year: 2008
+desc:
+  es: "DRIG: reimplementación de código abierto de Race Driver: GRID (2008), de Codemasters, escrita en Rust con el motor Bevy. Su meta es una recreación 1:1, con el mismo manejo, la misma IA, los mismos daños, los mismos eventos y los mismos menús. Estudia el grid.exe original con Ghidra y reescribe su comportamiento, que comprueba con trazas grabadas y con comparaciones exactas de rutinas sueltas; no reutiliza código ni datos del original, y lee circuitos, coches, texturas y sonidos de tu instalación, como OpenMW con Morrowind. Según su README, ya se puede correr: física, neumáticos, daños, IA, eventos (circuitos, contrarreloj, derrapes, Touge, derribo, las 24 Horas de Le Mans y los campeonatos), el modo carrera GRID World (con --career, aún fuera del menú principal), repeticiones y Flashback, con teclado, mando y volante. Avisa de que está en fase temprana y experimental: habrá cierres, físicas que se disparan y diferencias con el original. Hay un programa de un solo archivo para Windows, AppImage y .tar.gz para Linux, un DMG para macOS con Apple Silicon y una compilación experimental para Android. Licencia GPL-3.0 o posterior (las versiones ya publicadas bajo Apache 2.0 siguen disponibles con esos términos). La v0.1.0 es del 24 de noviembre. Su README dice que la mayor parte del código la escriben agentes de IA."
+  en: "DRIG: an open-source reimplementation of Race Driver: GRID (2008), by Codemasters, written in Rust with the Bevy engine. Its goal is a 1:1 recreation, with the same handling, AI, damage, events, and menus. It studies the original grid.exe with Ghidra and writes its behavior again, checking it against recorded traces and bit-exact comparisons of individual routines; it reuses no original code or data, and reads tracks, cars, textures, and sounds from your installation, like OpenMW with Morrowind. According to its README, you can already race: physics, tyres, damage, AI, events (circuit races, Time Trial, drift, Touge, demolition derby, the Le Mans 24 Hours, and the championships), the GRID World career (with --career, not yet in the main menu), replays and Flashback, with keyboard, gamepad, and wheel. It warns that it is early and experimental: expect crashes, physics blow-ups, and differences from the original. There is a single-file program for Windows, an AppImage and a .tar.gz for Linux, a DMG for Apple Silicon macOS, and an experimental Android build. GPL-3.0-or-later license (versions already published under Apache 2.0 stay available under those terms). v0.1.0 is from November 24. Its README says most of the code is written by AI coding agents."
+requirements:
+  es: "Tu propia instalación de Race Driver: GRID (2008) para PC, por ejemplo la de Steam, que encuentra sola (o se le indica con --game-root). Windows 10 u 11 con una GPU moderna; Linux x86-64 con glibc 2.35 o posterior y Vulkan (probado solo en WSLg, no en Linux nativo); macOS con Apple Silicon. En Android, un build experimental con archivos que importas de tu copia."
+  en: "Your own installation of Race Driver: GRID (2008) for PC, for example Steam’s, which it finds on its own (or you point it with --game-root). Windows 10 or 11 with a modern GPU; x86-64 Linux with glibc 2.35 or newer and Vulkan (tested only in WSLg, not on native Linux); macOS on Apple Silicon. On Android, an experimental build with files you import from your own copy."
+tags:
+  - racing
+  - rust
+  - reverse-engineering
+  - build-android
+  - ai-assisted

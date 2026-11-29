@@ -2,18 +2,20 @@ name: "Crackdown (Unowa001)"
 games: [crackdown]
 console: x360
 status: playable
-repo: Unowa001/crackdown-recomp
+repo: pacific-city-recompiled/crackdown-recomp
 author: Unowa001
 originalDeveloper: Realtime Worlds
 year: 2007
 toolchain: ReXGlue
 desc:
-  es: "Crackdown Recomp: port nativo no oficial para Windows del Crackdown de Xbox 360, por recompilación estática con el SDK de ReXGlue. Va a 60 fps por defecto y trae un launcher que instala el juego a partir de tu propio volcado del disco, comprueba tus archivos y se actualiza solo. De forma experimental, admite cooperativo para dos por System Link y un randomizer de Archipelago. Está en beta. 70 de sus 81 commits llevan a Claude como coautor."
-  en: "Crackdown Recomp: an unofficial native Windows port of Crackdown for Xbox 360, by static recompilation with the ReXGlue SDK. It runs at 60 fps by default and comes with a launcher that installs the game from your own disc dump, checks your files, and updates itself. Two-player co-op over System Link and an Archipelago randomizer are available as experimental features. It’s in beta. 70 of its 81 commits list Claude as a co-author."
+  es: "Crackdown Recomp: port nativo no oficial para Windows del Crackdown de Xbox 360, por recompilación estática con el SDK de ReXGlue; no es un emulador. Va a 60 fps por defecto (30 si quieres el ritmo original), hasta 4K, con formatos 16:9, 16:10, 21:9, 32:9 y 4:3 que enseñan más ciudad sin estirar la imagen, y admite teclado y ratón, cooperativo por System Link y un randomizer de Archipelago (experimental), además del title update 6 y los DLC (el Four-Play Pack y el Free-For-All Pack, que pide el title update). Un launcher instala el juego a partir de tu propio disco, comprueba cada archivo, guarda ajustes y partidas por perfil y se maneja entero con mando; también se instala desde Quiver. Hay un zip solo de Crackdown y otro con un launcher que juega Crackdown y Crackdown 2. La 1.3.2 es del 1 de noviembre. El repositorio original, Unowa001/crackdown-recomp, ya no existe: el proyecto sigue en la organización pacific-city-recompiled con el historial completo. Sus 82 de los últimos 100 commits llevan a Claude como coautor."
+  en: "Crackdown Recomp: an unofficial native Windows port of Crackdown for Xbox 360, by static recompilation with the ReXGlue SDK; it is not an emulator. It runs at 60 fps by default (30 if you want the original pacing), up to 4K, with 16:9, 16:10, 21:9, 32:9, and 4:3 formats that show more of the city without stretching the picture, and it supports keyboard and mouse, co-op over System Link, and an Archipelago randomizer (experimental), plus title update 6 and the DLC (the Four-Play Pack and the Free-For-All Pack, which needs the title update). A launcher installs the game from your own disc, checks every file, keeps settings and saves per profile, and works entirely with a controller; it also installs from Quiver. There is a Crackdown-only zip and another with a launcher that plays Crackdown and Crackdown 2. 1.3.2 is from November 1. The original repository, Unowa001/crackdown-recomp, no longer exists: the project continues in the pacific-city-recompiled organization with its full history. 82 of its last 100 commits list Claude as a co-author."
 requirements:
-  es: "Tu propio volcado del disco de Crackdown para Xbox 360: el código recompilado se genera en tu PC a partir de tu default.xex. Ni el repositorio ni las descargas incluyen datos del juego."
-  en: "Your own dump of the Crackdown Xbox 360 disc: the recompiled code is generated on your PC from your default.xex. Neither the repository nor the downloads include any game data."
+  es: "Tu propio volcado del disco multilingüe de Crackdown World (ISO, XISO o carpeta extraída): el launcher lo extrae y comprueba cada archivo contra la versión admitida (default.xex con SHA256 7aaa7a89…77e5a). El title update 6 y los DLC son opcionales. Windows 10 u 11 de 64 bits, una CPU x64 con AVX2 y FMA3, una GPU con DirectX 12 y el redistribuible de Visual C++."
+  en: "Your own dump of the Crackdown World multi-language disc (ISO, XISO, or an extracted folder): the launcher extracts it and checks every file against the supported version (default.xex with SHA256 7aaa7a89…77e5a). Title update 6 and the DLC are optional. 64-bit Windows 10 or 11, an x64 CPU with AVX2 and FMA3, a DirectX 12 GPU, and the Visual C++ redistributable."
 tags:
   - powerpc
   - multiplayer
+  - widescreen
+  - 60fps+
   - ai-assisted

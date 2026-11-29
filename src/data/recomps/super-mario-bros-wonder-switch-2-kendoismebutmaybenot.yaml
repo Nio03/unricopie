@@ -1,0 +1,25 @@
+name: "Super Mario Bros. Wonder, Switch 2 (Kendoismebutmaybenot)"
+games: [super-mario-bros-wonder]
+console: switch2
+status: experimental
+unlinked: true
+repo: Kendoismebutmaybenot/wondershot
+author: Kendoismebutmaybenot
+originalDeveloper: "Nintendo EPD"
+year: 2023
+toolchain: Longshot
+desc:
+  es: "Wondershot: recompilación estática de Super Mario Bros. Wonder – Switch 2 Edition a un programa nativo para PC, construida sobre Longshot, de MagicBeanDev. Está en alfa. Un constructor de Windows (WPF, .NET 8) compila el código del juego en tu ordenador a partir de tu volcado (una carpeta con exefs y romfs, o el .nup): la primera vez baja el compilador y las bibliotecas, unos 280 MB comprobados con tools.lock, y puede dejar los archivos del juego donde están o copiarlos a su carpeta. Corre la edición de Switch 2 con el contenido de «Meetup in Bellabel Park» de tu volcado, con límite de fotogramas por encima de 60 (probado a 120 y, en algunas escenas, a 240), HDR al estilo RenoDX, de 2 a 4 jugadores en local con mandos y movimiento por jugador, vibración háptica de DualSense por cable y juego en línea experimental en Bellabel Park, con salas, código de invitación y retransmisión privada o directa; ese juego en línea usa servicios de Cloudflare para encontrar sala y conectar. Su README avisa de que está poco probado en PC y de que habrá asperezas. Reutiliza arreglos de cámara de SuperWonders, el proyecto de Switch 1. Licencia GPL-3.0. La v0.1.1-alpha.42 es del 28 de noviembre; el repositorio se creó el 23. Su README dice que se usó IA para escribir parte del código, revisado por el autor, y uno de sus 80 commits lleva a Claude como coautor."
+  en: "Wondershot: a static recompilation of Super Mario Bros. Wonder – Switch 2 Edition into a native PC program, built on Longshot by MagicBeanDev. It is in alpha. A Windows builder (WPF, .NET 8) compiles the game’s code on your PC from your dump (a folder with exefs and romfs, or the .nup): the first time it downloads the compiler and libraries, about 280 MB checked against tools.lock, and it can leave the game files where they are or copy them into its folder. It runs the Switch 2 edition, including the “Meetup in Bellabel Park” content from your dump, with a frame cap above 60 (tested at 120, and at 240 in some scenes), RenoDX-style HDR, 2 to 4 local players with per-player controls and motion, DualSense haptics over a cable, and experimental online play in Bellabel Park, with rooms, an invite code, and private relay or direct connection; that online play uses Cloudflare services to find rooms and connect. Its README warns that it has had little testing on PCs and to expect rough edges. It reuses camera fixes from SuperWonders, the Switch 1 project. GPL-3.0 license. v0.1.1-alpha.42 is from November 28; the repository was created on the 23rd. Its README says AI was used to help write some of the code, reviewed by the author, and one of its 80 commits lists Claude as a co-author."
+requirements:
+  es: "Tu propio volcado de Super Mario Bros. Wonder – Switch 2 Edition: una carpeta con exefs y romfs, o el archivo .nup. Para el juego en línea, el contenido de Bellabel Park de tu volcado. Windows, con el constructor del proyecto; una GPU con Vulkan y bastante RAM para compilar."
+  en: "Your own dump of Super Mario Bros. Wonder – Switch 2 Edition: a folder with exefs and romfs, or the .nup file. For online play, the Bellabel Park content from your dump. Windows, with the project’s builder; a Vulkan GPU and a fair amount of RAM for the build."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mario
+  - 60fps+
+  - multiplayer
+  - online
+  - ai-assisted

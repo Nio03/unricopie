@@ -2459,6 +2459,12 @@ gex-enter-the-gecko:
   year: 1998
   platforms: [n64]
 
+ghosts-n-goblins:
+  name: "Ghosts'n Goblins"
+  igdb: 6807
+  year: 1985
+  platforms: [arcade]
+
 ghouls-n-ghosts:
   name: "Ghouls'n Ghosts"
   igdb: 6817
@@ -5097,6 +5103,12 @@ quest-64:
   year: 1998
   platforms: [n64]
 
+race-driver-grid:
+  name: "Race Driver: GRID"
+  igdb: 2159
+  year: 2008
+  platforms: [pc]
+
 radix-beyond-the-void:
   name: "Radix: Beyond the Void"
   igdb: 11628
@@ -6625,6 +6637,12 @@ super-mario-bros-the-lost-levels:
   igdb: 1066
   year: 1986
   platforms: [nes]
+
+super-mario-bros-wonder:
+  name: Super Mario Bros. Wonder
+  igdb: 254339
+  year: 2023
+  platforms: [switch, switch2]
 
 super-mario-bros-x:
   name: Super Mario Bros. X

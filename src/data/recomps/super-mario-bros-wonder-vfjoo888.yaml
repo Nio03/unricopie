@@ -1,0 +1,23 @@
+name: "Super Mario Bros. Wonder (vfjoo888)"
+games: [super-mario-bros-wonder]
+console: switch
+status: experimental
+repo: vfjoo888/SuperWonders
+author: vfjoo888
+originalDeveloper: "Nintendo EPD"
+year: 2023
+desc:
+  es: "SuperWonders: recompilación estática experimental de Super Mario Bros. Wonder (Switch, versión base 1.0.0 y actualización 1.2.1) a un programa nativo para Windows y Linux de 64 bits. Parte del marco de recompilación de DKB y TOTK, con un renderizador Vulkan adaptado al juego. Un constructor para Windows (y un lanzador en Linux) prepara el juego a partir de tus carpetas ExeFS y RomFS extraídas, y la primera vez compila el catálogo de shaders conocido, unos 12.000 programas. Añade un menú dentro del juego con F1 (vídeo, audio, mandos, overlay y sistema), resolución interna libre, límite de hasta 240 fps, FSR 1, FXAA y SMAA, salida HDR, formatos panorámicos de 21:9 y 16:10, selección de monitor, multijugador local, mandos de la Switch 2 por Bluetooth y vibración HD de DualSense, giroscopio, un perfil de poca VRAM, todos los idiomas de la 1.0.0 y menús en 13 idiomas. La compatibilidad con Intel está en una fase temprana: arranca, pero puede mostrar fallos gráficos. Según su README, lo probó en una RTX 5060 Ti y otra persona en una RX 9070 XT. Licencia MIT para su código. La v0.9.2 es del 29 de noviembre; la primera versión es del 9 de noviembre. Su README dice que se usó IA de forma extensa para escribir y revisar el código, y 3 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "SuperWonders: an experimental static recompilation of Super Mario Bros. Wonder (Switch, base version 1.0.0 and update 1.2.1) into a native program for 64-bit Windows and Linux. It starts from the DKB and TOTK recompilation framework, with a Vulkan renderer adapted to the game. A Windows builder (and a launcher on Linux) sets the game up from your extracted ExeFS and RomFS folders, and on first launch it compiles the known shader catalog, about 12,000 programs. It adds an in-game menu on F1 (video, audio, controls, overlay, and system), free internal resolution, a frame cap of up to 240 fps, FSR 1, FXAA and SMAA, HDR output, 21:9 and 16:10 formats, monitor selection, local multiplayer, Switch 2 controllers over Bluetooth and DualSense HD rumble, motion controls, a low-VRAM profile, every language of 1.0.0, and menus in 13 languages. Intel support is at an early stage: it boots but can show graphical glitches. According to its README, the author tested on an RTX 5060 Ti and someone else on an RX 9070 XT. MIT license for its own code. v0.9.2 is from November 29; the first release is from November 9. Its README says AI was used extensively to write and revise the code, and 3 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Super Mario Bros. Wonder para Switch, versión 1.0.0 (con la actualización 1.2.1 si la quieres), con las carpetas ExeFS y RomFS extraídas. Windows o Linux de 64 bits, una CPU x86-64 con AVX2, una GPU con Vulkan 1.3 y 16 GB de RAM como base (requisitos provisionales, según su README)."
+  en: "Your own copy of Super Mario Bros. Wonder for Switch, version 1.0.0 (with update 1.2.1 if you want it), with the ExeFS and RomFS folders extracted. 64-bit Windows or Linux, an x86-64 CPU with AVX2, a Vulkan 1.3 GPU, and 16 GB of RAM as a baseline (provisional requirements, per its README)."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mario
+  - widescreen
+  - 60fps+
+  - multiplayer
+  - ai-assisted

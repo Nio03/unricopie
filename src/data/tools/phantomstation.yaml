@@ -1,0 +1,20 @@
+name: PhantomStation
+kind: launcher
+consoles:
+  - ps1
+  - ps2
+  - nes
+  - snes
+  - n64
+  - dreamcast
+repo: NovalysDev/PhantomStation
+author: NovalysDev
+status: experimental
+desc:
+  es: "PhantomStation: interfaz experimental para Windows, en francés e inglés, que reúne varios proyectos de recompilación y ports nativos para preparar y lanzar juegos a partir de tus propias imágenes de disco y cartuchos. Elige una consola, una imagen y una carpeta de salida, y construye un paquete ejecutable del juego; tiene biblioteca por consola, ajustes por juego, tarjetas de memoria con nombre y copias de las partidas. Usa PSXRecomp (PS1), ps2-native-recomp (PS2), RetroRecomp (NES y SNES), Native Console (N64, con una vía propia para GoldenEye 007 PAL) y dcrecomp (Dreamcast, la más experimental), con parches propios, y presta atención a las ediciones PAL. En PS2 y Dreamcast guarda en tu ordenador lo que cada disco va descubriendo para que la siguiente construcción del mismo disco lo aproveche; no arregla todos los fallos. Puede compilar una carpeta entera, junta los discos de un juego, trae códigos de trucos PAL de Dreamcast y abre con F10 un envío de informes que el jugador confirma. Su README insiste en que un ejecutable generado o una pantalla de arranque no prueban que un juego se pueda completar. No reparte imágenes de juego. Los motores integrados conservan sus licencias, algunas no comerciales; el código propio es GPL-2.0 o posterior. La 1.0.10 es del 27 de noviembre y sigue siendo una versión de pruebas: el zip portátil pesa unos 860 MB e incluye Python, Git, compiladores y motores. Su guía de contribución admite la IA y 7 de sus 39 commits llevan a Claude como coautor. Ojo: el zip de prueba portátil (860 MB, la v1.0.10 del 27 de noviembre) trae además un ejecutable ya compilado del port de GoldenEye 007 (versión PAL), en n64-engine/goldeneye-pal/runtime, y los sonidos de arranque de varias consolas."
+  en: "PhantomStation: an experimental Windows front end, in French and English, that brings several recompilation and native-port projects together to prepare and launch games from your own disc images and cartridges. You pick a console, an image, and an output folder, and it builds a runnable package of the game; it has a library by console, per-game settings, named memory cards, and save backups. It uses PSXRecomp (PS1), ps2-native-recomp (PS2), RetroRecomp (NES and SNES), Native Console (N64, with its own path for GoldenEye 007 PAL), and dcrecomp (Dreamcast, the most experimental), with its own patches, and pays attention to PAL releases. On PS2 and Dreamcast it keeps on your PC what each disc has revealed so that the next build of the same disc can use it; it doesn’t fix every bug. It can compile a whole folder, groups the discs of one game, brings PAL Dreamcast cheat codes, and opens a report-sending flow on F10 that the player confirms. Its README insists that a generated executable or a boot screen doesn’t prove a game can be completed. It ships no game images. The integrated engines keep their own licenses, some of them non-commercial; its own code is GPL-2.0-or-later. 1.0.10 is from November 27 and is still a test release: the portable zip is about 860 MB and includes Python, Git, compilers, and engines. Its contribution guide allows AI, and 7 of its 39 commits list Claude as a co-author. Note: the portable test zip (860 MB, v1.0.10 from November 27) also carries a prebuilt executable of the GoldenEye 007 port (PAL version), in n64-engine/goldeneye-pal/runtime, and the startup sounds of several consoles."
+tags:
+  - launcher
+  - frontend
+  - pal
+  - ai-assisted

@@ -1,0 +1,19 @@
+name: "Crackdown 2 (Unowa001)"
+games: [crackdown-2]
+console: x360
+status: playable
+repo: pacific-city-recompiled/crackdown-2-recomp
+author: Unowa001
+originalDeveloper: Ruffian Games
+year: 2010
+toolchain: ReXGlue
+desc:
+  es: "Crackdown 2 Recomp: port nativo no oficial para Windows del Crackdown 2 de Xbox 360, por recompilación estática; no es un emulador. Comparte el trabajo de motor con Crackdown Recomp, del mismo equipo. Va a 60 fps por defecto (30 como el original), hasta 4K y con antialiasing, e incluye idioma, saltarse los logos y un randomizer de Archipelago (experimental) en el que las órbitas de agilidad, y si quieres las ocultas y los registros de audio, son comprobaciones y las habilidades llegan desde el multiverso; la meta es llegar al nivel máximo en las cinco. Un launcher que se maneja entero con mando guía la instalación en tres pasos (el juego, el title update 0.0.5.1 y, si quieres, los DLC Toy Box Pack, Deluge Pack y Pre-Order Armor) y comprueba cada archivo; también se instala desde Quiver. Su README avisa de que las opciones de formato de pantalla, velocidad de cámara y 120/144 fps del launcher aún no afectan a Crackdown 2. La 1.0.1 es del 1 de noviembre y arregló el cierre al subir de 720p. Sus 44 de 52 commits llevan a Claude como coautor."
+  en: "Crackdown 2 Recomp: an unofficial native Windows port of Crackdown 2 for Xbox 360, by static recompilation; it is not an emulator. It shares its engine work with Crackdown Recomp, from the same team. It runs at 60 fps by default (30 like the original), up to 4K, with anti-aliasing, and includes language selection, skipping the logos, and an Archipelago randomizer (experimental) in which agility orbs, and optionally hidden orbs and audio logs, are checks and the skills come from the multiworld; the goal is to reach the top level in all five. A launcher that works entirely with a controller guides installation in three steps (the game, title update 0.0.5.1, and, if you want them, the Toy Box Pack, Deluge Pack, and Pre-Order Armor DLC) and checks every file; it also installs from Quiver. Its README warns that the launcher’s aspect ratio, camera speed, and 120/144 fps options don’t yet affect Crackdown 2. 1.0.1 is from November 1 and fixed the crash above 720p. 44 of its 52 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado del disco multilingüe de Crackdown 2 World (ISO o carpeta extraída) y el title update 0.0.5.1 (el paquete TU_16L625S… de tu consola), sin el cual el juego no arranca; los DLC son opcionales. Windows 10 u 11 de 64 bits, una CPU x64 con AVX2 y FMA3, una GPU con DirectX 12 y el redistribuible de Visual C++."
+  en: "Your own dump of the Crackdown 2 World multi-language disc (ISO or extracted folder) and title update 0.0.5.1 (the TU_16L625S… package from your console), without which the game doesn’t start; the DLC are optional. 64-bit Windows 10 or 11, an x64 CPU with AVX2 and FMA3, a DirectX 12 GPU, and the Visual C++ redistributable."
+tags:
+  - powerpc
+  - 60fps+
+  - ai-assisted
