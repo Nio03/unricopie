@@ -1,0 +1,22 @@
+name: "Pokémon XD: Gale of Darkness (PC Port)"
+games: [pokemon-xd-gale-of-darkness]
+category: decomp-port
+console: gamecube
+status: playable
+repo: imyourhuckleberryponcho/Pokemon-XD-PC-Port
+originalDeveloper: "Genius Sonority"
+year: 2005
+desc:
+  es: "Pokémon XD PC Port: port nativo para PC de Pokémon XD: Gale of Darkness (GameCube, versión estadounidense GXXE01), construido sobre una decompilación del mismo autor, imyourhuckleberryponcho/Pokemon-XD-Decomp, que vive en otro repositorio. No es un emulador: el código del juego, reconstruido, corre en Windows de 64 bits, con versiones de prueba para Linux y para Mac (esta, un programa Intel que corre bajo Rosetta 2 en Apple Silicon). El repositorio no trae recursos del juego, y el port lee todo de tu imagen de disco mientras corre. Su meta es una edición definitiva: con los ajustes por defecto (modo Original) el juego se juega igual que en GameCube, con los mismos tiempos y números aleatorios, y cada mejora es una opción (modo Enhanced). Añade pantalla panorámica, fotogramas por encima de 60, FXAA, MSAA y filtrado de texturas opcionales, un Pokédex con los 807 Pokémon, repeticiones de combates, combates e intercambios en línea con un amigo por código de sala, con conexión directa entre los dos PC y sin servidor del proyecto, importar partidas de Dolphin o de una tarjeta de memoria, mods (con scripts en Luau, hasta 4096 Pokémon, movimientos y objetos nuevos) y paquetes de idioma hechos con tus propios discos. Con tus propios Pokémon Battle Revolution (Wii) y Pokémon Ultra Sol o Ultra Luna (3DS) puede construir los modelos y los Pokémon de las generaciones 4 a 7; también juega a Pokémon XG, el juego de aficionados, desde un disco XG que hayas hecho tú. Licencia MIT para el código del port (CC0 antes de la 0.6.0) y CC0 para el de la decompilación en la que se apoya. La v0.7.2 es del 24 de noviembre. Solo declara que las traducciones de su propia interfaz al japonés son automáticas."
+  en: "Pokémon XD PC Port: a native PC port of Pokémon XD: Gale of Darkness (GameCube, US release GXXE01), built on a decompilation by the same author, imyourhuckleberryponcho/Pokemon-XD-Decomp, which lives in another repository. It is not an emulator: the game’s rebuilt code runs on 64-bit Windows, with test builds for Linux and Mac (the latter an Intel program that runs under Rosetta 2 on Apple Silicon). The repository holds no game assets, and the port reads everything from your disc image while it runs. Its goal is a definitive edition: with the default settings (Original mode) the game plays just as on GameCube, with the same timing and random numbers, and every improvement is an option (Enhanced mode). It adds widescreen, frame rates above 60, optional FXAA, MSAA, and texture filtering, a Pokédex with all 807 Pokémon, battle replays, online battles and trades with a friend by room code, with a direct connection between the two PCs and no server of the project’s own, importing saves from Dolphin or a memory card, mods (with scripts in Luau, up to 4096 new Pokémon, moves, and items), and language packs made from your own discs. With your own Pokémon Battle Revolution (Wii) and Pokémon Ultra Sun or Ultra Moon (3DS) it can build the models and the Generation 4 to 7 Pokémon; it also plays Pokémon XG, the fan game, from an XG disc you made yourself. MIT license for the port’s code (CC0 before 0.6.0) and CC0 for the decompilation it builds on. Version 0.7.2 is from November 24. It only declares that the translations of its own interface into Japanese are machine-made."
+requirements:
+  es: "Tu propia imagen de disco (.iso, .rvz, .gcm…) de Pokémon XD: Gale of Darkness estadounidense (GXXE01), que se elige en el lanzador. Windows 10 u 11 de 64 bits con una tarjeta con Direct3D 12 (o Vulkan o Direct3D 11 como alternativas). Opcional, para las mejoras que lo piden: tus propios discos de Pokémon Battle Revolution (EE. UU.) o de XD en otros idiomas, y un volcado de Pokémon Ultra Sol o Luna; para Pokémon XG, un disco de XG que hayas hecho tú."
+  en: "Your own disc image (.iso, .rvz, .gcm…) of the US Pokémon XD: Gale of Darkness (GXXE01), chosen in the launcher. 64-bit Windows 10 or 11 with a Direct3D 12 graphics card (or Vulkan or Direct3D 11 as fall-backs). Optional, for the improvements that ask for them: your own Pokémon Battle Revolution (US) or XD discs in other languages, and a Pokémon Ultra Sun or Moon dump; for Pokémon XG, an XG disc you made yourself."
+tags:
+  - powerpc
+  - rpg
+  - pokemon
+  - mods
+  - online
+  - widescreen
+  - "60fps+"

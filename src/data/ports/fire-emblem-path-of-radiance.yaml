@@ -1,0 +1,18 @@
+name: "Fire Emblem: Path of Radiance"
+games: [fire-emblem-path-of-radiance]
+category: game-engine
+console: gamecube
+status: experimental
+repo: haegemonia76/fepor-recomp
+originalDeveloper: "Intelligent Systems"
+year: 2005
+desc:
+  es: "Recompilación estática de Fire Emblem: Path of Radiance (GameCube, versión europea GFEP01) a un programa de escritorio nativo, escrita en Rust. El código Gekko del main.dol se levanta a C++ (con un análisis estático corregido a mano mediante archivos TOML) y se enlaza con un entorno de ejecución hecho a mano, que reimplementa los servicios del sistema, el vídeo GX y el audio AX a alto nivel; no hay intérprete de respaldo. La versión que se distribuye compila las funciones con Cranelift dentro del propio programa, la primera vez que se llaman, para que el jugador no necesite clang ni CMake; el generador de C++ queda como modo de desarrollo. Reconoce además el disco japonés GFEJ01 (la versión traducida por fans). La 0.1.1, del 23 de noviembre, trae archivos para Windows, Linux y macOS (Intel y Apple silicon), pero solo se ha ejecutado el de Linux x64, sin ventana; los de Windows y macOS están compilados y sin probar, y su README dice que no hay hardware de arm64 con que probarlo. Su lanzador en pantalla prepara el juego desde tu disco en unos segundos. El repositorio de GitHub es un espejo de solo lectura de su Gitea, donde ocurren el desarrollo y las incidencias. Licencia GPL-2.0."
+  en: "A static recompilation of Fire Emblem: Path of Radiance (GameCube, European release GFEP01) into a native desktop program, written in Rust. The Gekko code of main.dol is lifted to C++ (with static analysis corrected by hand through TOML files) and linked with a hand-written runtime that reimplements the system services, GX video, and AX audio at a high level; there is no interpreter fallback. The distributed build compiles functions with Cranelift inside the program itself, the first time they’re called, so players need neither clang nor CMake; the C++ generator stays as a development mode. It also recognizes the Japanese disc GFEJ01 (the fan-translated build). Version 0.1.1, from November 23, ships archives for Windows, Linux, and macOS (Intel and Apple silicon), but only the Linux x64 one has been run, headless; the Windows and macOS ones are built and untested, and its README says there is no arm64 hardware to test on. Its on-screen launcher prepares the game from your disc in a few seconds. The GitHub repository is a read-only mirror of its Gitea, where development and issues happen. GPL-2.0 license."
+requirements:
+  es: "Tu propia imagen del disco de Fire Emblem: Path of Radiance europeo (GFEP01), o el japonés (GFEJ01) en la versión traducida por fans: .iso, .rvz, .gcz o una carpeta extraída. Windows, Linux o macOS."
+  en: "Your own image of the European Fire Emblem: Path of Radiance disc (GFEP01), or the Japanese one (GFEJ01) in its fan-translated build: .iso, .rvz, .gcz, or an extracted folder. Windows, Linux, or macOS."
+tags:
+  - powerpc
+  - rpg
+  - rust

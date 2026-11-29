@@ -1,0 +1,19 @@
+name: "Gran Turismo 5 Prologue"
+games: [gran-turismo-5-prologue]
+console: ps3
+status: experimental
+repo: mathewdouglas/Tourline-Prologue
+originalDeveloper: "Polyphony Digital"
+year: 2007
+toolchain: ps3recomp
+desc:
+  es: "Tourline Prologue (Project Tourline Prologue): port no oficial para Windows x64 de Gran Turismo 5 Prologue (PS3, disco estadounidense BCUS98158), por recompilación estática: el código del juego se traduce de antemano a x64 nativo y corre con un renderizador Direct3D 12, sin emulador. Es un fork de GT5P de sp00nznet, construido con ps3recomp. Su estado es temprano y se juega en parte: el disco admitido arranca hasta el menú, se dibujan los concesionarios y una carrera carga y se conduce. Añade ajustes de PC con F1: resolución de salida y escala de render, FSR 1, NVIDIA DLSS y DLAA y AMD FSR 3.1 y FSR 4 (el instalador baja esas bibliotecas de los repositorios de NVIDIA y AMD, no se reparten), FXAA, filtrado anisótropo, calidad de sombras, HDR, campo de visión y proporción de pantalla, límite de imágenes por segundo de 30 a 240, sonido 5.1 mezclado por software y diagnósticos de gráficos (captura de fotograma con F12, RenderDoc). El repositorio no trae código, datos, recursos, claves ni firmware del juego, y un script lo comprueba en cada push; sus listas de shaders y de estados de pipeline son solo huellas, posiciones y tamaños. Licencia MIT. La v0.2.5 es del 10 de noviembre. El README dice que se desarrolla con agentes de programación de IA, y 69 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Tourline Prologue (Project Tourline Prologue): an unofficial Windows x64 port of Gran Turismo 5 Prologue (PS3, US disc BCUS98158) by static recompilation: the game’s code is translated ahead of time to native x64 and run with a Direct3D 12 renderer, with no emulator. It is a fork of sp00nznet’s GT5P, built with ps3recomp. It is early and partly playable: the supported disc boots to the menu, the dealerships draw, and a race loads and drives. It adds PC settings on F1: output size and render scale, FSR 1, NVIDIA DLSS and DLAA and AMD FSR 3.1 and FSR 4 (the setup downloads those libraries from NVIDIA’s and AMD’s repositories; they aren’t shipped), FXAA, anisotropic filtering, shadow quality, HDR, field of view and aspect options, a frame limit from 30 to 240, software-mixed 5.1 sound, and graphics diagnostics (frame capture on F12, RenderDoc). The repository holds no game code, data, assets, keys or firmware, and a script checks that on every push; its shader and pipeline-state lists are only hashes, offsets and sizes. MIT license. Version v0.2.5 is from November 10. The README says it is developed with AI coding agents, and 69 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia del disco estadounidense de Gran Turismo 5 Prologue, BCUS98158 versión 03.00, extraída como carpeta o como su directorio PS3_GAME (no se acepta ISO). Además, un EMAIN.ELF descifrado de ese disco, o una instalación de RPCS3 que el launcher use para descifrar una copia privada; no se incluyen RPCS3, firmware ni claves. Windows 10 u 11 de 64 bits y una GPU con Direct3D 12."
+  en: "Your own copy of the US Gran Turismo 5 Prologue disc, BCUS98158 version 03.00, extracted as a folder or as its PS3_GAME directory (an ISO is not accepted). Also a decrypted EMAIN.ELF from that disc, or an installed RPCS3 that the launcher can use to decrypt a private copy; RPCS3, firmware and keys are not included. 64-bit Windows 10 or 11 and a Direct3D 12 GPU."
+tags:
+  - powerpc
+  - racing
+  - fps
+  - ai-assisted

@@ -1,0 +1,20 @@
+name: "Sin & Punishment: Star Successor"
+games: [sin-and-punishment-star-successor]
+console: wii
+status: experimental
+repo: meathax/sinandpun
+originalDeveloper: "Treasure"
+year: 2010
+toolchain: Wiicompiled
+desc:
+  es: "Sin & Punishment: Star Successor Recompiled: port nativo para Windows x64 del shooter sobre raíles de Treasure para Wii, con la campaña original. El código PowerPC de la Wii se traduce a C++ por adelantado, y el runtime, que viene de WiiCompiled, aporta GX, audio, entrada, DVD y NAND, con Aurora para dibujar GX y Dawn para WebGPU. Permite apuntar con ratón, con la palanca derecha o con giroscopio, mandos y teclado reasignables, resolución interna a elegir con AMD FSR, NVIDIA DLSS y DLAA, MSAA 4x, un HUD y textos reconstruidos en alta resolución, iluminación de rebote con trazado de rayos opcional y un cooperativo local mejorado en el que el segundo jugador maneja al otro personaje y ambos comparten una barra con un 50 % más de vida. El zip de Windows lleva ese paquete de HUD en alta resolución (72 PNG reconstruidos a partir de las texturas del juego; los menús, ampliados con IA). Su README lo marca como «en pruebas»: las ocho fases se han visto renderizar a 1080p, 1440p y 4K, y quedan sin hacer una partida completa a mano y revisiones con mandos y audio. La 1.0.9 es del 24 de noviembre. Licencia GPL-3.0. Su README dice que se usaron herramientas de programación con IA, y 8 de sus últimos 100 commits llevan a Claude o a Copilot como coautores."
+  en: "Sin & Punishment: Star Successor Recompiled: a native Windows x64 port of Treasure’s Wii rail shooter, with the original campaign. The Wii’s PowerPC code is translated to C++ ahead of time, and the runtime, which comes from WiiCompiled, provides GX, audio, input, DVD and NAND, with Aurora to draw GX and Dawn for WebGPU. It lets you aim with a mouse, the right stick or gyro, with rebindable controllers and keyboard, a selectable internal resolution with AMD FSR, NVIDIA DLSS and DLAA, 4x MSAA, a HUD and text rebuilt at high resolution, optional ray-traced bounce lighting, and an improved local co-op in which the second player controls the other character and both share a health bar with 50% more HP. The Windows zip carries that high-resolution HUD pack (72 PNGs rebuilt from the game’s textures; the menu art is AI-upscaled). Its README marks it “in testing”: all eight stages have been seen rendering at 1080p, 1440p and 4K, and a full human playthrough and checks with controllers and audio are still open. Version 1.0.9 is from November 24. GPL-3.0 license. Its README says AI-assisted coding tools were used, and 8 of its last 100 commits list Claude or Copilot as co-authors."
+requirements:
+  es: "Tu propio Sin & Punishment: Star Successor de Wii norteamericano (R2VE01), como imagen (ISO, WBFS, RVZ, WIA, CHD, CISO, GCZ o CUE/BIN) o como carpeta extraída con sys/ y files/. Si la partición del juego está cifrada, el instalador pide una clave de Wii (una clave de 16 bytes, un keys.bin de BootMii, un otp.bin…), que busca por contenido y comprueba contra tu disco. Windows 10 u 11 de 64 bits y una GPU con Direct3D 12 o Vulkan."
+  en: "Your own North American Wii Sin & Punishment: Star Successor (R2VE01), as an image (ISO, WBFS, RVZ, WIA, CHD, CISO, GCZ or CUE/BIN) or an extracted folder with sys/ and files/. If the game partition is encrypted, setup asks for a Wii key (a 16-byte key, a BootMii keys.bin, an otp.bin…), which it finds by content and checks against your disc. 64-bit Windows 10 or 11 and a Direct3D 12 or Vulkan GPU."
+tags:
+  - powerpc
+  - shmup
+  - widescreen
+  - hd-assets
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Shinobi (PS2)"
+games: [shinobi-2002]
+console: ps2
+status: playable
+repo: TheRealAfsan/Shinobi-PS2-Recomp
+originalDeveloper: "Overworks"
+year: 2002
+toolchain: PS2Recomp
+desc:
+  es: "Port nativo para Windows de Shinobi (PlayStation 2, versión estadounidense, SLUS-20459) de TheRealAfsan. El programa del juego se traduce («recompila») para correr en Windows, y las partes que tienen que coincidir con la PS2, los gráficos (GS) y el sonido (SPU2), usan código de PCSX2. El repositorio tiene el launcher, el runtime y el código; el programa del juego ya compilado viaja dentro de bin/Shinobi.pack en la descarga (30 MB), sin disco, imagen ni datos del juego, y el launcher se actualiza solo. Añade generación de fotogramas (360 FPS y más), reducción de latencia, modo IMAX, un menú de mods en las teclas F, guardados rápidos en tres ranuras, control del campo de visión, ratón y teclado de PC con apuntado 1:1, idiomas (japonés, francés, alemán, italiano y español), un jukebox con las 30 canciones, las películas de la historia en IMAX y un modo de jefe final equilibrado; hay Proton, Linux y Steam Deck en beta. Aparte, el mismo autor reparte un pack de texturas HD opcional (372 texturas en la v2: HUD, menús y las fases 1 y 2, reescaladas con Real-ESRGAN a partir de las del juego) en otro repositorio, Shinobi-PS2-HD-Texture-Pack-1, que se cambia en vivo con Mayús+F5. Código bajo GPL-3.0. La v0.7.1 es del 22 de noviembre. 56 de sus 68 commits llevan a Claude como coautor."
+  en: "A native Windows port of Shinobi (PlayStation 2, US release, SLUS-20459) by TheRealAfsan. The game’s own program is translated («recompiled») to run on Windows, and the parts that have to match the PS2, graphics (GS) and sound (SPU2), use PCSX2 code. The repository holds the launcher, the runtime and the source; the already-built game program travels inside bin/Shinobi.pack in the download (30 MB), with no disc, image or game data, and the launcher updates itself. It adds frame generation (360 FPS and up), latency reduction, an IMAX mode, a mod menu on the F keys, save states in three slots, a field-of-view slider, PC keyboard and mouse with 1:1 aiming, languages (Japanese, French, German, Italian and Spanish), a jukebox with all 30 music tracks, the story movies in IMAX, and a balanced final-boss mode; Proton, Linux and Steam Deck are in beta. Separately, the same author publishes an optional HD texture pack (372 textures in v2: HUD, menus and stages 1 and 2, upscaled with Real-ESRGAN from the game’s own) in another repository, Shinobi-PS2-HD-Texture-Pack-1, switched live with Shift+F5. Code under GPL-3.0. Version v0.7.1 is from November 22. 56 of its 68 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen de disco (.iso) de Shinobi para PS2, versión estadounidense (SLUS-20459), hecha de tu disco; el launcher la pide una vez («Set up game files»). Windows 10 u 11 de 64 bits y una CPU con SSE4.1 (con AVX2 va la versión rápida; sin él, el launcher baja una variante de unos 19 MB). El pack de texturas HD es opcional y aparte."
+  en: "Your own disc image (.iso) of Shinobi for PS2, US release (SLUS-20459), made from your disc; the launcher asks for it once («Set up game files»). 64-bit Windows 10 or 11 and a CPU with SSE4.1 (with AVX2 the fast build runs; without it, the launcher fetches a roughly 19 MB fallback). The HD texture pack is optional and separate."
+tags:
+  - emotion-engine
+  - action
+  - 60fps+
+  - hd-assets
+  - mods
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "BioShock 2"
+games: [bioshock-2]
+console: x360
+status: playable
+repo: DuckyNerdball/BioShock2360ProductRelease
+originalDeveloper: "2K Marin"
+year: 2010
+toolchain: ReXGlue
+desc:
+  es: "BioShock 2 (versión de Xbox 360) recompilado a código nativo de Windows con el SDK de ReXGlue, más un multijugador sin conexión: partidas privadas contra bots en los mapas y modos del propio juego, sin conectarse a Xbox Live ni a ningún servicio en línea. Su README lo da por una alfa muy temprana: los bots se mueven, apuntan y combaten, pero su IA sigue en desarrollo. Añade la lógica del juego a 60 fotogramas por segundo (la consola iba a 30; el lanzador permite volver a 30), resolución de 2x a 3x, nitidez y antialiasing, un panel de trucos para la campaña (F9), la rueda de armas del multijugador en la campaña y cambiar entre campaña y multijugador desde la pantalla de título. El repositorio solo trae código propio, parches del SDK, scripts y documentación: ni archivos del juego, ni código generado, ni ejecutables, y su README avisa de que no hay que compartir lo que se construya. Install.ps1 extrae tu disco, comprueba la versión exacta (el SHA-1 de los dos .xex), instala las herramientas y compila el juego en tu ordenador: la primera vez tarda de una a dos horas. Licencia MIT. La 0.2.1 es del 22 de noviembre."
+  en: "BioShock 2 (Xbox 360 version) recompiled to native Windows code with the ReXGlue SDK, plus an offline multiplayer: private matches against bots on the game’s own multiplayer maps and modes, with no connection to Xbox Live or any online service. Its README calls it a very early alpha: the bots move, aim, and fight, but their AI is still being worked on. It adds game logic at 60 frames per second (the console ran at 30; the launcher can go back to 30), 2x to 3x resolution, sharpening and anti-aliasing, a campaign cheat panel (F9), the multiplayer weapon wheel in the campaign, and switching between campaign and multiplayer from the title screen. The repository holds only its own code, SDK patches, scripts, and documentation: no game files, no generated code, no executables, and its README warns against sharing what you build. Install.ps1 extracts your disc, checks the exact version (the SHA-1 of both .xex files), installs the tools, and builds the game on your PC; the first run takes one to two hours. MIT license. Version 0.2.1 is from November 22."
+requirements:
+  es: "Tu propia imagen de disco (.iso) de BioShock 2 para Xbox 360, con un Bioshock2_Xenon.xex de SHA-1 b4196d2bd339ff5e80ee1ce9100cb288bac8a13f y un Bioshock2MP_Xenon.xex de SHA-1 d5b5d391a6aa06b23c33dd175e1fa20416ee3736; otras versiones no sirven. Windows 10 u 11 de 64 bits y unos 60 GB libres: Install.ps1 instala las herramientas de compilación."
+  en: "Your own disc image (.iso) of BioShock 2 for Xbox 360, with a Bioshock2_Xenon.xex of SHA-1 b4196d2bd339ff5e80ee1ce9100cb288bac8a13f and a Bioshock2MP_Xenon.xex of SHA-1 d5b5d391a6aa06b23c33dd175e1fa20416ee3736; other versions don’t work. 64-bit Windows 10 or 11 and about 60 GB free: Install.ps1 installs the build tools."
+tags:
+  - powerpc
+  - fps
+  - horror
+  - 60fps+
+  - multiplayer
+  - static-recomp

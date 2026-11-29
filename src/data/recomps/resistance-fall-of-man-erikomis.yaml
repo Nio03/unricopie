@@ -1,0 +1,21 @@
+name: "Resistance: Fall of Man (erikomis)"
+games: [resistance-fall-of-man]
+console: ps3
+status: playable
+repo: erikomis/resistance-recomp
+originalDeveloper: "Insomniac Games"
+year: 2006
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para macOS con Apple silicon de la versión estadounidense de Resistance: Fall of Man (PS3, disco BCUS98107) por recompilación estática con ps3recomp: el código PowerPC y SPU del juego se traduce a C/C++ y se compila a un ejecutable nativo, con los gráficos en Metal; su README insiste en que no es un emulador. La campaña se ha jugado con mando desde York por Grimsby, Manchester y Nottingham hasta Cheshire, y sus 30 niveles cargan hasta el juego; el resto no se ha jugado a mano. Va a unos 30 fotogramas por segundo y entre 43 y 54 tras las mejoras del motor de dibujo, con un parche opcional a 60 fps todavía en pruebas. Pantalla partida sin conexión, partidas guardadas, sonido AC3 5.1, filtros (FXAA, SMAA, MetalFX), packs de texturas, mando DualSense con vibración y gatillos adaptativos (los gatillos sin probar con el mando físico) y, desde la 0.4.0, juego en línea a través de un servidor de la comunidad. Trae una aplicación (Tauri) que instala el juego desde tu disco, lo recompila, se actualiza sola y guarda ajustes y partidas. El repositorio no contiene datos del juego, firmware, claves de Sony ni nada traducido de ellos; las claves para descifrar tu disco se bajan al compilar del código público de RPCS3. Es el mismo autor del port de inFAMOUS 2. Código propio con licencia MIT. La 0.4.7 es del 16 de noviembre."
+  en: "A native port for Apple-silicon Macs of the US release of Resistance: Fall of Man (PS3, disc BCUS98107) by static recompilation with ps3recomp: the game’s PowerPC and SPU code is translated to C/C++ and compiled into a native executable, with graphics on Metal; its README insists it isn’t an emulator. The campaign has been played with a controller from York through Grimsby, Manchester, and Nottingham into Cheshire, and all 30 of its levels load into gameplay; the rest hasn’t been played by hand. It runs at about 30 frames per second and 43 to 54 after the draw-engine speed-ups, with an optional 60 fps patch still being tested. It has offline split-screen, saves, AC3 5.1 sound, filters (FXAA, SMAA, MetalFX), texture packs, DualSense support with rumble and adaptive triggers (the triggers untried with a physical pad), and, since 0.4.0, online play through a community server. It comes with an app (Tauri) that installs the game from your disc, recompiles it, updates itself, and keeps settings and saves. The repository holds no game data, firmware, Sony keys, or anything translated from them; the keys for decrypting your disc are downloaded at build time from RPCS3’s public source. It’s by the author of the inFAMOUS 2 port. Its own code is MIT-licensed. Version 0.4.7 is from November 16."
+requirements:
+  es: "Un Mac con Apple silicon, tu propio disco de Resistance: Fall of Man estadounidense (BCUS98107) volcado a una imagen .iso, conexión a internet la primera vez y unos 4 GB libres. La aplicación baja las herramientas de compilación y las claves, descifra los dos ejecutables del disco y compila el juego (unos 7 minutos en un Mac reciente). Con la actualización 1.7 del juego, opcional, se juega esa versión de la campaña. Solo funciona en macOS."
+  en: "An Apple-silicon Mac, your own disc of the US Resistance: Fall of Man (BCUS98107) dumped to an .iso image, an internet connection the first time, and about 4 GB free. The app downloads the build tools and the keys, decrypts the disc’s two executables, and builds the game (about 7 minutes on a recent Mac). With the game’s 1.7 update, which is optional, that version of the campaign plays. It only runs on macOS."
+tags:
+  - powerpc
+  - fps
+  - metal
+  - multiplayer
+  - online
+  - static-recomp

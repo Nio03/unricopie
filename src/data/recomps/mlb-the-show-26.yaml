@@ -1,0 +1,18 @@
+name: "MLB The Show 26"
+games: [mlb-the-show-26]
+console: switch
+status: playable
+repo: sam110411/fastball
+originalDeveloper: "San Diego Studio"
+year: 2026
+desc:
+  es: "Fastball: port nativo para Windows de MLB The Show 26 de Switch, por recompilación estática. El código ARM64 del juego se traduce de antemano a C, se compila con clang y se enlaza con un runtime pequeño que hace de sistema operativo, API de GPU y audio de la Switch. Se juega sin conexión: Exhibition, Road to the Show y Franchise van a más de 100 fps en el equipo del autor (un Ryzen 5 5600X con una RTX 3060 Ti); el juego en línea y Diamond Dynasty quedan fuera de alcance. El trabajo actual es la corrección de gráficos (imágenes que faltan o salen mal, iluminación) y el rendimiento. Admite la versión 1.0.20 del juego y la 1.0.15. El repositorio y la descarga no traen código, recursos ni claves del juego: la instalación extrae el ExeFS y el RomFS de tus volcados (unos 37 GB) y construye el juego en tu PC en unos 10 minutos. Los ajustes son líneas CLAVE=VALOR en mlb.cfg. Licencia MIT; el código adaptado de TotK Recomp, también MIT. La v0.2.1 es del 24 de noviembre. 61 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Fastball: a native Windows port of MLB The Show 26 for Switch, by static recompilation. The game’s ARM64 code is translated ahead of time to C, compiled with clang, and linked against a small runtime that stands in for the Switch’s operating system, GPU API and audio. It plays offline: Exhibition, Road to the Show and Franchise run at over 100 fps on the author’s machine (a Ryzen 5 5600X with an RTX 3060 Ti); online play and Diamond Dynasty are out of scope. Current work is graphics correctness (wrong or missing images, lighting) and performance. Versions 1.0.20 and 1.0.15 of the game are supported. The repository and the download hold no game code, assets or keys: setup extracts the ExeFS and RomFS from your dumps (about 37 GB) and builds the game on your PC in about 10 minutes. Settings are KEY=VALUE lines in mlb.cfg. MIT license; the code adapted from TotK Recomp is MIT too. Version v0.2.1 is from November 24. 61 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "El juego base y la actualización 1.0.20 (o la 1.0.15) como archivos .nsp volcados de tu propia Switch, y tus propios prod.keys y title.keys (por defecto se leen de la carpeta de Ryujinx). Windows de 64 bits, unos 40 GB libres para el juego."
+  en: "The base game and the 1.0.20 update (or 1.0.15) as .nsp files dumped from your own Switch, and your own prod.keys and title.keys (by default read from Ryujinx’s folder). 64-bit Windows and about 40 GB free for the game."
+tags:
+  - arm64
+  - vulkan
+  - sports
+  - ai-assisted

@@ -1,0 +1,23 @@
+name: "Crash Bash"
+games: [crash-bash]
+category: decomp-port
+console: ps1
+status: playable
+repo: jake-r-r-w/crash_bash_decomp
+originalDeveloper: "Eurocom"
+year: 2000
+desc:
+  es: "crash_bash_decomp: Crash Bash (EE. UU., SCUS_945.70) para PlayStation decompilado a C, con dos productos: un port nativo de 64 bits para Windows, Linux y Android (no es un emulador) y una decompilación exacta cuyo C reconstruye el disco comercial byte a byte. El port juega todos los modos (Aventura, Batalla y Torneo) y añade resolución y ventana libres, 30, 60 o 120 fps, pantalla panorámica con más escenario, antialiasing de 2x a 8x, filtrado suave o los texeles cuadrados del original, texturas a 2x o 4x, retratos nítidos de héroes y jefes, mods de texturas, archivos del juego y parches desde zips, héroes propios a partir de un modelo 3D con una herramienta incluida (Bobby, un teckel, viene como ejemplo), juego en línea de hasta cuatro jugadores sin servidores (por tu red, un código para unirse o una red virtual), cuatro mandos en un equipo con rumble, menús con ratón, controles táctiles en Android, partidas en un archivo sin tarjeta de memoria, saltar logos y cargas, el menú de trucos escondidos del original y logros en RecompLauncher. No incluye archivos del juego. Licencia MIT para sus herramientas, el código del port y los documentos; src/, include/ y port/game/ reconstruyen el juego y pertenecen a sus dueños; el código fuente de GCC en tools/reference/ y sus parches van en GPL. La v1.5.1 es del 24 de noviembre. Se escribió con Claude, según su README, y los 100 últimos commits llevan a Claude como coautor."
+  en: "crash_bash_decomp: Crash Bash (USA, SCUS_945.70) for the PlayStation, decompiled to C, with two products: a 64-bit native port for Windows, Linux and Android (not an emulator) and a matching decompilation whose C rebuilds the retail disc byte for byte. The port plays every mode (Adventure, Battle and Tournament) and adds free resolution and windowing, 30, 60 or 120 fps, widescreen with extra scenery, 2x to 8x anti-aliasing, smooth filtering or the original’s square texels, textures at 2x or 4x, crisp hero and boss portraits, texture, game-file and patch mods from zips, heroes of your own from a 3D model with an included tool (Bobby, a dachshund, comes as an example), online play for up to four players with no servers (by your network, a join code or a virtual network), four controllers on one machine with rumble, mouse-driven menus, touch controls on Android, saves in a file with no memory card, logo and loading skips, the original’s hidden cheat menu, and achievements in RecompLauncher. It includes no game files. MIT license for its tooling, the port code and the docs; src/, include/ and port/game/ reconstruct the game and belong to its owners; GCC’s source in tools/reference/ and its patches are GPL. Version v1.5.1 is from November 24. It was written with Claude, according to its README, and its last 100 commits all list Claude as a co-author."
+requirements:
+  es: "La imagen de disco de tu propia copia de Crash Bash (EE. UU.): un .cue con su .bin, un .bin en bruto o un .iso, junto al ejecutable; también vale copiar CRASHBSH.DAT desde la carpeta CRASHBSH del disco. En Android la app pide la imagen (.bin o .iso) la primera vez. Windows, Linux x64 o Android."
+  en: "The disc image of your own copy of Crash Bash (USA): a .cue with its .bin, a raw .bin, or an .iso, beside the executable; copying CRASHBSH.DAT from the disc’s CRASHBSH folder works too. On Android the app asks for the image (.bin or .iso) the first time. Windows, x64 Linux, or Android."
+tags:
+  - matching
+  - mips
+  - party
+  - widescreen
+  - online
+  - mods
+  - build-android
+  - ai-assisted

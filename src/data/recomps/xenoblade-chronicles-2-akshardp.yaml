@@ -1,0 +1,24 @@
+name: "Xenoblade Chronicles 2 (AksharDP)"
+games: [xenoblade-chronicles-2]
+console: switch
+status: playable
+repo: AksharDP/xc2-recomp
+forkOf:
+  label: "jmars125/xcx-recomp"
+  url: https://github.com/jmars125/xcx-recomp
+originalDeveloper: "Monolith Soft"
+year: 2017
+desc:
+  es: "XC2 Recomp: recompilación estática de Xenoblade Chronicles 2 (Switch, 2017) a una aplicación nativa x86-64 para Windows y Linux, con un renderizador Vulkan. Es una bifurcación de XCX Recomp, que a su vez parte de TotK Recomp, de Valiantsin Dzerakh; su README avisa de que buena parte de la documentación sigue describiendo XCX. Su instalador, XC2-Setup, construye el juego en tu equipo a partir de tus archivos NSP y tus prod.keys, y el resultado contiene el juego, por lo que es solo para uso propio. Según su README, está en desarrollo temprano: arranca hasta la pantalla de título y recorre la partida nueva y el primer combate hasta Goldmouth con sonido, texto y mando, a 60 fps por defecto (de 30 a 360). Admite la actualización 3.0.1 (la 3.0.0 en Japón) con los siete paquetes de contenido adicional, las versiones de Estados Unidos y Europa (el mismo título) y la japonesa, menú de ajustes en el juego (F1), indicador de rendimiento (F10), teclado, ratón y mando, FSR 1, FSR 3.1 o FSR 4 con generación de fotogramas (solo en Windows y apagados por defecto), mods de emuladores de Switch y pantallas de 21:9 y 32:9. Licencia MIT. La primera versión, la 0.1, salió el 3 de noviembre y la 0.1.13 es del 16 de noviembre. Su README dice que casi todo el código y la documentación los escriben agentes de IA (Claude Code) bajo la dirección del mantenedor, y 10 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "XC2 Recomp: a static recompilation of Xenoblade Chronicles 2 (Switch, 2017) into a native x86-64 application for Windows and Linux, with a Vulkan renderer. It is a fork of XCX Recomp, itself a fork of Valiantsin Dzerakh’s TotK Recomp; its README warns that much of the documentation still describes XCX. Its installer, XC2-Setup, builds the game on your PC from your NSP files and your prod.keys, and the result contains the game, so it is for your own use only. According to its README it is in early development: it boots to the title screen and runs a new game through the opening battle into Goldmouth with sound, text, and input, at 60 fps by default (30 to 360). It supports update 3.0.1 (3.0.0 in Japan) with all seven add-on content packs, the American and European release (one title) and the Japanese one, an in-game settings menu (F1), a performance overlay (F10), keyboard, mouse, and gamepad, FSR 1, FSR 3.1, or FSR 4 with frame generation (Windows only, off by default), mods for Switch emulators, and 21:9 and 32:9 screens. MIT license. The first release, 0.1, came out on November 3, and 0.1.13 is from November 16. Its README says most of the code and documentation is written by AI coding agents (Claude Code) under the maintainer’s direction, and 10 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Xenoblade Chronicles 2 volcada de tu consola: el juego base y su última actualización, la 3.0.1 (la 3.0.0 para la versión japonesa), en archivos NSP, más el contenido adicional si quieres, y las prod.keys de tu consola. Windows 10 o posterior, o Linux 6.7 o posterior con glibc 2.34; una CPU x86-64 con AVX2, una GPU con Vulkan 1.3 y VK_EXT_external_memory_host, y unos 25 GiB libres durante la instalación (20 GiB después)."
+  en: "Your own copy of Xenoblade Chronicles 2 dumped from your console: the base game and its last update, 3.0.1 (3.0.0 for the Japanese release), as NSP files, plus the add-on content if you want it, and your console’s prod.keys. Windows 10 or later, or Linux 6.7 or later with glibc 2.34; an x86-64 CPU with AVX2, a GPU with Vulkan 1.3 and VK_EXT_external_memory_host, and about 25 GiB free during setup (20 GiB after)."
+tags:
+  - arm64
+  - "60fps+"
+  - widescreen
+  - vulkan
+  - rpg
+  - mods
+  - ai-assisted

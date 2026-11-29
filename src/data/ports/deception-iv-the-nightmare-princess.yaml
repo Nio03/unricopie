@@ -1,0 +1,19 @@
+name: "Deception IV: The Nightmare Princess"
+games: [deception-iv-the-nightmare-princess]
+category: native-layer
+console: ps4
+status: playable
+repo: rcostanza/Deception-IV-NightmarePrincess-recomp
+originalDeveloper: "Koei Tecmo"
+year: 2015
+desc:
+  es: "Port no oficial a Windows y Linux de la versión de PS4 de Deception IV: The Nightmare Princess, el juego de acción y trampas de Koei Tecmo. Misma familia que el Resogun y el Dead Nation del mismo autor: el código x86-64 original del juego corre directamente en el PC, con las bibliotecas del sistema de la PS4 reimplementadas y las órdenes de GPU dibujadas con Vulkan; el entorno sigue el de shadPS4. No trae archivos del juego. Añade ventana, sin bordes o pantalla completa en 720p, 900p, 1080p, 1440p, 4K y más (el juego se dibuja en su 1080p nativo y se escala a la ventana, con nitidez RCAS de AMD FSR 1), compatibilidad con actualización y DLC de tus propios volcados (la carpeta dlc/CUSA02859 de shadPS4 sirve tal cual), un salto de introducción hasta el menú del título en unos 6 s y ajustes de pantalla dentro del juego (F10 o mantener Select). Su autor declara que todo el proyecto lo hizo una IA; 21 de sus 33 commits llevan a Claude como coautor. Licencia GPL-2.0 o posterior. La v0.1 es del 9 de noviembre."
+  en: "An unofficial port to Windows and Linux of the PS4 version of Deception IV: The Nightmare Princess, Koei Tecmo’s trap-laying action game. Same family as the same author’s Resogun and Dead Nation: the game’s original x86-64 code runs directly on the PC, with the PS4 system libraries reimplemented and the GPU commands drawn with Vulkan; the runtime follows shadPS4’s. It includes no game files. It adds windowed, borderless or fullscreen at 720p, 900p, 1080p, 1440p, 4K and more (the game renders at its native 1080p and is scaled to the window, with AMD FSR 1 RCAS sharpening), update and DLC support from your own dumps (shadPS4’s dlc/CUSA02859 folder works as it is), an intro skip to the title menu in about 6 s, and in-game display settings (F10 or hold Select). Its author states that the whole project was made by AI; 21 of its 33 commits list Claude as a co-author. GPL-2.0 or later license. Version v0.1 is from November 9."
+requirements:
+  es: "Un volcado descifrado de tu propia copia de Deception IV: The Nightmare Princess para PS4, probado solo con CUSA02859 y la actualización 1.01 (otras versiones pueden funcionar sin garantía); el DLC, si lo quieres, de tus propios volcados. Windows 10 u 11 de 64 bits o Linux x86-64, y una GPU con Vulkan."
+  en: "A decrypted dump of your own copy of Deception IV: The Nightmare Princess for PS4, tested only with CUSA02859 and update 1.01 (other versions may work but aren’t guaranteed); DLC, if you want it, from your own dumps. 64-bit Windows 10 or 11, or x86-64 Linux, and a Vulkan GPU."
+tags:
+  - x86
+  - vulkan
+  - action
+  - ai-assisted

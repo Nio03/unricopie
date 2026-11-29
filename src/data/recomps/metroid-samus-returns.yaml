@@ -1,0 +1,23 @@
+name: "Metroid: Samus Returns"
+games: [metroid-samus-returns]
+console: 3ds
+status: playable
+repo: gminustwo/msr2ds
+originalDeveloper: "MercurySteam, Nintendo EPD"
+year: 2017
+desc:
+  es: "msr2ds: Metroid: Samus Returns (3DS) sin emulador. El código ARM del juego se recompila de antemano a una biblioteca nativa, que se construye en tu ordenador a partir de tu volcado en unos minutos; alrededor corre un pequeño runtime propio (el núcleo, los servicios del sistema, la GPU PICA200 sobre Vulkan y el DSP) adaptado del de Woohoo! Flight School, y el código que la biblioteca no alcanza corre en un intérprete. Antes se apoyaba en un emulador (parte del código viene de ese port anterior); su README dice que ahora es un port completo y que ya no se construye sobre emulación. Se juega en una sola pantalla de 16:9 al estilo de Metroid Dread, con la energía, los misiles y el medidor de Aeion arriba a la izquierda y el mapa arriba a la derecha, o en el modo 3DS con las dos pantallas. Añade resolución de hasta 4K, 30 (el original), 60, 90, 120 o 144 fps, HDR, pantalla ultrapanorámica 32:9, un modo 4:3, 3D estereoscópico lado a lado, paquetes de texturas y mods del juego en el formato de Citra y Azahar, guardado rápido, trucos, las galerías de amiibo, dificultades Hard y Fusion desde el principio y un modo Steam Deck. Hay versiones para Windows, macOS (Apple Silicon), Linux x86-64 y ARM64 y Android; el autor no tiene un Android con el que probar, así que esa versión depende de los informes de la comunidad. Licencias GPL-3.0 o posterior para native/ y GPL-2.0 o posterior para el resto. La v2.3.0 es del 23 de noviembre. 56 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "msr2ds: Metroid: Samus Returns (3DS) without an emulator. The game’s ARM code is recompiled ahead of time into a native library, built on your PC from your dump in a few minutes; around it runs a small runtime of its own (the kernel, the system services, the PICA200 GPU on Vulkan, and the DSP) adapted from Woohoo! Flight School’s, and code the library doesn’t reach runs on an interpreter. It used to rely on an emulator (part of the code comes from that earlier port); its README says it is now a full port and is no longer built on emulation. It plays on a single 16:9 screen in the style of Metroid Dread, with energy, missiles, and the Aeion gauge at the upper left and the map at the upper right, or in a 3DS mode with both screens. It adds resolution up to 4K, 30 (the original), 60, 90, 120, or 144 fps, HDR, 32:9 ultrawide, a 4:3 mode, side-by-side stereoscopic 3D, texture packs and game mods in the Citra and Azahar format, quick saves, cheats, the amiibo galleries, Hard and Fusion difficulties from the start, and a Steam Deck preset. There are builds for Windows, macOS (Apple Silicon), Linux x86-64 and ARM64, and Android; the author has no Android device to test on, so that build depends on community reports. GPL-3.0 or later for native/ and GPL-2.0 or later for the rest. Version 2.3.0 is from November 23. 56 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado descifrado de Metroid: Samus Returns estadounidense (.3ds, .cci o .cxi, o comprimido con Azahar en .zcci o .zcxi); los volcados cifrados y las demás regiones no sirven. Una GPU con Vulkan 1.3 (en Mac, Apple Silicon M1 o posterior y macOS 13 o posterior), cerca de 1 GB libre y conexión para la primera construcción, que baja sus herramientas (unos 105 MB)."
+  en: "Your own decrypted dump of the US Metroid: Samus Returns (.3ds, .cci, or .cxi, or compressed by Azahar as .zcci or .zcxi); encrypted dumps and other regions are refused. A Vulkan 1.3 GPU (on a Mac, Apple Silicon M1 or newer and macOS 13 or newer), about 1 GB free, and a connection for the first build, which downloads its tools (about 105 MB)."
+tags:
+  - arm
+  - metroid
+  - platformer
+  - vulkan
+  - mods
+  - widescreen
+  - build-android
+  - "60fps+"
+  - ai-assisted

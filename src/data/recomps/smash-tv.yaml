@@ -1,0 +1,20 @@
+name: "Smash T.V."
+games: [smash-tv]
+console: arcade
+status: playable
+repo: meathax/smashport
+originalDeveloper: "Williams Electronics Games"
+year: 1990
+desc:
+  es: "Smash T.V. Widescreen Recomp: port nativo para Windows de la recreativa de Williams, por recompilación estática de los programas principal y de sonido de tu juego de ROM (el conjunto retail L8). Los traductores están en el repositorio (tools/gsp2cpp para el procesador gráfico y tools/m6809_aot para el de sonido), y según su README MAME 0.289 sirve solo de referencia para comparar el comportamiento. Se puede jugar en 4:3 clásico, con la dificultad original, o en 16:9 con arenas más anchas y una campaña reequilibrada (movimiento más rápido, oleadas más grandes y potenciadores de armas más duraderos; está pensada como el reto mayor), y cada modo guarda sus propias puntuaciones. Añade apuntado analógico independiente del movimiento, clasificaciones mundiales en línea, multijugador de dos con salas públicas (por Epic Online Services), salas LAN y IP directa, iluminación dinámica en cada sala con trazado de rayos opcional (DXR), efectos de combate, más canales de sonido, filtros de pantalla y escalado entero. El instalador construye el reproductor nativo en tu ordenador a partir de tus ROM; lo que se distribuye no lleva ROM, gráficos, sonido ni ejecutable del juego. El repositorio no tiene licencia abierta: su README dice que no concede permiso para redistribuir el material del juego ni el reproductor construido con él. Su README dice que en el desarrollo se usaron herramientas de programación con IA, y 9 de sus últimos 16 commits llevan a Claude o a Copilot como coautor. La 1.0.2 es del 24 de noviembre."
+  en: "Smash T.V. Widescreen Recomp: a native Windows port of Williams’ arcade game by static recompilation of the main and sound programs from your ROM set (the retail L8 set). The translators are in the repository (tools/gsp2cpp for the graphics processor and tools/m6809_aot for the sound one), and per its README MAME 0.289 is used only as a reference to compare behavior. It can be played in classic 4:3, with the original difficulty, or in 16:9 with wider arenas and a rebalanced campaign (faster movement, bigger waves, and longer-lasting weapon pickups; designed as the tougher challenge), and each mode keeps its own high scores. It adds analog aiming independent of movement, global online leaderboards, two-player online multiplayer with public lobbies (through Epic Online Services), LAN rooms and direct IP, dynamic lighting in every room with optional ray tracing (DXR), combat effects, more sound channels, screen filters, and integer scaling. Setup builds the native player on your PC from your ROMs; what’s distributed carries no ROMs, graphics, sound, or game executable. The repository has no open license: its README says the source gives no permission to redistribute the game’s material or the player built from it. Its README says AI-assisted coding tools were used in development, and 9 of its last 16 commits list Claude or Copilot as a co-author. Version 1.0.2 is from November 24."
+requirements:
+  es: "Tu propio conjunto de ROM retail L8 de Smash T.V. de MAME, en ZIP (fusionado, no fusionado o dividido, con el padre al lado si es un clon), o una carpeta extraída. Windows de 64 bits; el trazado de rayos pide una tarjeta con DXR."
+  en: "Your own retail L8 ROM set of Smash T.V. from MAME, as a ZIP (merged, non-merged, or split, with the parent beside it for a clone) or an extracted folder. 64-bit Windows; ray tracing needs a DXR-capable card."
+tags:
+  - arcade
+  - widescreen
+  - multiplayer
+  - online
+  - ray-tracing
+  - ai-assisted

@@ -1,0 +1,18 @@
+name: "Crash Bandicoot: The Wrath of Cortex (PS2)"
+games: [crash-bandicoot-the-wrath-of-cortex]
+console: ps2
+status: playable
+repo: Miguel0827/Crash-Wrath-of-Cortex-PC
+originalDeveloper: "Traveller’s Tales"
+year: 2001
+toolchain: ps2-native-recomp
+desc:
+  es: "Port nativo para Windows y Linux de Crash Bandicoot: The Wrath of Cortex (PS2), del mismo autor que el de Crash Tag Team Racing, hecho con ps2-native-recomp: el código del juego se traduce a C++ y se compila en tu equipo a partir de tu disco. El parche del repositorio arregla el conversor para este juego: la pantalla de «LOADING» interminable (el streamer de sonido pedía una búsqueda de disco y esperaba una llamada que el conversor nunca devolvía), la velocidad, que iba en cámara lenta, la niebla escalonada a alta resolución y la copia fantasma del fondo lejano; y comparte con su hermano el arreglo de la cola de dibujo, el menú rápido (F1) con sincronía vertical y los programas de VU1 recompilados sin parar. Trae panorámica de 16:9 y sin entrelazado siempre activos, y hasta cuatro veces la resolución, con parches de la comunidad de PCSX2 que se bajan al instalar. La 1.3.1 es del 14 de noviembre. Licencia MIT."
+  en: "A native Windows and Linux port of Crash Bandicoot: The Wrath of Cortex (PS2), by the same author as the Crash Tag Team Racing one, built with ps2-native-recomp: the game’s code is translated to C++ and compiled on your PC from your disc. The repository’s patch fixes the converter for this game: the endless “LOADING” screen (the sound streamer asked for a disc seek and waited for a callback the converter never made), the game speed, which ran in slow motion, the stair-stepped fog at high resolution and the ghost copy of the distant scenery; and it shares with its sibling the drawing-queue fix, the quick menu (F1) with vertical sync and the VU1 programs recompiled over and over. It has 16:9 widescreen and no interlacing always on, and up to four times the resolution, with PCSX2 community patches downloaded during install. Version 1.3.1 is from November 14. MIT license."
+requirements:
+  es: "Una ISO hecha por ti de tu propio disco de Crash Bandicoot: The Wrath of Cortex: Europa (SLES-50386) o Estados Unidos y Latinoamérica (SLUS-20238). Windows 10 u 11 de 64 bits o Linux de 64 bits con las herramientas de compilación que lista su README; una GPU con Vulkan (o Direct3D 12 en Windows) y conexión a internet en la primera instalación."
+  en: "An ISO you made yourself from your own Crash Bandicoot: The Wrath of Cortex disc: Europe (SLES-50386) or USA and Latin America (SLUS-20238). 64-bit Windows 10 or 11 or 64-bit Linux with the build tools its README lists; a Vulkan GPU (or Direct3D 12 on Windows) and an internet connection for the first install."
+tags:
+  - emotion-engine
+  - platformer
+  - widescreen

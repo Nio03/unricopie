@@ -1,0 +1,19 @@
+name: "inFAMOUS 2 (bhuiyah)"
+games: [infamous-2]
+console: ps3
+status: experimental
+repo: bhuiyah/infamous2-recomp
+originalDeveloper: "Sucker Punch Productions"
+year: 2011
+toolchain: ps3recomp
+desc:
+  es: "inFamous2Recomp: versión nativa para Windows de inFAMOUS 2 (PS3, 2011) hecha recompilando de forma estática el código PowerPC y SPU del juego a C++ con ps3recomp, de Ned Heller (sp00nznet); el código del juego corre como x86-64, las bibliotecas del sistema de la PS3 están reimplementadas y los comandos de la RSX se traducen a Direct3D 12, sin emulador. Un lanzador comprueba las herramientas, construye el juego a partir de tu disco y de la actualización 1.04 y lo arranca. Su README avisa de que el prólogo y el comienzo de New Marais se han jugado y ajustado, pero que no se ha comprobado una partida completa; es un port joven con asperezas, solo para Windows, limitado por la CPU (el trabajo de las SPU corre en núcleos de CPU) y con un único modo de antialiasing. Añade ultrapanorámico de verdad (Hor+) con la interfaz repartida hasta los bordes, ventana redimensionable, mandos Xbox, DualShock, DualSense y Switch Pro, partidas guardadas en el formato de la PS3 (se copian de y a RPCS3), estados guardados, un menú de ajustes dentro del menú de pausa, una capa con F1, volcado y sustitución de texturas, y el idioma de la edición europea como opción. Las copias europeas (BCES01143 y BCES01144) son una beta. Licencia MIT. La v0.1.47 es del 19 de noviembre. 52 de sus últimos 55 commits llevan a Claude como coautor."
+  en: "inFamous2Recomp: a native Windows build of inFAMOUS 2 (PS3, 2011) made by statically recompiling the game’s PowerPC and SPU code into C++ with Ned Heller (sp00nznet)’s ps3recomp; the game’s code runs as x86-64, the PS3’s system libraries are reimplemented, and the RSX’s commands are translated to Direct3D 12, with no emulator. A launcher checks the tools, builds the game from your disc and the 1.04 update, and starts it. Its README warns that the prologue and the opening of New Marais have been played and tuned, but a full playthrough hasn’t been verified; it is a young port with rough edges, Windows only, CPU-bound (the SPU work runs on CPU cores), and with a single anti-aliasing mode. It adds true ultrawide (Hor+) with the HUD spread to the edges, a resizable window, Xbox, DualShock, DualSense, and Switch Pro controllers, saves in the PS3 format (they copy to and from RPCS3), save states, a settings menu inside the pause menu, an F1 overlay, texture dumping and replacement, and the European edition’s languages as an option. European copies (BCES01143 and BCES01144) are a beta. MIT license. Version 0.1.47 is from November 19. 52 of its last 55 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio inFAMOUS 2 estadounidense (BCUS98125) volcado de tu disco, con la actualización 1.04 instalada (las actualizaciones en orden o sus archivos 1.04). RPCS3 para descifrar dos archivos tuyos, el EBOOT.BIN de la actualización y el libsre.sprx del firmware (con el firmware oficial 4.92 o posterior instalado). Windows 10 u 11 de 64 bits, unos 20 GB libres y las herramientas de compilación (Git, Python 3.10, CMake, Ninja, Visual Studio 2022 Build Tools), que el lanzador ofrece instalar con winget."
+  en: "Your own US inFAMOUS 2 (BCUS98125) dumped from your disc, with the 1.04 update installed (the updates in order, or their 1.04 files). RPCS3 to decrypt two files of yours, the update’s EBOOT.BIN and the firmware’s libsre.sprx (with the official firmware 4.92 or newer installed). 64-bit Windows 10 or 11, about 20 GB free, and the build tools (Git, Python 3.10, CMake, Ninja, Visual Studio 2022 Build Tools), which the launcher offers to install with winget."
+tags:
+  - powerpc
+  - action
+  - widescreen
+  - ai-assisted

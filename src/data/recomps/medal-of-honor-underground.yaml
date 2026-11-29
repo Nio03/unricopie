@@ -1,0 +1,19 @@
+name: "Medal of Honor: Underground"
+games: [medal-of-honor-underground]
+console: ps1
+status: playable
+repo: FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp
+originalDeveloper: "DreamWorks Interactive"
+year: 2000
+toolchain: psxrecomp
+desc:
+  es: "Medal of Honor Underground Recompiled: recompilación estática de Medal of Honor: Underground (PlayStation, 2000), construida sobre psxrecomp y recomp-ui, con realidad virtual de seis grados de libertad y control con ratón y teclado. El juego se puede jugar en una pantalla normal, que es lo predeterminado, o activar una alfa experimental de realidad virtual con seguimiento de la cabeza, un renderizado por ojo y armas controladas con los mandos. El juego plano admite también mirada directa con el ratón y movimiento con el teclado, con teclas reasignables, sensibilidades independientes y zoom de apuntado ajustable (se activa en la página «Mods» del launcher o en RecompLauncher), además de logros y clasificaciones con Recomp Achievements. La última alfa suma versiones planas para Linux (x64 y arm64) junto a las de Windows (plana y de realidad virtual). Dos jugadores, versión de EE. UU. El repositorio sube el código C del juego ya recompilado (carpeta generated/, unos 28 MB; las descargas lo traen compilado por CI) y no trae el disco ni datos del juego; la BIOS comercial no se reparte y las descargas usan la OpenBIOS en MIT. No declara licencia propia. La v0.1.7 es del 15 de noviembre."
+  en: "Medal of Honor Underground Recompiled: a static recompilation of Medal of Honor: Underground (PlayStation, 2000), built on psxrecomp and recomp-ui, with six-degrees-of-freedom virtual reality and mouse-and-keyboard controls. The game can be played on a flat screen, which is the default, or you can turn on an experimental VR alpha with head tracking, per-eye rendering and tracked-weapon controls. Flat play also supports direct mouse look and keyboard movement, with editable bindings, independent sensitivity sliders and adjustable aiming zoom (switched on in the launcher’s «Mods» page or in RecompLauncher), plus achievements and leaderboards through Recomp Achievements. The latest alpha adds flat builds for Linux (x64 and arm64) alongside Windows (flat and VR). Two players, US version. The repository uploads the game’s recompiled C code (the generated/ folder, about 28 MB; the downloads ship it compiled by CI) and holds no disc or game data; the retail BIOS isn’t redistributed and downloads run on the MIT OpenBIOS. It declares no license of its own. Version v0.1.7 is from November 15."
+requirements:
+  es: "Una imagen (CUE/BIN o ISO) de tu propia copia de Medal of Honor: Underground para PlayStation, versión estadounidense NTSC-U (SLUS-01270). Windows (plana o de realidad virtual, con visor Oculus, SteamVR o VDXR) o Linux x64 / arm64 (solo plana)."
+  en: "An image (CUE/BIN or ISO) of your own copy of Medal of Honor: Underground for PlayStation, US NTSC-U version (SLUS-01270). Windows (flat or VR, with an Oculus, SteamVR or VDXR headset) or Linux x64 / arm64 (flat only)."
+tags:
+  - mips
+  - fps
+  - vr
+  - mods

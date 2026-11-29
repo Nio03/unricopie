@@ -1,0 +1,21 @@
+name: "Islands of Wakfu"
+games: [islands-of-wakfu]
+console: x360
+status: playable
+repo: Omeynu/wakfu-recomp
+originalDeveloper: "Ankama"
+year: 2011
+toolchain: XenonRecomp
+desc:
+  es: "Port nativo para PC de Islands of Wakfu (Xbox Live Arcade, título 584109AA) por recompilación estática: el código PowerPC del juego se traduce a C++ con una versión parcheada de XenonRecomp, las llamadas a Direct3D se interceptan y se dibujan con Vulkan, y el núcleo de Xbox 360, el audio (XMA) y los controles los reimplementa un entorno de ejecución con SDL2. Se juega de principio a fin del arranque a la primera zona, con vídeos de introducción, menús, partida nueva y partidas guardadas. Añade resolución interna de hasta 2160p, MSAA, filtrado anisótropo, preajustes gráficos, escalado FSR 1 opcional, seis idiomas del juego (francés, inglés, alemán, español, italiano y japonés), cooperativo local de dos jugadores (hasta cuatro mandos o teclado), vibración y mapeo de teclas. El primer arranque recompila el juego en tu ordenador (de unos minutos a una hora) y los siguientes son inmediatos; el repositorio no incluye archivos del juego, recursos ni código generado. Su autor explica que quiso jugarlo de forma nativa en vez de con un emulador. Su documentación del proyecto («el libro», con registros fechados de cada medición) está en francés. Licencia GPL-3.0, salvo las bibliotecas de terceros. Su README dice que la mayor parte del código y de la documentación se escribió con ayuda de un asistente de IA (Claude). La 0.1.4 es del 24 de noviembre."
+  en: "A native PC port of Islands of Wakfu (Xbox Live Arcade, title 584109AA) by static recompilation: the game’s PowerPC code is translated to C++ with a patched XenonRecomp, its Direct3D calls are intercepted and drawn with Vulkan, and the Xbox 360 kernel, audio (XMA), and input are reimplemented in a runtime built on SDL2. It plays from boot to the first zone, with intro videos, menus, a new game, and saved games. It adds internal resolution up to 2160p, MSAA, anisotropic filtering, graphics presets, optional FSR 1 upscaling, six game languages (French, English, German, Spanish, Italian, and Japanese), local two-player co-op (up to four controllers or a keyboard), rumble, and key remapping. The first launch recompiles the game on your PC (a few minutes to an hour) and later ones are immediate; the repository includes no game files, assets, or generated code. Its author says they wanted to play it natively instead of through an emulator. Its project documentation (“the book,” with dated logs of every measurement) is in French. GPL-3.0 license, except third-party libraries. Its README says most of the code and documentation was written with the help of an AI coding assistant (Claude). Version 0.1.4 is from November 24."
+requirements:
+  es: "Tu propio paquete XBLA de Islands of Wakfu (paquetes STFS, imagen ISO/XISO o carpeta extraída) y el paquete de la actualización de título 2; cada archivo se comprueba por contenido y el SHA-1. Windows 10 u 11 de 64 bits, o Linux x86_64; una gráfica con Vulkan 1.3; al menos 4 GB de memoria virtual libre (RAM más archivo de paginación) y unos 3 GB de disco."
+  en: "Your own XBLA package of Islands of Wakfu (STFS packages, an ISO/XISO image, or an extracted folder) and the title update 2 package; each file is checked by content and SHA-1. 64-bit Windows 10 or 11, or Linux x86_64; a Vulkan 1.3 graphics card; at least 4 GB of free virtual memory (RAM plus page file) and about 3 GB of disk."
+tags:
+  - powerpc
+  - vulkan
+  - multiplayer
+  - action
+  - static-recomp
+  - ai-assisted

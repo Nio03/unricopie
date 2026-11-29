@@ -1,0 +1,20 @@
+name: "BioShock"
+games: [bioshock]
+console: x360
+status: playable
+repo: DuckyNerdball/BioShock360ProductRelease
+originalDeveloper: "2K Boston"
+year: 2007
+toolchain: ReXGlue
+desc:
+  es: "bioshock-recomp: recompilación estática de BioShock (Xbox 360) a un juego nativo de Windows x64, hecha con el SDK de ReXGlue. Según su README, se juega desde el principio hasta Rapture a 60 fps con una imagen más nítida que la de la consola. Añade un modo cooperativo en fase alfa (un segundo jugador entra como Big Daddy en su propia ventana), un control de la población de splicers, un panel de pruebas y trucos (F9: modo dios, atravesar paredes, teletransporte, viajar a cualquier nivel, todas las armas y plásmidos, aparecer enemigos), resolución de 2x a 3x, 16:9 o 21:9, campo de visión ajustable, afilado, suavizado y 60 fps, con la lógica y la física a 60 en vez de los 30 de la versión de PC; el original de 30 queda a un clic. El juego no se descarga hecho: Install.ps1 instala las herramientas de compilación (Visual Studio, Clang, CMake, Ninja, Git y Python), extrae tu disco y lo compila, entre una y dos horas. La última versión es del 22 de noviembre. Licencia MIT; el repositorio incluye un parche para el SDK de ReXGlue."
+  en: "bioshock-recomp: a static recompilation of BioShock (Xbox 360) into a native Windows x64 game, built with the ReXGlue SDK. According to its README it plays from the start into Rapture at 60 fps with a sharper picture than the console’s. It adds an alpha co-op mode (a second player joins as a Big Daddy in their own window), a splicer population dial, a testing and cheat panel (F9: god mode, noclip, teleport, travel to any level, all weapons and plasmids, spawn enemies), 2x to 3x resolution, 16:9 or 21:9, an adjustable field of view, sharpening, anti-aliasing and 60 fps, with game logic and physics at 60 instead of the PC version’s 30; the original 30 is one click away. The game doesn’t come ready-made: Install.ps1 installs the build tools (Visual Studio, Clang, CMake, Ninja, Git and Python), extracts your disc and compiles it, taking one to two hours. The latest release is from November 22. MIT license; the repository includes a patch for the ReXGlue SDK."
+requirements:
+  es: "Tu propio .iso del disco 1 de BioShock para Xbox 360 (TitleID 545407D8; el default.xex debe tener el SHA-1 1be6a0fadea96b3825e6213a4a4ae1a0e4c96c91, y el instalador se detiene si es otro). Windows 10 u 11 de 64 bits, unos 60 GB libres, permisos de administrador e internet para bajar las herramientas."
+  en: "Your own .iso of BioShock for Xbox 360, disc 1 (TitleID 545407D8; default.xex must have the SHA-1 1be6a0fadea96b3825e6213a4a4ae1a0e4c96c91, and the installer stops if it differs). 64-bit Windows 10 or 11, about 60 GB free, administrator rights and internet to download the tools."
+tags:
+  - powerpc
+  - fps
+  - widescreen
+  - "60fps+"
+  - multiplayer

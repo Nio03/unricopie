@@ -1,0 +1,19 @@
+name: "Prince of Persia 2: The Shadow and the Flame (Mac, Pessegos)"
+games: [prince-of-persia-2-the-shadow-and-the-flame]
+category: fan-remake
+console: mac
+status: playable
+repo: Pessegos/prince-of-persia-2-macintosh-native
+originalDeveloper: "Brøderbund"
+year: 1993
+desc:
+  es: "Reimplementación nativa para Windows de la versión de Macintosh de Prince of Persia 2: The Shadow and the Flame, con los gráficos, animaciones, niveles y sonidos del juego original. La jugabilidad se reconstruye en Python con la ayuda de Codex, que hace ingeniería inversa del ejecutable de Mac, mientras su autor la compara jugando lado a lado con el original. Trae un menú propio (F1) con temas de píxeles por zona que sustituye al menú de la barra del sistema de Mac, partidas guardadas, una galería de capturas (F2), un visor de escenas, herramientas de desarrollo (F3), efectos de sonido superpuestos, y retoques en el arte (el cielo y el agua del desierto, los pilares de las cavernas, las puertas de piedra y la lava). El repositorio lleva en pop2/ unas pocas imágenes retocadas (caverna, desierto, la pluma de guardar). Según su README, los niveles 1 a 9 se juegan de principio a fin, los 10 a 13 se pueden pasar pero están menos pulidos y el 14 se alcanza y se explora, sin terminar. La 0.5 es del 19 de noviembre. Licencia MIT, que no cubre el contenido del juego. Su README dice que usa Codex para la ingeniería inversa."
+  en: "A native Windows reimplementation of the Macintosh version of Prince of Persia 2: The Shadow and the Flame, using the original game’s graphics, animations, levels and sounds. The gameplay is rebuilt in Python with the help of Codex, which reverse-engineers the Mac executable while its author compares it with the original through side-by-side play. It has its own menu (F1) with pixel-art themes per area standing in for the Mac’s menu bar, saved games, a screenshot gallery (F2), a cutscene viewer, developer tools (F3), overlapping sound effects, and artwork touch-ups (the desert sky and water, the cavern columns, the stone gates and the lava). The repository holds a few retouched images in pop2/ (cavern, desert, the save quill). According to its README, levels 1 to 9 play from start to finish, 10 to 13 can be played through but are less polished, and 14 can be reached and explored, unfinished. Version 0.5 is from November 19. MIT license, which doesn’t cover the game’s content. Its README says it uses Codex for the reverse engineering."
+requirements:
+  es: "Tu propia imagen de disco de la versión de Macintosh de Prince of Persia 2 con el volumen HFS original (.hfs, .hfv, .dsk, .img, .iso o .dmg; no valen las DMG comprimidas ni los CD solo para DOS). Windows 10 u 11 de 64 bits; no hace falta instalar Python. Preparar los archivos la primera vez tarda un minuto o más."
+  en: "Your own disk image of the Macintosh version of Prince of Persia 2 with the original HFS volume (.hfs, .hfv, .dsk, .img, .iso or .dmg; compressed DMGs and DOS-only CDs don’t work). 64-bit Windows 10 or 11; no Python install is needed. Preparing the files the first time takes a minute or more."
+tags:
+  - "68k"
+  - platformer
+  - python
+  - ai-assisted

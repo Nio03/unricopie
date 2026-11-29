@@ -1,0 +1,19 @@
+name: "Soul Sacrifice Delta"
+games: [soul-sacrifice-delta]
+console: vita
+status: playable
+repo: vita-recomps/ss-delta
+originalDeveloper: "Comcept, Marvelous AQL"
+year: 2014
+desc:
+  es: "ss-delta: port nativo de Soul Sacrifice Delta (PS Vita, versión estadounidense PCSA00152 o europea PCSF00532, v1.30) a Windows, Linux y Steam Deck, macOS con Apple Silicon y Android, por recompilación estática. El código del juego y los módulos del firmware que carga se recompilan antes de ejecutarse a C++ y corren dentro de un fork de Vita3K, que aporta el resto de la consola, sin JIT. Según el README se juega de principio a fin: todos los mapas de misión y la historia hasta el combate final, con los complementos desbloqueados, y el juego cooperativo Ad Hoc funciona entre copias de un mismo PC y por red local, también entre Windows, Steam Deck y Mac. Va a 60 fps en las cuatro plataformas; en Android la app construye el juego en el propio dispositivo, sin PC. Añade túnicas y capuchas nuevas, de mujer y de hombre, y toques en las teclas y los botones. El repositorio y las descargas no traen datos del juego, firmware ni código derivado del juego (salvo las capturas del README): todo se genera en tu ordenador a partir de tu volcado. El importador baja de Sony el firmware de PS Vita y un compilador la primera vez. Licencia MIT, salvo los parches de Vita3K y el fork, en GPL-2.0 o posterior. La v0.5.1 es del 24 de noviembre. Todos sus últimos 100 commits llevan a Claude como coautor."
+  en: "ss-delta: a native port of Soul Sacrifice Delta (PS Vita, US PCSA00152 or EU PCSF00532, v1.30) to Windows, Linux and the Steam Deck, Apple Silicon macOS and Android, by static recompilation. The game’s code and the firmware modules it loads are recompiled ahead of time to C++ and run inside a fork of Vita3K, which supplies the rest of the console, without a JIT. According to its README it plays from start to end: every quest map and the story up to the final battle, with the add-ons unlocked, and Ad Hoc co-op works between copies on one PC and across a LAN, including between Windows, a Steam Deck and a Mac. It runs at 60 fps on all four platforms; on Android the app builds the game on the device itself, with no PC. It adds new raiments and hoods, female and male, and touch input on keys and buttons. The repository and downloads hold no game data, no firmware and no code derived from the game (apart from the README’s screenshots): everything is generated on your computer from your dump. The importer downloads the PS Vita firmware from Sony and a compiler on the first run. MIT license, except the patches to Vita3K and the fork, under GPL-2.0 or later. Version 0.5.1 is from November 24. All of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado de Soul Sacrifice Delta para PS Vita, estadounidense (PCSA00152) o europeo (PCSF00532), en la actualización 1.30; en la primera ejecución el programa lo importa, baja el firmware de PS Vita desde Sony y un compilador, y construye el juego (unos minutos; unos 15 minutos en un Snapdragon 8 Gen 2). Windows 10 u 11 x64, Linux x64 o Steam Deck, macOS 13.3 o posterior con Apple Silicon, o Android 9 o posterior de 64 bits con Vulkan."
+  en: "Your own dump of Soul Sacrifice Delta for PS Vita, US (PCSA00152) or European (PCSF00532), at update 1.30; on the first run the program imports it, downloads the PS Vita firmware from Sony and a compiler, and builds the game (a few minutes; about 15 minutes on a Snapdragon 8 Gen 2). Windows 10 or 11 x64, x64 Linux or the Steam Deck, macOS 13.3 or later on Apple Silicon, or 64-bit Android 9 or later with Vulkan."
+tags:
+  - arm
+  - action
+  - multiplayer
+  - build-android
+  - ai-assisted

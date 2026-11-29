@@ -1,0 +1,21 @@
+name: "Resistance 2 (miroslavdanutalexandru-alt)"
+games: [resistance-2]
+console: ps3
+status: experimental
+repo: miroslavdanutalexandru-alt/Resistance2Port
+originalDeveloper: "Insomniac Games"
+year: 2008
+toolchain: ps3recomp
+desc:
+  es: "Port para Windows de Resistance 2 por recompilación estática: el código PowerPC y SPU del juego se traduce a C/C++ y se compila para tu PC, sin emular la CPU. Los gráficos pasan por el renderizador Vulkan de RPCS3. Ni el repositorio ni el instalador traen archivos del juego ni código traducido: Setup descifra el programa de tu copia con las claves de aplicación del código público de RPCS3, lo traduce y construye el juego en tu ordenador. Añade 60 fps y más (30, 60, 120, 144 o sin límite), ratón y teclado directos, resoluciones mayores, NVIDIA DLSS, AMD FSR 3.1 e Intel XeSS, generación de fotogramas, un menú de PC dentro del juego, cooperativo local a pantalla partida, logros locales a partir de los trofeos, mods por carpeta y un launcher. Su autor avisa de que solo lo ha probado en su equipo y de que la campaña está probada hasta los primeros niveles de Islandia; el renderizador Direct3D 12 propio aún no funciona. Es el segundo port del mismo autor tras el de Resistance: Fall of Man. Licencia MIT (con partes de RPCS3 en GPL-2.0). La 0.3.0-beta.1 es del 20 de noviembre. 3 de sus 24 commits llevan a Copilot como coautor."
+  en: "A Windows port of Resistance 2 by static recompilation: the game’s PowerPC and SPU code is translated to C/C++ and compiled for your PC, with no CPU emulation. Graphics go through RPCS3’s Vulkan renderer. Neither the repository nor the installer includes game files or translated code: Setup decrypts the program from your copy with the application keys from RPCS3’s public source, translates it, and builds the game on your PC. It adds 60 fps and more (30, 60, 120, 144 or uncapped), direct keyboard and mouse, higher resolutions, NVIDIA DLSS, AMD FSR 3.1 and Intel XeSS, frame generation, an in-game PC menu, local split-screen co-op, local achievements built from the trophies, mods by folder, and a launcher. Its author warns that it has only been tested on one PC and that the campaign is checked through the first Iceland levels; the project’s own Direct3D 12 renderer doesn’t work yet. It is the same author’s second port after Resistance: Fall of Man. MIT license (with RPCS3 parts under GPL-2.0). Version 0.3.0-beta.1 is from November 20. 3 of its 24 commits list Copilot as a co-author."
+requirements:
+  es: "Tu propia copia de Resistance 2, disco europeo (BCES00226) en la versión 1.00, como ISO descifrada o como la carpeta con PS3_GAME (la que usa RPCS3); otras regiones y versiones parcheadas aún no. Windows 10 u 11 de 64 bits, una CPU con AVX2 (con SSE4.1 hay una variante más lenta), una GPU con Vulkan 1.3 (DLSS pide una GeForce RTX), unos 35 GB libres y conexión a internet durante la instalación."
+  en: "Your own copy of Resistance 2, the European disc (BCES00226) at version 1.00, as a decrypted ISO or as the folder containing PS3_GAME (the kind RPCS3 uses); other regions and patched versions don’t work yet. 64-bit Windows 10 or 11, a CPU with AVX2 (SSE4.1 gets a slower variant), a Vulkan 1.3 GPU (DLSS needs a GeForce RTX), about 35 GB free, and an internet connection during setup."
+tags:
+  - powerpc
+  - fps
+  - 60fps+
+  - vulkan
+  - multiplayer
+  - ai-assisted

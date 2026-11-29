@@ -1,0 +1,18 @@
+name: "Mario & Luigi: Brothership"
+games: [mario-and-luigi-brothership]
+console: switch
+status: fully
+repo: Coaltergeist/Brothership-Recomp
+originalDeveloper: "Acquire"
+year: 2024
+desc:
+  es: "Brothership Recomp: recompilación estática de Mario & Luigi: Brothership (Nintendo Switch, versión 1.0.1) en un programa nativo para PC, en el espíritu de XenonRecomp y N64Recomp. El código del juego se traduce de antemano a C y se compila para el PC, con un runtime propio que aporta los servicios del sistema de la Switch y la API gráfica NVN, y los gráficos en Vulkan. Su README la da por terminada, la versión 1.0 para Windows, Linux y Steam Deck: se puede jugar de principio a fin (un probador la terminó a 60 fps en Windows); en Linux va como AppImage y en la Steam Deck a 30 fps (720p). La descarga es un launcher que instala el juego a partir de tus archivos: descomprime tu volcado, traduce y compila el código y prepara los shaders en tu ordenador (de 10 a 15 minutos en un PC rápido, unos 25 GB libres mientras se hace). Añade 30, 60 o sin límite de imágenes por segundo (con el parche de 60 FPS integrado y arreglos de tiempos), resolución de 360p a 4K, FXAA o SMAA, bloom, grano, viñeta, exposición automática, aberración cromática, destello de lente y filtrado de texturas hasta 16x, aceleración de 2x a 10x y los 14 idiomas del juego. Los códigos de trucos de Atmosphere no sirven, porque parchean código de máquina de la Switch. Licencia GPL-3.0 o posterior. La versión 1.0.1 es del 15 de noviembre."
+  en: "Brothership Recomp: a static recompilation of Mario & Luigi: Brothership (Nintendo Switch, version 1.0.1) into a native PC program, in the spirit of XenonRecomp and N64Recomp. The game’s code is translated ahead of time to C and compiled for the PC, with a runtime of its own providing the Switch’s system services and its NVN graphics API, and the graphics on Vulkan. Its README calls version 1.0 for Windows, Linux and the Steam Deck complete: the whole game can be played from start to end (a tester finished it at 60 fps on Windows); on Linux it runs as an AppImage and on the Steam Deck at 30 fps (720p). The download is a launcher that installs the game from your own files: it unpacks your dump, translates and compiles the code and prepares the shaders on your computer (10 to 15 minutes on a fast PC, about 25 GB free while it runs). It adds 30, 60 or uncapped frame rate (with the built-in 60FPS patch and timing fixes), 360p to 4K resolution, FXAA or SMAA, bloom, film grain, vignette, auto exposure, chromatic aberration, lens flare, texture filtering up to 16x, a 2x to 10x speed-up, and all 14 of the game’s languages. Atmosphere cheat files don’t work, because they patch Switch machine code. GPL-3.0 or later license. Version 1.0.1 is from November 15."
+requirements:
+  es: "Tu propia copia del juego base de Mario & Luigi: Brothership y su actualización 1.0.1, volcadas de tu propia Switch, y tus propios prod.keys de esa consola. Windows 10 u 11, Linux (AppImage) o Steam Deck, y unos 25 GB libres durante la instalación."
+  en: "Your own copy of the base game of Mario & Luigi: Brothership and its 1.0.1 update, dumped from your own Switch, and your own prod.keys from that console. Windows 10 or 11, Linux (AppImage) or the Steam Deck, and about 25 GB free during setup."
+tags:
+  - arm64
+  - vulkan
+  - rpg
+  - 60fps+

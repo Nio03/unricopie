@@ -1,0 +1,23 @@
+name: "The Legend of Zelda: Ocarina of Time, Switch 2 (Sacrappy)"
+games: [the-legend-of-zelda-ocarina-of-time-2026]
+console: switch2
+status: experimental
+repo: Sacrappy/HeyListen
+forkOf:
+  label: "NotRexed/Hookshot"
+  url: https://github.com/NotRexed/Hookshot
+originalDeveloper: "Nintendo EPD"
+year: 2026
+desc:
+  es: "HeyListen: recompilación estática del remake de The Legend of Zelda: Ocarina of Time de Switch 2 a un programa nativo con un motor gráfico en Vulkan, sin emulador. Es una bifurcación de Hookshot, de NotRexed, centrada en el rendimiento: importa su código con su historial y lo mantiene al día con fusiones (la última, con la v2.0.13 de Hookshot); su README la cuenta 317 commits por delante y 643 por detrás de la rama principal de Hookshot. Añade grabación de órdenes de Vulkan en paralelo, código de coma flotante traducido como SIMD de verdad con un perfil de optimización grabado sobre el código caliente, un modo para enlaces PCIe lentos, menos tirones al compilar tuberías, menos uso de VRAM y unos 2 GB menos de RAM, HDR nativo con el mapeador de tonos PsychoV35 (portado de RenoDX), todos los reescaladores (DLSS y DLAA, FSR 3.1, FSR 4, el del juego) con generación de fotogramas, un juego a la velocidad correcta de 60 a 360 fps y un constructor propio, HeyListen Builder, que también importa y exporta partidas de emuladores con copia de seguridad. Hay una AppImage para Linux, nueva y poco probada. Sus máquinas de pruebas son solo NVIDIA. Licencia GPL-3.0 o posterior, con código de suyu y de Eden. La v0.4.3 es del 20 de noviembre. 99 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "HeyListen: a static recompilation of the Switch 2 remake of The Legend of Zelda: Ocarina of Time into a native program with a Vulkan graphics engine, with no emulator. It is a performance-focused fork of NotRexed’s Hookshot: it imports its code with its history and keeps it in sync with merges (the last one at Hookshot v2.0.13); its README counts it 317 commits ahead of and 643 behind Hookshot’s main branch. It adds parallel Vulkan command recording, floating-point code lifted as real SIMD with an optimization profile recorded on the hot code, a mode for slow PCIe links, fewer stutters when compiling pipelines, lower VRAM use and about 2 GB less RAM, native HDR with the PsychoV35 tone mapper (ported from RenoDX), every upscaler (DLSS and DLAA, FSR 3.1, FSR 4, the game’s own) with frame generation, game speed that stays right from 60 to 360 fps, and a builder of its own, HeyListen Builder, which also imports and exports emulator saves with a backup. There is a Linux AppImage, new and little tested. Its test machines are NVIDIA only. GPL-3.0 or later, with code from suyu and Eden. Version 0.4.3 is from November 20. 99 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia del remake de Ocarina of Time para Switch 2 como archivo .nup (programa 0400486024DEC000, actualización v131072, build e0f3ccfa). Windows 10 u 11 de 64 bits, o Linux (AppImage); una CPU con AVX2, 16 GB de RAM o más, una GPU con Vulkan 1.3 y mesh shaders (se recomiendan 12 GB de VRAM), unos 60 GB libres durante la construcción y conexión para la primera descarga (unos 500 MB)."
+  en: "Your own copy of the Switch 2 remake of Ocarina of Time as a .nup file (program 0400486024DEC000, update v131072, build e0f3ccfa). 64-bit Windows 10 or 11, or Linux (AppImage); a CPU with AVX2, 16 GB of RAM or more, a GPU with Vulkan 1.3 and mesh shaders (12 GB of VRAM recommended), about 60 GB free while building, and a connection for the first download (about 500 MB)."
+tags:
+  - arm64
+  - vulkan
+  - zelda
+  - "60fps+"
+  - widescreen
+  - ai-assisted

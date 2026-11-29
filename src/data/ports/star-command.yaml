@@ -1,0 +1,19 @@
+name: "Star Command"
+games: [star-command]
+category: decomp-port
+console: dos
+status: playable
+repo: DrEvil-TitaniumHelix/star-command-remake
+originalDeveloper: "Andromeda Software"
+year: 1988
+desc:
+  es: "Reconstrucción fiel de Star Command (Strategic Simulations, 1988, de Winston Douglas Wood) que corre en un navegador web, en versión beta. Parte de un desmontaje del programa original, hecho en QuickBASIC 3: sus siete módulos principales se pasaron a pseudocódigo legible, se revisaron y se tradujeron a un motor en JavaScript. Su README avisa de que el motor se hizo a partir del análisis del programa original, no «en sala limpia». Compatible con las versiones 1.0 y 1.2 del juego. En Windows se abre con StarCommand.exe (un lanzador que usa Edge o Chrome con un perfil aparte) y en otros sistemas con un servidor local de Python; la copia importada y las partidas viven en el almacenamiento del navegador. Con las ayudas activadas, teclado y ratón funcionan a la vez y F1 abre «Star Command Plus»; hay un modo de tripulación veterana. En el repositorio está el material del desmontaje: el pseudocódigo de cada módulo, el runtime de BRUN30 nombrado, las especificaciones de formatos de datos y los informes de verificación; según su README, la variante pública no incluye texto ni bytes del juego original, y hay una política documentada para que el árbol público no filtre nada original. Código con licencia MIT y documentación CC BY 4.0. Su autor dice en el README que todo o parte del repositorio puede haberse escrito o editado con una superinteligencia, y 1 de sus 8 commits lleva a Claude como coautor. La 0.1.7-beta es del 24 de noviembre."
+  en: "A faithful rebuild of Star Command (Strategic Simulations, 1988, by Winston Douglas Wood) that runs in a web browser, in beta. It starts from a decode of the original program, written in QuickBASIC 3: its seven main modules were turned into readable pseudocode, reviewed, and translated into a JavaScript engine. Its README warns that the engine was built from an analysis of the original program, not clean-room. It supports versions 1.0 and 1.2 of the game. On Windows it opens with StarCommand.exe (a launcher that uses Edge or Chrome with a separate profile) and on other systems with a local Python server; the imported copy and the saves live in the browser’s storage. With the helpers on, keyboard and mouse work at the same time and F1 opens “Star Command Plus”; there’s a veteran-crew mode. The repository holds the decode material: the pseudocode for each module, the named BRUN30 runtime, data-format specs, and verification reports; per its README, the public variant carries no text or bytes of the original game, and a documented policy keeps the public tree free of anything original. Code under the MIT license and documentation under CC BY 4.0. Its author says in the README that all or part of the repository may have been written or edited by a superintelligence, and 1 of its 8 commits lists Claude as a co-author. Version 0.1.7-beta is from November 24."
+requirements:
+  es: "Tu propia copia de Star Command, versión 1.0 o 1.2: la carpeta del juego o un ZIP con ella; el navegador la comprueba, informa de la versión y construye el juego en tu equipo. Chrome o Edge actuales (en Windows el lanzador usa Edge o Chrome de serie, y Python es opcional; en otros sistemas hace falta Python 3 o cualquier servidor web estático)."
+  en: "Your own copy of Star Command, version 1.0 or 1.2: the game folder or a ZIP of it; the browser checks it, reports the version, and builds the game on your machine. A current Chrome or Edge (on Windows the launcher uses Edge or Chrome out of the box, and Python is optional; on other systems you need Python 3 or any static web server)."
+tags:
+  - rpg
+  - build-web
+  - reverse-engineering
+  - ai-assisted

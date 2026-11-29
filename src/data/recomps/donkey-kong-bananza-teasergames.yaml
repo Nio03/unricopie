@@ -1,0 +1,21 @@
+name: "Donkey Kong Bananza (teasergames)"
+games: [donkey-kong-bananza]
+console: switch2
+status: experimental
+repo: teasergames/dbk-recomp
+forkOf:
+  label: "Lucas-blip-png/dkb-pc-recomp"
+  url: https://github.com/Lucas-blip-png/dkb-pc-recomp
+originalDeveloper: "Nintendo EPD"
+year: 2025
+desc:
+  es: "Copia no oficial de DKB Recomp, la recompilación estática de Donkey Kong Bananza (Switch 2, 2025) a un programa nativo de Windows x86-64 con renderizador Vulkan, basada en la versión 0.4.0 del proyecto original, de Lucas-blip-png y colaboradores. Su README dice que todo el mérito es de ellos y remite a sus versiones oficiales (con paquetes para Windows, Linux y macOS) para quien no use RecompLauncher y a su repositorio para los fallos del juego. Lo que añade esta copia es el perfil de RecompLauncher para Windows y la instalación del DLC desde las carpetas del volcado (el original solo lo instala desde un .nup o .nx). El instalador DKB-Setup comprueba el volcado, compila el juego y traduce los shaders en unos 20 a 30 minutos; acepta la base 1.0.0 o la actualización 3.2.0, en un .nup, un .nx o las carpetas exefs y romfs, y el juego sale en todos sus idiomas. Según el README, es jugable en tarjetas NVIDIA recientes, bien pasado el primer nivel, aunque puede colgarse; en AMD con el controlador oficial de Windows y en Linux con RADV o Intel Arc quedan cuelgues. Licencia GPL-3.0 o posterior. La v0.4.1 es del 15 de noviembre. Su README dice que la mayor parte del código y de la documentación la escriben agentes de programación con IA (Claude)."
+  en: "An unofficial copy of DKB Recomp, the static recompilation of Donkey Kong Bananza (Switch 2, 2025) into a native Windows x86-64 program with a Vulkan renderer, based on version 0.4.0 of the original project by Lucas-blip-png and contributors. Its README says all the credit is theirs and points to their official releases (with packages for Windows, Linux, and macOS) for anyone not using RecompLauncher, and to their repository for game bugs. What this copy adds is the RecompLauncher profile for Windows and installing the DLC from the dump’s folders (the original only installs it from a .nup or .nx). The DKB-Setup installer checks the dump, builds the game, and translates the shaders in about 20 to 30 minutes; it takes base 1.0.0 or update 3.2.0, as a .nup, a .nx, or the exefs and romfs folders, and the game comes in all its languages. According to the README it is playable on recent NVIDIA cards, well past the first level, though it can still crash; on AMD with the official Windows driver and on Linux with RADV or Intel Arc, freezes remain. GPL-3.0 or later. Version 0.4.1 is from November 15. Its README says most of the code and documentation is written by AI coding agents (Claude)."
+requirements:
+  es: "Tu propio volcado de Donkey Kong Bananza: la base 1.0.0 o la actualización 3.2.0, como archivo .nup o .nx o como carpetas exefs y romfs (con el DLC, si lo tienes, en la carpeta dlc del volcado). Windows de 64 bits, y una tarjeta NVIDIA reciente para jugar sin tantos cuelgues; unos 20 a 30 minutos de instalación."
+  en: "Your own dump of Donkey Kong Bananza: base 1.0.0 or update 3.2.0, as a .nup or .nx file or as exefs and romfs folders (with the DLC, if you have it, in the dump’s dlc folder). 64-bit Windows, and a recent NVIDIA card for fewer crashes; about 20 to 30 minutes to install."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - ai-assisted

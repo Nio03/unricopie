@@ -1,0 +1,23 @@
+name: "Xenogears (brianblakely)"
+games: [xenogears]
+category: decomp-port
+console: ps1
+status: playable
+repo: brianblakely/xenogears-ex-machina
+originalDeveloper: "Square"
+year: 1998
+desc:
+  es: "Xenogears: Ex Machina: cliente nativo mejorado de Xenogears (PlayStation, 1998), construido sobre una decompilación exacta: código C reconstruido de los 26 componentes del programa de los dos discos, que se recompila byte a byte en los ejecutables originales, se compila una vez como módulo de juego y corre de forma nativa en escritorio, Android y visores, y como WebAssembly en navegadores, con un anfitrión en Rust para gráficos, sonido, entrada y partidas. No hace falta emulador ni BIOS. Se juega el juego entero, los dos discos, con una comprobación completa de la historia y de las actividades secundarias todavía en marcha. Añade iluminación y sombras HD-2D sobre los sprites y texturas originales, pantalla panorámica, hasta 8 veces la resolución, alejar la cámara hasta cinco veces, imágenes intermedias en pantallas de alta frecuencia, películas mejoradas, un modo de renderizado fiel a la PS1, vista en primera persona, realidad virtual (Meta Quest y PC VR) y audio binaural; corre en Windows, macOS, Linux, Steam Deck, Android y Meta Quest. Más adelante quiere traer mods y editores. El texto del juego en inglés es el de Perfect Works Build (de otro equipo, GPL-3.0, incluido en el repositorio); el repositorio incluye además textos en español, francés, italiano y portugués de Brasil, y del texto original no guarda más que huellas (hashes). El código es MIT. La v1.19 es del 22 de noviembre. 74 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Xenogears: Ex Machina: an enhanced native client for Xenogears (PlayStation, 1998), built on a matching decompilation: reconstructed C source for all 26 program components on both discs, which rebuilds byte for byte into the original executables, is compiled once into a game module, and runs natively on desktop, Android and headsets, and as WebAssembly in browsers, with a Rust host handling graphics, sound, input and saves. No emulator or BIOS is needed. The whole game plays, both discs, with a start-to-finish check of the story and side activities still under way. It adds HD-2D lighting and shadows over the original sprites and textures, widescreen, up to 8x resolution, zooming the camera out up to five times, frames filled in on high-refresh displays, enhanced movies, a PS1-accurate renderer, first-person view, virtual reality (Meta Quest and PC VR) and binaural audio; it runs on Windows, macOS, Linux, the Steam Deck, Android and Meta Quest. Mod support and editors are planned. The English game text is Perfect Works Build’s (another team, GPL-3.0, included in the repository); the repository also includes Spanish, French, Italian and Brazilian Portuguese text, and of the original text it keeps only hashes. The code is MIT. Version v1.19 is from November 22. 74 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Imágenes de tus propios discos norteamericanos de Xenogears: el disco 1 (SLUS-00664) y el disco 2 (SLUS-00669), originales o Greatest Hits, en CHD o BIN/CUE; en ordenador se dejan junto a la aplicación y ella los guarda en una carpeta, y en Android o Quest se elige la imagen al abrir la app. Windows, macOS, Linux o Steam Deck, Android, Meta Quest o PC VR."
+  en: "Images of your own North American Xenogears discs: disc 1 (SLUS-00664) and disc 2 (SLUS-00669), original or Greatest Hits, as CHD or BIN/CUE; on a computer you put them beside the app and it files them into a folder, and on Android or Quest you pick the image when the app asks. Windows, macOS, Linux or the Steam Deck, Android, Meta Quest or PC VR."
+tags:
+  - matching
+  - mips
+  - rpg
+  - widescreen
+  - vr
+  - mods
+  - build-android
+  - ai-assisted

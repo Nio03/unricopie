@@ -1,0 +1,17 @@
+name: "Persona 3: Dancing in Moonlight"
+games: [persona-3-dancing-in-moonlight]
+category: native-layer
+console: ps4
+status: experimental
+repo: MaouAnimus/p3d-pc
+originalDeveloper: "Atlus"
+year: 2018
+desc:
+  es: "p3d-pc: runtime experimental de compatibilidad para Windows x64 de la versión de PS4 de Persona 3: Dancing in Moonlight (CUSA12636). El código x86-64 original del juego corre directamente en la CPU del PC, sin intérprete ni JIT, sobre una capa que reimplementa los servicios del sistema de PS4 (un único usuario local, sin red ni PSN, los diálogos del sistema resueltos al momento), y los comandos de la GPU de PS4 se traducen a Vulkan 1.3 con la parte gráfica de shadPS4; el sonido y los mandos van sobre SDL3. Su README dice que la compatibilidad es parcial. Ojo: el repositorio trae `isa-rewrite.bin`, una tabla de reescritura de instrucciones sacada del ejecutable del juego (con su hash, no el programa entero), y un `Jugar.exe` ya compilado. Además hay una línea aparte, `native/`, que recrea en Direct3D 11 la canción «Burn My Dread» con modelos y audio sacados de los CPK del juego, que no están en el repositorio. Licencia GPL-2.0. La v1.0.0 es del 18 de octubre."
+  en: "p3d-pc: an experimental Windows x64 compatibility runtime for the PS4 version of Persona 3: Dancing in Moonlight (CUSA12636). The game’s original x86-64 code runs directly on the PC’s CPU, with no interpreter or JIT, on top of a layer that reimplements the PS4’s system services (a single local user, no network or PSN, system dialogs resolved on the spot), and the PS4 GPU commands are translated to Vulkan 1.3 with shadPS4’s graphics code; sound and controllers run on SDL3. Its README says compatibility is partial. Note: the repository carries `isa-rewrite.bin`, an instruction-rewrite table taken from the game’s executable (with its hash, not the whole program), and a prebuilt `Jugar.exe`. There is also a separate line, `native/`, that recreates the song “Burn My Dread” in Direct3D 11 with models and audio taken from the game’s CPK files, which aren’t in the repository. GPL-2.0 license. Version 1.0.0 is from October 18."
+requirements:
+  es: "Tu propio volcado de PS4 de Persona 3: Dancing in Moonlight (CUSA12636) en la carpeta CUSA12636, con eboot.bin, data/ y sce_sys/. Windows x64 y una GPU con Vulkan 1.3."
+  en: "Your own PS4 dump of Persona 3: Dancing in Moonlight (CUSA12636) in a CUSA12636 folder, with eboot.bin, data/, and sce_sys/. Windows x64 and a Vulkan 1.3 GPU."
+tags:
+  - x86
+  - vulkan

@@ -1,0 +1,18 @@
+name: "MegaTraveller 1: The Zhodani Conspiracy"
+games: [megatraveller-1-the-zhodani-conspiracy]
+category: fan-remake
+console: dos
+status: playable
+repo: DrEvil-TitaniumHelix/MegaTraveller-Remaster
+originalDeveloper: "Paragon Software"
+year: 1990
+desc:
+  es: "MegaTraveller 1 Plus: remasterización de MegaTraveller 1: The Zhodani Conspiracy (Paragon, 1990), escrita en Rust, con mejoras opcionales de comodidad. Por defecto usa una disposición de paneles moderna y combate por turnos de escuadra; el combate clásico de 1990 está en Archivo > Opciones. Funciona con el ratón (caminar con clic, puertas, retratos, objetivos del combate, todos los menús) y con el teclado, y suma una ventana «Plus» (F12) con diario, registro, fichas de personajes, mapa y ayuda, guardado rápido (F6) y autoguardado, ocho posiciones de guardado, tipografías (IBM EGA 8x14, IBM Plex Mono y VT323), escalado entero o a pantalla, filtros y efectos, y escenarios de prueba. Las partidas guardadas del juego de DOS no son compatibles. El aparato de pruebas (un emulador de 8086 y EGA determinista, con ejecución en paralelo y juego automático) se adaptó, con permiso, del proyecto sword-of-aragon-facade de John Champaign y no se distribuye con el juego. No incluye archivos del juego: la primera vez pide la carpeta de tu copia original (la que tiene TRAV.COM), comprueba los 64 archivos necesarios y copia los que usa. Licencia MIT para el código; las tipografías, con las suyas. Es del mismo autor que la reconstrucción de Star Command. La 0.9.2-beta es del 16 de noviembre."
+  en: "MegaTraveller 1 Plus: a remaster of MegaTraveller 1: The Zhodani Conspiracy (Paragon, 1990), written in Rust, with optional quality-of-life features. By default it uses a modern panel layout and turn-based squad combat; the classic 1990 combat is under File > Options. It works with the mouse (click to walk, doors, portraits, combat targets, every menu) and with the keyboard, and adds a “Plus” window (F12) with a journal, log, character pages, map, and help, quick-save (F6) and autosave, eight save positions, typefaces (IBM EGA 8x14, IBM Plex Mono, and VT323), integer or fill scaling, filters and effects, and testing scenarios. Saves from the DOS game aren’t compatible. The test tooling (a deterministic 8086 and EGA emulator, with lockstep and autoplay) was adapted, with permission, from John Champaign’s sword-of-aragon-facade project and isn’t shipped with the game. It includes no game files: on first run it asks for the folder of your original copy (the one with TRAV.COM), checks the 64 required files, and copies the ones it uses. MIT license for the code; the fonts keep their own. It’s by the same author as the Star Command rebuild. Version 0.9.2-beta is from November 16."
+requirements:
+  es: "Los archivos de tu propia copia de MegaTraveller 1: The Zhodani Conspiracy de 1990 (la carpeta con TRAV.COM; el README del zip lista los 64 archivos necesarios), en una carpeta o copiados en gamefiles junto al programa. Windows de 64 bits."
+  en: "The files of your own copy of the 1990 MegaTraveller 1: The Zhodani Conspiracy (the folder with TRAV.COM; the zip’s README lists the 64 required files), in a folder or copied into gamefiles beside the program. 64-bit Windows."
+tags:
+  - rust
+  - rpg
+  - remaster

@@ -1,0 +1,17 @@
+name: "NBA Unrivaled"
+games: [nba-unrivaled]
+console: x360
+status: playable
+repo: dalves408/nbaunrivaledrc
+year: 2009
+toolchain: ReXGlue
+desc:
+  es: "NBA Unrivaled Recompiled: port no oficial para Windows de la versión de Xbox 360 (Xbox Live Arcade) por recompilación estática de PowerPC con ReXGlue. Llega a los menús y a partidos (Lakers contra Magic) con el motor gráfico Xenos. Añade un asistente de instalación (Inno Setup) que importa un paquete XBLA, un ZIP con él o una carpeta extraída; ajustes de vídeo y de controles con un programa aparte y desde el propio juego (F1); asignaciones de mando y teclado propias; reducción del uso de CPU en la espera de la GPU (de 1,42 a 0,55 núcleos lógicos en sus capturas, sin que haya mejorado la tasa de fotogramas), una corrección candidata contra el parpadeo del público en NVIDIA y herramientas de diagnóstico de rendimiento. El juego de XBLA se distribuye como prueba y el proyecto fuerza los bits de licencia del juego completo (src/license_unlock.cpp). Sin pack de texturas. El repositorio no trae el juego, ni archivos extraídos, ni código traducido, ni binarios; las herramientas (ReXGlue, LLVM, Ghidra, Xenia y otras) se bajan con versiones y sumas fijadas. No tiene licencia indicada. La 1.0.0 es del 16 de noviembre; su README avisa de que reconexión de mandos y multijugador siguen sin probar."
+  en: "NBA Unrivaled Recompiled: an unofficial Windows port of the Xbox 360 version (Xbox Live Arcade) by static PowerPC recompilation with ReXGlue. It reaches the menus and matches (Lakers versus Magic) with the Xenos graphics backend. It adds an Inno Setup installer that imports an XBLA package, a ZIP containing it, or an extracted folder; video and controls settings in a separate program and from the game itself (F1); its own controller and keyboard bindings; lower CPU use while waiting on the GPU (from 1.42 to 0.55 logical cores in its captures, with no frame-rate gain established), a candidate fix for crowd flicker on NVIDIA, and performance diagnostics tools. The XBLA release ships as a trial and the project forces the full-game license bits (src/license_unlock.cpp). No texture pack. The repository holds no game, no extracted files, no translated code, and no binaries; the tools (ReXGlue, LLVM, Ghidra, Xenia, and others) are downloaded with pinned versions and checksums. It states no license. Version 1.0.0 is from November 16; its README warns that controller reconnects and multiplayer remain untested."
+requirements:
+  es: "Tu propio paquete XBLA de NBA Unrivaled para Xbox 360 (el archivo «NBA Unrivaled (World) (XBLA).zip», un paquete Xbox LIVE compatible o una carpeta extraída; el default.xex esperado tiene SHA-256 93f1767b20bdf009bd091ecbf10e72197325ae7ce193c71b8ecbfaa0a4cde115). Windows de 64 bits. Para compilar a mano, además, Visual Studio 2022 con las herramientas de C++, Git, Python 3.12 o posterior, CMake y Ninja, y unos 1,3 GB de descarga de herramientas."
+  en: "Your own XBLA package of NBA Unrivaled for Xbox 360 (the file “NBA Unrivaled (World) (XBLA).zip”, a supported Xbox LIVE package, or an extracted folder; the expected default.xex has SHA-256 93f1767b20bdf009bd091ecbf10e72197325ae7ce193c71b8ecbfaa0a4cde115). 64-bit Windows. To build by hand, also Visual Studio 2022 with the C++ tools, Git, Python 3.12 or newer, CMake, and Ninja, and about 1.3 GB of tool downloads."
+tags:
+  - powerpc
+  - sports
+  - static-recomp

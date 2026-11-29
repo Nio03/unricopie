@@ -1,0 +1,20 @@
+name: "SimFarm"
+games: [simfarm]
+category: fan-remake
+console: dos
+status: playable
+repo: alissonkn/opensimfarm
+originalDeveloper: "Maxis"
+year: 1993
+engine: "C++17 + SDL2"
+desc:
+  es: "OpenSimFarm: reimplementación de código abierto del juego de simulación agrícola SimFarm (1993), escrita desde cero en C++17 con SDL2 para Linux, Windows y navegador. No contiene código del programa original: se escribió a partir de una descripción de cómo se comporta el juego y de cómo están organizados sus archivos, y el motor lee los de tu instalación al arrancar, sin copiarlos ni cambiarlos. Reproduce la granja, los cultivos, los animales, las máquinas, el clima, los desastres, el mercado, el banco y el pueblo, y carga y guarda las partidas del original. Añade mundos más grandes (144 × 144) y un editor de mapas en «Diseña el tuyo», inglés, portugués de Brasil y español (se pueden añadir más sin programar), zoom y desplazamiento a cualquier tamaño de ventana, una disposición táctil para móviles en la versión de navegador, una radio en la barra de menús con siete canciones nuevas compuestas para OpenSimFarm, una lista de movimientos de fondos y todos los cultivos disponibles desde el principio, y extras opcionales (conducción inteligente de máquinas, «Modern Sound», «Modern Render» con las imágenes reescaladas con un escalador de arte de píxeles y una elección de tipografías). Licencia GPL-3.0. La v0.8.2 es del 19 de noviembre. Su README declara que usa IA."
+  en: "OpenSimFarm: an independent, open-source reimplementation of the 1993 farm simulation game SimFarm, written from scratch in C++17 with SDL2 for Linux, Windows and the browser. It contains no code from the original program: it was written from a description of how the game behaves and how its files are laid out, and the engine reads those from your installation at startup, without copying or changing them. It reproduces the farm, crops, animals, machines, weather, disasters, market, bank and town, and loads and saves the original’s saved games. It adds larger worlds (144 x 144) and a map editor in «Design Your Own», English, Brazilian Portuguese and Spanish (more can be added without programming), zoom and scrolling at any window size, a touch layout for phones in the browser version, a radio in the menu bar with seven new songs composed for OpenSimFarm, a Funds list of every cash change and every crop available from the start, and optional extras (smart machine driving, «Modern Sound», «Modern Render» with every picture upscaled with a pixel-art scaler, and a choice of fonts). GPL-3.0 license. Version v0.8.2 is from November 19. Its README states it uses AI."
+requirements:
+  es: "Tu propia copia de SimFarm, de la edición de DOS o de Windows: la carpeta con MEGADATA.IDX y MEGADATA.EEA (una instalación o la carpeta SIMFARM del CD de Windows), el propio CD, o una imagen de él (.iso, o el .bin de un .cue/.bin); si no se indica carpeta, busca en los sitios habituales y luego pregunta. Linux (rpm, deb o tar.gz), Windows (instalador o zip) o un navegador, donde los archivos se leen en local y no se suben."
+  en: "Your own copy of SimFarm, the DOS or Windows edition: the folder with MEGADATA.IDX and MEGADATA.EEA (an installation or the SIMFARM folder of the Windows CD), the CD itself, or an image of it (.iso, or the .bin of a .cue/.bin copy); with no folder given, it searches the usual places and then asks. Linux (rpm, deb or tar.gz), Windows (installer or zip) or a browser, where files are read locally and never uploaded."
+tags:
+  - simulation
+  - mods
+  - build-web
+  - ai-assisted

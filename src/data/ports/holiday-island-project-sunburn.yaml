@@ -1,0 +1,20 @@
+name: "Holiday Island (Project Sunburn)"
+games: [holiday-island]
+category: game-engine
+console: pc
+status: playable
+repo: Emil007/Project-Sunburn
+originalDeveloper: "Sunflowers"
+year: 1996
+desc:
+  es: "Project Sunburn: Holiday Island (Sunflowers, 1996) para sistemas actuales: Windows, macOS, Linux, Steam Deck y el navegador. El juego es un programa de Windows 3.1 de 16 bits escrito en Delphi 1, y Sunburn lleva un entorno de ejecución de Win16 hecho a propósito que ejecuta el código original de tu CD: un intérprete de x86 de 16 bits y de la FPU 387 en TypeScript (comprobado contra Unicorn y QEMU), los servicios de KERNEL, USER y GDI de Windows 3.1 reimplementados, un renderizador WebGL 2, un mezclador de sonido WebAudio, un sintetizador de MIDI con la fuente de sonido GeneralUser GS y decodificadores propios de Cinepak y ADPCM. Lee imágenes .iso, .bin+.cue y .mdf+.mds, o una carpeta con el juego instalado. Sin mods muestra el juego tal como era en 1996 (640x480); todo lo demás son mods que se activan en el lanzador: vista grande de la isla con ventanas movibles, menús modernos, mando y Steam Deck, rueda del ratón, guardado automático mensual, botones de velocidad (5x y 10x), zoom, resumen de rivales, saltar intros, SoundFont propia y cambio de moneda; hay también un menú de trucos (F9) y filtros de pantalla. Admite los discos en inglés y en alemán. No incluye datos del juego. Su README dice que es «100 % IA»: se escribió entero con Claude, dirigido y probado por una persona, y los 15 commits de su historial llevan a Claude como coautor. Licencia MIT. La 1.9.0 es del 16 de noviembre."
+  en: "Project Sunburn: Holiday Island (Sunflowers, 1996) for current systems: Windows, macOS, Linux, Steam Deck, and the browser. The game is a 16-bit Windows 3.1 program written in Delphi 1, and Sunburn carries a purpose-built Win16 runtime that executes the original code from your CD: a 16-bit x86 and 387 FPU interpreter in TypeScript (checked against Unicorn and QEMU), the Windows 3.1 KERNEL, USER, and GDI services reimplemented, a WebGL 2 renderer, a WebAudio mixer, a MIDI synthesizer with the GeneralUser GS SoundFont, and its own Cinepak and ADPCM decoders. It reads .iso, .bin+.cue, and .mdf+.mds images, or a folder with the installed game. Without mods it shows the game as it was in 1996 (640x480); everything else is a mod switched on in the launcher: a large island view with movable windows, modern menus, gamepad and Steam Deck support, mouse wheel, monthly autosave, speed buttons (5x and 10x), zoom, a rivals overview, skipping intros, a custom SoundFont, and currency replacement; there’s also a cheat menu (F9) and screen filters. It supports both the English and German discs. It includes no game data. Its README says it’s “100% AI”: written entirely with Claude, directed and tested by a human, and all 15 commits in its history list Claude as a co-author. MIT license. Version 1.9.0 is from November 16."
+requirements:
+  es: "Tu propio CD de Holiday Island, en inglés o en alemán, como imagen de disco (.iso, .bin+.cue o .mdf+.mds), o la carpeta del juego instalado (con HOLIDAY.EXE) o un ZIP con ella; también sirve la pequeña versión RIP en inglés, que no tiene vídeos ni voces. Windows, macOS o Linux (en la versión web, Chrome, Edge, Firefox o Safari 17 o posterior)."
+  en: "Your own Holiday Island CD, in English or German, as a disc image (.iso, .bin+.cue, or .mdf+.mds), or the installed game folder (with HOLIDAY.EXE) or a ZIP of it; the small English RIP release also works, with no films or speech. Windows, macOS, or Linux (for the web version, Chrome, Edge, Firefox, or Safari 17 or newer)."
+tags:
+  - x86
+  - simulation
+  - mods
+  - build-web
+  - ai-assisted

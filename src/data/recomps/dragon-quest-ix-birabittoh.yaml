@@ -1,0 +1,21 @@
+name: "Dragon Quest IX: Sentinels of the Starry Skies (birabittoh)"
+games: [dragon-quest-ix-sentinels-of-the-starry-skies]
+console: nds
+status: playable
+repo: birabittoh/DQ9Recompiled
+originalDeveloper: "Level-5"
+year: 2009
+toolchain: ndsrecomp
+desc:
+  es: "DQ9Recompiled: recompilación estática de Dragon Quest IX: Sentinels of the Starry Skies (DS), construida sobre ndsrecomp, el marco de su propio autor. El juego corre como código compilado desde su primera instrucción, sin intérprete, sobre una FreeBIOS recompilada y un firmware generado. El proyecto no distribuye código, datos ni recursos con derechos: ni ROM, ni BIOS, ni firmware ni código generado; la primera vez pide tu ROM y la desempaqueta en una carpeta de datos, y luego puedes mover o borrar el .nds. Añade salto de introducciones, zoom de cámara manual (rueda, palanca derecha, pellizco) o automático, rotación libre de la cámara, interfaz adaptada a ventanas grandes, cambio de idioma sin reiniciar entre inglés, francés, alemán, italiano y español, menús que responden al ratón, modo de 60 fps (rápido o exacto), movimiento analógico, saltar el texto con B, el botón derecho o doble toque, opciones dentro del juego y multijugador: inalámbrico local por LAN y salas en línea con netplay. Hay versiones para Windows, Linux (x86-64 y ARM64), macOS (Intel y Apple Silicon) y Android. Licencia MIT, con una parte del marco en GPL-3.0 o posterior. La v1.0.1 es del 19 de noviembre."
+  en: "DQ9Recompiled: a static recompilation of Dragon Quest IX: Sentinels of the Starry Skies (DS), built on ndsrecomp, its author’s own framework. The game runs as compiled code from its first instruction, with no interpreter, on a recompiled FreeBIOS and a generated firmware. The project ships no copyrighted code, data or assets: no ROM, BIOS, firmware or generated code; on first launch it asks for your ROM and unpacks it into a data folder, after which the .nds can be moved or deleted. It adds intro skipping, manual camera zoom (wheel, right stick, pinch) or automatic, free camera rotation, a UI sized for big windows, language switching without a restart between English, French, German, Italian and Spanish, mouse-friendly menus, a 60 FPS mode (fast or accurate), analog movement, text skipping with B, the right mouse button or a double tap, in-game options, and multiplayer: local wireless over a LAN and online lobbies with netplay. There are builds for Windows, Linux (x86-64 and ARM64), macOS (Intel and Apple Silicon) and Android. MIT license, with part of the framework under GPL-3.0 or later. Version v1.0.1 is from November 19."
+requirements:
+  es: "Tu propia copia de Dragon Quest IX: Sentinels of the Starry Skies para DS, el dump de la versión estadounidense o la PAL (la referencia es la europea, YDQP, SHA-1 ff761d349709f329c8ac4bd0023fdce21861e8a1). Windows, Linux, macOS o Android."
+  en: "Your own copy of Dragon Quest IX: Sentinels of the Starry Skies for DS, a dump of the US or PAL release (the reference is the European one, YDQP, SHA-1 ff761d349709f329c8ac4bd0023fdce21861e8a1). Windows, Linux, macOS or Android."
+tags:
+  - arm9
+  - rpg
+  - netplay
+  - multiplayer
+  - 60fps+
+  - build-android

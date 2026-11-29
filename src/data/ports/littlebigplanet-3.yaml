@@ -1,0 +1,23 @@
+name: "LittleBigPlanet 3"
+games: [littlebigplanet-3]
+category: native-layer
+console: ps4
+status: experimental
+repo: emurphy04/LBPPC
+originalDeveloper: "Sumo Digital"
+year: 2014
+desc:
+  es: "LBPPC: LittleBigPlanet 3 (PS4) corriendo de forma nativa en PC, con el juego en línea de vuelta. El código del juego corre directamente en el procesador del PC; una capa gráfica derivada de shadPS4 traduce el trabajo de la GPU de la PS4 a Vulkan, y su runtime y esa capa se apoyan en el port de Bloodborne para PC. Admite la versión estadounidense (CUSA00473) y la europea (CUSA00063) en la versión 1.28. Es una beta pública, la 0.1.5. Añade 60 fps con generación de fotogramas (DLSS en las GeForce RTX 40 y 50, FSR 3.1 en las demás) manteniendo los 30 pasos por segundo de la PS4, de 720p a 4K, ultrapanorámico con los menús adaptados, FSR 1, NVIDIA Reflex y AMD Anti-Lag 2, mandos con sensores de movimiento y un lanzador con ajustes, cuenta, lista de amigos y un botón que empaqueta un informe de fallos. Según su README, los servidores originales cerraron y el proyecto ofrece los suyos, con cooperativo en línea por un relé y protección contra las entradas forzadas; el repositorio trae en la carpeta server el código para montar y ejecutar servidores de la comunidad. Licencia GPL-3.0 o posterior. La v0.1.5 es del 17 de noviembre. Su README incluye un aviso de uso de IA que dice que se hizo con ayuda de Claude Code, y 11 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "LBPPC: LittleBigPlanet 3 (PS4) running natively on PC, with its online play back. The game’s code runs directly on the PC’s processor; a graphics layer derived from shadPS4 translates the PS4’s GPU work to Vulkan, and its runtime and that layer build on the Bloodborne PC port. It supports the US (CUSA00473) and European (CUSA00063) releases at version 1.28. It is a public beta, 0.1.5. It adds 60 fps with frame generation (DLSS on GeForce RTX 40 and 50, FSR 3.1 on the rest) while keeping the PS4’s 30 steps a second, 720p to 4K, ultrawide with the menus adapted, FSR 1, NVIDIA Reflex and AMD Anti-Lag 2, controllers with motion sensors, and a launcher with settings, an account, a friends list, and a button that packs a bug report. According to its README the original servers shut down and the project offers servers of its own, with online co-op through a relay and protection against forced joins; the repository carries, in the server folder, the code to build and run community servers. GPL-3.0 or later. Version 0.1.5 is from November 17. Its README has an AI usage notice saying it was built with help from Claude Code, and 11 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado de LittleBigPlanet 3 (EE. UU. CUSA00473 o Europa CUSA00063) con su actualización 1.28, los dos extraídos en carpetas del PC (la actualización se lee desde su propia carpeta y las del juego no se tocan). Windows 10 (1903 o posterior) u 11 de 64 bits y una tarjeta con Vulkan."
+  en: "Your own dump of LittleBigPlanet 3 (US CUSA00473 or Europe CUSA00063) with its 1.28 update, both extracted to folders on your PC (the update is read from its own folder and your game folders are never changed). 64-bit Windows 10 (1903 or later) or 11 and a Vulkan graphics card."
+tags:
+  - x86
+  - vulkan
+  - platformer
+  - multiplayer
+  - online
+  - "60fps+"
+  - widescreen
+  - ai-assisted

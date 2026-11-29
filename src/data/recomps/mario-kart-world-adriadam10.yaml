@@ -1,0 +1,21 @@
+name: "Mario Kart World (adriadam10)"
+games: [mario-kart-world]
+console: switch2
+status: playable
+repo: adriadam10/mkw-recomp
+originalDeveloper: "Nintendo EPD"
+year: 2025
+desc:
+  es: "mkw-recomp: recompilación estática de Mario Kart World (Switch 2, versiones 1.0.0 y 1.8.0) a un programa nativo para Windows y Linux (x86-64 y, en Linux, AArch64). El código AArch64 del juego se traduce a C de antemano y se compila para tu procesador, sin intérprete ni JIT; NVN2, la API gráfica de la Switch 2, corre sobre Vulkan y los shaders del juego se traducen a SPIR-V también de antemano. La pantalla de inicio prepara el juego a partir de tu copia (la primera vez compila el juego entero y baja de NVIDIA nvdisasm y ptxas, 84 MB en Linux y 126 MB en Windows) y reúne todos los ajustes. Según su README, arranca, reproduce las películas, recorre los menús y corre carreras a 60 fps en GPU de gama alta y a 30 en las de gama media; quedan fallos en algunos menús (modo, personaje y vehículo), en la sombra del kart y en parte del audio de las películas, y con algunos controladores de AMD la GPU puede colgarse. No tiene juego en línea. Añade resolución libre, formatos de 21:9 a 48:9, FSR 1, HDR, generación de fotogramas, sonido 5.1, mandos de la Switch 2 por Bluetooth, giroscopio, volantes, trucos, menús en 20 idiomas y una página de mods que busca en GameBanana. Licencia MIT. La v0.1.18 es del 23 de noviembre. Su README dice que está escrito con Claude, que hace casi todo el tecleo, y 67 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "mkw-recomp: a static recompilation of Mario Kart World (Switch 2, versions 1.0.0 and 1.8.0) into a native program for Windows and Linux (x86-64 and, on Linux, AArch64). The game’s AArch64 code is translated to C ahead of time and compiled for your CPU, with no interpreter or JIT; NVN2, the Switch 2’s graphics API, runs on Vulkan, and the game’s shaders are translated to SPIR-V ahead of time too. The start screen sets the game up from your copy (the first time it compiles the whole game and downloads NVIDIA’s nvdisasm and ptxas, 84 MB on Linux and 126 MB on Windows) and holds every setting. According to its README, it boots, plays the movies, goes through the menus, and runs races at 60 fps on high-end GPUs and 30 on mid-range ones; some menus (mode, character, and vehicle select), the kart’s shadow, and part of the audio in the movies still have problems, and on some AMD drivers the GPU can hang. There is no online play. It adds free resolution, formats from 21:9 to 48:9, FSR 1, HDR, frame generation, 5.1 sound, Switch 2 controllers over Bluetooth, motion, racing wheels, cheats, menus in 20 languages, and a mods page that searches GameBanana. MIT license. Version 0.1.18 is from November 23. Its README says it was written with Claude, which does most of the typing, and 67 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Mario Kart World 1.0.0 o 1.8.0 volcada de tu Switch 2: las carpetas exefs/ y romfs/ descifradas (la 1.8.0 con la actualización fusionada en el RomFS base) o el mismo volcado en un solo archivo .nup o .nx. Windows o Linux de 64 bits (el AppImage pide glibc 2.31 o posterior), una CPU x86-64 con AVX2 (o AArch64 con ARMv8.2 en Linux), una GPU con Vulkan 1.3 y unos 30 GB libres; se recomiendan 16 GB de RAM."
+  en: "Your own copy of Mario Kart World 1.0.0 or 1.8.0 dumped from your Switch 2: the decrypted exefs/ and romfs/ folders (1.8.0 with the update merged into the base RomFS) or the same dump in a single .nup or .nx file. 64-bit Windows or Linux (the AppImage needs glibc 2.31 or newer), an x86-64 CPU with AVX2 (or AArch64 with ARMv8.2 on Linux), a Vulkan 1.3 GPU, and about 30 GB free; 16 GB of RAM is recommended."
+tags:
+  - arm64
+  - vulkan
+  - racing
+  - mods
+  - "60fps+"
+  - widescreen
+  - ai-assisted

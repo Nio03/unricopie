@@ -1,0 +1,20 @@
+name: "Super Mario Maker 2 (sometimes-steve)"
+games: [super-mario-maker-2]
+console: switch
+status: playable
+repo: sometimes-steve/smm2-dx
+originalDeveloper: "Nintendo EPD"
+year: 2019
+desc:
+  es: "smm2-dx: recompilación de Super Mario Maker 2 para Windows, pensada para jugar en línea: «un juego, una plataforma, un servicio en línea», con la versión 3.0.3 del juego y Windows 10 y 11. Corre con Vulkan como un programa de PC normal, con teclado y ratón en el editor de niveles (clic derecho para borrar, clic central para mover el nivel, deshacer con Ctrl+Z). Para jugar en línea se apoya en un servidor de la comunidad al que hace falta una cuenta; la ficha no lo enlaza. Encima del juego añade un menú (F1) con un buscador de niveles que nadie ha superado, estadísticas propias que no salen de tu ordenador, clasificaciones, un editor de Mii con importación desde MiiCharacters.com, contadores en pantalla (saltos de Endless Challenge y muertes por nivel), mods de la comunidad que se descargan de GameBanana sin salir del juego, saltarse la intro y silenciar al cambiar de ventana. El repositorio solo contiene código propio: no trae el juego, claves ni herramientas descargadas; un asistente de primer arranque desempaqueta tu copia y tus claves, y el Build Helper compila el programa con herramientas que descarga de sus páginas oficiales con suma de verificación (zig, SDL3, Vulkan, shaderc, Python, hactool compilado desde el código). Licencia GPL-3.0. Su README dice que el proyecto se hizo con ayuda de IA. La 0.7.11 es del 24 de noviembre."
+  en: "smm2-dx: a Windows recompilation of Super Mario Maker 2 built for online play: “one game, one platform, one online service,” with game version 3.0.3 and Windows 10 and 11. It runs on Vulkan as a normal PC program, with keyboard and mouse in the course maker (right click to erase, middle click to drag the course, Ctrl+Z to undo). For online play it relies on a community-run server that needs an account; the entry doesn’t link it. On top of the game it adds a menu (F1) with a search for courses nobody has cleared, personal stats that stay on your PC, leaderboards, a Mii editor with MiiCharacters.com import, on-screen counters (Endless Challenge skips and deaths per course), community mods downloaded from GameBanana without leaving the game, skipping the intro, and muting when you switch windows. The repository holds only its own code: no game, no keys, no downloaded tools; a first-run setup screen unpacks your copy and your keys, and the Build Helper builds the program with tools it downloads from their official homes against checksums (zig, SDL3, Vulkan, shaderc, Python, hactool built from source). GPL-3.0 license. Its README says the project is AI assisted. Version 0.7.11 is from November 24."
+requirements:
+  es: "Tu propia copia de Super Mario Maker 2 versión 3.0.3 (en carpetas o como NSP o XCI), tu archivo prod.keys, el firmware de la consola (el juego necesita una fuente suya para los iconos de botones o se cierra) y, para jugar en línea, una cuenta del servidor de la comunidad. Windows 10 u 11 y una gráfica con controlador Vulkan."
+  en: "Your own copy of Super Mario Maker 2 version 3.0.3 (as folders or as an NSP or XCI), your prod.keys file, the console firmware (the game needs one of its fonts for the button icons or it crashes), and, for online play, an account on the community server. Windows 10 or 11 and a graphics card with a Vulkan driver."
+tags:
+  - arm64
+  - platformer
+  - vulkan
+  - mods
+  - online
+  - ai-assisted

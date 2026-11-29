@@ -1,0 +1,21 @@
+name: "Mario Kart 7"
+games: [mario-kart-7]
+console: 3ds
+status: experimental
+repo: nvd123-YT/MK7Recomp
+forkOf:
+  label: "fearkov/zakuro"
+  url: https://github.com/fearkov/zakuro
+originalDeveloper: "Nintendo EAD, Retro Studios"
+year: 2011
+toolchain: 3dsrecomp
+desc:
+  es: "Mario Kart 7 Recompiled: una versión de escritorio de Mario Kart 7 (3DS) que es una bifurcación, limitada a este juego, de Zakuro, un runtime de la 3DS de emulación de alto nivel, y que usa 3dsrecomp, su recompilador anticipado de código ARM, ambos de fearkov. En el paso Recompile, el código ARM del juego se recompila en tu equipo; el resultado no se publica ni va en las releases ni en el repositorio. Reconoce las seis regiones (Japón, Europa, Estados Unidos, Corea, Taiwán y China) y detecta la actualización .cia de cada una. Trae paquetes para Windows, Linux (AppImage y tar.gz) y macOS (Apple Silicon e Intel), una instalación desde RecompLauncher, ajustes de gráficos, pantalla, emulación y sonido, resolución 3D de 2× por defecto, estados guardados con copias de seguridad, atajos de teclado, entrada de volante configurable, un indicador de rendimiento (F3) y un cargador de plugins 3GX; su soporte de CTGP-7 es experimental y no se ha validado de principio a fin. Las versiones recientes añaden una red experimental para servidores de la comunidad, solo como base sin validar: para entrar en ella hay que aportar tus propios archivos de cuenta de amigos de la consola. Licencia GPL-3.0 o posterior, con las partes MIT de Zakuro. La v1.0.6 es del 22 de noviembre. Ni su README ni sus últimos 100 commits declaran el uso de IA."
+  en: "Mario Kart 7 Recompiled: a desktop build of Mario Kart 7 (3DS) that is a fork, limited to this game, of Zakuro, a high-level-emulation 3DS runtime, and that uses 3dsrecomp, its ahead-of-time ARM code recompiler, both by fearkov. In the Recompile step, the game’s ARM code is recompiled on your machine; the result is not published and is not in the releases or the repository. It recognizes all six regions (Japan, Europe, USA, Korea, Taiwan, and China) and detects each region’s update .cia. It has packages for Windows, Linux (AppImage and tar.gz), and macOS (Apple Silicon and Intel), installation from RecompLauncher, graphics, display, emulation, and sound settings, 2× 3D resolution by default, save states with backups, keyboard shortcuts, configurable racing wheel input, a performance overlay (F3), and a 3GX plugin loader; its CTGP-7 support is experimental and hasn’t been validated end to end. Recent versions add experimental networking for community servers, as unvalidated groundwork only: to use it you supply your own console friends-account files. GPL-3.0 or later, with Zakuro’s MIT parts. Version 1.0.6 is from November 22. Neither its README nor its last 100 commits declare any AI use."
+requirements:
+  es: "Tu propio volcado descifrado de Mario Kart 7 (.3ds, .cci, .cxi o .cia) de cualquiera de las seis regiones, con la actualización en .cia al lado si la tienes. Windows, Linux o macOS (Apple Silicon o Intel) con una GPU con Vulkan; en macOS la app no está notarizada y hay que permitirla en Ajustes del Sistema. Para la red experimental hacen falta además tus propios archivos de cuenta de amigos y de identidad de tu consola."
+  en: "Your own decrypted dump of Mario Kart 7 (.3ds, .cci, .cxi, or .cia) from any of the six regions, with the update .cia beside it if you have one. Windows, Linux, or macOS (Apple Silicon or Intel) with a Vulkan GPU; on macOS the app isn’t notarized and has to be allowed in System Settings. The experimental networking also needs your own friends-account and console-identity files."
+tags:
+  - arm
+  - racing
+  - mods

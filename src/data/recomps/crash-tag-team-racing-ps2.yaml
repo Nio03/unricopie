@@ -1,0 +1,19 @@
+name: "Crash Tag Team Racing (PS2)"
+games: [crash-tag-team-racing]
+console: ps2
+status: playable
+repo: Miguel0827/Crash-Tag-Team-Racing-PC
+originalDeveloper: "Radical Entertainment"
+year: 2005
+toolchain: ps2-native-recomp
+desc:
+  es: "Port nativo para Windows y Linux de Crash Tag Team Racing (PS2), firmado por NyxBorn, hecho con ps2-native-recomp: el código del propio juego se traduce a C++ y se compila en tu equipo a partir de tu disco. El repositorio aporta el lanzador (en seis idiomas), el instalador y un parche con arreglos al conversor: el cuelgue tras la película de introducción, los programas de la unidad vectorial VU1 que se recompilaban miles de veces (el uso de CPU baja de un 95 % a lo normal) y un título y menús nueve veces más ligeros; además, un menú rápido (F1) con sincronía vertical. Ofrece pantalla panorámica de 16:9, 50 o 60 fps (el original va a 25 o 30), hasta cuatro veces la resolución y el desbloqueo opcional de los coches, arenas y modo cooperativo de la versión de PSP, con parches de la comunidad de PCSX2 que se bajan al instalar. La 1.4.1 es del 14 de noviembre. Licencia MIT."
+  en: "A native Windows and Linux port of Crash Tag Team Racing (PS2), signed by NyxBorn, built with ps2-native-recomp: the game’s own code is translated to C++ and compiled on your PC from your disc. The repository provides the launcher (in six languages), the installer and a patch with fixes to the converter: the freeze after the intro movie, the VU1 vector unit programs that were recompiled thousands of times (CPU use drops from about 95% to normal) and a title screen and menus nine times lighter; also a quick menu (F1) with vertical sync. It offers 16:9 widescreen, 50 or 60 fps (the original runs at 25 or 30), up to four times the resolution and an optional unlock of the PSP version’s cars, arenas and co-op, with PCSX2 community patches downloaded during install. Version 1.4.1 is from November 14. MIT license."
+requirements:
+  es: "Una ISO hecha por ti de tu propio disco de Crash Tag Team Racing: Europa y Australia (SLES-53439) o Estados Unidos y Latinoamérica (SLUS-21191). Windows 10 u 11 de 64 bits (se bajan unos 1 GB de herramientas al instalar) o Linux de 64 bits con clang, CMake, Ninja, Python 3 y SDL2; una GPU con Vulkan (o Direct3D 12 en Windows) y conexión a internet en la primera instalación."
+  en: "An ISO you made yourself from your own Crash Tag Team Racing disc: Europe and Australia (SLES-53439) or USA and Latin America (SLUS-21191). 64-bit Windows 10 or 11 (about 1 GB of tools is downloaded during install) or 64-bit Linux with clang, CMake, Ninja, Python 3 and SDL2; a Vulkan GPU (or Direct3D 12 on Windows) and an internet connection for the first install."
+tags:
+  - emotion-engine
+  - racing
+  - widescreen
+  - "60fps+"

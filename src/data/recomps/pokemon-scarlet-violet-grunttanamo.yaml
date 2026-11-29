@@ -1,0 +1,20 @@
+name: "Pokémon Scarlet and Violet (Grunttanamo)"
+games: [pokemon-scarlet, pokemon-violet]
+console: switch
+status: playable
+abandoned: true
+repo: Grunttanamo/KarPur
+originalDeveloper: "Game Freak"
+year: 2022
+desc:
+  es: "KarPur: recompilación estática de Pokémon Scarlet y Violet (Switch) a un juego nativo para Windows, con compilaciones experimentales para Linux x86-64 y un renderizador Vulkan, construido en tu ordenador a partir de tu copia; no es un emulador. Se apoya en TotK Recomp y en LAS Recomp, ambos con licencia MIT. Su README dice que el juego se puede jugar: de la pantalla de título al mundo abierto, con combates, picnics, viaje rápido y guardado, y que el trabajo estaba en las extras para PC y el pulido. El lanzador (con una guía en alemán) construye el juego a partir de tus volcados, con los shaders incluidos, y retoma una construcción interrumpida; trae FSR 2, y DLSS, DLAA y generación de fotogramas (en tarjetas NVIDIA RTX) con los archivos de NVIDIA que baja si lo pides, a 60 fps estables. Está probado con Violet en un cartucho (.xci) y la actualización 4.0.0, con el DLC si quieres; Escarlata funciona según informes de la comunidad. Su autor anunció el 18 de noviembre que abandona el desarrollo, y el repositorio sigue disponible para quien quiera continuarlo. Licencia MIT. La v0.4.0 es del 17 de noviembre. Su README dice que la IA (Claude Code) escribe la mayor parte del código y de la documentación, y 84 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "KarPur: a static recompilation of Pokémon Scarlet and Violet (Switch) into a native Windows game, with experimental x86-64 Linux builds and a Vulkan renderer, built on your PC from your copy; it is not an emulator. It builds on TotK Recomp and LAS Recomp, both MIT-licensed. Its README says the game is playable: from the title screen into the open world, with battles, picnics, fast travel, and saving, and that the work was on PC extras and polish. The launcher (with a guide in German) builds the game from your dumps, shaders included, and resumes an interrupted build; it ships FSR 2, and offers DLSS, DLAA, and frame generation (on NVIDIA RTX cards) with NVIDIA’s files, which it downloads if you ask, at a steady 60 fps. It is tested with Violet on a cartridge (.xci) and update 4.0.0, with the DLC if you want it; Scarlet works according to community reports. Its author announced on November 18 that development is discontinued, and the repository stays available for anyone who wants to continue it. MIT license. Version 0.4.0 is from November 17. Its README says AI (Claude Code) writes most of the code and documentation, and 84 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Pokémon Violet (o Escarlata) volcada de tu consola, como cartucho .xci, más la actualización 4.0.0 en .nsp, el DLC en .nsp si quieres y las prod.keys de la misma consola; un juego base en .nsp (de la eShop) necesita además la carpeta de firmware de tu consola, de donde salen las fuentes del sistema. Windows 10 u 11 de 64 bits, o Linux x86-64 experimental, una CPU con AVX2 y una GPU con Vulkan."
+  en: "Your own copy of Pokémon Violet (or Scarlet) dumped from your console, as an .xci cartridge image, plus the 4.0.0 update as an .nsp, the DLC as an .nsp if you want it, and the prod.keys of the same console; a base game as an .nsp (from the eShop) also needs your console’s firmware folder, where the system fonts come from. 64-bit Windows 10 or 11, or experimental x86-64 Linux, a CPU with AVX2, and a Vulkan GPU."
+tags:
+  - arm64
+  - vulkan
+  - rpg
+  - pokemon
+  - ai-assisted

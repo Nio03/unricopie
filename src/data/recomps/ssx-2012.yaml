@@ -1,0 +1,19 @@
+name: "SSX (2012)"
+games: [ssx-2012]
+console: x360
+status: playable
+repo: AmarilloNL/ssx-recomp
+originalDeveloper: "EA Canada"
+year: 2012
+toolchain: ReXGlue
+desc:
+  es: "Port nativo para Windows y Linux de SSX (2012, de EA), hecho recompilando de forma estática el ejecutable de Xbox 360 a x86-64 con el SDK de ReXGlue. El código del juego corre nativo y sus gráficos de Xbox 360 se dibujan con Direct3D 12 (en Linux, con vkd3d-proton sobre Vulkan). El repositorio no trae código, gráficos, música, vídeo ni otro contenido de EA, y el instalador no baja ninguno; el juego se construye en tu ordenador a partir de una ISO de tu propio disco. Llega a 300 fps y 4K, tiene mucho menos tirón en los primeros descensos (los shaders y los pipelines se preparan en el primer arranque, a partir de tu copia), DLC y actualización de tu propia consola, trucos (impulso infinito, Tricky o Super Tricky todo el descenso, créditos, rebobinados, cámara lenta con LB), un menú nuevo con F1 y tu propia música como listas de reproducción en el menú de música del juego, remezclada mientras bajas. Licencia MIT. La v2.0.0 es del 23 de noviembre."
+  en: "A native Windows and Linux port of SSX (2012, by EA), made by statically recompiling the Xbox 360 executable to x86-64 with the ReXGlue SDK. The game’s code runs natively and its Xbox 360 graphics are drawn with Direct3D 12 (on Linux through vkd3d-proton and Vulkan). The repository holds no game code, graphics, music, video or other EA content, and the installer downloads none; the game is built on your computer from an ISO of your own disc. It reaches 300 fps and 4K, has far less first-ride stutter (the shaders and render pipelines are prepared on the first start, from your own copy), DLC and the title update from your own console, cheats (infinite boost, Tricky or Super Tricky the whole ride, credits, rewinds, slow motion while you hold LB), a new menu on F1, and your own music folders as playlists in the game’s music menu, remixed live as you ride. MIT license. Version v2.0.0 is from November 23."
+requirements:
+  es: "Una ISO hecha de tu propio disco de SSX (2012) de Xbox 360, versión estadounidense (una copia extraída del disco también vale). El DLC y la actualización del título, de tu propia consola, son opcionales. Windows o Linux x86-64, con una GPU compatible con Direct3D 12 (o Vulkan en Linux)."
+  en: "An ISO made from your own disc of SSX (2012) for Xbox 360, the US release (an extracted copy of the disc also works). DLC and the title update, from your own console, are optional. Windows or x86-64 Linux, with a Direct3D 12 GPU (or Vulkan on Linux)."
+tags:
+  - powerpc
+  - racing
+  - "60fps+"
+  - mods

@@ -1,0 +1,20 @@
+name: "Killzone HD"
+games: [killzone]
+console: ps3
+status: playable
+repo: gustavomorinaga/project-vekta
+originalDeveloper: "Guerrilla Games"
+year: 2012
+toolchain: ps3recomp
+desc:
+  es: "Project Vekta: port no oficial de Killzone HD (la remasterización para PS3 del primer Killzone) a Linux y Windows x64, por recompilación estática. El código PowerPC y SPU del juego se traduce a C++ con ps3recomp y se compila en un programa nativo: ni emulador ni reescritura. El repositorio no tiene código, datos, recursos, claves ni firmware del juego, y no baja ninguno; cada jugador traduce y construye el juego en su equipo con sus propios archivos. Según el README se ha jugado la campaña entera, de los niveles 1 a 11, en Linux y en Windows, aunque cada nivel aún no se ha comparado con material de la PS3. Añade ventana, sin bordes o pantalla completa, cualquier resolución y proporción (Hor+ hasta 32:9), V-Sync y VRR, 30, 60 o 144 fps, NVIDIA Reflex, AMD FSR 1 y 3.1 y NVIDIA DLSS (este se baja solo si aceptas su licencia), campo de visión del mundo y del arma, ratón con mirada directa, cualquier mando SDL, sonido estéreo, 5.1 o 7.1, idioma del juego y trofeos locales. El modo de 144 Hz no es estable y puede hacer temblar el arma. Licencia MIT. La v0.7.0 (preliminar) es del 24 de noviembre. El README dice que lo desarrolla una persona con agentes de IA y que él revisa y decide qué se publica."
+  en: "Project Vekta: an unofficial port of Killzone HD (the PS3 remaster of the first Killzone) to Linux and Windows x64, by static recompilation. The game’s PowerPC and SPU code is translated to C++ with ps3recomp and compiled into a native program: not an emulator and not a rewrite. The repository holds no game code, data, assets, keys or firmware and downloads none; each player translates and builds the game on their own machine from their own files. According to the README the whole campaign, levels 1 to 11, has been played on Linux and on Windows, though each level hasn’t yet been compared with PS3 footage. It adds windowed, borderless or fullscreen, any resolution and aspect ratio (Hor+ up to 32:9), V-Sync and VRR, 30, 60 or 144 fps, NVIDIA Reflex, AMD FSR 1 and 3.1 and NVIDIA DLSS (downloaded only if you accept its license), world and weapon field of view, direct mouse look, any SDL controller, stereo, 5.1 or 7.1 sound, the game’s language and local trophies. The 144 Hz mode is not steady and can shake the weapon. MIT license. Version v0.7.0 (a pre-release) is from November 24. The README says it is developed by one person with AI coding agents, with the maintainer reviewing and deciding what is published."
+requirements:
+  es: "Tu propia copia de Killzone HD (NPUA80856, edición estadounidense), instalada desde tu disco de Killzone Trilogy o comprada en PlayStation Store; no hace falta el software del sistema de la PS3 y la edición europea aún no está admitida. Windows o Linux x64, una CPU con AVX2 (x86-64-v3), una tarjeta gráfica y un controlador con Vulkan, unos 4 GB para los archivos del juego y unos pocos GB más para el port y su construcción."
+  en: "Your own copy of Killzone HD (NPUA80856, the US edition), installed from your own Killzone Trilogy disc or bought on the PlayStation Store; no PS3 system software is needed and the European edition isn’t supported yet. Windows or Linux x64, a CPU with AVX2 (x86-64-v3), a Vulkan graphics card and driver, about 4 GB for the game files and a few GB more for the port and its build."
+tags:
+  - powerpc
+  - fps
+  - vulkan
+  - widescreen
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Twisted Metal 2 (Tokatta007)"
+games: [twisted-metal-2]
+console: ps1
+status: playable
+repo: Tokatta007/OpenTM2
+originalDeveloper: "SingleTrac"
+year: 1996
+toolchain: "recompilador propio (MIPS a C)"
+desc:
+  es: "OpenTM2: port para PC de Twisted Metal 2 (PlayStation, 1996) para Windows. El código del juego se recompila a partir de tu copia (de un recompilador de MIPS a C propio, que vive en tools/recomp) y corre sobre un runtime nativo para PC; la versión de las descargas es un híbrido que toma el código de su decompilación, TM2-Decomp, con los cambios de OpenTM2 en C. Añade juego en línea por internet o LAN con rollback, navegador de servidores, amigos y listas de reproducción, pantalla dividida para hasta cuatro jugadores y hasta 16 coches por partida, partidas de reto con modos propios (Deathmatch, Juggernaut, Gun Game, Hunted, King of the Hill, por equipos), torneos propios y de versus, Supervivencia, pantalla panorámica y altas resoluciones, un HUD personalizable y mods con arenas, personajes y aspectos nuevos. Incluye «Vanilla Plus», con arreglos y mejoras del juego original que se activan uno a uno (el preajuste original juega como en PlayStation), y unos cambios de equilibrio de armas y personajes que están siempre activos en línea para que todos jueguen con las mismas reglas. Código bajo licencia MIT, salvo la tipografía de los menús (flexure.atlas), usada con permiso de T26 solo en OpenTM2 y sus derivados; la biblioteca PSY-Z va con parches propios. La v1.0.14 es del 24 de noviembre."
+  en: "OpenTM2: a PC port of Twisted Metal 2 (PlayStation, 1996) for Windows. The game’s code is recompiled from your copy (with its own MIPS-to-C recompiler, in tools/recomp) and runs on a native PC runtime; the build in the downloads is a hybrid that takes its code from its decompilation, TM2-Decomp, with OpenTM2’s changes in C. It adds online play over the internet or LAN with rollback netcode, a server browser, friends and playlists, split-screen for up to four players and up to 16 cars per match, challenge matches with custom game types (Deathmatch, Juggernaut, Gun Game, Hunted, King of the Hill, teams), custom and versus tournaments, Survival, widescreen and high resolutions, a customizable HUD, and mods with new arenas, characters and skins. It includes «Vanilla Plus», fixes and improvements to the original game switched on one at a time (the original preset plays as the PlayStation game does), and weapon and character balance changes that are always on online so everyone plays by the same rules. Code under the MIT license, except the menu lettering (flexure.atlas), used by permission of T26 only in OpenTM2 and its derivatives; the PSY-Z library carries its own patches. Version v1.0.14 is from November 24."
+requirements:
+  es: "Tu propia copia de Twisted Metal 2 para PlayStation (EE. UU.): la imagen del disco como archivo .cue con sus .bin, que el programa pide la primera vez. Opcional, aunque muy recomendada: la versión de PC de 1997 (imagen .iso, .cue/.bin, .mdf/.mds o .img/.ccd, o su carpeta instalada). Windows."
+  en: "Your own copy of Twisted Metal 2 for PlayStation (USA): the disc image as a .cue file with its .bin files, which the program asks for the first time. Optional but highly recommended: the 1997 PC version (an .iso, .cue/.bin, .mdf/.mds or .img/.ccd image, or its installed folder). Windows."
+tags:
+  - mips
+  - racing
+  - multiplayer
+  - online
+  - netplay
+  - mods

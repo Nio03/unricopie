@@ -1,0 +1,17 @@
+name: "MOJO!"
+games: [mojo]
+console: ps2
+status: playable
+repo: JaBoyAlex/mojo-ps2-recomp
+originalDeveloper: "FarSight Studios"
+year: 2003
+toolchain: ps2-native-recomp
+desc:
+  es: "MOJO! PS2 Recomp: el juego de puzles MOJO! de PS2 corriendo nativo en PC. El repositorio es un constructor que, con ps2-native-recomp, traduce a código nativo tu propio disco en tu ordenador: no trae discos, BIOS, recursos extraídos, código del juego traducido ni ejecutable. Ofrece resolución nativa del monitor y pantalla completa, un «Upscale 2D» opcional que reconstruye en local el arte del HUD y los menús a partir de tu disco, inversión independiente de la cámara en X e Y, guardado rápido, un menú de ajustes (F1), mandos y teclado, y una integración de nivel 3 con RecompLauncher (verificación del disco, instalación sin ventana, copias de las partidas). Su README dice que el Windows de la 1.1.0 se ha jugado más allá de la ronda 10 sin errores notificados, y que eso no garantiza compatibilidad con el juego entero. La 1.1.0 (estable, Windows) es del 14 de noviembre; hay versiones experimentales de Linux y macOS (1.2.0-alpha.2, del 16). Licencia MIT."
+  en: "MOJO! PS2 Recomp: the PS2 puzzle game MOJO! running natively on PC. The repository is a builder that, with ps2-native-recomp, translates your own disc to native code on your computer: it holds no discs, BIOS, extracted assets, translated game code or executable. It offers the monitor’s native resolution and fullscreen, an optional “Upscale 2D” that rebuilds the HUD and menu art locally from your disc, independent camera inversion on X and Y, quick saves, a settings menu (F1), controllers and keyboard, and a level 3 integration with RecompLauncher (disc verification, windowless setup, save backups). Its README says the Windows 1.1.0 build has been played beyond round 10 with no reported bugs, and that this doesn’t guarantee compatibility with the whole game. Version 1.1.0 (stable, Windows) is from November 14; there are experimental Linux and macOS builds (1.2.0-alpha.2, from the 16th). MIT license."
+requirements:
+  es: "Tu propia imagen de MOJO! para PS2 de Estados Unidos, serie SLUS_207.41 con SYSTEM.CNF VER 1.02 y los hashes SHA-256 que lista su docs/COMPATIBILITY.md, como ISO, CUE con su BIN o CHD sin pérdida de un CD de una pista. No sirven las versiones europea, japonesa, de Xbox ni modificadas. Windows 10 u 11 de 64 bits con un controlador de Direct3D 12 (probado en una RTX 3060 Ti), al menos 5 GB libres e internet para bajar unos 300 MB de herramientas de compilación."
+  en: "Your own US MOJO! for PS2 image, serial SLUS_207.41 with SYSTEM.CNF VER 1.02 and the SHA-256 hashes its docs/COMPATIBILITY.md lists, as an ISO, a CUE with its BIN, or a lossless CHD of the single-track CD. The European, Japanese, Xbox and modified versions don’t work. 64-bit Windows 10 or 11 with a Direct3D 12 driver (tested on an RTX 3060 Ti), at least 5 GB free and internet to download about 300 MB of build tools."
+tags:
+  - emotion-engine
+  - puzzle

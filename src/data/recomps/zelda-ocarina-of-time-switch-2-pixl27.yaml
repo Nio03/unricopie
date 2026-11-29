@@ -1,0 +1,20 @@
+name: "The Legend of Zelda: Ocarina of Time, Switch 2 (pixl27)"
+games: [the-legend-of-zelda-ocarina-of-time-2026]
+console: switch2
+status: playable
+repo: pixl27/ProjectReLink
+originalDeveloper: "Nintendo EPD"
+year: 2026
+desc:
+  es: "Project ReLink: recompilación estática no oficial del remake de The Legend of Zelda: Ocarina of Time de Switch 2 a un juego nativo para Windows: el código del juego se traduce a código de PC y se compila en tu máquina, sin emulador. Solo admite una versión del juego (programa 0400486024DEC000, actualización v131072, build e0f3ccfa) y el lanzador la comprueba antes de instalar nada. ReLink-Setup.exe baja unos 310 MB de herramientas, con su propio compilador y Python; instalar tarda de 10 a 45 minutos, y el primer arranque, unos 16 minutos, prepara los shaders y las tuberías gráficas, y lo repite tras actualizar el controlador de la GPU. Su README mide el juego a 60 fps en el Campo de Hyrule y en varios templos con una RTX 3060 Ti, sin DLSS ni generación de fotogramas. Añade reescalado con el propio del juego, FSR 3.1, FSR 4 o DLSS (este último, tras recompilar con el SDK de NVIDIA), generación de fotogramas, ultrapanorámico, campo de visión de 70 a 150 %, 30 fps parejos, mandos con los iconos de Nintendo, Xbox o PlayStation, rueda de objetos, captura de pantalla y mods; trae una página de 190 destinos de viaje. Una herramienta repara las texturas dañadas de algunos volcados. Solo Windows; probado únicamente en NVIDIA. Licencia GPL-3.0 o posterior. La v0.7.9.4 es del 23 de noviembre. Ni su README ni sus últimos 100 commits declaran el uso de IA."
+  en: "Project ReLink: an unofficial static recompilation of the Switch 2 remake of The Legend of Zelda: Ocarina of Time into a native Windows game: the game’s code is translated to PC code and compiled on your machine, with no emulator. It supports only one version of the game (program 0400486024DEC000, update v131072, build e0f3ccfa), and the launcher checks it before installing anything. ReLink-Setup.exe downloads about 310 MB of tools, with its own compiler and Python; installing takes 10 to 45 minutes, and the first start, about 16 minutes, prepares the shaders and graphics pipelines, and does it again after a GPU driver update. Its README measures the game at 60 fps in Hyrule Field and in several temples on an RTX 3060 Ti, with no DLSS or frame generation. It adds upscaling with the game’s own, FSR 3.1, FSR 4, or DLSS (the last one after rebuilding with NVIDIA’s SDK), frame generation, ultrawide, a field of view from 70 to 150%, an even 30 fps, controller prompts in Nintendo, Xbox, or PlayStation style, an item wheel, screenshots, and mods, and has a page of 190 travel destinations. A tool repairs the damaged textures found in some dumps. Windows only; tested only on NVIDIA. GPL-3.0 or later. Version 0.7.9.4 is from November 23. Neither its README nor its last 100 commits declare any AI use."
+requirements:
+  es: "Tu propia copia del remake de Ocarina of Time para Switch 2 en la versión exacta que admite (programa 0400486024DEC000, actualización v131072, build e0f3ccfa), como archivo .nup o como carpetas romfs y exefs. Windows 10 u 11 de 64 bits, una CPU con AVX2, una GPU con Vulkan 1.3 y mesh shaders (NVIDIA RTX 20 o posterior, AMD RX 6000 o posterior, Intel Arc; desde la 0.7.9 una GTX 10 también dibuja, como experimento y a la mitad de fotogramas), 8 GB de VRAM recomendados, 16 GB de RAM o más y unos 60 GB libres durante la instalación."
+  en: "Your own copy of the Switch 2 remake of Ocarina of Time at the exact version it supports (program 0400486024DEC000, update v131072, build e0f3ccfa), as a .nup file or as romfs and exefs folders. 64-bit Windows 10 or 11, a CPU with AVX2, a GPU with Vulkan 1.3 and mesh shaders (NVIDIA RTX 20 or newer, AMD RX 6000 or newer, Intel Arc; since 0.7.9 a GTX 10 also draws, as an experiment and at half the frame rate), 8 GB of VRAM recommended, 16 GB of RAM or more, and about 60 GB free while installing."
+tags:
+  - arm64
+  - vulkan
+  - zelda
+  - "60fps+"
+  - widescreen
+  - mods

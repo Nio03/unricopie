@@ -1,0 +1,23 @@
+name: "Deus Ex"
+games: [deus-ex]
+category: fan-remake
+console: pc
+status: playable
+repo: Grissyelda/dx-rust
+originalDeveloper: "Ion Storm"
+year: 2000
+engine: "Rust + Bevy"
+desc:
+  es: "DX RUST: reimplementación desde cero de Deus Ex (Ion Storm, 2000) en Rust sobre el motor Bevy, sin el motor original por debajo. Lee mapas, texturas, sonidos, música, conversaciones y valores por defecto de tu instalación y juega el juego entero tal como salió: todas las misiones, los tres finales, la IA, el sigilo, las habilidades, las aumentaciones, los ordenadores, las partidas guardadas y los menús y el HUD originales. Corre en Windows, Linux y Steam Deck, Macs con Apple Silicon y Android. Lo fiel al original es lo predeterminado y cada cambio moderno se activa aparte en Ajustes > Mejoras: iluminación por píxel con relieve, sombras en tiempo real, tormentas, agua con reflejos, cuerpos esqueléticos con sincronía labial, apuntado con zoom, tercera persona con cobertura, mando completo con DualSense, 50 logros y una tecla (Tab) que alterna entre el aspecto original y el moderno. Añade multijugador: cooperativo para hasta 16 personas durante la historia, el deathmatch clásico rehecho con sus cuatro modos y deathmatch moderno por equipos, con códigos de sala y lista pública. Admite mods como HDTP, New Vision, GMDX o Lay D Denton Project (usado con permiso de sus autores); el rig y las animaciones de los cuerpos son del equipo Machine God, incluidos con su permiso. Código bajo GPL-3.0 o posterior. La 0.13.0 es del 13 de noviembre y la 0.13.1, solo para Android, del 14. 76 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "DX RUST: a from-scratch reimplementation of Deus Ex (Ion Storm, 2000) in Rust on the Bevy engine, with no old engine underneath. It reads maps, textures, sounds, music, conversations and class defaults straight from your install and plays the whole game the way it shipped: every mission, all three endings, the AI, stealth, skills, augmentations, computers, saves, and the original menus and HUD. It runs on Windows, Linux and the Steam Deck, Apple Silicon Macs and Android. Faithful to the original is the default and each modern change is a separate switch under Settings > Enhancements: per-pixel lighting with relief maps, real-time shadows, storms, water with reflections, skeletal characters with lip sync, aim-down-sights, third person with cover, full gamepad play with DualSense support, 50 achievements, and a key (Tab) that flips between the original look and the modern one. It adds multiplayer: co-op for up to 16 players through the story, the original deathmatch rebuilt with its four game types, and modern team deathmatch, with room codes and a public lobby browser. It supports mods such as HDTP, New Vision, GMDX or the Lay D Denton Project (used with its authors’ permission); the rig and animations of the bodies are the Machine God team’s, included with their permission. Code under GPL-3.0 or later. Version 0.13.0 is from November 13 and 0.13.1, Android only, from the 14th. 76 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Deus Ex: Game of the Year Edition, de Steam o de GOG; ni el repositorio ni las descargas traen archivos del juego. En Mac y Android los archivos de Windows del juego van en una carpeta (en Mac, con download_depot de Steam o innoextract para GOG). Windows, Linux x64 / Steam Deck, macOS con Apple Silicon o Android."
+  en: "Your own copy of Deus Ex: Game of the Year Edition, from Steam or GOG; neither the repository nor the downloads include any game files. On Mac and Android the game’s Windows files go in a folder (on Mac, with Steam’s download_depot or innoextract for GOG). Windows, x64 Linux / Steam Deck, Apple Silicon macOS, or Android."
+tags:
+  - rust
+  - bevy
+  - vulkan
+  - multiplayer
+  - mods
+  - build-android
+  - ai-assisted

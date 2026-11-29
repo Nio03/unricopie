@@ -1,0 +1,20 @@
+name: "The Incredible Hulk: Ultimate Destruction"
+games: [the-incredible-hulk-ultimate-destruction]
+console: xbox
+status: playable
+repo: lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-
+originalDeveloper: "Radical Entertainment"
+year: 2005
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Hulk Recompiled: port nativo para Windows y recompilación estática de la versión de Xbox de The Incredible Hulk: Ultimate Destruction, construido sobre Xbox XBE Recomp de TGP482. La primera vez que se abre construye el código del juego a partir de tu disco con la carpeta «compiler» que viene en la descarga (unos minutos y 1 GB libre); después arranca directamente. Ni el repositorio ni la descarga traen el juego. Añade cámara con ratón (entrada directa de Windows, sensibilidad independiente en X e Y e inversión vertical), menús que responden al puntero, textos de ayuda que nombran tus teclas o los botones del mando, un menú de opciones de pantalla dentro del propio menú del juego, la cámara sin invertir por defecto, reasignación de las 28 acciones del teclado y un renderizador Direct3D 12 que cae a Direct3D 11 en tarjetas antiguas. Las partidas se guardan en game/hdd/E y se puede probar con una partida de una Xbox real, aunque ese caso no está comprobado. Licencia MIT en el repositorio; las piezas de terceros llevan la suya. La v0.5.3 es del 23 de noviembre. 29 de sus 78 commits llevan a Claude como coautor."
+  en: "Hulk Recompiled: a native Windows port and static recompilation of the Xbox version of The Incredible Hulk: Ultimate Destruction, built on TGP482’s Xbox XBE Recomp. The first launch builds the game’s code from your disc with the «compiler» folder that comes in the download (a few minutes and 1 GB free); after that it starts straight away. Neither the repository nor the download includes the game. It adds mouse camera (Windows raw input, independent X and Y sensitivity, and vertical inversion), menus that respond to the pointer, hint text that names your keys or the controller’s buttons, a display-options menu inside the game’s own menu, the camera not inverted by default, rebinding for all 28 keyboard actions, and a Direct3D 12 renderer that falls back to Direct3D 11 on older cards. Saves go in game/hdd/E and a real Xbox save can be tried, though that case hasn’t been verified. MIT license in the repository; third-party parts carry their own. Version v0.5.3 is from November 23. 29 of its 78 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de The Incredible Hulk: Ultimate Destruction para Xbox: la imagen .iso (con cualquier nombre) o los archivos extraídos con default.xbe, dejados en la carpeta assets. Windows 10 u 11 de 64 bits y unos 1 GB libres para la primera construcción."
+  en: "Your own copy of The Incredible Hulk: Ultimate Destruction for Xbox: the .iso image (any file name) or the extracted files with default.xbe, placed in the assets folder. 64-bit Windows 10 or 11 and about 1 GB free for the first build."
+tags:
+  - x86
+  - action
+  - widescreen
+  - mods
+  - ai-assisted

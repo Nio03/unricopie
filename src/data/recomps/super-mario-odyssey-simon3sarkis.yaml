@@ -1,0 +1,22 @@
+name: "Super Mario Odyssey (Simon3Sarkis)"
+games: [super-mario-odyssey]
+console: switch
+status: playable
+repo: Simon3Sarkis/super-odyssey-pc-recomp
+originalDeveloper: "Nintendo EPD"
+year: 2017
+desc:
+  es: "Super Odyssey PC Recomp: port nativo para Windows, Linux y Steam Deck de Super Mario Odyssey (Switch, versiones 1.0.0 y 1.4.1) por recompilación estática, construido en tu ordenador a partir de tu copia. Dice continuar Power Moon Recomp y reconoce en sus créditos a LAS Recomp, con licencia MIT. El instalador copia los datos del juego (unos 12 GB), recompila el código y compila todos los shaders de una vez; al jugar no corre ningún emulador. Su README dice que se puede jugar el juego entero, pero que es una vista previa temprana con fallos conocidos: falta de memoria gráfica a los pocos segundos en portátiles de 8 GB con gráficos integrados, corrupción visual en algunas escenas y polvo dibujado como cuadrados negros en algunas AMD. Añade de 60 a 240 fps (60 fps en una Steam Deck a 1280×800), resoluciones de hasta 4K y más, cualquier forma de pantalla, DLSS, FSR 1 a 4 y XeSS, generación de fotogramas, giroscopio y mandos con sus iconos, mods del RomFS, actualizaciones integradas y un menú de ajustes en inglés, coreano y portugués de Brasil. La v1.0.1 es del 24 de noviembre. Su README dice que el código lo escribió la IA, casi todo Claude y algo Codex, con una persona que dirige, prueba y publica, y 91 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Super Odyssey PC Recomp: a native port of Super Mario Odyssey (Switch, versions 1.0.0 and 1.4.1) for Windows, Linux, and Steam Deck by static recompilation, built on your PC from your copy. It says it continues Power Moon Recomp and credits LAS Recomp, under the MIT license. The installer copies the game data (about 12 GB), recompiles the code, and compiles every shader in one go; no emulator runs while you play. Its README says the whole game can be played, but it is an early preview with known problems: running out of graphics memory a few seconds in on 8 GB laptops with integrated graphics, visual corruption in some scenes, and dust drawn as black squares on some AMD cards. It adds 60 to 240 fps (60 fps on a Steam Deck at 1280×800), resolutions up to 4K and beyond, any screen shape, DLSS, FSR 1 to 4, and XeSS, frame generation, motion controls and controllers with matching icons, RomFS mods, built-in updates, and a settings menu in English, Korean, and Brazilian Portuguese. Version 1.0.1 is from November 24. Its README says the code was written by AI, almost all of it by Claude with some by Codex, with a person who directs, tests, and publishes, and 91 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Super Mario Odyssey en la versión 1.0.0, o 1.4.1 con la actualización ya aplicada (su romfs completo, no solo el de la actualización), en las carpetas exefs y romfs ya extraídas. Unos 12 GB libres para el juego instalado. Windows de 64 bits, o Linux de 64 bits (AppImage) y Steam Deck."
+  en: "Your own Super Mario Odyssey at version 1.0.0, or 1.4.1 with the update already applied (its full romfs, not just the update’s), as already-extracted exefs and romfs folders. About 12 GB free for the installed game. 64-bit Windows, or 64-bit Linux (AppImage) and Steam Deck."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mario
+  - mods
+  - "60fps+"
+  - widescreen
+  - ai-assisted

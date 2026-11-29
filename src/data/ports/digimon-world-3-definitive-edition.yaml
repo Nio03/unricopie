@@ -1,0 +1,23 @@
+name: "Digimon World 3: Definitive Edition"
+games: [digimon-world-2003]
+category: fan-remake
+console: ps1
+status: playable
+repo: al4xdev/digimon-world-3-definitive-edition
+forkOf:
+  label: gascarcella/dw2003recomp
+  url: https://github.com/gascarcella/dw2003recomp
+originalDeveloper: "BEC / Boom"
+year: 2002
+desc:
+  es: "Una remasterización de fans de Digimon World 3 (la edición europea, Digimon World 2003) que corre nativa, sin emulador, en portátiles con RK3326 (por PortMaster), teléfonos Android y PC con Windows o Linux. Se apoya en la decompilación de Digimon World 2003 y su port de PC de gascarcella: este repositorio añade la ruta para portátiles y la Definitive Edition. Reescribe el combate con debilidades elementales al estilo de Persona (descubrir la debilidad, aturdir, actuar otra vez y pasar el testigo), reduce el grindeo, añade una economía de caza, la Velvet Room, cacerías de monstruos superraros y la posibilidad de jugar como Kail, y las partidas antiguas siguen valiendo. Trae pantalla panorámica de 16:9 en combates y campo, filtros, modo de 60 Hz, avance rápido de hasta 8x, un lanzador y sincronización de partidas entre dispositivos por la nube. El texto nuevo está en inglés y en portugués de Brasil (la historia reescrita, solo en esos dos); el resto de idiomas cubre las cadenas propias, con traducción automática sin revisar, y en ellos se juega la campaña original del disco. La 0.8.17 es del 24 de noviembre. El código propio es MIT; el repositorio no contiene datos del juego, aunque sus pruebas guardan fragmentos de estado del juego en JSON. La versión de PortMaster está en pruebas."
+  en: "A fan remaster of Digimon World 3 (the European release, Digimon World 2003) that runs natively, with no emulator, on RK3326 handhelds (through PortMaster), Android phones and Windows or Linux PCs. It builds on gascarcella’s Digimon World 2003 decompilation and its PC port: this repository adds the handheld path and the Definitive Edition. It rewrites combat around Persona-style elemental weaknesses (find the weakness, stagger, act again and pass the baton), cuts the grinding, and adds a hunting economy, the Velvet Room, super-rare hunts and the option to play as Kail; old saves still work. It has 16:9 widescreen in battles and the field, filters, a 60 Hz mode, fast-forward up to 8x, a launcher and cloud sync of saves between devices. The new text is in English and Brazilian Portuguese (the rewritten story only in those two); the other languages cover the project’s own strings, machine-assisted and not yet reviewed, and play the disc’s original campaign. Version 0.8.17 is from November 24. The project’s own code is MIT; the repository contains no game data, though its tests keep game-state snippets as JSON. The PortMaster release is in testing."
+requirements:
+  es: "Tu propia copia de Digimon World 2003 (Europa; inglés, francés, alemán, español e italiano) en .bin y .cue, MODE2/2352, de 692.146.560 bytes y SHA-1 457cb233349ba841e03b33d8060f8fbcadd45cb3. PC con Windows (zip) o Linux (AppImage), un teléfono Android arm64 de la 7 en adelante (APK; elige el .bin y el .cue y los copia dentro) o una portátil RK3326 con PortMaster (dw3.zip en la carpeta ports)."
+  en: "Your own copy of Digimon World 2003 (Europe; English, French, German, Spanish and Italian) as .bin and .cue, MODE2/2352, 692,146,560 bytes with SHA-1 457cb233349ba841e03b33d8060f8fbcadd45cb3. A Windows PC (zip) or Linux (AppImage), an Android arm64 phone running 7 or newer (APK; you pick the .bin and .cue and it copies them in) or an RK3326 handheld with PortMaster (dw3.zip in the ports folder)."
+tags:
+  - mips
+  - rpg
+  - widescreen
+  - netplay
+  - build-android

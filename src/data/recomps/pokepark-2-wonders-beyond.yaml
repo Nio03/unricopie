@@ -1,0 +1,19 @@
+name: "PokéPark 2: Wonders Beyond"
+games: [pokepark-2-wonders-beyond]
+console: wii
+status: experimental
+repo: eliasm4r/WondersBeyondRecomp
+originalDeveloper: "Creatures Inc."
+year: 2012
+desc:
+  es: "WondersBeyondRecomp: PokéPark 2: Wonders Beyond corriendo de forma nativa en PC, Mac, Steam Deck y Android, por recompilación estática del juego de Wii: su código se traduce de antemano a C++ y se construye como un programa nativo, sin emulador. El README lo marca como alfa: el juego entero arranca, se juega y guarda, pero con aristas. Llega a 240 fps (30, 45 o 60 a la velocidad del juego, y de 90 a 240 con imágenes dibujadas entre las del juego, sin pasar de la frecuencia de tu pantalla; las películas siguen a 30 fps), pantallas de 16:9, 4:3, 16:10, 21:9, 32:9 o la forma de la ventana, con el mundo ocupando la pantalla y los menús y textos en el centro, y funciona también en portátiles, porque la tarjeta gráfica hace casi todo el trabajo y los shaders se guardan para el siguiente arranque; ratón, teclado y mandos modernos, y texturas en HD. El instalador lee la imagen de tu disco y construye el juego en tu PC; en Android la app se construye en un ordenador con tools/android_tools.py. No incluye archivos del juego. Licencia GPL-3.0 o posterior. La v0.4.2-alpha es del 23 de noviembre. Su README dice que se desarrolló con la ayuda de Claude."
+  en: "WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC, Mac, Steam Deck and Android, by static recompilation of the Wii game: its code is translated ahead of time to C++ and built into a real native program, with no emulator. The README marks it as alpha: the whole game boots, plays and saves, but with rough edges. It reaches 240 fps (30, 45 or 60 at the game’s speed, and 90 to 240 with images drawn between the game’s own frames, never above your screen’s refresh rate; movies keep 30 fps), screens of 16:9, 4:3, 16:10, 21:9, 32:9 or the window’s own shape, with the world filling the screen and menus and text in the middle, and it runs on laptops too, because the graphics card does most of the work and shaders are kept for the next start; keyboard, mouse and modern controllers, and HD textures. The setup reads your disc image and builds the game on your PC; on Android the app is built on a computer with tools/android_tools.py. It includes no game files. GPL-3.0 or later license. Version v0.4.2-alpha is from November 23. Its README says it was developed with the help of Claude."
+requirements:
+  es: "La imagen de disco de tu propia copia de PokéPark 2: Wonders Beyond, solo la versión europea (S2LP01); las estadounidense y japonesa las rechaza el instalador. El disco se saca con CleanRip en una Wii modificada; el proyecto no ofrece imágenes ni ayuda a encontrarlas. Windows, Mac, Linux (x86-64 y ARM64), Steam Deck o Android (64 bits, Vulkan u OpenGL ES 3.2)."
+  en: "The disc image of your own copy of PokéPark 2: Wonders Beyond, the European version only (S2LP01); the setup refuses the American and Japanese ones. The disc is dumped with CleanRip on a modded Wii; the project provides no images and doesn’t help find them. Windows, Mac, Linux (x86-64 and ARM64), the Steam Deck or Android (64-bit, Vulkan or OpenGL ES 3.2)."
+tags:
+  - powerpc
+  - 60fps+
+  - widescreen
+  - build-android
+  - ai-assisted

@@ -1,0 +1,23 @@
+name: "Dead or Alive Xtreme 3 Scarlet (Switch)"
+games: [dead-or-alive-xtreme-3]
+console: switch
+status: playable
+repo: VirtuaQuest/DOA-Xtreme-3rd
+forkOf:
+  label: peiikai/LASRecomp
+  url: https://github.com/peiikai/LASRecomp
+originalDeveloper: "Team Ninja"
+year: 2019
+toolchain: "LAS Recomp"
+desc:
+  es: "Recompilación estática de Dead or Alive Xtreme 3 Scarlet (Nintendo Switch, versión 1.0.0 o la actualización 1.0.6, con DLC) a un programa nativo de Windows x86-64, hecha con el recompilador y el runtime de Switch de LAS Recomp. El código ARM64 del juego se traduce a C y se compila en tu equipo; el runtime aporta lo que daría la consola: un pequeño núcleo Horizon, los servicios del sistema y NVN, su API gráfica, sobre Vulkan con un traductor de shaders Maxwell. Para construirlo pide tus propios .nsp y el prod.keys de tu consola, y lleva cerca de una hora y unos 20 GB. Añade modos de 60 y 120 fps (experimentales), resolución 3D a elegir, SMAA, filtrado anisótropo, un lanzador con asignación de mando y un cargador de mods que reemplaza modelos, texturas y voces desde una carpeta; no trae ningún mod. Su README lo da por jugable y en desarrollo: funcionan el título, los menús, la isla, el hotel, el casino, el Photo Paradise y las escenas 3D, con sonido y la película inicial. La 0.1.6 es del 15 de noviembre. Licencia MIT, también la de las partes que vienen de LAS Recomp. Los 24 commits del repositorio llevan a Claude como coautor."
+  en: "A static recompilation of Dead or Alive Xtreme 3 Scarlet (Nintendo Switch, version 1.0.0 or the 1.0.6 update, with DLC) into a native Windows x86-64 program, built on LAS Recomp’s recompiler and Switch runtime. The game’s ARM64 code is translated to C and compiled on your PC; the runtime provides what the console would: a small Horizon kernel, the system services, and NVN, its graphics API, on Vulkan with a Maxwell shader translator. Building it asks for your own .nsp files and your console’s prod.keys, and takes about an hour and 20 GB. It adds 60 and 120 fps modes (experimental), a selectable 3D resolution, SMAA, anisotropic filtering, a launcher with controller mapping, and a mod loader that replaces models, textures and voices from a folder; no mods are included. Its README calls it playable and in development: the title, menus, island, hotel, casino, Photo Paradise and the 3D scenes run, with sound and the opening movie. Version 0.1.6 is from November 15. MIT license, including the parts that came from LAS Recomp. All 24 of the repository’s commits list Claude as a co-author."
+requirements:
+  es: "Tus propios archivos .nsp de Dead or Alive Xtreme 3 Scarlet de Switch (juego base obligatorio, que solo es la Basic Free Edition; opcionales la actualización 1.0.6 y los DLC) y el archivo prod.keys de tu misma consola, al menos tan reciente como el juego. Windows 10 u 11 de 64 bits con una CPU de 2008 o posterior (SSE4.2; con AVX2 va un 10 % más rápido), una GPU con Vulkan, unos 20 GB libres y conexión a internet para bajar una vez las herramientas (MSYS2 y Python 3.12)."
+  en: "Your own Dead or Alive Xtreme 3 Scarlet .nsp files from Switch (the base game is required and is only the Basic Free Edition; the 1.0.6 update and DLC are optional) and the prod.keys file from the same console, at least as new as the game. 64-bit Windows 10 or 11 with a 2008-or-later CPU (SSE4.2; AVX2 makes it about 10% faster), a Vulkan GPU, about 20 GB free, and an internet connection to download the tools once (MSYS2 and Python 3.12)."
+tags:
+  - arm64
+  - vulkan
+  - "60fps+"
+  - mods
+  - ai-assisted

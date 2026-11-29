@@ -1,0 +1,22 @@
+name: "Fire Emblem: Fortune's Weave"
+games: [fire-emblem-fortunes-weave]
+console: switch2
+status: playable
+repo: metrist38/fefw-recomp
+originalDeveloper: "Intelligent Systems"
+year: 2026
+toolchain: nxrecomp
+desc:
+  es: "fefw-recomp: port nativo para Windows de Fire Emblem: Fortune's Weave (Switch 2) por recompilación estática. El código del juego se traduce a C++ y se compila en un programa normal de Windows, que corre sobre un pequeño entorno que hace de sistema de la consola y dibuja con Vulkan; no es un emulador. Lo creó Goldoire, que sacó las versiones hasta la 0.2.0 (su repositorio ya no existe), y lo continúa metrist38, con trabajo de varias bifurcaciones; parte de nxrecomp, de drakolordx7, y de los launcher y runtime de pokopia-recomp. Un lanzador prepara todo a partir de tu volcado, con pausa y reanudación. Admite 60 o 120 fps, cualquier resolución y escala de render, formatos ultrapanorámicos con el menú y la interfaz en 16:9 al centro, DLSS, FSR 3 y XeSS con generación de fotogramas (los archivos de cada fabricante se bajan de su repositorio cuando lo pides), HDR, vibración HD en DualSense y Pro Controller, el juego en todos sus idiomas, tus DLC, mods del RomFS, parches de exefs y mods en DLL, y una capa de ajustes en el juego (F1). En Linux y Steam Deck funciona con Proton. Licencia GPL-3.0. La v0.2.13 es del 23 de noviembre. 7 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "fefw-recomp: a native Windows port of Fire Emblem: Fortune’s Weave (Switch 2) by static recompilation. The game’s code is translated to C++ and compiled into a regular Windows program, which runs on a small runtime that stands in for the console’s system software and draws with Vulkan; it is not an emulator. It was created by Goldoire, who made the releases up to 0.2.0 (his repository no longer exists), and metrist38 continues it, with work ported from several forks; it builds on drakolordx7’s nxrecomp and on the launcher and runtime of pokopia-recomp. A launcher sets everything up from your dump, with pause and resume. It supports 60 or 120 fps, any resolution and render scale, ultrawide shapes with the menu and HUD kept at 16:9 in the centre, DLSS, FSR 3, and XeSS with frame generation (each vendor’s files are downloaded from their repository when you ask), HDR, HD rumble on DualSense and Pro Controller, the game in all its languages, your own DLC, RomFS mods, exefs code patches, and DLL mods, and an in-game settings overlay (F1). On Linux and Steam Deck it runs through Proton. GPL-3.0 license. Version 0.2.13 is from November 23. 7 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado descifrado de Fire Emblem: Fortune's Weave con la actualización 131072, como carpeta con exefs\\ y romfs\\, como carpeta con base\\ y updates\\<versión>\\ o como paquete .nup; los DLC, si los tienes, van en dlc\\<id>\\romfs. Windows 10 u 11 de 64 bits, una CPU de 64 bits con SSE4.2 y POPCNT (con FMA3 se usa la versión más rápida), una GPU con Vulkan 1.3 y un controlador al día, 16 GB de RAM y unos 30 GB libres. En Linux y Steam Deck hace falta Steam con Proton, umu-launcher o Wine."
+  en: "Your own decrypted dump of Fire Emblem: Fortune’s Weave at update 131072, as a folder with exefs\\ and romfs\\, as a folder with base\\ and updates\\<version>\\, or as a .nup package; DLC, if you have it, goes in dlc\\<id>\\romfs. 64-bit Windows 10 or 11, a 64-bit CPU with SSE4.2 and POPCNT (with FMA3 the faster build is used), a Vulkan 1.3 GPU with an up-to-date driver, 16 GB of RAM, and about 30 GB free. On Linux and Steam Deck you need Steam with Proton, umu-launcher, or Wine."
+tags:
+  - arm64
+  - vulkan
+  - rpg
+  - mods
+  - "60fps+"
+  - widescreen
+  - ai-assisted

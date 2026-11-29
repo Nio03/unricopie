@@ -1,0 +1,23 @@
+name: "inFAMOUS 2 (SamiEnazi)"
+games: [infamous-2]
+console: ps3
+status: playable
+repo: SamiEnazi/infamous2-port
+forkOf:
+  label: erikomis/infamous2-recomp
+  url: https://github.com/erikomis/infamous2-recomp
+originalDeveloper: "Sucker Punch Productions"
+year: 2011
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para Windows y Linux (también Steam Deck) de inFAMOUS 2 (PS3) por recompilación estática, hecho sobre el infamous2-recomp de Erik Martins y un ps3recomp con cambios propios. Su Setup traduce el código PPU y SPU del juego a código de PC en tu equipo, a partir de tu copia, y lo compila una vez (de 12 a 15 minutos en el equipo de pruebas); después el juego corre directamente en la CPU y dibuja con Vulkan, de 1080p a 4K. Ojo: además de unos 85 MB del propio proyecto en GitHub, el Setup baja 433 MB de los servidores de Sony, la actualización 1.04 del juego y el software del sistema de PS3 (los mismos archivos que bajaría una PS3), y no los aloja en ningún otro sitio. Los ejecutables del juego no se reparten nunca: cada jugador compila el suyo. Añade un menú de ajustes dentro del juego, cualquier mando o teclado y ratón, mods, trucos, un gestor de partidas y trofeos; el README dice que va a 3,4 veces los fotogramas de RPCS3 en el mismo punto. Licencia MIT. La v0.6.3 es del 18 de noviembre. 61 de sus 67 commits llevan a Claude como coautor."
+  en: "A native Windows and Linux (Steam Deck too) port of inFAMOUS 2 (PS3) by static recompilation, built on Erik Martins’ infamous2-recomp and a ps3recomp with changes of its own. Its Setup translates the game’s PPU and SPU code into PC code on your machine, from your copy, and compiles it once (12 to 15 minutes on the test PC); after that the game runs directly on the CPU and draws with Vulkan, from 1080p to 4K. Note: besides about 85 MB of the project itself from GitHub, Setup downloads 433 MB from Sony’s servers, the game’s 1.04 update and the PS3 system software (the same files a PS3 would download), and doesn’t host them anywhere else. Game executables are never shared: each player builds their own. It adds an in-game settings menu, any controller or keyboard and mouse, mods, cheats, a save manager, and trophies; the README says it runs at 3.4 times RPCS3’s frame rate at the same spot. MIT license. Version 0.6.3 is from November 18. 61 of its 67 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de inFAMOUS 2: el disco europeo (BCES01143), turco (BCES01229) o estadounidense (BCUS98125), o la versión digital 01.03 (NPUA80638 / NPEA00318) con tu licencia .rap, como carpeta, imagen .iso o paquete .pkg. Conexión a internet durante la instalación. Windows 10 u 11 de 64 bits o Linux, una CPU con AVX2, una GPU con Vulkan, 16 GB de RAM y unos 16 GB libres en un disco local."
+  en: "Your own copy of inFAMOUS 2: the European (BCES01143), Turkish (BCES01229), or US (BCUS98125) disc, or the digital version 01.03 (NPUA80638 / NPEA00318) with your .rap license, as a folder, an .iso image, or a .pkg package. An internet connection during install. 64-bit Windows 10 or 11 or Linux, a CPU with AVX2, a Vulkan GPU, 16 GB of RAM, and about 16 GB free on a local drive."
+tags:
+  - powerpc
+  - action
+  - vulkan
+  - mods
+  - ai-assisted

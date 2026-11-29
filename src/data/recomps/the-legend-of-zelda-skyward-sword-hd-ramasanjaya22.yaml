@@ -1,0 +1,22 @@
+name: "The Legend of Zelda: Skyward Sword HD (Ramasanjaya22)"
+games: [the-legend-of-zelda-skyward-sword-hd]
+console: switch
+status: experimental
+repo: Ramasanjaya22/SkywardRecomp
+forkOf:
+  label: peiikai/LASRecomp
+  url: https://github.com/peiikai/LASRecomp
+originalDeveloper: "Nintendo EPD / Tantalus Media"
+year: 2021
+toolchain: "LAS Recomp"
+desc:
+  es: "SkywardRecomp: recompilación estática, en curso, de The Legend of Zelda: Skyward Sword HD (Switch, versiones 1.0.0 y 1.0.1) a una aplicación nativa de Windows y Linux con renderizador Vulkan, derivada de LAS Recomp (con el runtime de nxnative y MacNativeGames). El código del juego se extrae de tus archivos y se compila en tu ordenador una sola vez; el repositorio no trae código, recursos, fuentes ni claves del juego. Su README estima un 80 % hecho a 19 de noviembre: el arranque hasta el título, los hilos, el audio, las texturas, la iluminación y las sombras de los personajes y la pantalla ultrapanorámica están confirmados en juego; los 60 fps no están empezados y no se ha hecho una partida completa. Admite paquetes de texturas DDS o PNG propios, sin traer ninguno. La 0.8.2 es del 23 de noviembre, con zip para Windows y AppImage para Linux (x86-64 y ARM64). Licencia MIT. 29 de sus 53 commits llevan a Claude como coautor. Hay otra recompilación del mismo juego en el catálogo."
+  en: "SkywardRecomp: a work-in-progress static recompilation of The Legend of Zelda: Skyward Sword HD (Switch, versions 1.0.0 and 1.0.1) into a native Windows and Linux app with a Vulkan renderer, derived from LAS Recomp (with the runtime from nxnative and MacNativeGames). The game’s code is extracted from your files and compiled on your PC once; the repository holds no game code, assets, fonts or keys. Its README puts it about 80% done as of November 19: boot to the title, threading, audio, textures, character lighting and shadows, and ultrawide are confirmed in game; 60 fps hasn’t been started and no full playthrough has been done. It accepts your own DDS or PNG texture packs, without shipping any. Version 0.8.2 is from November 23, with a Windows zip and Linux AppImages (x86-64 and ARM64). MIT license. 29 of its 53 commits list Claude as a co-author. The catalog has another recompilation of the same game."
+requirements:
+  es: "Tu propia copia de Skyward Sword HD (versión 1.0.0, o 1.0.1 con su actualización): el .nsp del juego base (más el .nsp de la actualización 1.0.1 si la quieres) con el prod.keys de tu consola, o las carpetas exefs y romfs ya extraídas (solo 1.0.0). No se admiten .xci, .nca, .nsz ni .xcz. Windows 10 u 11 o Linux x86-64 (glibc 2.35 o posterior), una CPU con AVX2 y FMA, una GPU con Vulkan 1.3, 8 GB de RAM o más y unos 12 GB libres, más 2 o 3 GB para compilar."
+  en: "Your own copy of Skyward Sword HD (version 1.0.0, or 1.0.1 with its update): the base game’s .nsp (plus the 1.0.1 update .nsp if you want it) with your console’s prod.keys, or already extracted exefs and romfs folders (1.0.0 only). .xci, .nca, .nsz and .xcz aren’t supported. Windows 10 or 11 or x86-64 Linux (glibc 2.35 or newer), a CPU with AVX2 and FMA, a Vulkan 1.3 GPU, 8 GB of RAM or more and about 12 GB free, plus 2 to 3 GB for compiling."
+tags:
+  - arm64
+  - vulkan
+  - zelda
+  - ai-assisted

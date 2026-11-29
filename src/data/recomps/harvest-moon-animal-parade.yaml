@@ -1,0 +1,21 @@
+name: "Harvest Moon: Animal Parade"
+games: [harvest-moon-animal-parade]
+console: wii
+status: experimental
+repo: RodoLy/HarvestMoonAnimalParadeRecomp
+originalDeveloper: "Marvelous"
+year: 2008
+toolchain: Wiicompiled
+desc:
+  es: "Port nativo para PC de Harvest Moon: Animal Parade (Wii) por recompilación estática: el código PowerPC del juego se traduce a C++ y se compila en tu equipo, y la Wii que espera la ofrece el runtime de WiiCompiled, sin emulador. Sigue el mismo camino que la recompilación de Magical Melody (HMMMGC, del mismo autor). Para construirlo, el lanzador extrae tu disco una vez, traduce el juego (menos de un minuto) y lo compila. Añade imagen panorámica con cámaras 3D que ven más a los lados, interpolación de imagen a 60, 120 o 180 fps, resolución de 720p hasta 4K, carga rápida, una cámara libre y mods de romance sin restricción de sexo, sin cartel de zona al cargar y de velocidad al andar y actuar, trucos, cinco idiomas del mismo disco estadounidense, Direct3D 12 o Vulkan y un Wii Remote con Nunchuk emulado con mando o teclado. Hay paquetes para Windows x64 y ARM64, Linux x86-64 y ARM64, macOS con Apple Silicon y una app de Android, estos últimos como trabajo temprano. Su README avisa de que es experimental. La 0.2.3 es del 24 de noviembre. Licencia GPL-3.0."
+  en: "A native PC port of Harvest Moon: Animal Parade (Wii) by static recompilation: the game’s PowerPC code is translated to C++ and compiled on your computer, and the Wii it expects is provided by WiiCompiled’s runtime, with no emulator. It follows the same path as the Magical Melody recompilation (HMMMGC, by the same author). To build it, the launcher extracts your disc once, translates the game (under a minute) and compiles it. It adds a wide picture with 3D cameras that see more at the sides, frame interpolation to 60, 120 or 180 fps, resolution from 720p up to 4K, fast loading, a free camera and mods for romance with no sex restriction, no area sign on loading, and faster walking and actions, cheats, five languages from the same US disc, Direct3D 12 or Vulkan, and an emulated Wii Remote with Nunchuk driven by a controller or keyboard. There are packages for Windows x64 and ARM64, Linux x86-64 and ARM64, macOS on Apple Silicon and an Android app, the last ones as early work. Its README warns that it is experimental. Version 0.2.3 is from November 24. GPL-3.0 license."
+requirements:
+  es: "Tu propia imagen del disco de Harvest Moon: Animal Parade (EE. UU.), ID RBIEE9, revisión 1 (el sys/main.dol debe tener el SHA-1 6ca574d26858941bfd1404b0293ef84bd821ddd0), en .rvz, .iso, .wbfs, .wia o .ciso, o la carpeta extraída con Dolphin. Unos 9 GB libres (5 del disco extraído y 4 de compilación) y una carpeta de ruta corta. Windows 10 u 11 (x64 o ARM64), Linux, macOS con Apple Silicon o Android 11 o posterior de 64 bits."
+  en: "Your own disc image of Harvest Moon: Animal Parade (USA), ID RBIEE9, revision 1 (sys/main.dol must have the SHA-1 6ca574d26858941bfd1404b0293ef84bd821ddd0), as .rvz, .iso, .wbfs, .wia or .ciso, or the folder extracted with Dolphin. About 9 GB free (5 for the extracted disc and 4 for the build) and a short folder path. Windows 10 or 11 (x64 or ARM64), Linux, macOS on Apple Silicon, or 64-bit Android 11 or newer."
+tags:
+  - powerpc
+  - simulation
+  - widescreen
+  - mods
+  - "60fps+"
+  - build-android

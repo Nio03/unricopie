@@ -1,0 +1,21 @@
+name: "Super Mario Odyssey (rwwo8)"
+games: [super-mario-odyssey]
+console: switch
+status: playable
+repo: rwwo8/OdysseyRecomp
+originalDeveloper: "Nintendo EPD"
+year: 2017
+desc:
+  es: "Odyssey Recomp: port nativo de Super Mario Odyssey 1.0.0 (Switch) por recompilación estática: el código ARM64 se traduce a C de antemano y se compila en tu ordenador, con los servicios del sistema, NVN y el audio reimplementados, sobre Vulkan en Windows y Linux y sobre Metal en macOS con Apple Silicon (en macOS es una versión de prueba y se esperan problemas gráficos). Parte de LAS Recomp, de Peiikai, que su README nombra como la base de su recompilador, su runtime, su renderizador y la interpolación de fotogramas; de OdysseyDecomp solo toma nombres y estructura para leer el código, sin código suyo en el repositorio. Corre a 60 fps, como en la Switch, y a 120 con fotogramas intermedios. Añade resolución interna de 1080p a 8K, SMAA, FSR 1, filtro anisotrópico de 16x, pantallas ultrapanorámicas, ventana, sin bordes o pantalla completa, mandos con los iconos del juego cambiados al tuyo, y un lanzador que se actualiza solo desde la 0.2.4. Al instalarse copia unos 6 GB del juego junto al programa. Licencia MIT. La 0.2.9 es del 22 de noviembre. Su README dice que se hizo con mucha ayuda de un agente de IA (Claude), dirigido y probado por una persona."
+  en: "Odyssey Recomp: a native port of Super Mario Odyssey 1.0.0 (Switch) by static recompilation: the ARM64 code is translated to C ahead of time and compiled on your PC, with the system services, NVN, and audio reimplemented, on Vulkan on Windows and Linux and on Metal on Apple Silicon macOS (macOS is a test build and graphics problems are likely). It builds on Peiikai’s LAS Recomp, which its README names as the base of its recompiler, runtime, renderer, and frame interpolation; from OdysseyDecomp it only takes names and structure for reading the code, with none of its code in the repository. It runs at 60 fps, as on the Switch, and at 120 with in-between frames. It adds internal resolution from 1080p to 8K, SMAA, FSR 1, 16x anisotropic filtering, ultrawide screens, windowed, borderless, or fullscreen, controllers with the game’s icons swapped for yours, and a launcher that updates itself since 0.2.4. On install it copies about 6 GB of the game next to the program. MIT license. Version 0.2.9 is from November 22. Its README says it was built with heavy help from an AI coding agent (Claude), directed and tested by a human."
+requirements:
+  es: "Tu propio Super Mario Odyssey 1.0.0, sin actualizaciones (el main debe ser el 1.0.0, build id 3ca12dfaaf9c82da), volcado de tu consola y extraído en las carpetas exefs y romfs. Windows de 64 bits, o Linux de 64 bits con glibc 2.35 o posterior (también Steam Deck), con una CPU con AVX2 y una GPU con Vulkan 1.3 y un controlador al día; o macOS 15 o posterior con Apple Silicon."
+  en: "Your own Super Mario Odyssey 1.0.0, with no updates (main must be 1.0.0, build id 3ca12dfaaf9c82da), dumped from your console and extracted into exefs and romfs folders. 64-bit Windows, or 64-bit Linux with glibc 2.35 or newer (Steam Deck too), with an AVX2 CPU and a Vulkan 1.3 GPU with an up-to-date driver; or macOS 15 or newer on Apple Silicon."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mario
+  - "60fps+"
+  - widescreen
+  - ai-assisted

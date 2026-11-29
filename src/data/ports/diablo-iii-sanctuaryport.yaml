@@ -1,0 +1,20 @@
+name: "Diablo III (SanctuaryPort)"
+games: [diablo-iii-reaper-of-souls-ultimate-evil-edition]
+category: native-layer
+console: ps4
+status: playable
+repo: CaduGimenes/SanctuaryPort
+originalDeveloper: "Blizzard Entertainment"
+year: 2014
+desc:
+  es: "SanctuaryPort: la versión de PS4 de Diablo III (Reaper of Souls – Ultimate Evil Edition) corriendo de forma nativa en PC, en las ediciones brasileña (CUSA00243), estadounidense (CUSA00242) y europea (CUSA00433 y CUSA00434), cada una con su última actualización (la 1.47, o la 1.46 en la europea), que es la Eternal Collection con el Nigromante. El código x86-64 original del juego corre directamente en tu procesador, un runtime sustituye las bibliotecas del sistema de la PS4 y los comandos de la GPU se traducen a Vulkan con un núcleo de vídeo derivado de shadPS4; no hay emulador de CPU. Su README la da por jugable: pantalla de título, creación de héroe, escenas y el mundo del Acto I a 60 fps en sesiones de más de 20 minutos sin cuelgues, guardado, cooperativo local de hasta 4 jugadores con un mando por cada uno, trofeos, los DLC de tus propios paquetes y las temporadas sin conexión (de la 14 a la 40, con sus eventos); no hay juego en línea ni PSN. Añade resolución de 480p a 4K, ultrapanorámico, FSR 1, FSR 3 experimental, GTAO, FXAA y MSAA, 30, 60, 120 o 200 fps y un lanzador en Rust que instala el juego directamente desde tus PKG. Hay AppImage para Linux y SteamOS, y un zip para Windows. Licencia GPL-2.0. La v0.7.4 es del 23 de noviembre. 29 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "SanctuaryPort: the PS4 version of Diablo III (Reaper of Souls – Ultimate Evil Edition) running natively on PC, in the Brazilian (CUSA00243), US (CUSA00242), and European (CUSA00433 and CUSA00434) editions, each with its last update (1.47, or 1.46 for the European one), which is the Eternal Collection with the Necromancer. The game’s original x86-64 code runs directly on your processor, a runtime replaces the PS4 system libraries, and the GPU commands are translated to Vulkan by a video core derived from shadPS4; there is no CPU emulator. Its README calls it playable: title screen, hero creation, cinematics, and the Act I world at 60 fps in sessions of over 20 minutes without a crash, saving, local co-op for up to 4 players with one gamepad each, trophies, DLC from your own packages, and offline seasons (14 to 40, with their events); there is no online play or PSN. It adds resolution from 480p to 4K, ultrawide, FSR 1, experimental FSR 3, GTAO, FXAA, and MSAA, 30, 60, 120, or 200 fps, and a Rust launcher that installs the game straight from your PKG files. There is an AppImage for Linux and SteamOS, and a zip for Windows. GPL-2.0 license. Version 0.7.4 is from November 23. 29 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Diablo III volcado de una PS4 tuya como archivos PKG falsos: el juego base brasileño (CUSA00243) o estadounidense (CUSA00242) con su actualización 01.47, o el europeo (CUSA00433 o CUSA00434) con la 01.46, y los complementos si los tienes; el lanzador los instala. Windows de 64 bits, o Linux con glibc 2.39 o posterior (SteamOS, Ubuntu 24.04 o más nuevo, Debian 13, Fedora 40), con python3 y una GPU con Vulkan 1.3."
+  en: "Your own Diablo III dumped from a PS4 of yours as fake PKG files: the Brazilian (CUSA00243) or US (CUSA00242) base game with its 01.47 update, or the European one (CUSA00433 or CUSA00434) with 01.46, and the add-ons if you have them; the launcher installs them. 64-bit Windows, or Linux with glibc 2.39 or newer (SteamOS, Ubuntu 24.04 or newer, Debian 13, Fedora 40), with python3 and a Vulkan 1.3 GPU."
+tags:
+  - x86
+  - vulkan
+  - rpg
+  - multiplayer
+  - ai-assisted

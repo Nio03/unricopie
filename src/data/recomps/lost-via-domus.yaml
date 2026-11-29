@@ -1,0 +1,18 @@
+name: "Lost: Via Domus"
+games: [lost-via-domus]
+console: x360
+status: experimental
+repo: jaylikesbunda/Lost-Via-Recomp
+originalDeveloper: "Ubisoft Montreal"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática de Lost: Via Domus (Xbox 360) a un juego nativo de Windows. El código PowerPC se traduce a C++ con ReXGlue, apoyándose en Xenia y con trabajo adaptado de GRAW 360 Recompiled y pgr4-native. Ofrece 30 fps (los de la consola), 60, 120, 144 o sin límite, resolución, suavizado, afilado y filtrado de texturas desde el menú de opciones del juego, mando o teclado, y un renderizador nativo en Direct3D 12 experimental, desactivado por defecto. Es un trabajo en curso: su README dice que no se ha verificado una partida completa y que los fotogramas por encima de 30 y el renderizador nativo son experimentales. Las versiones publicadas traen un instalador del lanzador y un zip de Windows; la 0.1.3 es del 18 de noviembre. Licencia MIT, que no cubre el juego ni el código generado."
+  en: "A static recompilation of Lost: Via Domus (Xbox 360) into a native Windows game. The PowerPC code is translated to C++ with ReXGlue, building on Xenia and with work adapted from GRAW 360 Recompiled and pgr4-native. It offers 30 fps (the console’s), 60, 120, 144 or uncapped, resolution, anti-aliasing, sharpening and texture filtering from the game’s Options page, controller or keyboard, and an experimental native Direct3D 12 renderer, off by default. It is work in progress: its README says a full playthrough hasn’t been verified and that frame rates above 30 and the native renderer are experimental. The published releases have a launcher installer and a Windows zip; version 0.1.3 is from November 18. MIT license, which doesn’t cover the game or generated code."
+requirements:
+  es: "Tu propia copia extraída de Lost: Via Domus para Xbox 360 (Title ID 5553080F, EE. UU. o Europa; el default.xex debe tener el SHA-256 443200592190486539885ECEBDC65D2F8DD7200F3B587EE35D70CD8A4A5B256C), con default.xex, Yeti.big y las carpetas de vídeo en una carpeta «game» junto al ejecutable. Windows 10 u 11 de 64 bits, una CPU x86-64-v3 (AVX2 y FMA) y una GPU con Direct3D 12."
+  en: "Your own extracted copy of Lost: Via Domus for Xbox 360 (Title ID 5553080F, USA or Europe; default.xex must have the SHA-256 443200592190486539885ECEBDC65D2F8DD7200F3B587EE35D70CD8A4A5B256C), with default.xex, Yeti.big and the video folders in a “game” folder next to the executable. 64-bit Windows 10 or 11, an x86-64-v3 CPU (AVX2 and FMA) and a Direct3D 12 GPU."
+tags:
+  - powerpc
+  - adventure
+  - "60fps+"

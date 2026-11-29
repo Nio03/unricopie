@@ -1,0 +1,17 @@
+name: "Kirby's Epic Yarn"
+games: [kirbys-epic-yarn]
+console: wii
+status: playable
+repo: RivierGrullon/kirby-epic-yarn-recomp
+originalDeveloper: "Good-Feel"
+year: 2010
+toolchain: Wiicompiled
+desc:
+  es: "Recompilación nativa de Kirby's Epic Yarn (Wii, disco estadounidense RK5E01, revisión 0) para Windows y Linux x86-64, construida con WiiCompiled y Aurora. El ejecutable de la Wii se traduce de PowerPC a C++ y se compila para el PC; el runtime nativo usa Aurora para los gráficos (Vulkan en Linux) y Dolphin solo extrae el disco y sirve de referencia, no ejecuta el juego. Los archivos del juego, el código generado, las partidas y las cachés de shaders no vienen incluidos. Ofrece juego estable, gráficos configurables, teclado y mando y un launcher propio, en C++ con Qt, para los ajustes y las partidas, con el idioma del juego (el disco estadounidense admite inglés, francés y español) y el del launcher y del instalador (inglés, chino simplificado y español). En Linux se instala con un AppImage; en Windows hay un script de PowerShell que construye y un zip. Licencia GPL-3.0 (solo del código propio; las dependencias conservan la suya). La v0.2.6 es del 24 de noviembre."
+  en: "A native recompilation of Kirby’s Epic Yarn (Wii, US disc RK5E01, revision 0) for Windows and x86-64 Linux, built with WiiCompiled and Aurora. The Wii executable is translated from PowerPC to C++ and compiled for the PC; the native runtime uses Aurora for graphics (Vulkan on Linux), and Dolphin only extracts the disc and serves as a behavior reference; it doesn’t run the game. Game files, generated code, saves and shader caches are not included. It offers stable gameplay, configurable graphics, keyboard and controller support, and a dedicated launcher, in C++ with Qt, for settings and saves, with the game language (the US disc supports English, French and Spanish) and the launcher and installer language (English, Simplified Chinese and Spanish). On Linux it installs with an AppImage; on Windows there is a PowerShell script that builds it, and a zip. GPL-3.0-only license (for its own code; dependencies keep theirs). Version v0.2.6 is from November 24."
+requirements:
+  es: "Tu propio volcado completo de Kirby's Epic Yarn estadounidense (RK5E01, revisión 0), con el árbol files/ extraído; se admite una imagen de disco o la carpeta DATA completa (el sys/main.dol debe tener el SHA-1 f4280a2b0709bfde4132be22e9f7fa8ecfa2a130); otras revisiones se rechazan. Windows o Linux x86-64 con controladores gráficos Vulkan; en Linux, AppImage con glibc 2.39 o posterior. Varios GB libres y memoria suficiente para compilar el C++ generado."
+  en: "Your own complete dump of the US Kirby’s Epic Yarn (RK5E01, revision 0), with the extracted files/ tree; a disc image or the complete DATA folder is accepted (sys/main.dol must have SHA-1 f4280a2b0709bfde4132be22e9f7fa8ecfa2a130); other revisions are rejected. Windows or x86-64 Linux with Vulkan graphics drivers; on Linux, an AppImage with glibc 2.39 or newer. Several GB free and enough memory to compile the generated C++."
+tags:
+  - powerpc
+  - platformer

@@ -1,0 +1,21 @@
+name: "Godzilla: Save the Earth"
+games: [godzilla-save-the-earth]
+console: xbox
+status: playable
+repo: JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation
+originalDeveloper: "Pipeworks Software"
+year: 2004
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo para Windows de Godzilla: Save the Earth (Xbox, 2004), hecho recompilando estáticamente el default.xbe a C con xboxrecomp y mostrándolo con un renderizador Direct3D 11. Las versiones publicadas traen el programa del juego ya traducido y compilado, y leen todo lo demás (arte, sonido, fases, vídeos) de tu copia. Añade resolución interna de hasta 6x, filtrado anisótropo de 16x, panorámica de 16:9, 60, 120 o 144 fps a la velocidad del propio juego, entradas nuevas en el menú de opciones (modo torneo con todos los monstruos y ciudades, iconos de botones de PlayStation o Xbox, velocidad de juego), el monstruo descartado Biollante en el selector (completo en el disco), los vídeos con ffmpeg y el System Link de Xbox sobre UDP, por red local o internet. Su README estima un 84 % del conjunto: los combates versus al 95 %, los demás modos al 25 % y el juego en línea al 60 %. Admite paquetes de texturas en BMP. La 0.2.0 es del 14 de noviembre. Licencia MIT. Su README dice que la ingeniería inversa, el código y las imágenes de los botones se hicieron con Claude Code, y 29 de sus 34 commits llevan a Claude como coautor."
+  en: "A native Windows port of Godzilla: Save the Earth (Xbox, 2004), made by statically recompiling default.xbe to C with xboxrecomp and drawing it with a Direct3D 11 renderer. Published builds contain the game’s program already translated and compiled, and read everything else (art, sound, stages, movies) from your copy. It adds internal resolution up to 6x, 16x anisotropic filtering, 16:9 widescreen, 60, 120 or 144 fps at the game’s own speed, new entries in the Options menu (a tournament mode with every monster and city, PlayStation or Xbox button icons, game speed), the cut monster Biollante on the select screen (complete on the disc), movies through ffmpeg and Xbox System Link over UDP, on a LAN or the internet. Its README puts the whole at 84%: versus fights at 95%, the other modes at 25% and online play at 60%. It accepts texture packs as BMPs. Version 0.2.0 is from November 14. MIT license. Its README says the reverse engineering, code and button artwork were done with Claude Code, and 29 of its 34 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Godzilla: Save the Earth para la Xbox (EE. UU. o Europa), como imagen de disco (.iso, .xiso.iso) o la carpeta extraída con default.xbe (probado con el SHA-1 c2ef3448786662e5797a1d9e545b3859967c01ed; avisa si el tuyo difiere). Windows 10 u 11 de 64 bits con una GPU con Direct3D 11 y unos 800 MB libres para el disco desempaquetado. Para los vídeos, ffmpeg.exe junto al programa o en el PATH."
+  en: "Your own Godzilla: Save the Earth for Xbox (USA or Europe), as a disc image (.iso, .xiso.iso) or the extracted folder with default.xbe (tested with SHA-1 c2ef3448786662e5797a1d9e545b3859967c01ed; it warns if yours differs). 64-bit Windows 10 or 11 with a Direct3D 11 GPU and about 800 MB free for the unpacked disc. For the movies, ffmpeg.exe next to the program or on PATH."
+tags:
+  - x86
+  - fighting
+  - widescreen
+  - "60fps+"
+  - netplay
+  - ai-assisted

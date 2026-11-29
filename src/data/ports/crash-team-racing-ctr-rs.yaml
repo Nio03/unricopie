@@ -1,0 +1,20 @@
+name: "Crash Team Racing (ctr-rs)"
+games: [crash-team-racing]
+category: fan-remake
+console: ps1
+status: playable
+repo: elipp/ctr-rs
+originalDeveloper: "Naughty Dog"
+year: 1999
+desc:
+  es: "Reimplementación en Rust de Crash Team Racing (PS1), pensada sobre todo para jugar en línea. No es un fork de ctr-native ni de CTR-ModSDK: parte de ellos como referencia. La física de los karts y las colisiones siguen al original tick a tick y se comparan con la decompilación en C de ctr-native; armas, cajas y objetos del nivel lo siguen de cerca. Dibuja con vértices de precisión completa y un búfer de profundidad real, sin los trucos de un emulador, funciona en cualquier sistema donde compile Rust y también en el navegador, y la simulación avanza a los 30 Hz del original con el dibujo a más fps. Juega con otras personas directamente por QUIC (iroh), sin abrir puertos ni servidores dedicados, y acepta circuitos personalizados soltando un .xdelta en la ventana. No incluye el modo aventura ni el de batalla, ni los tiene previstos. No trae arte, modelos, sonidos, música, niveles ni contenido del disco: todo se lee de tu imagen al ejecutar. Trae unas tablas de seno, coseno y raíz de la GTE copiadas de ctr-native, y dos redes entrenadas para sus bots. La 0.2.12 es del 22 de noviembre. Licencia GPL-3.0. Su README dice que se usaron mucho herramientas basadas en LLM."
+  en: "A Rust reimplementation of Crash Team Racing (PS1), aimed mainly at online play. It isn’t a fork of ctr-native or CTR-ModSDK: it uses them as references. Kart physics and collisions follow the original tick for tick and are checked against ctr-native’s C decompilation; weapons, crates and level objects follow it closely. It draws with full-precision vertices and a real depth buffer, with no emulator tricks, runs on any system Rust builds on and in the browser too, and the simulation advances at the original’s 30 Hz with higher-fps drawing. You play with other people directly over QUIC (iroh), with no port forwarding or dedicated servers, and it accepts custom tracks by dropping an .xdelta on the window. It has neither adventure nor battle mode, and neither is planned. It ships no art, models, sounds, music, levels or disc contents: everything is read from your image at run time. It does include sine, cosine and GTE square-root lookup tables copied from ctr-native, and two trained networks for its bots. Version 0.2.12 is from November 22. GPL-3.0 license. Its README says LLM-based tooling was used heavily."
+requirements:
+  es: "Tu propia imagen de disco de Crash Team Racing para PS1 (el cliente la pide con un diálogo la primera vez; también vale la variable CTR_BIN o ponerla en assets/ctr-u.bin). Windows x86-64, macOS con Apple Silicon (sin firmar: hay que permitirlo en Privacidad y seguridad) o Linux x86-64 (AppImage), o compilado con cargo run -p client."
+  en: "Your own Crash Team Racing PS1 disc image (the client asks for it with a dialog the first time; the CTR_BIN variable or putting it at assets/ctr-u.bin also works). Windows x86-64, macOS on Apple Silicon (unsigned: it has to be allowed in Privacy & Security) or x86-64 Linux (AppImage), or built with cargo run -p client."
+tags:
+  - rust
+  - mips
+  - racing
+  - online
+  - ai-assisted

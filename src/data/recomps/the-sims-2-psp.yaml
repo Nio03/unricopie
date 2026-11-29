@@ -1,0 +1,19 @@
+name: "The Sims 2 (PSP)"
+games: [the-sims-2]
+console: psp
+status: playable
+repo: tokenbroker/sims2-psp-recomp
+year: 2005
+toolchain: PSPRecomp
+desc:
+  es: "Port nativo no oficial para PC de The Sims 2 para PSP (Estados Unidos, ULUS-10031, y Europa, ULES-00211), por recompilación estática del ejecutable Allegrex con PSPRecomp. En Windows usa Direct3D 11 y, en las compilaciones de doble motor, Vulkan; en Linux, Vulkan nativo con Wayland o X11, todavía en validación. Arranca por defecto a 1920x1080 con renderizado nativo a 4x (de 1x a 8x), con pantallas ultrapanorámicas y resoluciones propias, límite de fps, sincronía vertical, una superposición de tiempos de fotograma (F2), teclado y mandos SDL reasignables, un menú de ajustes dentro del juego (F1, o L3 y R3 en el mando) y partidas locales cifradas. Su README lo describe como una versión previa jugable en Windows: arranca hasta la partida, guarda y carga. Los zips de Windows traen el código del juego ya compilado, sin archivos ni recursos del disco; el instalador de Linux compila en tu equipo. La 0.4.9 es del 21 de noviembre. Licencia MIT. 6 de sus 42 commits llevan a Claude como coautor."
+  en: "An unofficial native PC port of The Sims 2 for PSP (USA, ULUS-10031, and Europe, ULES-00211), by static recompilation of the Allegrex executable with PSPRecomp. On Windows it uses Direct3D 11 and, in dual-backend builds, Vulkan; on Linux, native Vulkan with Wayland or X11, still being validated. It starts at 1920x1080 with 4x native rendering (1x to 8x), with ultrawide aspects and custom resolutions, an fps cap, vertical sync, a frame-time overlay (F2), rebindable keyboard and SDL controllers, an in-game settings menu (F1, or L3 and R3 on a controller) and encrypted local saves. Its README describes it as a playable preview on Windows: it boots into gameplay, saves and loads. The Windows zips hold the game’s code already compiled, with no disc files or assets; the Linux installer compiles on your machine. Version 0.4.9 is from November 21. MIT license. 6 of its 42 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ISO de The Sims 2 para PSP: la estadounidense (ULUS-10031) o la europea (ULES-00211); el lanzador detecta la región. Windows 10 u 11 de 64 bits con el runtime de Visual C++ y el controlador de la GPU (no hace falta compilador, CMake ni Python), o Linux x86-64 con Vulkan y las dependencias de compilación de docs/LINUX.md."
+  en: "Your own The Sims 2 for PSP ISO: the American (ULUS-10031) or European (ULES-00211) one; the launcher detects the region. 64-bit Windows 10 or 11 with the Visual C++ runtime and the GPU driver (no compiler, CMake or Python needed), or x86-64 Linux with Vulkan and the build dependencies in docs/LINUX.md."
+tags:
+  - allegrex
+  - simulation
+  - widescreen
+  - vulkan
+  - ai-assisted

@@ -1,0 +1,19 @@
+name: "Tiny Toon Adventures: ACME All-Stars"
+games: [tiny-toon-adventures-acme-all-stars]
+console: megadrive
+status: fully
+repo: rafarvns/Tiny-Toon-Acme-All-Stars---Native
+originalDeveloper: "Konami"
+year: 1994
+desc:
+  es: "Port nativo para PC de Tiny Toon Adventures: ACME All-Stars (Mega Drive, 1994) por recompilación estática: las instrucciones del 68000 del juego se desensamblan, se traducen a C por adelantado y se compilan para tu procesador, sobre un entorno de ejecución de Mega Drive escrito a mano que emula el hardware que rodea a la CPU (VDP, Z80, YM2612, PSG, DMA y tiempos). No existía un desensamblado público: el proyecto hizo el suyo, con 27.690 instrucciones trazadas, 1.948 archivos C generados (uno por rutina), un reensamblado idéntico byte a byte y el 89,19 % de la ROM clasificado. El juego se puede completar de principio a fin, con todos los modos. Admite dos jugadores con teclado o mandos, teclas y botones reasignables, modos de imagen (píxel exacto, ventana completa y forma 4:3 de CRT), tiempos PAL de 50 Hz con el sonido FM del propio controlador de sonido, avance rápido, pausa y mods en forma de DLL. En Windows, la descarga trae el recompilador, un Python embebido y TinyCC: pide tu ROM una vez y construye el juego en unos 20 o 30 segundos. El repositorio solo trae el entorno de ejecución, las herramientas y el conocimiento de la ROM (direcciones, tamaños, nombres y la evidencia de cada uno): ni la ROM ni el C generado, que se produce en tu máquina. Licencia Unlicense. La 1.0.0 es del 4 de noviembre."
+  en: "A native PC port of Tiny Toon Adventures: ACME All-Stars (Mega Drive, 1994) by static recompilation: the game’s 68000 instructions are disassembled, translated to C ahead of time, and compiled for your CPU, on a hand-written Mega Drive runtime that emulates the hardware around the CPU (VDP, Z80, YM2612, PSG, DMA, and timing). There was no public disassembly: the project made its own, with 27,690 traced instructions, 1,948 generated C files (one per routine), a byte-identical reassembly, and 89.19% of the ROM classified. The game can be completed start to finish, with every mode. It supports two players on keyboard or gamepads, remappable keys and buttons, picture modes (pixel-exact, fill window, and 4:3 CRT shape), PAL 50 Hz timing with the sound driver’s own FM sound, fast forward, pause, and mods as DLLs. On Windows, the download includes the recompiler, an embedded Python, and TinyCC: it asks for your ROM once and builds the game in about 20 to 30 seconds. The repository holds only the runtime, the tools, and the knowledge of the ROM (addresses, sizes, names, and the evidence for each): no ROM and no generated C, which is produced on your machine. Unlicense license. Version 1.0.0 is from November 4."
+requirements:
+  es: "Tu propia ROM de Tiny Toon Adventures: ACME All-Stars de Mega Drive/Genesis, región E, un volcado .bin sin cabecera de 1 MB (el programa avisa de las descargas truncadas, los volcados .smd entrelazados, otros juegos o revisiones). Windows (la descarga trae todo lo necesario); en otros sistemas, Python 3.9 o posterior con el módulo capstone, un compilador de C, make y SDL3, o Docker."
+  en: "Your own ROM of Tiny Toon Adventures: ACME All-Stars for Mega Drive/Genesis, region E, a 1 MB raw .bin dump (the program flags truncated downloads, interleaved .smd dumps, other games, and other revisions). Windows (the download brings everything needed); on other systems, Python 3.9 or newer with the capstone module, a C compiler, make, and SDL3, or Docker."
+tags:
+  - "68000"
+  - platformer
+  - multiplayer
+  - mods
+  - static-recomp

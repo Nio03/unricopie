@@ -1,0 +1,18 @@
+name: "In the Hunt"
+games: [in-the-hunt]
+console: arcade
+status: playable
+repo: meathax/inthehunt
+originalDeveloper: "Irem"
+year: 1993
+desc:
+  es: "In the Hunt for Windows: el matamarcianos submarino de Irem (1993) corriendo de forma nativa en Windows con tu propio archivo de ROM de MAME. Se juegan las seis fases y los dos finales, solo o a dobles en local. Su autor lo describe como una decompilación nativa para Windows: el repositorio sube código C del juego (src/world_dispatch.c, de 1,3 MB) y las tablas de rangos que lo enlazan con tu ROM, y la importación comprueba los archivos de la ROM por su SHA-1. Se enlaza con unos pocos componentes ajenos: la temporización de MAME (BSD-3-Clause), el chip de sonido GA20 y ymfm. Añade el original en 4:3 o una versión panorámica 16:9 experimental, cada una con sus propias puntuaciones, efectos de iluminación opcionales (lámparas de proa, sombras dinámicas, haces de luz, partículas, cáusticas del agua, luz rebotada), sonido estéreo submarino posicional, la sincronización exacta del fotograma de la recreativa o un desplazamiento suave, filtros CRT de Libretro, jefes con arenas más anchas, ralentización calibrada con la placa original y juego para dos con teclado compartido o mandos. El repositorio no declara licencia propia. La v0.9.19 es del 24 de noviembre. 48 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "In the Hunt for Windows: Irem’s 1993 submarine shooter running natively on Windows with your own MAME ROM archive. All six stages and both endings play, solo or in local two-player co-op. Its author describes it as a native Windows decompilation: the repository uploads C code of the game (src/world_dispatch.c, 1.3 MB) and the range tables that tie it to your ROM, and the import checks the ROM files by SHA-1. It is linked with a few outside components: MAME’s timing (BSD-3-Clause), the GA20 sound chip and ymfm. It adds the original 4:3 or an experimental 16:9 widescreen mode, each keeping its own high scores, optional lighting effects (bow lamps, dynamic shadows, light shafts, particles, water caustics, bounce light), positional underwater stereo sound, exact arcade frame timing or smooth scrolling, Libretro CRT filters, wider boss arenas, slowdown calibrated against the original board, and two-player play with a shared keyboard or gamepads. The repository declares no license of its own. Version v0.9.19 is from November 24. 48 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio archivo ROM de MAME de In the Hunt (ZIP o 7z), que el programa importa una sola vez al arrancar. Windows 10 u 11 de 64 bits. Para los filtros CRT en una compilación propia hacen falta librashader.dll y dxcompiler.dll."
+  en: "Your own MAME ROM archive of In the Hunt (ZIP or 7z), which the program imports once at startup. 64-bit Windows 10 or 11. For CRT filters in a self-built version, librashader.dll and dxcompiler.dll are needed."
+tags:
+  - shmup
+  - widescreen
+  - multiplayer
+  - ai-assisted

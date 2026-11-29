@@ -1,0 +1,20 @@
+name: "Whiplash"
+games: [whiplash]
+console: xbox
+status: experimental
+repo: devall96/Unchained
+originalDeveloper: "Crystal Dynamics"
+year: 2003
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Unchained: port nativo para Windows y Linux de Whiplash (Xbox original, 2003), por recompilación estática con Xbox XBE Recomp: el código del juego se traduce antes de jugar, sin emulador. Añade la resolución completa de tu pantalla, panorámica y ultrapanorámica real con el HUD en los bordes, AMD FSR 1, un ritmo de fotogramas fluido con un renderizador Vulkan propio, sombras de 2048 en lugar de las 256 de la consola, filtrado anisótropo de 16x, campo de visión y distancia de dibujado ajustables, y una aplicación de configuración que prepara el juego desde tu copia, con copias de seguridad de las partidas. Por ahora se juega con mando; el teclado y el ratón están en su hoja de ruta. Es un proyecto temprano (0.1, probado en un solo PC): se han jugado los primeros niveles, el laboratorio de entrenamiento y el vestíbulo, en Windows y Linux, y el resto del juego no. Arrancó el 15 de noviembre y su 0.1.1 es del 18. Licencia MIT. Su README dice que todo su código propio lo escribió Claude a través de Claude Code, con una persona que dirige y prueba cada versión, y los 100 últimos commits llevan a Claude como coautor."
+  en: "Unchained: a native Windows and Linux port of Whiplash (original Xbox, 2003), by static recompilation with Xbox XBE Recomp: the game’s code is translated ahead of time, with no emulator. It adds your screen’s full resolution, real widescreen and ultrawide with the HUD at the edges, AMD FSR 1, smooth frame pacing on a Vulkan renderer of its own, 2048 shadow maps instead of the console’s 256, 16x anisotropic filtering, adjustable field of view and draw distance, and a configuration app that sets the game up from your copy, with save backups. For now it is played with a controller; keyboard and mouse are on its roadmap. It is an early project (0.1, tested on a single PC): the opening levels, the training lab and the lobby, have been played on Windows and Linux, and the rest of the game hasn’t. It started on November 15 and its 0.1.1 is from the 18th. MIT license. Its README says all of its own code was written by Claude through Claude Code, with a human directing and testing every build, and the last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Whiplash para la Xbox original (versión de Norteamérica), como imagen de disco (.iso) o con los archivos extraídos, sin tocar: si una herramienta ha modificado el ejecutable principal, lo detecta y pide otra copia. No hacen falta claves ni BIOS. Windows de 64 bits o Linux x86-64 (AppImage) con un driver de Vulkan 1.3, y unos 5 GB libres."
+  en: "Your own copy of Whiplash for the original Xbox (North American release), as a disc image (.iso) or its extracted files, untouched: if a tool has modified the main executable it notices and asks for another copy. No keys or BIOS are needed. 64-bit Windows or x86-64 Linux (AppImage) with a Vulkan 1.3 driver, and about 5 GB free."
+tags:
+  - x86
+  - action
+  - widescreen
+  - vulkan
+  - ai-assisted

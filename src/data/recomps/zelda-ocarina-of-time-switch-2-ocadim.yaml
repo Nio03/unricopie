@@ -1,0 +1,19 @@
+name: "The Legend of Zelda: Ocarina of Time, Switch 2 (Dimi42FR)"
+games: [the-legend-of-zelda-ocarina-of-time-2026]
+console: switch2
+status: experimental
+unlinked: true
+repo: Dimi42FR/OcaDim
+originalDeveloper: "Nintendo EPD"
+year: 2026
+toolchain: Longshot
+desc:
+  es: "OcaDim: fork personal de Longshot (que a su vez es un fork de Hookshot) para la recompilación estática de The Legend of Zelda: Ocarina of Time de Switch 2 en un programa nativo de Windows y Linux, con GPL-3.0 como el resto de la familia. Sobre el original añade la generación de fotogramas de AMD dentro del juego (FSR 4), arreglos para jugar por encima de 60 fps, ajustes de CPU medidos, un menú F1 en francés con un tope para la caché de programas traducidos y una pestaña de efectos de imagen (estilos de iluminación, linterna, marco de cine, viñeta, grano), y un instalador que compila el juego en tu equipo a partir de tu archivo .nup. Su README dice que el juego no está en el repositorio y que todo se compila en tu máquina. La 0.0.6 es del 22 de noviembre. El repositorio sí lleva una lista de estados de pipelines y tres partidas de prueba (assets/saves), por eso se nombra sin enlazar."
+  en: "OcaDim: a personal fork of Longshot (itself a fork of Hookshot) for the static recompilation of The Legend of Zelda: Ocarina of Time for Switch 2 into a native Windows and Linux program, under GPL-3.0 like the rest of the family. On top of the original it adds AMD frame generation inside the game (FSR 4), fixes for playing above 60 fps, measured CPU tweaks, an F1 menu in French with a cap on the translated-program cache and a tab of image effects (lighting styles, flashlight, cinema frame, vignette, grain), and a setup that compiles the game on your PC from your .nup file. Its README says the game isn’t in the repository and everything is compiled on your machine. Version 0.0.6 is from November 22. The repository does hold a pipeline-state list and test saves (assets/saves), which is why it is named without a link."
+requirements:
+  es: "Tu propia copia de The Legend of Zelda: Ocarina of Time para Switch 2 en la versión exacta que admite Longshot (como archivo .nup). Windows o Linux de 64 bits y una GPU con Vulkan."
+  en: "Your own copy of The Legend of Zelda: Ocarina of Time for Switch 2 at the exact version Longshot supports (as a .nup file). 64-bit Windows or Linux and a Vulkan GPU."
+tags:
+  - arm64
+  - vulkan
+  - zelda

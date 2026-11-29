@@ -1,0 +1,20 @@
+name: "Pokémon Scarlet and Violet (tukidev-lgtm)"
+games: [pokemon-scarlet, pokemon-violet]
+console: switch
+status: experimental
+repo: tukidev-lgtm/Tera-recomp
+originalDeveloper: "Game Freak"
+year: 2022
+desc:
+  es: "Tera Recomp: recompilación estática de Pokémon Scarlet y Violet (Switch) a un programa nativo de Windows x86-64 con renderizador Vulkan, con el plan de añadir después un servidor propio para muchos jugadores (intercambios, combates y Círculo Unión), cada uno con su partida y a su ritmo. Se apoya en TotK Recomp y, con permiso de su autor, toma de KarPur la preparación de shaders y varios ajustes (población, detalle, exclusivos, evolución por intercambio y la opción de AMD). El instalador construye el juego en tu equipo a partir de tus archivos, una vez. Su README lo describe como una alfa temprana: el juego arranca, pasa la introducción y la creación de personaje con la escena de apertura y su audio, y se puede caminar por la zona inicial a 30 fps con la iluminación correcta, pero se esperan cuelgues y fallos gráficos más adelante; el servidor multijugador todavía no existe. Los mods de archivos del RomFS y los parches de código para la versión 4.0.0 deberían funcionar, pero los que traen código propio (plugins subsdk) no se admiten. También se instala desde RecompLauncher. Licencia MIT. La v0.5.0 es del 19 de noviembre. 100 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Tera Recomp: a static recompilation of Pokémon Scarlet and Violet (Switch) into a native x86-64 Windows program with a Vulkan renderer, with plans to add a self-hosted server for many players afterwards (trades, battles, and Union Circle), each on their own save and at their own pace. It builds on TotK Recomp and, with its author’s permission, takes from KarPur the shader preparation and several settings (population, detail, exclusives, trade evolution, and the AMD option). The installer builds the game on your PC from your files, once. Its README describes it as an early alpha: the game boots, runs the intro and character creation with the opening cutscene and its audio, and the starting area can be walked around at 30 fps with correct lighting, but crashes and graphics bugs are expected further in; the multiplayer server doesn’t exist yet. File mods (RomFS) and code patches for version 4.0.0 are expected to work, but mods with their own code (subsdk plugins) aren’t supported. It also installs through RecompLauncher. MIT license. Version 0.5.0 is from November 19. 100 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Pokémon Scarlet o Violet volcada de tu consola (el juego base en NSP, XCI, NSZ o XCZ), la actualización 4.0.0 (NSP o NSZ), las prod.keys de tu consola y su carpeta de firmware (Contents/registered, con los .nca: de ahí salen las fuentes del sistema); el DLC es opcional. Windows 10 u 11 de 64 bits, una GPU con Vulkan 1.3 (NVIDIA GTX 900, AMD RX 400, Intel Arc o posteriores) y unos 30 GB libres durante la instalación (12 GB después)."
+  en: "Your own copy of Pokémon Scarlet or Violet dumped from your console (the base game as NSP, XCI, NSZ, or XCZ), the 4.0.0 update (NSP or NSZ), your console’s prod.keys, and its firmware folder (Contents/registered, full of .nca files: the system fonts come from there); the DLC is optional. 64-bit Windows 10 or 11, a Vulkan 1.3 GPU (NVIDIA GTX 900, AMD RX 400, Intel Arc, or newer), and about 30 GB free during setup (12 GB after)."
+tags:
+  - arm64
+  - vulkan
+  - rpg
+  - pokemon
+  - mods
+  - ai-assisted

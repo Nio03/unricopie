@@ -1,0 +1,19 @@
+name: "Buffy the Vampire Slayer"
+games: [buffy-the-vampire-slayer]
+console: xbox
+status: experimental
+repo: djrobson5/Hellmouth-buffy-recomp
+originalDeveloper: "The Collective"
+year: 2002
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Hellmouth: port nativo de Buffy the Vampire Slayer (Xbox, 2002) para Macs con Apple Silicon y para Windows, por recompilación estática: el código x86 del juego se traduce a C++ antes de jugar y el núcleo y las bibliotecas de la Xbox se reimplementan en el equipo, sin emulador. La primera vez que arranca construye el juego en tu ordenador a partir de tu disco (unos 15 segundos en un Mac con un M5 Pro de 18 núcleos; unos minutos en el PC de Windows donde se probó). Corre a 60 fotogramas por segundo con Vulkan (MoltenVK en Mac), con sonido, mando y teclado. Añade 28 logros dentro del juego (el original no tenía), las arenas difíciles, un selector de nivel en el menú de extras y, en Mac, puntos de control a mitad de nivel. Es experimental: su README dice que no se ha jugado hasta el final y que lo posterior a «m00_spanishmission_2» solo se ha cargado en pruebas. La 0.3.1 es del 22 de noviembre. Licencia MIT."
+  en: "Hellmouth: a native port of Buffy the Vampire Slayer (Xbox, 2002) for Apple Silicon Macs and Windows, by static recompilation: the game’s x86 code is translated to C++ ahead of time and the Xbox kernel and libraries are reimplemented on your computer, with no emulator. The first time it starts it builds the game on your machine from your disc (about 15 seconds on a Mac with an 18-core M5 Pro; a few minutes on the Windows PC it was tested on). It runs at 60 frames per second on Vulkan (MoltenVK on Mac), with sound, controllers and keyboard. It adds 28 in-game achievements (the original had none), the hard arenas, a level select in the Extras menu and, on Mac, mid-level checkpoints. It is experimental: its README says it hasn’t been played to the end, and that everything past “m00_spanishmission_2” has only been loaded in tests. Version 0.3.1 is from November 22. MIT license."
+requirements:
+  es: "Tu propia imagen de disco (.iso) de la versión estadounidense de Buffy the Vampire Slayer para Xbox: el Default.xbe debe tener el SHA-1 2583fb651fafc10d47e34daae91fab9a8b9e1494 (otras ediciones no se esperan compatibles; «Chaos Bleeds» es otro juego). Un Mac con Apple Silicon (M1 o posterior) y macOS 13 o posterior, o Windows 10 u 11 de 64 bits; unos 500 MB libres mientras se construye el juego."
+  en: "Your own disc image (.iso) of the US Xbox release of Buffy the Vampire Slayer: Default.xbe must have the SHA-1 2583fb651fafc10d47e34daae91fab9a8b9e1494 (other releases aren’t expected to work; “Chaos Bleeds” is a different game). An Apple Silicon Mac (M1 or later) with macOS 13 or newer, or 64-bit Windows 10 or 11; about 500 MB free while the game is built."
+tags:
+  - x86
+  - action
+  - achievements
+  - "60fps+"

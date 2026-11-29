@@ -1,0 +1,18 @@
+name: "Super Smash Bros. for Nintendo 3DS"
+games: [super-smash-bros-for-nintendo-3ds]
+console: 3ds
+status: experimental
+repo: nvd123-YT/SuperSmashBros3DSRECOMP
+originalDeveloper: "Sora Ltd., Bandai Namco Studios"
+year: 2014
+toolchain: 3dsrecomp
+desc:
+  es: "Super Smash Bros. 3DS Recompiled: versión de escritorio dedicada a Super Smash Bros. for Nintendo 3DS, un fork de Zakuro (un runtime de emulación de alto nivel de Nintendo 3DS) y de 3dsrecomp (su recompilador de código ARM por adelantado), de fearkov, configurado para aceptar las tres versiones regionales del juego (Japón, EE. UU. y Europa/Australia) con sus actualizaciones y su contenido descargable. Elige tu volcado descifrado, pulsa «Recompile» y el código ARM se traduce a nativo en tu equipo con un compilador de C (la aplicación puede ofrecer bajar Zig si no hay uno); después el juego usa el código recompilado donde lo hay. No distribuye volcados, claves, código C específico del juego generado, biblioteca compilada ni recursos. Se compila para Windows, macOS (Apple Silicon e Intel) y Linux (AppImage y tar.gz). Su README avisa de que esta versión suelta aún no se ha validado de punta a punta en cada plataforma, región, actualización o DLC, y que la lista de compatibilidad de Zakuro da la versión de EE. UU. como jugable con código recompilado. Licencia GPL-3.0 o posterior (con los avisos de terceros de Zakuro, en MIT). La v1.0.1 es del 22 de noviembre."
+  en: "Super Smash Bros. 3DS Recompiled: a dedicated desktop build for Super Smash Bros. for Nintendo 3DS, a fork of fearkov’s Zakuro (a high-level-emulation Nintendo 3DS runtime) and 3dsrecomp (its ahead-of-time ARM code recompiler), configured to accept the three regional releases of the game (Japan, USA and Europe/Australia) with their updates and downloadable content. You choose your decrypted dump, press «Recompile», and the ARM code is translated to native on your machine with a C compiler (the app can offer to download Zig if none is found); the game then uses the recompiled code where it exists. It distributes no dumps, keys, generated title-specific C code, compiled library or assets. It builds for Windows, macOS (Apple Silicon and Intel) and Linux (AppImage and tar.gz). Its README warns that this standalone build hasn’t yet been validated end to end on every platform, region, update or DLC, and that Zakuro’s compatibility list reports the US release as playable with recompiled code. GPL-3.0 or later license (with Zakuro’s third-party notices, MIT). Version v1.0.1 is from November 22."
+requirements:
+  es: "Tu propia carpeta con un volcado legal y descifrado del juego base (.3ds, .cci, .cxi o .cia) de Super Smash Bros. for Nintendo 3DS (japonés, estadounidense o europeo), con la actualización y el DLC descifrados (.cia) de la misma región en la misma carpeta; los archivos cifrados no se pueden recompilar. Un compilador de C como Clang o GCC (la app puede bajar Zig). Windows, macOS o Linux x86-64."
+  en: "Your own folder with a lawful, decrypted dump of the base game (.3ds, .cci, .cxi or .cia) of Super Smash Bros. for Nintendo 3DS (Japanese, American or European), with the decrypted update and DLC (.cia) of the same region in the same folder; encrypted files can’t be recompiled. A C compiler such as Clang or GCC (the app can download Zig). Windows, macOS or x86-64 Linux."
+tags:
+  - arm11
+  - fighting
+  - multiplayer

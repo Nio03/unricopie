@@ -1,0 +1,21 @@
+name: "Resistance 2 (erikomis)"
+games: [resistance-2]
+console: ps3
+status: playable
+repo: erikomis/resistance2-recomp
+originalDeveloper: "Insomniac Games"
+year: 2008
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para macOS con Apple silicon de la versión estadounidense de Resistance 2 (PS3, disco BCUS98120) por recompilación estática con ps3recomp: el código PowerPC y SPU del juego se traduce a C/C++ y se compila a un ejecutable nativo, con los gráficos en Metal; su README insiste en que no es un emulador. La campaña es jugable desde el arranque y los menús hasta Islandia y la bahía (Bay Area), a casi 30 fotogramas por segundo, con mando o con teclado y ratón; los combates pesados todavía bajan de ahí y no se ha jugado hasta el final. Con la actualización 01.60, que se baja del servidor de actualizaciones de Sony (unos 340 MB), el lanzador ofrece también juego en línea a través de un servidor de la comunidad, siempre a 30 fps por las reglas de ese servidor. Trae una aplicación (lanzador) que instala el juego desde tu disco, lo recompila y guarda ajustes y partidas. El repositorio no contiene datos del juego, firmware ni claves de Sony; las claves para descifrar el EBOOT.BIN de la actualización se sacan en tu máquina del código público de RPCS3. Código propio con licencia MIT. La 0.2.2 es del 14 de noviembre. Es del mismo autor que los de Resistance: Fall of Man e inFAMOUS 2."
+  en: "A native port for Apple-silicon Macs of the US release of Resistance 2 (PS3, disc BCUS98120) by static recompilation with ps3recomp: the game’s PowerPC and SPU code is translated to C/C++ and compiled into a native executable, with graphics on Metal; its README insists it isn’t an emulator. The campaign is playable from boot and the menus through Iceland and the Bay Area, at close to 30 frames per second, with a controller or keyboard and mouse; heavy fights still dip below that and it hasn’t been played to the end. With the 01.60 update, downloaded from Sony’s update server (about 340 MB), the launcher also offers online play through a community server, always at 30 fps under that server’s rules. It comes with an app (launcher) that installs the game from your disc, recompiles it, and keeps settings and saves. The repository holds no game data, firmware, or Sony keys; the keys for decrypting the update’s EBOOT.BIN are taken on your machine from RPCS3’s public source. Its own code is MIT-licensed. Version 0.2.2 is from November 14. It’s by the same author as the Resistance: Fall of Man and inFAMOUS 2 ports."
+requirements:
+  es: "Un Mac con Apple silicon (macOS con Metal) y tu propio disco de Resistance 2 estadounidense (BCUS98120), volcado a una imagen o extraído en una carpeta con PS3_GAME. Para compilar a mano, su README pide además RPCS3 (para descifrar el EBOOT.BIN), las Xcode Command Line Tools y Homebrew. Solo funciona en macOS."
+  en: "An Apple-silicon Mac (macOS with Metal) and your own disc of the US Resistance 2 (BCUS98120), dumped to an image or extracted to a folder with PS3_GAME. To build by hand, its README also asks for RPCS3 (to decrypt EBOOT.BIN), the Xcode Command Line Tools, and Homebrew. It only runs on macOS."
+tags:
+  - powerpc
+  - fps
+  - metal
+  - multiplayer
+  - online
+  - static-recomp

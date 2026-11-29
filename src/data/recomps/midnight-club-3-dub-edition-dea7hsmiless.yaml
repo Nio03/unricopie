@@ -1,0 +1,23 @@
+name: "Midnight Club 3: DUB Edition (dea7hsmiless)"
+games: [midnight-club-3-dub-edition]
+console: xbox
+status: playable
+repo: dea7hsmiless/Midnight-Club-3-ReDUB
+forkOf:
+  label: laureladastra/mcdub3-nx
+  url: https://github.com/laureladastra/mcdub3-nx
+originalDeveloper: "Rockstar San Diego"
+year: 2005
+toolchain: xboxrecomp
+desc:
+  es: "ReDUB: edición comunitaria de Midnight Club 3: DUB Edition Remix (Xbox original) para Windows, Linux, Android e iOS, hecha sobre mcdub3-nx y xboxrecomp: el código de la Xbox se traduce a C nativo, sin emulador, con renderizador OpenGL y hasta cinco veces la resolución interna. Trae un lanzador portátil que instala desde una ISO/XISO o una carpeta extraída de tu disco (solo copia los datos; no compila ni baja nada), opciones gráficas dentro del juego (FXAA, afilado, gamma y brillo, filtrado anisótropo, texturas del HUD ampliadas), mando de Xbox y una integración opcional con la música de tu PC. Del pack de texturas HD solo lleva tres logotipos propios del título y los menús. El zip de Windows ya incluye el ejecutable del juego; en Linux hay un AppImage que pide la carpeta extraída. Los 60 y 120 fps experimentales quedan fuera. La 0.2.4 es del 19 de noviembre (la 0.2.4a, del 20). Licencia MIT; la licencia del código no cubre el juego."
+  en: "ReDUB: a community edition of Midnight Club 3: DUB Edition Remix (original Xbox) for Windows, Linux, Android and iOS, built on mcdub3-nx and xboxrecomp: the Xbox code is translated to native C, with no emulator, an OpenGL renderer and up to five times the internal resolution. It has a portable launcher that installs from an ISO/XISO or an extracted folder of your disc (it only copies the data; it compiles and downloads nothing), in-game graphics options (FXAA, sharpening, gamma and brightness, anisotropic filtering, upscaled HUD textures), Xbox controller support and an optional integration with your PC’s music. Of the HD texture pack it only has three title and menu logos of its own. The Windows zip already includes the game’s executable; on Linux an AppImage asks for the extracted folder. The experimental 60 and 120 fps are left out. Version 0.2.4 is from November 19 (0.2.4a, from the 20th). MIT license; the code license doesn’t cover the game."
+requirements:
+  es: "Tu propio Midnight Club 3: DUB Edition Remix de la Xbox original: una ISO/XISO de disco o la carpeta extraída completa con default.xbe (en Linux, solo la carpeta). No sirven la versión de PS2, la edición DUB sin Remix ni los archivos de Switch. Windows 10 u 11 de 64 bits, o Linux x86-64 con glibc 2.39 o posterior, X11/XWayland y OpenGL 3.3."
+  en: "Your own Midnight Club 3: DUB Edition Remix for the original Xbox: a disc ISO/XISO or the whole extracted folder with default.xbe (on Linux, the folder only). The PS2 version, the non-Remix DUB Edition and Switch files don’t work. 64-bit Windows 10 or 11, or x86-64 Linux with glibc 2.39 or newer, X11/XWayland and OpenGL 3.3."
+tags:
+  - x86
+  - racing
+  - opengl
+  - build-android
+  - build-ios

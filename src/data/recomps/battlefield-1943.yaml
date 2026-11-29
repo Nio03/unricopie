@@ -1,0 +1,22 @@
+name: "Battlefield 1943"
+games: [battlefield-1943]
+console: x360
+status: experimental
+repo: TekRantGaming/Battlefield-1943-Reborn
+originalDeveloper: "DICE"
+year: 2009
+toolchain: ReXGlue
+desc:
+  es: "Battlefield 1943 Reborn: el juego de DICE de 2009 para Xbox 360 (Xbox Live Arcade) corriendo de forma nativa en Windows y Linux, con el juego en línea restaurado. El programa de la consola se traduce a código nativo de 64 bits con el SDK ReXGlue, derivado de Xenia, y corre sobre su runtime; los gráficos de Xbox 360 los dibuja con Vulkan NativeXRenderer, que suma oclusión ambiental, iluminación global, hierba hasta el horizonte y sombras más nítidas. Los servidores de EA ya no existen: Reborn los sustituye por un backend propio y un modo de servidor dedicado, cuyo código trae el repositorio (la carpeta server, en Python), de modo que cualquiera puede montar el suyo, y trae también un modo de partida personalizada en línea o en LAN. Tiene los cuatro mapas (Wake Island, Guadalcanal, Iwo Jima y Coral Sea), hasta 24 jugadores por servidor, 60 Hz de ritmo de servidor, resolución y frecuencia de tu pantalla, ultrapanorámico, teclado y ratón en todos los asientos, mandos con iconos de Xbox, PlayStation o Steam Deck, chat de voz de proximidad, estadísticas, clasificaciones y los 12 logros del original más 3 propios. Es una prueba alfa: se esperan fallos y cambios grandes entre versiones. Licencia MIT. La v0.4.7.4 es del 18 de noviembre. Su README dice que se hizo casi por completo con Claude Code, y 90 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Battlefield 1943 Reborn: DICE’s 2009 Xbox 360 (Xbox Live Arcade) game running natively on Windows and Linux, with its online play restored. The console program is translated to native 64-bit code with the ReXGlue SDK, derived from Xenia, and runs on its runtime; the Xbox 360 graphics are drawn with Vulkan by NativeXRenderer, which adds ambient occlusion, global illumination, grass to the horizon, and sharper shadows. EA’s servers are gone: Reborn replaces them with a backend of its own and a dedicated-server mode, whose code is in the repository (the server folder, in Python), so anyone can run their own, and it also has a custom-match mode online or over LAN. It has all four maps (Wake Island, Guadalcanal, Iwo Jima, and Coral Sea), up to 24 players a server, a 60 Hz server tick rate, your screen’s resolution and refresh rate, ultrawide, keyboard and mouse in every seat, controllers with Xbox, PlayStation, or Steam Deck prompts, proximity voice chat, stats, leaderboards, and the original’s 12 achievements plus 3 of its own. It is an alpha playtest: expect bugs and big changes between builds. MIT license. Version 0.4.7.4 is from November 18. Its README says it was made almost entirely with Claude Code, and 90 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Battlefield 1943 para Xbox 360 (Xbox Live Arcade, id de título 5841097E): el archivo del paquete de tu consola, el único de la carpeta 5841097E\\000D0000 del almacenamiento, o una carpeta que lo contenga; se instala una vez en la carpeta game. Windows 10 u 11 de 64 bits, o Linux x86-64 con glibc 2.35 o posterior (Ubuntu 22.04 o más nuevo, X11 o XWayland), una tarjeta con Vulkan, una CPU con SSE4.2 y 8 GB de memoria."
+  en: "Your own copy of Battlefield 1943 for Xbox 360 (Xbox Live Arcade, title ID 5841097E): the package file from your console, the single file in the 5841097E\\000D0000 folder of its storage, or a folder that holds it; it is installed once into the game folder. 64-bit Windows 10 or 11, or x86-64 Linux with glibc 2.35 or newer (Ubuntu 22.04 or newer, X11 or XWayland), a Vulkan graphics card, a CPU with SSE4.2, and 8 GB of memory."
+tags:
+  - powerpc
+  - fps
+  - vulkan
+  - multiplayer
+  - online
+  - widescreen
+  - ai-assisted

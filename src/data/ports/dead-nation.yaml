@@ -1,0 +1,19 @@
+name: "Dead Nation"
+games: [dead-nation]
+category: native-layer
+console: ps4
+status: playable
+repo: rcostanza/dead-nation-ps4-recomp
+originalDeveloper: "Housemarque"
+year: 2014
+desc:
+  es: "Ejecutor nativo no oficial para PC de la versión de PS4 de Dead Nation, el juego de zombis de disparos con dos palancas de Housemarque. Es de la misma familia que su Resogun: el código x86-64 original del juego corre directamente en Windows y Linux, con las bibliotecas del sistema de la PS4 reimplementadas y las órdenes de GPU dibujadas con Vulkan; el entorno sigue el de shadPS4. No trae archivos del juego. Añade 30, 60, 90, 120, 144, 180, 240 o 360 imágenes por segundo a velocidad normal (la versión de PS4 va a 30; el reloj del motor sigue el ajuste), renderizado en 1440p y 4K, 720p o el 1080p de PS4, relaciones de aspecto 21:9 y 32:9 (que muestran más nivel a los lados) y 4:3 y 16:10, ventana, sin bordes o pantalla completa, y un salto de introducción opcional. Su autor declara que todo el proyecto lo hizo una IA (él pagó la IA, le dijo qué hacer y probó el resultado); 19 de sus 27 commits llevan a Claude como coautor. Licencia GPL-2.0 o posterior. La v0.5 es del 17 de noviembre."
+  en: "An unofficial native PC runner for the PS4 version of Dead Nation, Housemarque’s top-down zombie twin-stick shooter. It is from the same family as its Resogun: the game’s original x86-64 code runs directly on Windows and Linux, with the PS4 system libraries reimplemented and the GPU commands drawn with Vulkan; the runtime follows shadPS4’s. It includes no game files. It adds 30, 60, 90, 120, 144, 180, 240 or 360 frames per second at normal speed (the PS4 version runs at 30; the engine’s clock follows the setting), rendering at 1440p and 4K, 720p or the PS4’s 1080p, aspect ratios 21:9 and 32:9 (which show more of the level to the sides) and 4:3 and 16:10, windowed, borderless or fullscreen, and an optional intro skip. Its author states that the whole project was made by AI (he paid for the AI, told it what to do, and tested what it did); 19 of its 27 commits list Claude as a co-author. GPL-2.0 or later license. Version v0.5 is from November 17."
+requirements:
+  es: "Un volcado descifrado de tu propia copia de Dead Nation para PS4, CUSA00236 (versión 1.00), más su actualización 1.03 descifrada (una carpeta con su propio eboot.bin y sce_sys, por ejemplo CUSA00236-patch). Windows 10 u 11 de 64 bits o Linux x86-64, y una GPU con Vulkan."
+  en: "A decrypted dump of your own copy of Dead Nation for PS4, CUSA00236 (version 1.00), plus its decrypted 1.03 update (a folder with its own eboot.bin and sce_sys, for example CUSA00236-patch). 64-bit Windows 10 or 11, or x86-64 Linux, and a Vulkan GPU."
+tags:
+  - x86
+  - vulkan
+  - fps
+  - ai-assisted

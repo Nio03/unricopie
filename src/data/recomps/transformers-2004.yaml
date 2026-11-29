@@ -1,0 +1,21 @@
+name: "Transformers (PS2)"
+games: [transformers-2004]
+console: ps2
+status: playable
+repo: kayliox/transformers-armada-recomp
+originalDeveloper: "Melbourne House"
+year: 2004
+toolchain: PS2Recomp
+desc:
+  es: "Port para PC de Transformers (PlayStation 2, 2004; en Norteamérica, Transformers Armada: Prelude to Energon), hecho por recompilación estática con PS2Recomp de ran-j y bajo GPL-3.0. El instalador (tfa-setup.exe en Windows, tfa-setup-linux en Linux, SteamOS y Bazzite) instala lo que falta (Git, Python y las herramientas de C++ de Microsoft) y construye el juego en tu ordenador a partir de tu disco; el repositorio no tiene datos del juego, ejecutables ni código generado, y un control en cada commit lo vigila. Trae un renderizador nuevo en Direct3D 12 con resoluciones hasta 4K, antialiasing y supermuestreo, pantalla panorámica y ultrapanorámica con el HUD en los bordes, imágenes por segundo hasta la frecuencia de tu pantalla, mayor distancia de dibujado, texturas en HD generadas en tu tarjeta gráfica a partir de tu disco, texto nítido y botones de PlayStation, Xbox o teclado, ratón y teclado más mandos a la vez, un menú de ajustes (F1), modo foto (F8) y actualizaciones integradas. La versión de Windows es la principal; la de Linux funciona con los mismos instaladores. La v0.9.9 es del 23 de noviembre y su instalador, del 24. 8 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A PC port of Transformers (PlayStation 2, 2004; in North America, Transformers Armada: Prelude to Energon), made by static recompilation with ran-j’s PS2Recomp and under GPL-3.0. The setup (tfa-setup.exe on Windows, tfa-setup-linux on Linux, SteamOS and Bazzite) installs what is missing (Git, Python and Microsoft’s C++ build tools) and builds the game on your PC from your disc; the repository holds no game data, executables or generated code, and a check on every commit keeps it that way. It brings a new Direct3D 12 renderer with resolutions up to 4K, anti-aliasing and supersampling, widescreen and ultrawide with the HUD at the screen edges, frame rates up to your screen’s refresh rate, longer draw distances, HD textures made on your own graphics card from your own disc, sharp text and PlayStation, Xbox or keyboard button prompts, keyboard and mouse together with controllers, a settings menu (F1), photo mode (F8) and built-in updates. Windows is the main version; Linux works through the same installers. Version v0.9.9 is from November 23 and its setup from the 24th. 8 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen de disco (.iso) de Transformers para PS2, versión estadounidense (SLUS-20668); la europea (SLES-52388, en inglés, francés, alemán, español e italiano) funciona de forma experimental y la japonesa aún no. Windows 10 u 11 de 64 bits (o Linux), una tarjeta gráfica con DirectX 12 y Vulkan y unos 15 GB libres; el instalador baja Git, Python y las herramientas de C++ si faltan."
+  en: "Your own disc image (.iso) of Transformers for PS2, US release (SLUS-20668); the European one (SLES-52388, in English, French, German, Spanish and Italian) works experimentally and the Japanese one doesn’t yet. 64-bit Windows 10 or 11 (or Linux), a graphics card with DirectX 12 and Vulkan, and about 15 GB free; the setup downloads Git, Python and the C++ tools if they are missing."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - 60fps+
+  - hd-assets
+  - ai-assisted

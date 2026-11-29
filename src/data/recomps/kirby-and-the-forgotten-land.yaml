@@ -1,0 +1,18 @@
+name: "Kirby and the Forgotten Land (scarxity)"
+games: [kirby-and-the-forgotten-land]
+console: switch
+status: experimental
+repo: scarxity/kirby-forgotten-land-recompiled
+originalDeveloper: "HAL Laboratory"
+year: 2022
+desc:
+  es: "Recompilación estática, en curso, de Kirby and the Forgotten Land (Nintendo Switch) para Windows: el código ARM64 del juego se traduce a C y se compila para tu PC, y un runtime hace de Switch; no es un emulador. La versión 0.3.0 se rehízo sobre el motor de LAS Recomp, de Peiikai. Según el README, el juego arranca, juega su apertura y recorre la primera fase con entrada guionizada, y un recorrido de fases empieza una partida en cada una de las 109; la música de las fases suena. El launcher prepara todos los shaders de los archivos del juego antes de la primera partida, así que jugando casi no se compila ninguno. Se admite solo el juego base v1.0.0 (programa 01004D300C5AE000); el launcher rechaza otras versiones y la actualización. Los mods son del jugador: una carpeta mods/<nombre>/romfs/ sustituye los archivos del RomFS con la misma ruta, y los ajustes los activan y ordenan; el proyecto no hace ni reparte ninguno (un mod de 60 fps de Lhw-Arthas aparece como ejemplo). El zip trae solo herramientas, y no incluye archivos, código, recursos ni tipografías del juego: solo una lista de registros de variantes de shaders, nunca código de shader. Licencia MIT (con partes de LAS Recomp y de letsgo-recomp con su licencia). La v0.3.3 es del 20 de noviembre."
+  en: "A work-in-progress static recompilation of Kirby and the Forgotten Land (Nintendo Switch) for Windows: the game’s ARM64 code is translated to C and compiled for your PC, and a runtime stands in for the Switch; it is not an emulator. Version 0.3.0 was rebuilt on the engine of Peiikai’s LAS Recomp. According to the README, the game boots, plays its opening and runs the first stage with scripted input, and a stage tour starts a game at each of its 109 stages; stage music plays. The launcher prepares every shader of the game files before the first play, so play compiles almost none. Only the base game v1.0.0 (program 01004D300C5AE000) is supported; the launcher refuses other versions and the update. Mods are the player’s own: a mods/<name>/romfs/ folder replaces RomFS files of the same path, and settings switch them on and set their order; the project makes and ships none (a 60 fps mod by Lhw-Arthas is an example). The zip holds tools only, and no game files, code, assets or fonts are included: only a list of shader variant records, never shader code. MIT license (with parts of LAS Recomp and letsgo-recomp under their licenses). Version v0.3.3 is from November 20."
+requirements:
+  es: "Tu propia copia del juego base de Kirby and the Forgotten Land (v1.0.0, programa 01004D300C5AE000, build id d9ba7db72ffafecd), extraída en carpetas exefs y romfs; no se incluyen archivos, claves ni herramientas para volcar. Windows 10 u 11 de 64 bits, una CPU con AVX2, un controlador gráfico con Vulkan 1.3, 6,5 GB libres (la compilación tarda unos 7 minutos en un PC de 16 hilos) y una ruta de instalación de menos de 200 caracteres."
+  en: "Your own copy of the base game of Kirby and the Forgotten Land (v1.0.0, program 01004D300C5AE000, build id d9ba7db72ffafecd), extracted into exefs and romfs folders; no game files, keys or dumping tools are provided. 64-bit Windows 10 or 11, a CPU with AVX2, a graphics driver with Vulkan 1.3, 6.5 GB free (the build takes about 7 minutes on a 16-thread PC) and an install path under 200 characters."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mods

@@ -1,0 +1,20 @@
+name: "Crash: Mind over Mutant (Wii)"
+games: [crash-mind-over-mutant]
+console: wii
+status: playable
+repo: jaylikesbunda/MindOverMutant-Wiicompiled
+originalDeveloper: "Radical Entertainment"
+year: 2008
+toolchain: NWiiRecomp
+desc:
+  es: "Recompilación estática de la versión de Wii a un juego nativo de Windows. El código PowerPC del juego se traduce a C++ con NWiiRecomp y se compila con un entorno de ejecución de Wii de alto nivel; el lanzador de este repositorio (MoMLauncher, con instalador) comprueba tu imagen, la extrae y construye el juego en tu ordenador con la cadena de herramientas que lleva incluida, sin conexión; la primera compilación tarda 15 minutos o más. Añade resolución interna de 1x a 4x, filtrado anisótropo, 16:9, pantalla completa sin bordes, seis idiomas, límites de fotogramas, caché de shaders persistente, mandos por jugador con teclado y ratón, puntero con el mando y giroscopio, indicaciones de botones de Xbox, PlayStation o teclado, estados guardados (F1), una página para entrar directamente en cualquiera de las áreas L0 a L9 (puntos de entrada de área, no de misión) y la exportación de la banda sonora de tu disco a WAV. Sus mediciones: unos 89 fotogramas por segundo de media en un Ryzen 5 3600 con una RTX 3060, en una prueba única. Solo está comprobado el disco PAL (RC8P7D). Su repositorio publica unos contadores numéricos de ejecución (reference/pgo/mom-pal.json) para optimizar la compilación; según su README no contienen instrucciones, código traducido ni recursos del juego. Se apoya en el entorno de ejecución y el lanzador de la recomp de Crash of the Titans para Wii y en audio adaptado de Dolphin. Licencia propia no comercial, heredada de NWiiRecomp, que no cubre código, datos ni arte del juego. La 0.1.2 es del 15 de noviembre."
+  en: "A static recompilation of the Wii version into a native Windows game. The game’s PowerPC code is translated to C++ with NWiiRecomp and compiled with a high-level Wii runtime; this repository’s launcher (MoMLauncher, with an installer) checks your image, extracts it, and builds the game on your PC with the toolchain it bundles, offline; the first build takes 15 minutes or longer. It adds 1x to 4x internal resolution, anisotropic filtering, 16:9, borderless fullscreen, six languages, frame limits, a persistent shader cache, per-player controls with keyboard and mouse, gamepad pointer and gyro, Xbox, PlayStation, or keyboard button prompts, save states (F1), a page for jumping straight into any of the areas L0 to L9 (area entry points, not mission checkpoints), and exporting your disc’s soundtrack to WAV. Its measurements: about 89 frames per second on average on a Ryzen 5 3600 with an RTX 3060, in a single run. Only the PAL disc (RC8P7D) is verified. Its repository publishes numeric execution counters (reference/pgo/mom-pal.json) used to optimize the build; per its README they hold no instructions, translated code, or game assets. It builds on the runtime and launcher of the Crash of the Titans Wii recomp and on audio code adapted from Dolphin. Custom non-commercial license inherited from NWiiRecomp, which doesn’t cover the game’s code, data, or art. Version 0.1.2 is from November 15."
+requirements:
+  es: "Tu propia imagen de Wii de Crash: Mind over Mutant, PAL (RC8P7D), en ISO, WBFS, RVZ, WIA, CISO o GCZ; el lanzador comprueba el SHA-256 del main.dol. Windows 10 u 11 de 64 bits, una CPU x86-64-v3 con AVX2 y FMA, una gráfica con OpenGL 3.3, 16 GB de memoria para compilar y unos 15 GB libres (mejor en SSD)."
+  en: "Your own Wii image of Crash: Mind over Mutant, PAL (RC8P7D), as ISO, WBFS, RVZ, WIA, CISO, or GCZ; the launcher checks the SHA-256 of main.dol. 64-bit Windows 10 or 11, an x86-64-v3 CPU with AVX2 and FMA, a graphics card with OpenGL 3.3, 16 GB of memory to build, and about 15 GB free (an SSD is better)."
+tags:
+  - powerpc
+  - platformer
+  - action
+  - widescreen
+  - static-recomp

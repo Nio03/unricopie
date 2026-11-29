@@ -1,0 +1,21 @@
+name: "Hyrule Warriors: Age of Calamity (eliasm4r)"
+games: [hyrule-warriors-age-of-calamity]
+console: switch
+status: experimental
+repo: eliasm4r/AgeOfCalamityRecomp
+originalDeveloper: "Omega Force, Team Ninja"
+year: 2020
+desc:
+  es: "AgeOfCalamityRecomp: recompilación estática de Hyrule Warriors: Age of Calamity (Switch) para PC y Steam Deck: unas 101.000 funciones del juego se traducen de ARM64 a C de antemano y se compilan para x86-64, con NVN, la API gráfica de la Switch, reimplementada sobre Vulkan y los shaders traducidos una vez y guardados; no hay emulador. Parte de AoC Recomp, de Gabriel Azzulin, y su runtime y su traductor vienen de Astral Chain Recomp, TotK Recomp y LAS Recomp. Su README la llama acceso anticipado: el juego arranca, juega las misiones y los combates y guarda, pero quedan asperezas. Solo admite la actualización 1.3.0 (v327680). Corre a 30 fps, los del juego, o a 60; 120, 144 y 240 son experimentales. Añade resolución del juego y de la escena en 3D de hasta 3840×2160, FSR 1, DLSS y DLAA en tarjetas RTX (Windows) y FSR 3.1 en las demás y en la Deck, filtro anisotrópico, HDR, un perfil propio para la Steam Deck con menú rápido en L3+R3, teclado, ratón y mandos Xbox, PlayStation y Switch con vibración y giroscopio, los cuatro DLC montados desde tus archivos, un menú de opciones (F1), un indicador de rendimiento (F10), trucos, mods y un botón que genera un informe de problemas sin nada del juego. Licencia GPL-3.0 o posterior, con un permiso añadido para la biblioteca DLSS de NVIDIA. La v0.3.4-alpha es del 24 de noviembre. Ni su README ni sus últimos 100 commits declaran el uso de IA."
+  en: "AgeOfCalamityRecomp: a static recompilation of Hyrule Warriors: Age of Calamity (Switch) for PC and Steam Deck: about 101,000 of the game’s functions are translated from ARM64 to C ahead of time and compiled for x86-64, with NVN, the Switch’s graphics API, reimplemented over Vulkan and the shaders translated once and kept; there is no emulator. It is based on Gabriel Azzulin’s AoC Recomp, and its runtime and lifter come from Astral Chain Recomp, TotK Recomp, and LAS Recomp. Its README calls it early access: the game boots, plays its missions and battles, and saves, but rough edges remain. Only update 1.3.0 (v327680) is supported. It runs at the game’s own 30 fps or at 60; 120, 144, and 240 are experimental. It adds game and 3D scene resolution up to 3840×2160, FSR 1, DLSS and DLAA on RTX cards (Windows) and FSR 3.1 on other cards and on the Deck, anisotropic filtering, HDR, a Steam Deck profile of its own with a quick menu on L3+R3, keyboard, mouse, and Xbox, PlayStation, and Switch controllers with rumble and motion, all four DLCs mounted from your files, an options menu (F1), a performance overlay (F10), cheats, mods, and a button that makes a problem report with nothing of the game in it. GPL-3.0 or later, with an added permission for NVIDIA’s DLSS library. Version 0.3.4-alpha is from November 24. Neither its README nor its last 100 commits declare any AI use."
+requirements:
+  es: "Tu propia copia de Hyrule Warriors: Age of Calamity volcada de tu Switch: el juego base, la actualización 1.3.0 (solo esa funciona) y, si los tienes, los DLC (NSP, XCI, NSZ o XCZ), más las prod.keys de tu consola. Windows 10 (2004 o posterior) u 11, o Linux de 64 bits con python3; 8 GB de RAM (16 GB recomendados), una GPU con Vulkan 1.3 y unos 46 GB libres durante la primera construcción (26 GB después); hace falta internet solo para la primera, para bajar las herramientas."
+  en: "Your own copy of Hyrule Warriors: Age of Calamity dumped from your Switch: the base game, update 1.3.0 (the only one that works), and, if you have them, the DLCs (NSP, XCI, NSZ, or XCZ), plus your console’s prod.keys. Windows 10 (2004 or newer) or 11, or 64-bit Linux with python3; 8 GB of RAM (16 GB recommended), a Vulkan 1.3 GPU, and about 46 GB free during the first build (26 GB after); internet is needed only for the first one, to download the tools."
+tags:
+  - arm64
+  - vulkan
+  - action
+  - "60fps+"
+  - widescreen
+  - mods
+  - zelda

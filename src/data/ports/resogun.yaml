@@ -1,0 +1,20 @@
+name: "Resogun"
+games: [resogun]
+category: native-layer
+console: ps4
+status: playable
+repo: rcostanza/resogun-recomp
+originalDeveloper: "Housemarque"
+year: 2013
+desc:
+  es: "Versión nativa no oficial para Windows y Linux de Resogun, el matamarcianos de Housemarque para PS4. El código x86-64 original del juego corre directamente en la CPU: las bibliotecas del sistema de la PS4 que llama están reimplementadas y sus órdenes de GPU se dibujan con Vulkan; el entorno sigue el de shadPS4 y parte del proyecto theatrhythm-fbl-pc. Ni el repositorio ni las descargas traen archivos del juego: el instalador (resogun-setup.exe) prepara el juego en segundos a partir de tu volcado, que solo lee. Añade 30, 60, 90, 120, 144 o 180 imágenes por segundo, 1080p o 4K (el modo de tablero del propio juego), relaciones de aspecto de 16:9 a 32:9 sin estirar, ajustes de pantalla dentro del juego (F10 o mantener Select o Start), trucos (invulnerabilidad, vidas y bombas infinitas), teclado y cualquier mando (DualShock 4 y DualSense tal cual), cooperativo local, el altavoz del mando por USB y compatibilidad con tus volcados de DLC. Su autor declara que todo el proyecto lo hizo una IA: él pagó la IA, le dijo qué hacer y probó el resultado; 36 de sus 50 commits llevan a Claude como coautor. Licencia GPL-2.0 o posterior. La v0.15 es del 17 de noviembre."
+  en: "An unofficial native version of Resogun, Housemarque’s PS4 shoot ’em up, for Windows and Linux. The game’s original x86-64 code runs directly on the CPU: the PS4 system libraries it calls are reimplemented and its GPU commands are drawn with Vulkan; the runtime follows shadPS4’s and builds on the theatrhythm-fbl-pc project. Neither the repository nor the downloads include game files: the installer (resogun-setup.exe) prepares the game in seconds from your dump, which it only reads. It adds 30, 60, 90, 120, 144 or 180 frames per second, 1080p or 4K (the game’s own checkerboard mode), aspect ratios from 16:9 to 32:9 with nothing stretched, in-game display settings (F10 or hold Select or Start), cheats (invulnerability, infinite lives and bombs), keyboard and any gamepad (DualShock 4 and DualSense as they are), local co-op, the controller speaker over USB, and support for your own DLC dumps. Its author states that the whole project was made by AI: he paid for the AI, told it what to do, and tested what it did; 36 of its 50 commits list Claude as a co-author. GPL-2.0 or later license. Version v0.15 is from November 17."
+requirements:
+  es: "Un volcado descifrado de tu propia copia de Resogun para PS4: la carpeta con eboot.bin, sce_module, sce_sys, audio.pck y stream.dat. Probado con CUSA00038 y la actualización 1.10 sin modificar; otras versiones o volcados parcheados (como un desbloqueador de DLC) generan un aviso. Windows 10 u 11 de 64 bits o Linux x86-64 con glibc 2.39 o posterior y Python 3.10 o posterior, una CPU con AVX y una GPU con Vulkan 1.3."
+  en: "A decrypted dump of your own copy of Resogun for PS4: the folder with eboot.bin, sce_module, sce_sys, audio.pck and stream.dat. Tested with CUSA00038 and the unmodified 1.10 update; other versions or patched dumps (such as a DLC unlocker) trigger a warning. 64-bit Windows 10 or 11, or x86-64 Linux with glibc 2.39 or newer and Python 3.10 or newer, a CPU with AVX and a Vulkan 1.3 GPU."
+tags:
+  - x86
+  - vulkan
+  - shmup
+  - multiplayer
+  - ai-assisted

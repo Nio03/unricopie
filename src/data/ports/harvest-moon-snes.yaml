@@ -1,0 +1,20 @@
+name: "Harvest Moon (SNES)"
+games: [harvest-moon]
+category: decomp-port
+console: snes
+status: fully
+repo: RodoLy/HarvestMoonSnesDecomp
+originalDeveloper: "Pack-In-Video"
+year: 1996
+desc:
+  es: "HarvestMoonSnesDecomp: Harvest Moon (SNES) reescrito en C y jugable de forma nativa a partir de ese C. El README da el 100 % del código del juego reescrito y verificado (45.176 de 45.176 instrucciones, 778 de 778 rutinas): cada rutina se comprobó contra el original byte a byte (memoria entera, registros de la CPU y de DMA idénticos). Dicho con rigor es una reimplementación en C, porque el juego estaba escrito en ensamblador 65816 y no había C original que recuperar; parte del desensamblado de la comunidad HM-Decomp y comparte autor con HarvestMoonSNESRecomp. Trae launcher, pantalla panorámica 16:9, un menú de pausa al estilo de Harvest Moon 64, partida sin fin, trucos y estados guardados; hay versiones para Windows, Mac, Linux y Android (con pantalla táctil y dos pantallas). El repositorio y las descargas no traen ROM ni nada generado a partir de ella (ni código, ni gráficos, ni texto ni música del juego): los programas leen tu copia al arrancar. Licencia PolyForm Noncommercial 1.0.0, de uso no comercial. Su autor declara que se hizo con ayuda de IA, bajo su supervisión. La v1.0.0 es del 15 de noviembre."
+  en: "HarvestMoonSnesDecomp: Harvest Moon (SNES) rewritten in C and playable natively from that C. The README gives 100% of the game’s code rewritten and verified (45,176 of 45,176 instructions, 778 of 778 routines): every routine was checked against the original byte for byte (the whole memory and the CPU and DMA registers must come out identical). Strictly speaking it is a C reimplementation, because the game was written in 65816 assembly and there was no original C to recover; it builds on the community HM-Decomp disassembly and shares its author with HarvestMoonSNESRecomp. It has a launcher, 16:9 widescreen, a Harvest Moon 64-style pause menu, an endless game, cheats and save states; there are builds for Windows, Mac, Linux and Android (with touch controls and two screens). The repository and downloads hold no ROM and nothing generated from one (no code, graphics, text or music of the game): the programs read your copy when they start. PolyForm Noncommercial 1.0.0 license, for non-commercial use. Its author states it was made with AI’s help, under his supervision. Version v1.0.0 is from November 15."
+requirements:
+  es: "Tu propia copia legal de Harvest Moon para SNES (EE. UU.), cuyo SHA-256 es 73a3aa87ddd5ce5df5ba51292316f42b6e128280179b0a1b11b4dcddc17d4163; el programa la pide la primera vez, la comprueba y la recuerda. Windows 10 u 11, macOS 11 o posterior, Linux x86_64 o Android 8 o posterior."
+  en: "Your own legal copy of Harvest Moon for SNES (USA), whose SHA-256 is 73a3aa87ddd5ce5df5ba51292316f42b6e128280179b0a1b11b4dcddc17d4163; the program asks for it the first time, checks it and remembers it. Windows 10 or 11, macOS 11 or later, x86_64 Linux, or Android 8 or later."
+tags:
+  - "65816"
+  - widescreen
+  - cheats
+  - build-android
+  - ai-assisted

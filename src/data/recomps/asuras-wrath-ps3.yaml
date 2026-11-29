@@ -1,0 +1,21 @@
+name: "Asura's Wrath (PS3)"
+games: [asuras-wrath]
+console: ps3
+status: playable
+repo: Redgrave961/Vajra
+originalDeveloper: "CyberConnect2"
+year: 2012
+toolchain: ps3recomp
+desc:
+  es: "Vajra: port no oficial para PC de Asura’s Wrath (PS3, versión europea BLES01227 con la actualización 1.02) por recompilación estática con ps3recomp, a código nativo x86-64 para Windows y Linux (AppImage, también en SteamOS y Steam Deck) con Vulkan. Su README dice que trae el juego completo. Añade fotogramas por segundo por encima de los 30 originales (limitados a la pantalla o sin límite), resolución de 1080p a 8K con sombras y efectos escalados, SMAA y filtrado anisótropo 16x, sonido envolvente 5.1 y 7.1, un menú de opciones de PC dentro del propio menú del juego (resolución, modo de pantalla, desenfoque de movimiento, profundidad de campo, teclas, ratón), teclado y ratón, con indicaciones propias para los eventos QTE, cambio automático entre mando de Xbox, PlayStation o Nintendo y teclado, vibración y sensores de movimiento, trofeos locales con avisos al estilo de PS3, Discord Rich Presence y logros de Recomp Achievements. La primera vez que se abre pide tu carpeta de juego o ISO descifrada y baja la actualización 1.02 y el firmware de PS3 desde los servidores de Sony, y descifra el EBOOT.BIN sin RPCS3. Los módulos del juego y del firmware se levantan en tu equipo con port/lift.py. El repositorio solo trae código propio, sin código ni recursos del juego. Licencia MIT. La 1.0.3 es del 24 de noviembre."
+  en: "Vajra: an unofficial PC port of Asura’s Wrath (PS3, the European release BLES01227 with update 1.02) by static recompilation with ps3recomp, to native x86-64 code for Windows and Linux (AppImage, also on SteamOS and the Steam Deck) with Vulkan. Its README says it brings the full game. It adds frame rates above the original 30 (display-matched or uncapped), resolution from 1080p to 8K with scaled shadows and effects, SMAA and 16x anisotropic filtering, 5.1 and 7.1 surround sound, a PC options menu inside the game’s own menu (resolution, display mode, motion blur, depth of field, keybindings, mouse), keyboard and mouse with tailored prompts for the QTEs, automatic switching between Xbox, PlayStation, or Nintendo gamepad and keyboard prompts, rumble and motion sensors, local trophies with PS3-style notifications, Discord Rich Presence, and Recomp Achievements. On first launch it asks for your game folder or decrypted ISO and downloads the 1.02 update and the PS3 firmware from Sony’s servers, and decrypts EBOOT.BIN without RPCS3. The game and firmware modules are lifted on your machine with port/lift.py. The repository holds only its own code, with no game code or assets. MIT license. Version 1.0.3 is from November 24."
+requirements:
+  es: "Tu propia copia de Asura’s Wrath europeo para PS3 (BLES01227): la carpeta del disco o una ISO descifrada, y opcionalmente el contenido descargable (.pkg y .rap). El programa baja por su cuenta la actualización 1.02 y el firmware de PS3 desde los servidores de Sony. Windows o Linux de 64 bits con Vulkan."
+  en: "Your own copy of the European Asura’s Wrath for PS3 (BLES01227): the disc folder or a decrypted ISO, and optionally the downloadable content (.pkg and .rap). The program itself downloads the 1.02 update and the PS3 firmware from Sony’s servers. 64-bit Windows or Linux with Vulkan."
+tags:
+  - powerpc
+  - action
+  - vulkan
+  - 60fps+
+  - widescreen
+  - static-recomp

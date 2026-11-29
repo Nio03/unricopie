@@ -1,0 +1,21 @@
+name: "Gravity Rush 2 (junminlee2004)"
+games: [gravity-rush-2]
+category: native-layer
+console: ps4
+status: playable
+repo: junminlee2004/GR2port
+originalDeveloper: "Japan Studio"
+year: 2017
+desc:
+  es: "GR2port: port nativo para PC (Windows y Linux) de Gravity Rush 2 (PS4). El código x86-64 del ejecutable original corre directamente en el procesador, sin emulación de CPU, y un runtime traduce las bibliotecas del firmware de la PS4 a llamadas del sistema nativas. Los gráficos no se emulan ni se recompilan: según su README, los pases de renderizado del juego se reconstruyeron uno a uno como código propio en Vulkan (cristal, sombras, contornos, deformadores, enemigos, mundo…), con shaders GLSL escritos a mano y otros recompilados a GLSL de los originales, y las tuberías se precompilan al arrancar para evitar tirones; la lógica del juego se parchea en memoria para mejoras de PC. Admite de 30 a 360 fps con la velocidad del juego intacta, de 544p a 8K, ultrapanorámico, 4:3, 3:2 y 16:10, HDR, FSR 3.1, FSR 4.1, DLSS y XeSS, un modo en línea completo, el modo foto con exportación y galería, la lista de trofeos (F1), campo de visión ajustable, mando y teclado reasignables, un preajuste para Steam Deck y un lanzador en los 31 idiomas de la consola; incluye los parches y los objetos de Halloween de GR2fork. El lanzador comprueba los cuatro archivos del volcado contra uno bueno por tamaño y SHA-256 (el archivo con la lista va en el repositorio, sin datos del juego) y rechaza los que difieren. Licencia GPL-2.0 o posterior. La v1.13 es del 22 de noviembre. Ni su README ni sus últimos 100 commits declaran el uso de IA."
+  en: "GR2port: a native PC port (Windows and Linux) of Gravity Rush 2 (PS4). The original executable’s x86-64 code runs directly on the processor, with no CPU emulation, and a runtime translates the PS4 firmware libraries into native system calls. The graphics are neither emulated nor recompiled: according to its README, the game’s render passes were rebuilt one by one as the port’s own Vulkan code (glass, shadows, contours, deformers, enemies, world…), with handwritten GLSL shaders and others recompiled to GLSL from the originals, and the pipelines are precompiled at boot to avoid stutter; the game logic is patched in memory for PC enhancements. It supports 30 to 360 fps with the game’s speed intact, 544p to 8K, ultrawide, 4:3, 3:2, and 16:10, HDR, FSR 3.1, FSR 4.1, DLSS, and XeSS, a full online mode, photo mode with export and a gallery, the trophy list (F1), an adjustable field of view, rebindable controller and keyboard, a Steam Deck preset, and a launcher in the console’s 31 languages; it includes GR2fork’s patches and Halloween items. The launcher checks the dump’s four archives against a good one by size and SHA-256 (the file with the list is in the repository, with no game data) and refuses those that differ. GPL-2.0 or later. Version 1.13 is from November 22. Neither its README nor its last 100 commits declare any AI use."
+requirements:
+  es: "Tu propio volcado de Gravity Rush 2 con la actualización 1.11 (obligatoria), de cualquier región (Asia, Europa, Estados Unidos o Japón); si lo tienes en PKG, su README remite a una guía en vídeo. Windows o Linux de 64 bits con una GPU con Vulkan 1.3 (NVIDIA de arquitectura Maxwell o posterior, AMD Polaris o posterior). Para 720p a 60 fps basta con una i5 3470 y una GTX 1050 de 2 GB; para 4K a 60, una Ryzen 5 1600 y una RTX 3060 de 8 GB."
+  en: "Your own dump of Gravity Rush 2 with update 1.11 (required), from any region (Asia, Europe, USA, or Japan); if you have it as a PKG, its README points to a video guide. 64-bit Windows or Linux with a Vulkan 1.3 GPU (NVIDIA Maxwell or newer, AMD Polaris or newer). For 720p at 60 fps an i5 3470 and a 2 GB GTX 1050 are enough; for 4K at 60, a Ryzen 5 1600 and an 8 GB RTX 3060."
+tags:
+  - x86
+  - vulkan
+  - action
+  - "60fps+"
+  - widescreen
+  - online
