@@ -1,0 +1,21 @@
+name: "Nekketsu Soccer Recomp"
+games: [nekketsu-koukou-dodgeball-bu-soccer-hen]
+console: nes
+status: playable
+repo: q8fft/Nekketsu-Soccer-Recomp
+homepage: https://athbistudio.pages.dev/
+originalDeveloper: "Technos Japan"
+year: 1990
+toolchain: nesrecomp
+desc:
+  es: "Versión nativa para Windows de Nekketsu Koukou Dodgeball-bu: Soccer-hen (Famicom, 1990), firmada por AthbiStudio y hecha con NESRecomp, de Matthew Stanley (mstan). Conserva los dibujos, las animaciones, la música, la física y los tiempos originales, sin la ralentización, el parpadeo ni los personajes que desaparecen del hardware antiguo; esos tres defectos se pueden volver a poner. Por defecto muestra la imagen original en 4:3 y se puede pasar a 16:9, 21:9 o 32:9, con más campo a la vista, a un movimiento suave de 60 imágenes por segundo y a pantalla completa. Los botones del teclado y del mando para dos jugadores y todos los ajustes están en una sola ventana, sin órdenes que escribir ni archivos que editar. Solo funciona con una ROM: la japonesa sin modificar; no sirven su secuela, Kunio-kun no Nekketsu Soccer League, ni Nintendo World Cup, la versión para otros países, ni los archivos traducidos o parcheados. El programa no incluye datos, gráficos, música ni código del juego: la primera vez prepara el juego a partir de tu copia en segundo plano, unos minutos, con un compilador que viene en el zip. Gratis para uso no comercial y sin poder venderse; el código fuente, publicado el 5 de diciembre, tiene los mismos términos, y NESRecomp es PolyForm Noncommercial. La 1.0 es del 4 de diciembre. 4 de sus 6 commits llevan a Claude como coautor."
+  en: "A native Windows version of Nekketsu Koukou Dodgeball-bu: Soccer-hen (Famicom, 1990), signed by AthbiStudio and made with NESRecomp, by Matthew Stanley (mstan). It keeps the original drawings, animations, music, physics, and timing, without the old hardware’s slowdown, flicker, and disappearing characters; those three can be turned back on. By default it shows the original 4:3 picture, and it can switch to 16:9, 21:9, or 32:9, showing more of the pitch, to smooth 60-pictures-a-second motion, and to full screen. Keyboard and gamepad buttons for two players and every setting live in a single window, with no commands to type and no files to edit. It works with one ROM only, the unmodified Japanese one; its sequel, Kunio-kun no Nekketsu Soccer League, Nintendo World Cup, the version made for other countries, and translated or patched files are not supported. The program includes no game data, graphics, music, or game code: the first time it prepares the game from your copy in the background, which takes a few minutes, using a compiler that comes in the zip. Free for noncommercial use and not to be sold; the source code, published on December 5, has the same terms, and NESRecomp is PolyForm Noncommercial. 1.0 is from December 4. 4 of its 6 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Nekketsu Koukou Dodgeball-bu: Soccer-hen, la versión japonesa sin modificar, como archivo .nes: 262.160 bytes con la cabecera de 16 bytes (CRC32 4E6E3334) o los 262.144 de los datos sin cabecera (SHA-1 ED8A0B142B42BB7571D97CA934AB58E7C3295716, que es lo que comprueba el programa); una copia correcta sin cabecera también sirve. Además, Windows 10 o posterior de 64 bits; no hace falta instalar nada más."
+  en: "Your own copy of Nekketsu Koukou Dodgeball-bu: Soccer-hen, the unmodified Japanese version, as an .nes file: 262,160 bytes with the 16-byte header (CRC32 4E6E3334) or the 262,144 bytes of game data without it (SHA-1 ED8A0B142B42BB7571D97CA934AB58E7C3295716, which is what the program checks); a correct copy without a header works too. Plus 64-bit Windows 10 or later; nothing else has to be installed."
+tags:
+  - "6502"
+  - widescreen
+  - "60fps+"
+  - sports
+  - ai-assisted

@@ -2,12 +2,19 @@ name: "Ace Combat 6: Fires of Liberation (sal063)"
 games: [ace-combat-6-fires-of-liberation]
 console: x360
 status: experimental
+takedown: true
 repo: sal063/AC6_recomp
 originalDeveloper: Namco / Project Aces
 toolchain: ReXGlue
+enrich: false
 desc:
-  es: "Port nativo del exclusivo de Xbox 360: arranca y permite jugar, con un motor gráfico en D3D12 o Vulkan. Cabe esperar errores, cierres inesperados y funciones que todavía faltan."
-  en: "Native port of the Xbox 360 exclusive: it boots and reaches gameplay, with a D3D12 or Vulkan renderer. Expect bugs, crashes, and missing features."
+  es: "Port nativo del exclusivo de Xbox 360: arranca y permite jugar, con un motor gráfico en D3D12 o Vulkan. Cabe esperar errores, cierres inesperados y funciones que todavía faltan. El 3 de diciembre de 2026 GitHub bloqueó el repositorio por un aviso DMCA de Bandai Namco."
+  en: "Native port of the Xbox 360 exclusive: it boots and reaches gameplay, with a D3D12 or Vulkan renderer. Expect bugs, crashes, and missing features. On December 3, 2026, GitHub blocked the repository after a DMCA notice from Bandai Namco."
 requirements:
   es: "El archivo default.xex y los datos extraídos de tu ISO de Ace Combat 6 (Xbox 360)."
   en: "The default.xex file and the game data extracted from your Ace Combat 6 ISO (Xbox 360)."
+links:
+  - label:
+      es: "Aviso DMCA de Bandai Namco (3 de diciembre de 2026)"
+      en: "Bandai Namco’s DMCA notice (December 3, 2026)"
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-03-bandai-namco.md

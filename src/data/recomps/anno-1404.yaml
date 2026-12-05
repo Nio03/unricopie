@@ -1,0 +1,21 @@
+name: "Anno 1404"
+games: [anno-1404, anno-1404-venice]
+console: pc
+status: experimental
+repo: Ecostack/Anno1404-Mac-Recomp
+originalDeveloper: "Related Designs / Blue Byte"
+year: 2009
+toolchain: recomp-kit
+desc:
+  es: "Recompilación estática de Anno 1404 y de su expansión Venecia a aplicaciones nativas de macOS para los Mac con Apple silicon: un traductor convierte el código x86 de 32 bits de los ejecutables de Windows de la versión de GOG en C, que se compila para arm64, y un entorno de ejecución (Win32, Direct3D 9 sobre Metal, el sonido Miles y el vídeo Bink) lo hace funcionar, sin emulador, Wine ni Windows. Está montada sobre recomp-kit, de veritr1x. Solo sirve una versión del juego: Anno 1404 Gold Edition de GOG, el instalador sin conexión 2.01 v3 (82734), que trae el juego base y Venecia; el conversor comprueba las sumas de cada archivo y rechaza lo demás, incluida la History Edition (Ubisoft Connect y Steam) y los discos. El repositorio no trae archivos del juego: las tablas de funciones solo guardan direcciones y la conversión corre en tu Mac, con una sola orden que extrae el instalador, traduce y compila cada juego (unos 30 minutos y 5 GB por juego) y empaqueta las apps. No hay versiones publicadas: se compila, y las apps resultantes no se comparten porque llevan código traducido del ejecutable. Las apps van firmadas ad hoc, sin notarizar, y leen los datos del juego de la carpeta de instalación que extrajo la conversión. El README avisa de que la conversión automática no demuestra por sí sola que el juego se pueda jugar; solo da como roto el multijugador de Venecia. Licencia MIT. El único commit propio de su autor es del 28 de noviembre."
+  en: "A static recompilation of Anno 1404 and its Venice expansion into native macOS apps for Apple silicon Macs: a translator turns the 32-bit x86 code of the GOG version’s Windows executables into C, which is compiled for arm64, and a runtime (Win32, Direct3D 9 on Metal, Miles sound, and Bink video) makes it run, with no emulator, Wine, or Windows. It is built on veritr1x’s recomp-kit. Only one version of the game works: GOG’s Anno 1404 Gold Edition, offline installer 2.01 v3 (82734), which holds the base game and Venice; the converter checks the hash of every file and refuses anything else, including the History Edition (Ubisoft Connect and Steam) and retail discs. The repository holds no game files: its function tables hold only addresses, and the conversion runs on your Mac, with a single command that extracts the installer, translates and compiles each game (about 30 minutes and 5 GB per game), and packages the apps. There are no releases: you build it, and the resulting apps aren’t meant to be shared because they carry code translated from the executable. The apps are ad hoc signed, not notarized, and read the game data from the installation folder the conversion extracted. The README warns that the automatic conversion alone doesn’t prove the game can be played; it lists only Venice’s multiplayer as not working. MIT license. Its author’s only commit is from November 28."
+requirements:
+  es: "Tu propia copia de Anno 1404 Gold Edition de GOG: el instalador sin conexión de la versión 2.01 v3 (82734), con su .exe de 866.968 bytes y el archivo -1.bin, o una instalación ya extraída cuyos tres archivos (Anno4.exe, Addon.exe y bin/granny2.dll) coincidan con las sumas SHA-256 del README. No sirven la History Edition (Ubisoft Connect ni Steam), los discos ni otras compilaciones de GOG. Además, un Mac con Apple silicon, las Command Line Tools de Xcode, Homebrew con python@3.13 e innoextract, y unos 20 GB libres: el juego extraído (3,5 GB) y las dos compilaciones."
+  en: "Your own copy of GOG’s Anno 1404 Gold Edition: the offline installer for version 2.01 v3 (82734), with its 866,968-byte .exe and the -1.bin file, or an already extracted installation whose three files (Anno4.exe, Addon.exe, and bin/granny2.dll) match the SHA-256 sums in the README. The History Edition (Ubisoft Connect or Steam), retail discs, and other GOG builds don’t work. Plus an Apple silicon Mac, the Xcode Command Line Tools, Homebrew with python@3.13 and innoextract, and about 20 GB free: the extracted game (3.5 GB) and the two builds."
+tags:
+  - x86
+  - metal
+  - simulation
+links:
+  - label: "recomp-kit (veritr1x)"
+    url: https://github.com/veritr1x/recomp-kit
