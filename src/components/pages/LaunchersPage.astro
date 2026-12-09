@@ -1,13 +1,16 @@
 ---
 import CatalogView from "./CatalogView.astro";
 import { getToolItems } from "../../lib/catalog";
-import { t, type Lang } from "../../i18n";
+import { t, localePath, type Lang } from "../../i18n";
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const items = await getToolItems(lang);
+// Launchers de otros que leen el catálogo de Recompendium (los datos abiertos, CC BY-SA).
+// Native Hub fue el primero (issue #109, 9-12-2026).
+const usan = [{ name: "Native Hub", href: localePath(lang, "tool/native-hub") }];
 ---
 
 <CatalogView
@@ -16,4 +19,17 @@ const items = await getToolItems(lang);
   h1={t(lang, "launchers.title")}
   tagline={t(lang, "launchers.intro")}
   countTmpl={t(lang, "count.toolsOf")}
-/>
+>
+  <aside class="usan-catalogo">
+    <b>{t(lang, "launchers.usanTitulo")}</b>
+    <span>
+      {usan.map((u, i) => (<>{i > 0 && " · "}<a href={u.href}>{u.name}</a></>))}
+      {" · "}<a href={localePath(lang, "datos")}>{t(lang, "launchers.usanDatos")}</a>
+    </span>
+  </aside>
+</CatalogView>
+
+<style>
+  .usan-catalogo { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; font-size: 14px; color: var(--ink-2); border-left: 3px solid var(--gold); padding: 6px 0 6px 12px; }
+  .usan-catalogo b { color: var(--ink); }
+</style>

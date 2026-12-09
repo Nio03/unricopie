@@ -1,0 +1,104 @@
+---
+// «Datos abiertos»: documenta /datos/catalogo.json (src/pages/datos/catalogo.json.js), su licencia y
+// quién lo usa. Ruta /es/datos/ y /en/datos/.
+import Base from "../../layouts/Base.astro";
+import { localePath, type Lang } from "../../i18n";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const es = lang === "es";
+const L = (p: string) => localePath(lang, p);
+const URL_JSON = "https://recompendium.com/datos/catalogo.json";
+
+// Campo, tipo y qué es, en los dos idiomas.
+const campos: [string, string, string, string][] = [
+  ["id", "texto", "Identificador estable: la colección y el archivo de la ficha (recomps/zelda-majoras-mask). No cambia aunque cambie el nombre del juego o del proyecto.", "Stable identifier: the collection and the entry’s file (recomps/zelda-majoras-mask). It doesn’t change even if the game’s or the project’s name does."],
+  ["tipo", "texto", "recomp, port, decomp, mod o tool.", "recomp, port, decomp, mod, or tool."],
+  ["nombre", "texto", "El nombre de la ficha, con el autor entre paréntesis si el juego tiene varias del mismo tipo.", "The entry’s name, with the author in parentheses when the game has several of the same type."],
+  ["juegos", "lista", "Los juegos del proyecto: id del registro de juegos y nombre.", "The project’s games: game registry id and name."],
+  ["consolas", "lista", "Plataforma original (pc, n64, ps2, switch…); las herramientas pueden tener varias.", "Original platform (pc, n64, ps2, switch…); tools can have several."],
+  ["repo", "texto", "El repositorio oficial, como owner/repo.", "The official repository, as owner/repo."],
+  ["forja", "texto", "Dónde está el repositorio: github, o vacío si es otra dirección.", "Where the repository lives: github, or empty for any other address."],
+  ["autor", "texto", "Autor del proyecto. Si el repositorio original desapareció y se enlaza una copia, sigue siendo el autor original.", "The project’s author. If the original repository vanished and a copy is linked, it stays the original author."],
+  ["estado", "texto", "Recomps y ports: experimental, playable o fully. Herramientas y mods: experimental, beta, usable o stable.", "Recomps and ports: experimental, playable, or fully. Tools and mods: experimental, beta, usable, or stable."],
+  ["retirado", "sí/no", "Retirado por un aviso legal (DMCA). La ficha se queda, con el aviso enlazado: no lo instales ni lo enlaces.", "Taken down by a legal notice (DMCA). The entry stays, with the notice linked: don’t install or link it."],
+  ["abandonado", "sí/no", "Su autor lo archivó o anunció que lo deja.", "Its author archived it or announced they’re stopping."],
+  ["sin_enlace", "sí/no", "No enlazamos el repositorio (por ejemplo, proyectos de Switch 2 que todavía no cumplen la regla).", "We don’t link the repository (for example, Switch 2 projects that don’t meet the rule yet)."],
+  ["categoria", "texto", "Ports: decomp-port, fan-remake, native-layer, game-engine o source-port. Herramientas y mods: su clase.", "Ports: decomp-port, fan-remake, native-layer, game-engine, or source-port. Tools and mods: their kind."],
+  ["desc, requisitos", "es / en", "La descripción y lo que hace falta para jugar, en español y en inglés.", "The description and what you need to play, in Spanish and English."],
+  ["version, fecha_version, estrellas", "", "La última release en GitHub, su fecha y las estrellas, refrescadas a diario.", "The latest GitHub release, its date, and the stars, refreshed daily."],
+  ["actualizado", "fecha", "El último cambio de la ficha.", "The entry’s last change."],
+  ["sistemas", "lista", "Solo si Unricopie lo instala: windows, linux, macos.", "Only if Unricopie installs it: windows, linux, macos."],
+  ["url, portada", "", "La ficha en los dos idiomas y la portada del juego (de IGDB).", "The entry in both languages and the game’s cover (from IGDB)."],
+];
+---
+
+<Base
+  lang={lang}
+  title={es ? "Datos abiertos — Recompendium" : "Open data — Recompendium"}
+  description={es
+    ? "El catálogo de Recompendium en un archivo JSON, con licencia CC BY-SA 4.0: recomps, ports, decompilaciones, mods y herramientas, para usarlo en un launcher o en cualquier otro proyecto."
+    : "Recompendium’s catalog as a JSON file, under CC BY-SA 4.0: recomps, ports, decompilations, mods, and tools, to use in a launcher or any other project."}
+>
+  <main class="wrap detail texto">
+    <div class="crumb"><a href={L("")}>{es ? "← Catálogo" : "← Catalog"}</a></div>
+    <h1>{es ? "Datos abiertos" : "Open data"}</h1>
+    <p class="lead">
+      {es
+        ? "Todo el catálogo en un solo archivo JSON, para que lo use quien quiera: un launcher, una web o un estudio. Las fichas son CC BY-SA 4.0: puedes usarlas, cambiarlas y redistribuirlas citando a Recompendium y compartiendo lo que hagas con la misma licencia."
+        : "The whole catalog in a single JSON file, for anyone to use: a launcher, a website, or a study. The entries are CC BY-SA 4.0: you can use, change, and redistribute them as long as you credit Recompendium and share what you make under the same license."}
+    </p>
+    <p class="datos-url"><code>{URL_JSON}</code></p>
+
+    <div class="sec-h"><h2>{es ? "Cómo citarlo" : "How to credit it"}</h2></div>
+    <p class="about-copy">
+      {es ? (
+        <>Basta con algo así, visible donde se usen los datos: «Datos de <a href="https://recompendium.com">Recompendium</a>, bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>». Si cambias los datos, dilo. Las portadas son de <a href="https://www.igdb.com">IGDB</a>, que pide su propia atribución.</>
+      ) : (
+        <>Something like this is enough, visible wherever the data is used: “Data from <a href="https://recompendium.com">Recompendium</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>”. If you change the data, say so. The covers come from <a href="https://www.igdb.com">IGDB</a>, which asks for its own credit.</>
+      )}
+    </p>
+
+    <div class="sec-h"><h2>{es ? "Cada cuánto cambia" : "How often it changes"}</h2></div>
+    <p class="about-copy">
+      {es
+        ? "Se regenera con cada actualización del sitio, y los datos de GitHub (estrellas y versiones) se refrescan a diario. El servidor envía ETag y Last-Modified: con una petición condicional, la mayoría de las veces la respuesta es «no ha cambiado», sin bajar el archivo. Te pedimos leerlo como mucho una vez al día por usuario."
+        : "It’s rebuilt on every site update, and the GitHub data (stars and versions) is refreshed daily. The server sends ETag and Last-Modified: with a conditional request, most answers are “not modified”, without downloading the file. Please read it at most once a day per user."}
+    </p>
+
+    <div class="sec-h"><h2>{es ? "Qué trae cada entrada" : "What each entry holds"}</h2></div>
+    <p class="about-copy">
+      {es
+        ? "En la raíz, formato (la versión del esquema, hoy 1: si un cambio rompe algo, sube), generado, licencia, atribucion, total y entradas."
+        : "At the root: formato (the schema version, 1 today: it goes up if a change breaks anything), generado, licencia, atribucion, total, and entradas."}
+    </p>
+    <table class="datos-campos">
+      <tbody>
+        {campos.map(([c, tipo, des, den]) => (
+          <tr><th><code>{c}</code>{tipo && <small>{tipo === "texto" && !es ? "text" : tipo === "lista" && !es ? "list" : tipo === "sí/no" && !es ? "yes/no" : tipo === "fecha" && !es ? "date" : tipo}</small>}</th><td>{es ? des : den}</td></tr>
+        ))}
+      </tbody>
+    </table>
+
+    <div class="sec-h"><h2>{es ? "Quién lo usa" : "Who uses it"}</h2></div>
+    <p class="about-copy">
+      {es ? (
+        <><a href={L("tool/native-hub")}>Native Hub</a>, un launcher para Windows, Linux y macOS que reúne los proyectos del catálogo y los instala desde sus releases oficiales. Si usas los datos en otro proyecto, <a href={L("autores")}>cuéntanoslo</a> y lo añadimos aquí.</>
+      ) : (
+        <><a href={L("tool/native-hub")}>Native Hub</a>, a launcher for Windows, Linux, and macOS that gathers the catalog’s projects and installs them from their official releases. If you use the data in another project, <a href={L("autores")}>tell us</a> and we’ll add it here.</>
+      )}
+    </p>
+  </main>
+</Base>
+
+<style>
+  .datos-url code { font-size: 15px; padding: 8px 12px; display: inline-block; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); word-break: break-all; }
+  .datos-campos { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 14px; }
+  .datos-campos th, .datos-campos td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  .datos-campos th { white-space: nowrap; width: 1%; }
+  .datos-campos th small { display: block; color: var(--ink-2); font-weight: 400; font-size: 12px; margin-top: 2px; }
+  .datos-campos td { color: var(--ink-2); line-height: 1.5; }
+  @media (max-width: 640px) { .datos-campos th { white-space: normal; } }
+</style>
