@@ -1,8 +1,9 @@
 name: Ratatouille
 games: [ratatouille]
 console: gamecube
-repo: ZounaModding/RatDecomp
+repo: Mhanna112-code/RatDecomp
+author: ZounaModding
 decomp: ZounaModding/RatDecomp
 desc:
-  es: "Decompilación en curso de Ratatouille para GameCube. Solo es compatible con la Rev 0 estadounidense (GLLE78)."
-  en: "Work-in-progress decompilation of Ratatouille for GameCube. Only the US Rev 0 (GLLE78) is supported."
+  es: "Decompilación en curso de Ratatouille para GameCube. Solo es compatible con la Rev 0 estadounidense (GLLE78). El repositorio original, ZounaModding/RatDecomp, ya no existe: se enlaza la copia de Mhanna112-code, que conserva su historia hasta el 14 de abril (casi todos los commits son de SamuraiOndo y 0x5abe) y no tiene versiones publicadas."
+  en: "Work-in-progress decompilation of Ratatouille for GameCube. Only the US Rev 0 (GLLE78) is supported. The original repository, ZounaModding/RatDecomp, no longer exists: this links Mhanna112-code’s copy, which keeps its history up to April 14 (almost all commits are by SamuraiOndo and 0x5abe) and has no releases."

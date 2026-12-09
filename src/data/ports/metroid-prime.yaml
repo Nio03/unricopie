@@ -3,7 +3,8 @@ games: [metroid-prime]
 category: decomp-port
 console: gamecube
 status: playable
-repo: Odrannnn/MetroidPrimePort
+repo: Tokaroy/MetroidPrimePort
+author: Odrannnn
 decomp: PrimeDecomp/prime
 originalDeveloper: Retro Studios
 year: 2002
@@ -11,8 +12,8 @@ forkOf:
   label: PrimeDecomp/prime
   url: https://github.com/PrimeDecomp/prime
 desc:
-  es: "Port nativo para Linux, Windows y Android compilado directamente del código decompilado por PrimeDecomp, que tiene su propia ficha en el catálogo, y renderizado con Aurora sobre SDL3 y WebGPU. Sin emulador de por medio. Añade modo 4:3, 16:9 o adaptado a la ventana, con el HUD extendido hasta los bordes y los menús, la pausa y el mapa con la relación de aspecto corregida."
-  en: "Native Linux, Windows, and Android port compiled straight from the source decompiled by PrimeDecomp, which has its own catalog entry, and rendered through Aurora on SDL3 and WebGPU. No emulator involved. It adds 4:3, 16:9, or window-following widescreen, with the HUD spread to the edges and the menus, pause, and map screens aspect-corrected."
+  es: "Port nativo para Linux, Windows y Android compilado directamente del código decompilado por PrimeDecomp, que tiene su propia ficha en el catálogo, y renderizado con Aurora sobre SDL3 y WebGPU. Sin emulador de por medio. Añade modo 4:3, 16:9 o adaptado a la ventana, con el HUD extendido hasta los bordes y los menús, la pausa y el mapa con la relación de aspecto corregida. El repositorio original, Odrannnn/MetroidPrimePort, ya no existe (la cuenta de su autor desapareció): se enlaza la copia de Tokaroy, un archivo hecho el 16 de noviembre a partir de una instantánea de Software Heritage, sin la historia de commits, sin versiones publicadas y sin mantenimiento."
+  en: "Native Linux, Windows, and Android port compiled straight from the source decompiled by PrimeDecomp, which has its own catalog entry, and rendered through Aurora on SDL3 and WebGPU. No emulator involved. It adds 4:3, 16:9, or window-following widescreen, with the HUD spread to the edges and the menus, pause, and map screens aspect-corrected. The original repository, Odrannnn/MetroidPrimePort, no longer exists (its author’s account disappeared): this links Tokaroy’s copy, an archive made on November 16 from a Software Heritage snapshot, without the commit history, with no releases, and unmaintained."
 requirements:
   es: "Tu propia imagen de disco de Metroid Prime (GameCube, GM8E01_00, versión estadounidense 1.00)."
   en: "Your own Metroid Prime disc image (GameCube, GM8E01_00, US version 1.00)."

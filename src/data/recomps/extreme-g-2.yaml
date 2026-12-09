@@ -2,11 +2,11 @@ name: Extreme-G 2
 games: [extreme-g-2]
 console: n64
 status: experimental
-repo: Darkluiside305/Extreme-G-2-Recompilation-
+repo: Darkluiside305/Extreme-G-2-Recompilation
 toolchain: N64Recomp
 desc:
-  es: "Recompilación estática de Extreme-G 2 (XG2) para PC. Permite correr carreras a 30 fps con la física original; el audio y la cámara todavía están incompletos."
-  en: "Static recompilation of Extreme-G 2 (XG2) for PC. It runs races at 30 fps with the original physics; audio and the camera are still incomplete."
+  es: "Recompilación estática de Extreme-G 2 (XG2) para PC. Permite correr carreras a 30 fps con la física original; el audio y la cámara todavía están incompletos. El proyecto se mudó a Darkluiside305/Extreme-G-2-Recompilation. El repositorio sube el código C generado a partir del juego (RecompOutput) y un desensamblado del código del programa como referencia (disasm_full); no trae la ROM ni recursos del juego."
+  en: "Static recompilation of Extreme-G 2 (XG2) for PC. It runs races at 30 fps with the original physics; audio and the camera are still incomplete. The project moved to Darkluiside305/Extreme-G-2-Recompilation. The repository holds the C code generated from the game (RecompOutput) and a disassembly of the program code as reference (disasm_full); it carries no ROM or game assets."
 requirements:
   es: Una ROM de Extreme-G 2 (N64, .z64).
   en: An Extreme-G 2 ROM (N64, .z64).
