@@ -1,0 +1,27 @@
+name: "Scooby-Doo! Night of 100 Frights (FrightWorks)"
+games: [scooby-doo-night-of-100-frights]
+console: gamecube
+status: playable
+repo: FrightWorks/FrightWorks-no100f
+homepage: https://frightworks.dev/games/no100f/
+forkOf:
+  label: josiahg2502-glitch/Scooby-Doo-Refrightened
+  url: https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened
+author: "FrightWorks (Loneranger419)"
+originalDeveloper: Heavy Iron Studios
+year: 2002
+toolchain: Wiicompiled
+desc:
+  es: "FrightWorks: Night of 100 Frights: versión nativa para Windows y Linux (beta) de Scooby-Doo! Night of 100 Frights (GameCube, 2002), sin emulador: el código PowerPC se recompila por adelantado a C++ con WiiCompiled y los gráficos, el sonido y las llamadas al sistema de la consola están reimplementados. Continúa Scooby-Doo: Refrightened, de JosiahG, también en el catálogo, del que se separó el 31 de octubre y cuya numeración de versiones sigue; sus partidas y ajustes se traen. Ofrece hasta 4K en pantalla panorámica real (16:9, completa o cinematográfica 2.39:1) o el 4:3 original, 30 o 60 fps, MSAA y HDR, con los menús, el menú de pausa y los iconos del mapa redibujados nítidos. Suma desenfoque de movimiento y contornos de dibujo animado, y de forma experimental oclusión ambiental, resplandor e interpolación de fotogramas a 120 o 180 fps. Mandos y teclado con controles reasignables y botones en pantalla que siguen a tu mando de Xbox, PlayStation o Nintendo. Guarda en tarjetas de memoria de GameCube y añade logros, un cronómetro para speedruns y el estado en Discord. Admite mods que sustituyen archivos o texturas, y mods de parche que añaden cosas a un nivel sin repartir datos del juego. Los paquetes de texturas HD son opcionales y se descargan al elegirlos: Scooby-HD, de dogerki, publicado en los foros de Dolphin, y otro de menús. De tu propio disco de PS2 o Xbox puede tomar las escenas en directo y, del de Xbox, texturas sin comprimir y sonido sin siseo. Se instala con un instalador, un zip portátil, un AppImage, el FrightWorks Launcher o RecompLauncher. La 1.0.3, del 1 de noviembre, fue la primera; la 1.3.0, del 7 de diciembre, es la última. Licencia GPL-3.0; su README dice que el repositorio no contiene código ni recursos del juego. Su autor indica que se hizo con ayuda de IA, y el repositorio publica guías para agentes de IA (.agents/REPO.md); sus commits no llevan a una IA como coautora."
+  en: "FrightWorks: Night of 100 Frights: a native version for Windows and Linux (beta) of Scooby-Doo! Night of 100 Frights (GameCube, 2002), with no emulator: the PowerPC code is recompiled ahead of time to C++ with WiiCompiled, and the console’s graphics, audio, and system calls are reimplemented. It continues Scooby-Doo: Refrightened by JosiahG, also in the catalog, which it split off from on October 31 and whose version numbers it carries on; its saves and settings are brought over. It offers up to 4K in true widescreen (16:9, fill, or cinematic 2.39:1) or the original 4:3, 30 or 60 fps, MSAA, and HDR, with the menus, the pause menu, and the map icons redrawn sharp. It adds motion blur and cartoon ink outlines, and, as experimental options, ambient occlusion, bloom, and frame interpolation to 120 or 180 fps. Controllers and keyboard with rebindable controls, and on-screen prompts that match your Xbox, PlayStation, or Nintendo controller. It saves to GameCube memory cards and adds achievements, a speedrun timer, and Discord status. It supports mods that replace game files or textures, and patch mods that add things to a level without sharing game data. HD texture packs are optional and downloaded when you choose them: Scooby-HD by dogerki, published on the Dolphin forums, and a menu pack. From your own PS2 or Xbox disc it can take the live cutscenes and, from the Xbox disc, uncompressed textures and hiss-free sound. It installs with a setup program, a portable zip, an AppImage, the FrightWorks Launcher, or RecompLauncher. 1.0.3, from November 1, was the first; 1.3.0, from December 7, is the latest. GPL-3.0 license; its README says the repository contains no game code or assets. Its author says it was made with AI assistance, and the repository publishes guides for AI agents (.agents/REPO.md); its commits do not list an AI as co-author."
+requirements:
+  es: "Tu propio volcado de Scooby-Doo! Night of 100 Frights para GameCube, versión estadounidense 1.01 (GIHE78, revisión 1), como .iso, .gcm o .ciso (no sirven .rvz, .gcz, .wia ni NKit). Opcional: tu disco de PS2 o Xbox, como .iso, para las extras. Además, Windows 10 u 11 de 64 bits, o Linux x86_64 con glibc 2.34 o posterior y Vulkan (beta)."
+  en: "Your own dump of Scooby-Doo! Night of 100 Frights for GameCube, US release 1.01 (GIHE78, revision 1), as an .iso, .gcm, or .ciso (.rvz, .gcz, .wia, and NKit don’t work). Optional: your PS2 or Xbox disc, as an .iso, for the extras. Plus 64-bit Windows 10 or 11, or x86_64 Linux with glibc 2.34 or later and Vulkan (beta)."
+tags:
+  - powerpc
+  - widescreen
+  - 60fps+
+  - mods
+  - hd-assets
+  - auto-update
+  - ai-assisted
