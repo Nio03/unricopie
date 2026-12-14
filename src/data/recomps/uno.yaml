@@ -1,0 +1,21 @@
+name: "UNO"
+games: [uno]
+console: x360
+status: fully
+repo: BlashtedPC/Uno-2006-Xbox-360-Recompilation
+author: "Blashted"
+originalDeveloper: "Carbonated Games"
+year: 2006
+toolchain: ReXGlue
+desc:
+  es: "Recompilación a PC de UNO (2006), el clásico de Xbox Live Arcade de Carbonated Games, hecha con ReXGlue. El repositorio no publica código fuente: solo contiene el README, dos imágenes y un manifiesto, y la release trae el ejecutable ya compilado (uno_2006.exe), su preparador (uno_2006_prepare.exe) y las bibliotecas del entorno de ejecución. Por eso lleva la etiqueta de código cerrado. Se juega contra bots en local o en línea, con emparejamiento, partidas propias y salas clasificatorias, y con tablas de puntuación y los logros originales a través de RexLiveless, que también recupera la Guía de Xbox 360 con perfiles, amigos y mensajes. Añade niveles y rangos de prestigio, desafíos de fin de semana, cosméticos, webcam, música propia, el DLC oficial si lo tienes, mods de mazos, resoluciones hasta 8K, HDR y opciones para daltonismo. La release no trae datos del juego ni su actualización: los toma de tu copia. El README declara que se hizo con ayuda de herramientas de IA de Codex."
+  en: "A PC recompilation of UNO (2006), Carbonated Games’ Xbox Live Arcade classic, made with ReXGlue. The repository doesn’t publish source code: it only holds the README, two images, and a manifest, and the release carries the already compiled executable (uno_2006.exe), its preparation tool (uno_2006_prepare.exe), and the runtime libraries. For that reason it carries the closed-source tag. It plays against bots locally or online, with matchmaking, custom matches, and ranked lobbies, and with leaderboards and the original achievements through RexLiveless, which also brings back the Xbox 360 Guide with profiles, friends, and messages. It adds levels and prestige ranks, weekend challenges, cosmetics, webcam, custom music, the official DLC if you own it, deck mods, resolutions up to 8K, HDR, and color-vision options. The release includes no game data or its update: it takes them from your copy. The README states that it was made with the help of Codex AI tools."
+requirements:
+  es: "Tu propia copia de UNO para Xbox 360 (el archivo del juego) y el archivo de su actualización de título 5. Windows 10 de 64 bits o posterior."
+  en: "Your own copy of UNO for Xbox 360 (the game file) and the file of its Title Update 5. 64-bit Windows 10 or later."
+tags:
+  - powerpc
+  - closed-source
+  - online
+  - multiplayer
+  - ai-assisted

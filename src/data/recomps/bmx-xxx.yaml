@@ -1,0 +1,23 @@
+name: "BMX XXX (BMX After Dark)"
+games: [bmx-xxx]
+console: xbox
+status: fully
+repo: AsukaNeo/bmx-after-dark
+author: "AsukaNeo"
+originalDeveloper: "Z-Axis"
+year: 2002
+toolchain: xboxrecomp
+desc:
+  es: "BMX After Dark es una recompilación estática de BMX XXX (Xbox original, 2002), el juego de BMX para adultos de Z-Axis, a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. La versión 1.0.0, del 13 de diciembre, juega el Hardcore Tour en sus ocho niveles a 60 FPS, guarda y carga la carrera y deja recorrer libremente cualquier nivel. Dibuja con Vulkan (o Direct3D 11) hasta 8 veces la resolución de la Xbox, en panorámico (16:9, 16:10 y 21:9) con campo de visión ajustable, SMAA o FXAA, AMD FSR 1, HUD escalado, shaders de RetroArch y generación de fotogramas. Con tus discos de Aggressive Inline y Dave Mirra Freestyle BMX 2 añade sus niveles y su música, todavía en beta. En panorámico, las pantallas de objetivos salen estiradas, y el editor de parques y el multijugador no se han probado. No tiene juego en línea. El README declara que usó IA (Claude) como ayuda en el desarrollo."
+  en: "BMX After Dark is a static recompilation of BMX XXX (original Xbox, 2002), Z-Axis’s adults-only BMX game, into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. Version 1.0.0, from December 13, plays the Hardcore Tour on all eight levels at 60 FPS, saves and loads the career, and lets you free ride any level. It renders with Vulkan (or Direct3D 11) at up to 8x the Xbox resolution, in widescreen (16:9, 16:10, and 21:9) with a field of view setting, SMAA or FXAA, AMD FSR 1, HUD upscaling, RetroArch shaders, and frame generation. With your discs of Aggressive Inline and Dave Mirra Freestyle BMX 2 it adds their levels and music, still in beta. In widescreen the level goal screens are stretched, and the park editor and multiplayer haven’t been tested. It has no online play. The README states that AI (Claude) assisted the development."
+requirements:
+  es: "Tu propio BMX XXX para la Xbox original, la versión norteamericana (versión 1), como imagen .iso o con sus archivos (default.xbe y la carpeta media). Opcionales, para los niveles extra: tus copias norteamericanas de Aggressive Inline y Dave Mirra Freestyle BMX 2. Windows 10 u 11 de 64 bits con Vulkan 1.3 o Direct3D 11."
+  en: "Your own BMX XXX for the original Xbox, the North American release (version 1), as an .iso image or its files (default.xbe and the media folder). Optional, for the extra levels: your North American copies of Aggressive Inline and Dave Mirra Freestyle BMX 2. 64-bit Windows 10 or 11 with Vulkan 1.3 or Direct3D 11."
+tags:
+  - x86
+  - static-recomp
+  - sports
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

@@ -1,0 +1,22 @@
+name: "Sega GT Online (AgesGT Offline)"
+games: [sega-gt-online]
+console: xbox
+status: fully
+repo: AsukaNeo/agesgt-offline
+author: "AsukaNeo"
+originalDeveloper: "WOW Entertainment"
+year: 2003
+toolchain: xboxrecomp
+desc:
+  es: "AgesGT Offline es una recompilación estática de Sega GT Online (Xbox original) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. Como Xbox Live ya no existe, conserva todo lo que funciona sin conexión. La versión 1.0.0, del 13 de diciembre, juega las carreras rápidas (Quick Battle) y la carrera a 60 FPS estables, o a más si quieres. Dibuja con Direct3D 11 (o Vulkan, desde los ajustes) hasta 8 veces la resolución de la Xbox, con la iluminación y los reflejos de los coches, SMAA o FXAA, AMD FSR 1 y HUD escalado. Todavía faltan las sombras de los coches, y el modo panorámico está oculto porque el juego no arranca con él. Solo se ha probado con una NVIDIA GeForce RTX 5080. El README declara que usó IA (Claude) como ayuda en el desarrollo."
+  en: "AgesGT Offline is a static recompilation of Sega GT Online (original Xbox) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. Since Xbox Live is gone, it keeps everything that works offline. Version 1.0.0, from December 13, plays Quick Battle races and the career at a steady 60 FPS, or higher if you want. It renders with Direct3D 11 (or Vulkan, from the settings) at up to 8x the Xbox resolution, with the cars’ lighting and reflections, SMAA or FXAA, AMD FSR 1, and HUD upscaling. Car shadows are still missing, and widescreen is hidden because the game won’t start with it. It has only been tested on an NVIDIA GeForce RTX 5080. The README states that AI (Claude) assisted the development."
+requirements:
+  es: "Tu propio Sega GT Online para la Xbox original, la versión norteamericana (default.xbe con SHA-1 4e074f964a653c17e105ba578d40b06b0af53f92), como imagen .iso o con sus archivos; solo funciona esa versión. Windows 10 u 11 de 64 bits con Direct3D 11."
+  en: "Your own Sega GT Online for the original Xbox, the North American release (default.xbe with SHA-1 4e074f964a653c17e105ba578d40b06b0af53f92), as an .iso image or its files; only that release works. 64-bit Windows 10 or 11 with Direct3D 11."
+tags:
+  - x86
+  - static-recomp
+  - racing
+  - 60fps+
+  - vulkan
+  - ai-assisted

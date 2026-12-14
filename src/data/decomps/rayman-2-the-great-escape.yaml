@@ -1,0 +1,13 @@
+name: "Rayman 2: The Great Escape"
+games: [rayman-2-the-great-escape]
+console: pc
+repo: Torisutan/rayman2-pc-decomp
+desc:
+  es: "Decompilación de la versión de PC de Rayman 2: The Great Escape (el Rayman2.exe de la edición de GOG, MD5 ef4954015d8b67e3534c9dc40ca3ad6e), que busca un código en C que reconstruya un Rayman2.exe idéntico byte a byte con las herramientas originales (MSVC 5.0 SP3 y LINK 5.10). Según el recuento del 14 de diciembre, las 3102 funciones del juego ya tienen código en C y 2707 (el 87,3 %) son idénticas byte a byte. También reconstruye las cuatro DLL que carga el juego: los renderizadores de Direct3D 6 y de 3dfx Voodoo y los dos controladores de sonido. El programa entero se compila, se enlaza y funciona, pero todavía no es idéntico al original. El repositorio no trae datos ni ejecutables del juego. De ella sale el port del mismo autor, rayman2-pc-sdl."
+  en: "A decompilation of the PC version of Rayman 2: The Great Escape (the Rayman2.exe of the GOG release, MD5 ef4954015d8b67e3534c9dc40ca3ad6e), aiming for C source that rebuilds a byte-identical Rayman2.exe with the original toolchain (MSVC 5.0 SP3 and LINK 5.10). According to the December 14 census, all 3,102 game functions already have C source and 2,707 (87.3%) are byte-identical. It also rebuilds the four DLLs the game loads: the Direct3D 6 and 3dfx Voodoo renderers and the two sound drivers. The whole program builds, links, and runs, but it isn’t identical to the original yet. The repository includes no game data or executables. The same author’s port, rayman2-pc-sdl, is built from it."
+tags:
+  - x86
+  - matching
+links:
+  - label: "rayman2-pc-sdl"
+    url: https://github.com/Torisutan/rayman2-pc-sdl

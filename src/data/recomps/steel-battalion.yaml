@@ -1,0 +1,20 @@
+name: "Steel Battalion (Titanium Legion)"
+games: [steel-battalion]
+console: xbox
+status: experimental
+repo: AsukaNeo/titanium-legion
+author: "AsukaNeo"
+originalDeveloper: "Capcom Production Studio 4"
+year: 2002
+toolchain: xboxrecomp
+desc:
+  es: "Titanium Legion es una recompilación estática de Steel Battalion (Xbox original, 2002) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. Es una vista previa en prealfa (su única release es la v0.1.0-prealpha, del 3 de noviembre): según el README, la campaña y la primera misión se juegan con un mando normal, con asperezas. Easy Pilot reparte en un mando y en el teclado los unos 40 botones del controlador de cabina del juego, que el programa simula; el controlador original todavía no se puede usar. Va a los 30 FPS del juego, con generación de fotogramas activada de serie, y reproduce los vídeos Bink. El README declara que usó IA (Claude) como ayuda en el desarrollo."
+  en: "Titanium Legion is a static recompilation of Steel Battalion (original Xbox, 2002) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. It is a pre-alpha preview (its only release is v0.1.0-prealpha, from November 3): according to the README, the campaign and the first mission play on a normal controller, with rough edges. Easy Pilot spreads the roughly 40 buttons of the game’s cockpit controller, which the program simulates, across a pad and the keyboard; the original controller can’t be used yet. It runs at the game’s 30 FPS, with frame generation on by default, and plays the Bink movies. The README states that AI (Claude) assisted the development."
+requirements:
+  es: "Tu propio Steel Battalion para la Xbox original (default.xbe con SHA-1 338b3e1022f6e4e6a55aee430e091af8113f660e). Windows 10 u 11 de 64 bits."
+  en: "Your own Steel Battalion for the original Xbox (default.xbe with SHA-1 338b3e1022f6e4e6a55aee430e091af8113f660e). 64-bit Windows 10 or 11."
+tags:
+  - x86
+  - static-recomp
+  - simulation
+  - ai-assisted

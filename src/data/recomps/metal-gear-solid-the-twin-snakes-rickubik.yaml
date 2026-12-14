@@ -1,0 +1,20 @@
+name: "Metal Gear Solid: The Twin Snakes (Rickubik)"
+games: [metal-gear-solid-the-twin-snakes]
+console: gamecube
+status: playable
+repo: Rickubik/Rickubik-TwinSnakes-PC
+author: "Rickubik"
+originalDeveloper: "Silicon Knights"
+year: 2004
+desc:
+  es: "MGSTT 2.1, port a PC de Metal Gear Solid: The Twin Snakes (GameCube) hecho por Rickubik. Según el README, el código del juego se recompila a x86-64 y corre sin emulador, con Direct3D 12 o Vulkan a cualquier resolución, hasta 8x MSAA y 60 FPS estables, también en las cinemáticas. El repositorio solo publica el código del instalador y del launcher (C#); el juego recompilado no tiene código público, por eso lleva la etiqueta de código cerrado. El instalador toma las imágenes de tus dos discos y baja unos 4,9 GB de datos del mod para la edición PAL y unos 5,5 GB para las demás. Según su archivo de licencias, el proyecto integra trabajo de la comunidad: texturas HD, la cámara en tercera persona de DigitalCatharsis, el traje del mod «1998 Homage», la banda sonora original de Metal Gear Solid restaurada para el remake por AfroJack X y las voces en castellano de la versión de PlayStation, adaptadas por jefazo2k5. Tiene ocho idiomas, con la traducción al portugués de Brasil del propio autor, presets gráficos (Original GameCube, Next Gen, Mix y PSX HD), un menú de logros propio y RetroAchievements opcional. Es una beta pública."
+  en: "MGSTT 2.1, a PC port of Metal Gear Solid: The Twin Snakes (GameCube) by Rickubik. According to the README, the game’s code is recompiled to x86-64 and runs with no emulator, through Direct3D 12 or Vulkan at any resolution, up to 8x MSAA and a steady 60 FPS, cutscenes included. The repository only publishes the source of the installer and the launcher (C#); the recompiled game has no public source, so it carries the closed-source tag. The installer takes the images of your two discs and downloads about 4.9 GB of mod data for the PAL edition and about 5.5 GB for the others. According to its license file, the project builds in community work: HD textures, DigitalCatharsis’s third-person camera, the outfit from the “1998 Homage” mod, Metal Gear Solid’s original soundtrack restored for the remake by AfroJack X, and the Castilian Spanish voices of the PlayStation version, adapted by jefazo2k5. It has eight languages, including the author’s own Brazilian Portuguese translation, graphics presets (Original GameCube, Next Gen, Mix, and PSX HD), its own achievements menu, and optional RetroAchievements. It is a public beta."
+requirements:
+  es: "Las imágenes de los dos discos de tu propia copia de Metal Gear Solid: The Twin Snakes para GameCube, de la misma edición: estadounidense (GGSEA4), europea (GGSPA4) o japonesa (GGSJA4, también con el parche coreano). Sirven las ISO o GCM completas o recortadas, NKit, RVZ, WIA, GCZ y CISO. Windows 10 u 11 de 64 bits, un procesador x86-64 de 6 núcleos, 16 GB de RAM, una tarjeta con Direct3D 12 o Vulkan y 4 GB de VRAM, y unos 15 GB libres."
+  en: "The images of both discs of your own copy of Metal Gear Solid: The Twin Snakes for the GameCube, from the same edition: US (GGSEA4), European (GGSPA4), or Japanese (GGSJA4, also with the Korean patch). Full or trimmed ISO or GCM, NKit, RVZ, WIA, GCZ, and CISO all work. 64-bit Windows 10 or 11, a 6-core x86-64 CPU, 16 GB of RAM, a Direct3D 12 or Vulkan card with 4 GB of VRAM, and about 15 GB free."
+tags:
+  - powerpc
+  - closed-source
+  - action
+  - 60fps+
+  - hd-assets

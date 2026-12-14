@@ -1,0 +1,11 @@
+name: "LEGO Racers 2"
+games: [lego-racers-2]
+console: pc
+repo: Torisutan/racers2-pc-decomp
+desc:
+  es: "Decompilación en curso de LEGO Racers 2 (Attention to Detail, 2001) para Windows: una reimplementación en C++ de LEGO Racers 2.exe, compilado con MSVC 6.0 y DirectX 8, que busca que el compilador original dé un resultado idéntico byte a byte, función por función. Según el recuento del 11 de diciembre, 2565 de las 7215 funciones del juego (el 35,6 %, que son el 17,6 % del código) ya son idénticas. Usa la versión de PS2 y su mapa de enlazado como referencia para los nombres, las clases y los archivos de código. El repositorio no trae código ni datos del juego, ni los binarios originales ni las herramientas: para compilar o comprobar algo hacen falta tu propia copia y el compilador original. Sus commits llevan a Claude como coautor."
+  en: "A work-in-progress decompilation of LEGO Racers 2 (Attention to Detail, 2001) for Windows: a C++ reimplementation of LEGO Racers 2.exe, built with MSVC 6.0 and DirectX 8, aiming for byte-identical output from the original compiler, function by function. According to the December 11 count, 2,565 of the game’s 7,215 functions (35.6%, which is 17.6% of the code) are already identical. It uses the PS2 version and its link map as the reference for names, classes, and source files. The repository includes no game code or data, original binaries, or toolchain: building or verifying anything takes your own copy and the original compiler. Its commits list Claude as a co-author."
+tags:
+  - x86
+  - matching
+  - ai-assisted

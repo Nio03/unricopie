@@ -1,0 +1,23 @@
+name: "Aggressive Inline (Aggro Royale)"
+games: [aggressive-inline]
+console: xbox
+status: fully
+repo: AsukaNeo/aggro-royale
+author: "AsukaNeo"
+originalDeveloper: "Z-Axis"
+year: 2002
+toolchain: xboxrecomp
+desc:
+  es: "Aggro Royale es una recompilación estática de Aggressive Inline (Xbox original, 2002) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. La versión 1.0.0, del 13 de diciembre, juega el juego de principio a fin, con la carrera, los desafíos y Free Skate. Dibuja con Vulkan (o Direct3D 11) en panorámico, con la resolución ajustable mientras juegas, generación de fotogramas opcional, SMAA, AMD FSR 1 y shaders de RetroArch. Si además le das tus discos de Dave Mirra Freestyle BMX 2 y BMX XXX, su instalador arma una versión ampliada con 18 niveles de esos juegos en Free Skate y sus 38 canciones; esos niveles todavía tienen asperezas. No tiene juego en línea. El README declara que usó IA (Claude) como ayuda en el desarrollo."
+  en: "Aggro Royale is a static recompilation of Aggressive Inline (original Xbox, 2002) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. Version 1.0.0, from December 13, plays the game from start to finish, with the career, the challenges, and Free Skate. It renders with Vulkan (or Direct3D 11) in widescreen, with the resolution adjustable while you play, optional frame generation, SMAA, AMD FSR 1, and RetroArch shaders. If you also give it your discs of Dave Mirra Freestyle BMX 2 and BMX XXX, its setup builds an extended version with 18 levels from those games in Free Skate and their 38 songs; those levels still have rough spots. It has no online play. The README states that AI (Claude) assisted the development."
+requirements:
+  es: "Tu propio Aggressive Inline para la Xbox original, la versión norteamericana (versión 1), como imagen .iso o con sus archivos (default.xbe y la carpeta media). Opcionales, para los niveles extra: tus copias norteamericanas de Dave Mirra Freestyle BMX 2 y BMX XXX. Windows 10 u 11 de 64 bits con Vulkan 1.3 o Direct3D 11."
+  en: "Your own Aggressive Inline for the original Xbox, the North American release (version 1), as an .iso image or its files (default.xbe and the media folder). Optional, for the extra levels: your North American copies of Dave Mirra Freestyle BMX 2 and BMX XXX. 64-bit Windows 10 or 11 with Vulkan 1.3 or Direct3D 11."
+tags:
+  - x86
+  - static-recomp
+  - sports
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

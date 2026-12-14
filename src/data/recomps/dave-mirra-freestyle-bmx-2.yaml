@@ -1,0 +1,22 @@
+name: "Dave Mirra Freestyle BMX 2 (Famous Biker 2)"
+games: [dave-mirra-freestyle-bmx-2]
+console: xbox
+status: fully
+repo: AsukaNeo/famous-biker-2
+author: "AsukaNeo"
+originalDeveloper: "Z-Axis"
+year: 2001
+toolchain: xboxrecomp
+desc:
+  es: "Famous Biker 2 es una recompilación estática de Dave Mirra Freestyle BMX 2 (Xbox original, 2001) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. La versión 1.0.0, del 14 de diciembre, juega los menús, ProQuest, Session y Free Ride a 60 FPS estables, con alguna bajada a los 50 en los lugares más cargados, y con todos los niveles abiertos desde el principio. Dibuja con Vulkan o Direct3D 11 hasta 8 veces la resolución de la Xbox, con SMAA o FXAA, AMD FSR 1, HUD escalado y shaders de RetroArch, y se juega con mando con vibración o con teclado. Todavía no tiene panorámico (solo 4:3), los modos de dos jugadores no se han probado y solo se ha probado con una NVIDIA GeForce RTX 5080. El README declara que usó IA (Claude) como ayuda en el desarrollo."
+  en: "Famous Biker 2 is a static recompilation of Dave Mirra Freestyle BMX 2 (original Xbox, 2001) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. Version 1.0.0, from December 14, plays the menus, ProQuest, Session, and Free Ride at a steady 60 FPS, with short dips into the 50s in the busiest spots, and with every level unlocked from the start. It renders with Vulkan or Direct3D 11 at up to 8x the Xbox resolution, with SMAA or FXAA, AMD FSR 1, HUD upscaling, and RetroArch shaders, and plays with a controller with rumble or a keyboard. It doesn’t have widescreen yet (4:3 only), the two-player modes haven’t been tested, and it has only been tested on an NVIDIA GeForce RTX 5080. The README states that AI (Claude) assisted the development."
+requirements:
+  es: "Tu propio Dave Mirra Freestyle BMX 2 para la Xbox original, la versión norteamericana (versión 1, default.xbe con SHA-1 ded77855b325e5720fc9eb022862110f0f14ad6f), como imagen .iso o con sus archivos; solo funciona esa versión. Windows 10 u 11 de 64 bits con Direct3D 11."
+  en: "Your own Dave Mirra Freestyle BMX 2 for the original Xbox, the North American release (version 1, default.xbe with SHA-1 ded77855b325e5720fc9eb022862110f0f14ad6f), as an .iso image or its files; only that release works. 64-bit Windows 10 or 11 with Direct3D 11."
+tags:
+  - x86
+  - static-recomp
+  - sports
+  - 60fps+
+  - vulkan
+  - ai-assisted
