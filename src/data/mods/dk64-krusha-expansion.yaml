@@ -1,0 +1,17 @@
+name: "DK64: Krusha Expansion"
+games: [donkey-kong-64]
+kind: mod
+console: n64
+game: "Donkey Kong 64"
+base: "recomps/donkey-kong-64"
+repo: AuryArthan/DK64-Krusha-Expansion
+author: "Arthan"
+status: stable
+desc:
+  es: "Mod para DK64 Rekongpiled que añade a Krusha como sexto personaje jugable del modo Aventura. Hay que liberarlo de una prisión en DK Isles con cinco llaves de colores, una por Kong, y después tiene su propia bazuca de Funky, su Primitive Roar de Candy, el nuevo minijefe Big Klump y sus coleccionables: 350 plátanos plateados, 63 monedas plateadas y 24 plátanos dorados. Los ajustes del mod activan además Tag-Anywhere, un modo rápido y un modo espejo. La versión 1.0.0 del mod (krusha-expansion.nrm) salió el 14 de diciembre junto a la 1.2.1 del parche BPS, que lleva lo mismo a la ROM para jugarla en emuladores. El README dice que se programó con OpenAI Codex."
+  en: "A mod for DK64 Rekongpiled that adds Krusha as a sixth playable character in Adventure Mode. You free him from a prison on DK Isles with five colored keys, one per Kong, and then he has his own bazooka from Funky, his Primitive Roar from Candy, the new miniboss Big Klump, and his own collectibles: 350 silver bananas, 63 silver coins, and 24 Golden Bananas. The mod settings also turn on Tag-Anywhere, a speed mode, and a mirror mode. Version 1.0.0 of the mod (krusha-expansion.nrm) came out on December 14 alongside version 1.2.1 of the BPS patch, which brings the same to the ROM for emulators. The README says it was coded with OpenAI Codex."
+requirements:
+  es: "DK64 Rekongpiled 1.0.3 y tu propia ROM limpia de Donkey Kong 64 (EE. UU.), sin parchear. El mod se instala desde Mods → Manage Mods → Install Mods."
+  en: "DK64 Rekongpiled 1.0.3 and your own clean, unpatched Donkey Kong 64 (USA) ROM. The mod is installed from Mods → Manage Mods → Install Mods."
+tags:
+  - ai-assisted

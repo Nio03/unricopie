@@ -407,6 +407,12 @@ assassins-creed-revelations:
   year: 2011
   platforms: [pc]
 
+asterix-obelix:
+  name: "Astérix & Obélix"
+  igdb: 14452
+  year: 1995
+  platforms: [dos, snes]
+
 astral-chain:
   name: Astral Chain
   igdb: 115283
@@ -2285,6 +2291,12 @@ final-fantasy-crystal-chronicles-echoes-of-time:
   year: 2009
   platforms: [nds]
 
+final-fantasy-iv-the-after-years:
+  name: "Final Fantasy IV: The After Years"
+  igdb: 388
+  year: 2008
+  platforms: [wii]
+
 final-fantasy-resonance:
   name: Final Fantasy Resonance
   igdb: 405454
@@ -2775,6 +2787,12 @@ gunstar-heroes:
   igdb: 6405
   year: 1993
   platforms: [megadrive]
+
+gunvalkyrie:
+  name: GunValkyrie
+  igdb: 10234
+  year: 2002
+  platforms: [xbox]
 
 habitat:
   name: Habitat
@@ -5151,6 +5169,12 @@ quest-64:
   year: 1998
   platforms: [n64]
 
+r-racing-evolution:
+  name: "R: Racing Evolution"
+  igdb: 4076
+  year: 2003
+  platforms: [ps2]
+
 race-driver-grid:
   name: "Race Driver: GRID"
   igdb: 2159
@@ -5595,6 +5619,12 @@ sega-rally-2:
   year: 1998
   platforms: [arcade]
 
+sega-rally-2006:
+  name: Sega Rally 2006
+  igdb: 1573
+  year: 2006
+  platforms: [ps2]
+
 sega-superstars-tennis:
   name: Sega Superstars Tennis
   igdb: 47367
@@ -5871,6 +5901,12 @@ skylanders-superchargers:
   year: 2015
   platforms: [x360]
 
+skylanders-superchargers-racing:
+  name: "Skylanders: SuperChargers Racing"
+  igdb: 85572
+  year: 2015
+  platforms: [wii]
+
 skylanders-swap-force:
   name: "Skylanders: Swap Force"
   igdb: 5159
@@ -5882,6 +5918,12 @@ skylanders-trap-team:
   igdb: 8509
   year: 2014
   platforms: [x360]
+
+skyroads:
+  name: SkyRoads
+  igdb: 19235
+  year: 1993
+  platforms: [dos]
 
 sly-2-band-of-thieves:
   name: "Sly 2: Band of Thieves"
@@ -7496,6 +7538,18 @@ tna-impact:
   year: 2008
   platforms: [x360]
 
+toca-race-driver-2:
+  name: TOCA Race Driver 2
+  igdb: 6201
+  year: 2004
+  platforms: [ps2]
+
+toca-race-driver-3:
+  name: TOCA Race Driver 3
+  igdb: 907
+  year: 2006
+  platforms: [ps2]
+
 tokyo-bus-guide:
   name: Tokyo Bus Guide
   igdb: 72903
@@ -7507,6 +7561,30 @@ tokyo-wars:
   igdb: 66860
   year: 1996
   platforms: [arcade]
+
+tokyo-xtreme-racer-3:
+  name: Tokyo Xtreme Racer 3
+  igdb: 24184
+  year: 2003
+  platforms: [ps2]
+
+tokyo-xtreme-racer-drift:
+  name: Tokyo Xtreme Racer Drift
+  igdb: 44632
+  year: 2003
+  platforms: [ps2]
+
+tokyo-xtreme-racer-drift-2:
+  name: Tokyo Xtreme Racer Drift 2
+  igdb: 21441
+  year: 2005
+  platforms: [ps2]
+
+tokyo-xtreme-racer-zero:
+  name: Tokyo Xtreme Racer Zero
+  igdb: 43289
+  year: 2001
+  platforms: [ps2]
 
 tom-and-jerry-in-house-trap:
   name: Tom and Jerry in House Trap
@@ -8256,6 +8334,12 @@ world-of-warcraft:
   igdb: 123
   year: 2004
   platforms: [pc]
+
+wrc-rally-evolved:
+  name: "WRC: Rally Evolved"
+  igdb: 8317
+  year: 2005
+  platforms: [ps2]
 
 ww2-gi:
   name: WW2 GI

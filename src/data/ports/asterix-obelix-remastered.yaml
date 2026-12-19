@@ -1,0 +1,22 @@
+name: "Asterix & Obelix Remastered"
+games: [asterix-obelix]
+category: decomp-port
+console: dos
+status: fully
+repo: derlocke-ng/asterix-remastered
+author: "derlocke-ng"
+originalDeveloper: "Bit Managers"
+year: 1995
+desc:
+  es: "Port nativo no oficial de Astérix & Obélix (Bit Managers, 1995) para Windows, Linux y Android, escrito en C con SDL3: reconstruye la lógica a partir de los ejecutables de PC (los estados del jugador, las entidades y las transiciones entre niveles) y lee los recursos de tu copia sin ejecutar su código. Admite la versión de PC en CD, con su música de DOS, y el cartucho europeo de Super Nintendo; algunos menús, tiempos de animación y escenas están reconstruidos. Añade cooperativo local y en línea, tres ranuras de guardado, rebobinado, mando, filtros gráficos (Sharp, Smooth, Scale3x y Sprites 3x), una ventana redimensionable, un selector de los 44 niveles y trucos de práctica; el campo de juego en 16:9 es experimental. Las pruebas automáticas llegan a los créditos con los dos héroes. El repositorio no tiene licencia. La versión 0.2.7 es del 18 de diciembre. El README declara que se hizo con ayuda de IA (OpenCode, Claude y Codex)."
+  en: "An unofficial native port of Astérix & Obélix (Bit Managers, 1995) for Windows, Linux, and Android, written in C with SDL3: it rebuilds the logic from the PC executables (player states, entities, and level transitions) and reads the assets from your copy without running its code. It supports the PC CD version, with its DOS music, and the European Super Nintendo cartridge; some menus, animation timings, and scenes are reconstructed. It adds local and online co-op, three save slots, rewind, gamepad support, graphics filters (Sharp, Smooth, Scale3x, and Sprites 3x), a resizable window, a select screen for all 44 stages, and practice cheats; the 16:9 playfield is experimental. Automated runs reach the credits with both heroes. The repository has no license. Version 0.2.7 is from December 18. The README states that it was made with the help of AI (OpenCode, Claude, and Codex)."
+requirements:
+  es: "Tus propios archivos del juego: la ISO del CD de PC, un ZIP con OBELIX.EPF o el OBELIX.EPF instalado, o el cartucho europeo de Super Nintendo (.sfc o .smc); el juego aparte llamado Asterix no sirve. Windows de 64 bits, Linux x86-64 o Android 8 o posterior."
+  en: "Your own game files: the PC CD ISO, a ZIP with OBELIX.EPF, or the installed OBELIX.EPF, or the European Super Nintendo cartridge (.sfc or .smc); the separate game called Asterix won’t work. 64-bit Windows, x86-64 Linux, or Android 8 or later."
+tags:
+  - x86
+  - decomp
+  - platformer
+  - multiplayer
+  - build-android
+  - ai-assisted

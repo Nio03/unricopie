@@ -1,0 +1,21 @@
+name: "Final Fantasy IV: The After Years"
+games: [final-fantasy-iv-the-after-years]
+console: wii
+status: fully
+repo: ff4tay-pixel/ff4tay-recomp
+author: "ff4tay-pixel"
+originalDeveloper: "Square Enix"
+year: 2008
+toolchain: wii-recomp
+desc:
+  es: "Versión nativa para Windows de Final Fantasy IV: The After Years de WiiWare, hecha con wii-recomp: el lanzador descifra y descomprime tu WAD, traduce el código PowerPC del juego a C y lo compila en tu equipo con el clang que trae la descarga, sin emulador. Para descifrar el WAD usa la clave común de la Wii: si no la tienes, la lee del código fuente de Dolphin en GitHub o la eliges tú. Juega el juego entero, con los cuentos del DLC, sonido y guardado, y añade un menú de opciones (F1) con hasta 4 veces la resolución, filtros (nítido, suave, líneas de barrido, CRT), texto más nítido y controles reasignables para teclado y mando, además de un bestiario, la lista de Bands, un reproductor con las 59 pistas, mejoras de comodidad y mods opcionales de equilibrio. Las traducciones al español y al portugués de Brasil se bajan de su propio repositorio al elegir el idioma. La versión 2026.12.18 es del 18 de diciembre. Sus commits llevan a Claude como coautor."
+  en: "A native Windows version of the WiiWare Final Fantasy IV: The After Years, made with wii-recomp: the launcher decrypts and decompresses your WAD, translates the game’s PowerPC code to C, and compiles it on your PC with the clang that comes in the download, with no emulator. To decrypt the WAD it uses the Wii’s common key: if you don’t have it, it reads it from Dolphin’s source code on GitHub or you pick your own. It plays the whole game, the DLC tales included, with sound and saving, and adds an options menu (F1) with up to 4x resolution, filters (sharp, smooth, scanlines, CRT), sharper text, and remappable keyboard and gamepad controls, plus a bestiary, the Band list, a player with the 59 tracks, quality-of-life fixes, and optional balance mods. The Spanish and Brazilian Portuguese translations are downloaded from the project’s own repository when you pick the language. Version 2026.12.18 is from December 18. Its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio WAD de la versión estadounidense de WiiWare (WF4E); el WAD de los cuentos del DLC es opcional. Windows 10 u 11 de 64 bits, un procesador con AVX2, una tarjeta con Vulkan y conexión a internet la primera vez si no tienes la clave común de la Wii."
+  en: "Your own WAD of the US WiiWare release (WF4E); the WAD of the DLC tales is optional. 64-bit Windows 10 or 11, a CPU with AVX2, a Vulkan graphics card, and an internet connection the first time if you don’t have the Wii’s common key."
+tags:
+  - powerpc
+  - rpg
+  - mods
+  - vulkan
+  - ai-assisted

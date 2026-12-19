@@ -1,0 +1,22 @@
+name: "God of War: Betrayal (Lamina Rubra)"
+games: [god-of-war-betrayal]
+category: fan-remake
+console: mobile
+status: fully
+repo: lteodoro780/lamina-rubra
+author: "lteodoro780"
+originalDeveloper: "Javaground"
+year: 2007
+desc:
+  es: "Lamina Rubra es un motor nuevo, escrito desde cero, que juega God of War: Betrayal (Java ME, 2007) de forma nativa en Windows, Linux y Android con el .jar que ya tienes: no usa emulador, no incluye código del juego y no trae sus gráficos, sonidos, textos ni mapas, que lee del .jar al jugar. Tiene dos modos. El clásico es el juego del teléfono tal cual, a 240x320, con la física, la IA de los enemigos, los jefes, los menús y los diálogos reconstruidos a partir del original. El remaster, con el que arranca, mantiene esa lógica y cambia la presentación: 1080p en panorámico (16:9, 21:9, 16:10 o 4:3) mostrando más del nivel, de 60 a 240 FPS con movimiento interpolado, fondos pintados con paralaje, HUD y menús nuevos, movimientos nuevos (esquivar, correr, contraataque, ataque en picado y salto de altura variable), mando y teclas reasignables, controles táctiles en Android, vídeos de prólogo y epílogo, 26 logros y 6 idiomas. El repositorio no publica código fuente, solo el README y capturas, así que lleva la etiqueta de código cerrado. La versión 1.0.18 es del 9 de diciembre. Según el README, la música, los efectos y las voces del remaster son audio nuevo hecho con herramientas de IA."
+  en: "Lamina Rubra is a new engine, written from scratch, that plays God of War: Betrayal (Java ME, 2007) natively on Windows, Linux, and Android with the .jar you already own: it uses no emulator, includes no code from the game, and ships none of its graphics, sounds, text, or maps, which it reads from the .jar at play time. It has two modes. Classic is the phone game as it was, at 240x320, with the physics, enemy AI, bosses, menus, and dialogue rebuilt from the original. The remaster, which it starts in, keeps that logic and changes the presentation: 1080p widescreen (16:9, 21:9, 16:10, or 4:3) showing more of the level, 60 to 240 FPS with interpolated motion, painted parallax backgrounds, a new HUD and menus, new moves (dodge, sprint, counter, plunging attack, and variable-height jump), a gamepad and remappable keys, touch controls on Android, prologue and epilogue videos, 26 achievements, and 6 languages. The repository doesn’t publish source code, only the README and screenshots, so it carries the closed-source tag. Version 1.0.18 is from December 9. According to the README, the remaster’s music, sound effects, and voices are new audio made with AI tools."
+requirements:
+  es: "Tu propio .jar de God of War: Betrayal, versión de MIDlet 1.4.20 (la del Sony Ericsson K800i) o 1.4.8 (240x320). Windows o Linux de 64 bits (los instaladores traen Java; el .zip necesita Java 21) o Android 7.0 o posterior."
+  en: "Your own God of War: Betrayal .jar, MIDlet version 1.4.20 (the Sony Ericsson K800i build) or 1.4.8 (240x320). 64-bit Windows or Linux (the installers bundle Java; the .zip needs Java 21) or Android 7.0 or later."
+tags:
+  - closed-source
+  - action
+  - widescreen
+  - 60fps+
+  - build-android
+  - ai-assisted

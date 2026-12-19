@@ -1,0 +1,15 @@
+name: "Arkeyan Launcher"
+games: [skylanders-spyros-adventure, skylanders-giants, skylanders-swap-force, skylanders-trap-team, skylanders-superchargers, skylanders-imaginators, skylanders-superchargers-racing]
+kind: recompiler
+consoles: [x360, wii]
+repo: mflr0/Arkeyan-Launcher
+author: "mflr0"
+status: beta
+desc:
+  es: "Lanzador que convierte tu propio disco de Xbox 360 de Skylanders (Spyro’s Adventure, Giants, Swap Force, Trap Team, SuperChargers o Imaginators) en un juego nativo por recompilación estática, sin emulador: sueltas la imagen en la ventana, pulsas Instalar y el juego se construye en tu equipo en pocos minutos. También admite SuperChargers Racing de Wii desde una imagen RVZ, aunque ese todavía no está terminado. Funciona en Windows, macOS, Linux, Steam Deck y Android (arm64), con Direct3D 12 o Vulkan en Windows, Metal en macOS y Vulkan en Linux. Ofrece más resolución que la consola a 30 o 60 FPS, AMD FSR 3, texturas HD hechas a partir de tu disco, sonido 5.1, un portal virtual con tus figuras (o tu Portal of Power real), cualquier mando, teclado o ratón, dos jugadores en la misma pantalla, perfiles con logros, copias portátiles de cada juego y la interfaz en once idiomas. No trae código ni arte del juego. Ningún juego se ha terminado todavía: el más avanzado es Spyro’s Adventure, con 27 niveles de la historia jugados, y de los demás se han jugado los primeros niveles o capítulos. Antes se llamaba Skylauncher. La versión 0.10.1 es del 19 de diciembre. El README dice que se desarrolla con ayuda de herramientas de IA."
+  en: "A launcher that turns your own Xbox 360 Skylanders disc (Spyro’s Adventure, Giants, Swap Force, Trap Team, SuperChargers, or Imaginators) into a native game by static recompilation, with no emulator: you drop the image on the window, press Install, and the game is built on your computer in a few minutes. It also takes the Wii’s SuperChargers Racing from an RVZ image, though that one isn’t finished yet. It runs on Windows, macOS, Linux, the Steam Deck, and Android (arm64), with Direct3D 12 or Vulkan on Windows, Metal on macOS, and Vulkan on Linux. It offers a higher resolution than the console at 30 or 60 FPS, AMD FSR 3, HD textures made from your disc, 5.1 sound, a virtual portal for your figures (or your real Portal of Power), any controller, keyboard, or mouse, two players on one screen, profiles with achievements, portable copies of each game, and an interface in eleven languages. It ships no game code or artwork. No game has been finished yet: the furthest along is Spyro’s Adventure, with 27 story levels played, and the others have had their first levels or chapters played. It was formerly called Skylauncher. Version 0.10.1 is from December 19. The README says it is developed with the help of AI tools."
+tags:
+  - powerpc
+  - 60fps+
+  - build-android
+  - ai-assisted
