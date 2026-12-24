@@ -1,0 +1,22 @@
+name: "Star Wars: Lethal Alliance"
+games: [star-wars-lethal-alliance]
+console: psp
+status: playable
+repo: philippberk3l-ops/lethal-alliance-pc-port
+author: "philippberk3l-ops"
+originalDeveloper: "Ubisoft Casablanca"
+year: 2006
+toolchain: psp2c
+desc:
+  es: "Port nativo no oficial para Windows de Star Wars: Lethal Alliance (PSP), hecho por recompilación estática con psp2c.py, su propio traductor: lee el programa del juego (STARWARS_PSP.PRX) directamente de tu ISO y pasa su código MIPS (Allegrex) a C, una función de C por cada función del juego, junto a un entorno en C que sustituye a la PSP (llamadas al sistema, pantalla, controles, sonido, vídeos y el chip gráfico GE); el compilador Zig, que va dentro del ejecutable, lo compila en tu equipo en unos minutos. El código que el juego encuentra sin traducir se incorpora después: el juego se cierra y vuelve a arrancar solo. Ofrece hasta cuatro veces la resolución de la PSP, 16:9, texturas suavizadas, pantalla completa, vídeos con sonido, teclado o mando de Xbox (los de PlayStation se leen pero no se han probado con este juego), un menú de inicio para la imagen, el idioma y los controles, informes de errores con F12 y paquetes de texturas HD hechos desde tu copia. La imagen la dibuja el procesador, así que puede ir lenta. Según el README es un trabajo en curso, pero los niveles se pueden jugar. La 0.4.7 es del 22 de diciembre. El repositorio no declara licencia. Sus 5 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of Star Wars: Lethal Alliance (PSP), made by static recompilation with psp2c.py, its own translator: it reads the game’s program (STARWARS_PSP.PRX) straight from your ISO and turns its MIPS (Allegrex) code into C, one C function per game function, alongside a C runtime that stands in for the PSP (system calls, screen, controls, sound, movies, and the GE graphics chip); the Zig compiler, carried inside the exe, builds it on your PC in a few minutes. Code the game reaches untranslated is built in afterward: the game closes and starts again by itself. It offers up to four times the PSP’s resolution, 16:9, smoothed textures, full screen, movies with sound, keyboard or an Xbox controller (PlayStation controllers are read but untested with this game), a start menu for picture, language, and controls, F12 bug reports, and HD texture packs made from your copy. The processor draws the picture, so it can be slow. According to the README it’s a work in progress, but the levels are playable. 0.4.7 is from December 22. The repository declares no license. All 5 of its commits list Claude as a co-author."
+requirements:
+  es: "Una ISO de tu propio UMD de Star Wars: Lethal Alliance, la versión europea (ULES00599). Windows de 64 bits y un procesador con AVX2 (Intel Core de cuarta generación o posterior, AMD desde 2015)."
+  en: "An ISO of your own Star Wars: Lethal Alliance UMD, the European release (ULES00599). 64-bit Windows and a processor with AVX2 (4th-generation Intel Core or newer, AMD from 2015 on)."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - software-rendering
+  - ai-assisted

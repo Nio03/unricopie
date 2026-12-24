@@ -1,0 +1,21 @@
+name: "GoldenEye: Rogue Agent"
+games: [goldeneye-rogue-agent]
+console: xbox
+status: playable
+repo: jeremybris/GoldenEye-RogueAgent-Recompiled
+author: "jeremybris"
+originalDeveloper: "EA Los Angeles"
+year: 2004
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de la Xbox original de GoldenEye: Rogue Agent (edición estadounidense), por recompilación estática con Xbox XBE Recomp: la primera vez que lo abres compila el código del juego en tu equipo, en unos minutos. Los ajustes están dentro de los propios menús del juego (o con F10): monitor, pantalla completa o ventana, la resolución del escritorio en lugar de los 640 × 480 originales, escala de renderizado del 20 al 200 %, HDR, límite de fotogramas, modos para daltonismo, Direct3D 12, Direct3D 11 o Vulkan, MSAA, filtrado anisotrópico, el modo panorámico del propio juego, saltar los vídeos, sonido 5.1, paquetes de texturas y volcado de texturas. Añade teclado y ratón con mira directa, mandos de Xbox, PlayStation y Switch con vibración y dos trucos para la campaña (invencibilidad y munición infinita). Según el README, con entradas automáticas arrancan y se dibujan los 19 niveles de la campaña y los 32 mapas multijugador, y los combates van a 60 fps; falta comprobar una partida entera, el paso de una misión a la siguiente y la pantalla dividida, y Xbox Live no funciona. La 0.1.2 es del 24 de diciembre. Licencia MIT. Sus 12 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the original Xbox version of GoldenEye: Rogue Agent (US release), by static recompilation with Xbox XBE Recomp: the first time you open it, it compiles the game’s code on your computer in a few minutes. The settings live in the game’s own menus (or on F10): monitor, fullscreen or windowed, the desktop resolution instead of the original 640 × 480, a 20–200% render scale, HDR, a frame rate cap, color-blind modes, Direct3D 12, Direct3D 11, or Vulkan, MSAA, anisotropic filtering, the game’s own widescreen mode, skipping the movies, 5.1 sound, texture packs, and texture dumping. It adds keyboard and mouse with direct aiming, Xbox, PlayStation, and Switch controllers with rumble, and two campaign cheats (invincibility and unlimited ammo). According to the README, with scripted input all 19 campaign levels and all 32 multiplayer maps start and draw, and fights run at 60 fps; a full playthrough, moving from one mission to the next, and split screen are still unchecked, and Xbox Live doesn’t work. Version 0.1.2 is from December 24. MIT license. All 12 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia estadounidense de GoldenEye: Rogue Agent para la Xbox original, como imagen de disco (.iso) o con los archivos extraídos, en la carpeta assets. Windows 10 de 64 bits o posterior y una tarjeta gráfica con Direct3D 12, Direct3D 11 o Vulkan 1.3."
+  en: "Your own US copy of GoldenEye: Rogue Agent for the original Xbox, as a disc image (.iso) or extracted files, in the assets folder. 64-bit Windows 10 or later and a graphics card with Direct3D 12, Direct3D 11, or Vulkan 1.3."
+tags:
+  - x86
+  - fps
+  - widescreen
+  - 60fps+
+  - ai-assisted

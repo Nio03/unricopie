@@ -1,0 +1,20 @@
+name: "Slave Zero (re-slavezero)"
+games: [slave-zero]
+category: fan-remake
+console: pc
+status: experimental
+repo: maluramichael/re-slavezero
+author: "maluramichael"
+originalDeveloper: "Accolade"
+year: 1999
+desc:
+  es: "re-slavezero es un motor propio para Slave Zero (Infogrames, 1999), el juego de un mecha de 60 pies, escrito en C++ para Windows XP y posteriores; lee los datos de tu copia y no contiene código de los programas originales ni datos del juego. Se juegan de principio a fin las cinco primeras misiones (Comm Tower, Lower City, Lab Attack, Sewer War y Escort Run) con sus escenas de cámara, el minijefe, el Nemesis y el resto de enemigos; el combate trae ametralladora, arma de energía, cohetes, puñetazo y pisotón, y el mecha camina, se desplaza de lado y salta con la velocidad y la altura medidas contra el original. Los niveles del resto de misiones cargan, pero todavía no se pueden terminar; falta el multijugador, la conducta de los enemigos está simplificada y no hay fijación de misiles. Ofrece más resolución que el original, una vista panorámica opcional que muestra más a los lados, ventana o pantalla completa, ratón y teclado o los controles de tu szOptions.ini, guardado en ranuras con nombre y guardado rápido, y sonido, música y voces de tu copia. El instalador copia los datos desde el CD (con textos y voces en inglés, alemán, francés, italiano o español) o usa tu instalación, y trae un lanzador con todos los ajustes. Hay compilación para macOS para desarrollo. La 0.2.0 es del 23 de diciembre; licencia Apache 2.0."
+  en: "re-slavezero is an engine of its own for Slave Zero (Infogrames, 1999), the 60-foot mech game, written in C++ for Windows XP and later; it reads the data of your copy and holds no code from the original programs and no game data. The first five missions (Comm Tower, Lower City, Lab Attack, Sewer War, and Escort Run) play from start to end, with their camera scenes, the mini boss, the Nemesis, and the other enemies; combat has the machine gun, energy weapon, rockets, fist, and stomp, and the mech walks, strafes, and jumps with speed and jump height measured against the original. The levels of the other missions load but can’t be finished yet; there’s no multiplayer, enemy behavior is simplified, and there’s no missile lock-on. It offers higher resolutions than the original, an optional widescreen view that shows more to the sides, windowed or fullscreen, mouse and keyboard or the controls from your szOptions.ini, named save slots and quick saves, and sound, music, and speech from your copy. The setup copies the data from the CD (with text and speech in English, German, French, Italian, or Spanish) or uses your install, and comes with a launcher for every setting. There’s a macOS build for development. Version 0.2.0 is from December 23; Apache 2.0 license."
+requirements:
+  es: "Tu propia copia de Slave Zero para PC: el CD (o su imagen montada) o una instalación con las carpetas Data y Missions; está hecho sobre la versión en CD, y las de GOG y Steam no se han probado. Windows XP o posterior con Direct3D 9 (hay un renderizador por software de reserva)."
+  en: "Your own copy of Slave Zero for PC: the CD (or its mounted image) or an install with the Data and Missions folders; it’s developed against the CD version, and the GOG and Steam releases haven’t been tested. Windows XP or later with Direct3D 9 (there’s a software renderer as a fallback)."
+tags:
+  - x86
+  - action
+  - shooter
+  - widescreen

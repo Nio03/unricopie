@@ -1,0 +1,22 @@
+name: "Manhunt"
+games: [manhunt]
+console: xbox
+status: playable
+repo: meandmydawgcoco-collab/manhunt-pc
+author: "meandmydawgcoco-collab"
+originalDeveloper: "Rockstar North"
+year: 2003
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de Xbox de Manhunt (Rockstar North, 2003), hecho con XboxXBERecomp: el código del juego se recompila en un programa de PC en tu equipo, a partir de tu imagen de disco, la primera vez que lo abres (tarda unos minutos y solo pasa una vez). Va a 60 fps, en ventana o a pantalla completa y a cualquier resolución, con Direct3D 12, Direct3D 11 o Vulkan. Llena las pantallas de 21:9 y 32:9 sin estirar la imagen, tiene un ajuste de campo de visión, admite mandos de Xbox, PlayStation y Switch con vibración y teclado y ratón con los controles de la versión de PC, y trae un menú propio (F10) con la sensibilidad del ratón y la salida a Windows. Una herramienta aparte, Manhunt HD Pack, adapta a esta versión un pack de texturas de la versión de PC que tengas, como el Manhunt HD Remaster de la comunidad, que no viene incluido. El port arregla, entre otras cosas, el cuelgue del sonido al arrancar, los personajes invisibles, los textos cortados y los vídeos. No pasa de 60 fps, porque la velocidad del juego va atada a los fotogramas. Se ha probado hasta el primer nivel: faltan por probar las armas, la vista en primera persona y los niveles siguientes. La v0.1.7 es del 23 de diciembre. Sus 12 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the Xbox version of Manhunt (Rockstar North, 2003), made with XboxXBERecomp: the game’s code is recompiled into a PC program on your machine, from your disc image, the first time you start it (it takes a few minutes and only happens once). It runs at 60 fps, windowed or full screen, at any resolution, with Direct3D 12, Direct3D 11, or Vulkan. It fills 21:9 and 32:9 screens without stretching the picture, has a field of view setting, supports Xbox, PlayStation, and Switch controllers with rumble and keyboard and mouse with the PC version’s controls, and has its own menu (F10) with mouse sensitivity and Quit to Windows. A separate tool, Manhunt HD Pack, adapts a PC texture pack you have, such as the community’s Manhunt HD Remaster, to this version; the pack isn’t included. Among other things, the port fixes the audio crash at startup, invisible characters, cut-off text, and the videos. It doesn’t go above 60 fps, because the game’s speed is tied to its frame rate. It has been tested up to the first level: guns, first-person aiming, and later levels are still untested. Version 0.1.7 is from December 23. All 12 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de disco (.iso) hecha por ti de tu propio Manhunt de Xbox, la versión europea (título 54540019, default.xbe con SHA-1 15cbf961638eeb90404977f366519c800e5359c6); las demás versiones todavía no funcionan. Windows con Direct3D 12, Direct3D 11 o Vulkan; para compilarlo tú mismo, Visual Studio 2022 con el desarrollo de escritorio en C++."
+  en: "A disc image (.iso) you made yourself from your own Xbox Manhunt, the European release (title 54540019, default.xbe with SHA-1 15cbf961638eeb90404977f366519c800e5359c6); other releases don’t work yet. Windows with Direct3D 12, Direct3D 11, or Vulkan; to build it yourself, Visual Studio 2022 with Desktop development with C++."
+tags:
+  - x86
+  - action
+  - horror
+  - widescreen
+  - vulkan
+  - ai-assisted

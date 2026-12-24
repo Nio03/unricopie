@@ -1,0 +1,20 @@
+name: "50 Cent: Bulletproof (Bulletproof PC)"
+games: [50-cent-bulletproof]
+console: ps2
+status: playable
+repo: villain2991/50-Cent-Bulletproof-PC-PS2-Recomp
+author: "villain2991"
+originalDeveloper: "Genuine Games"
+year: 2005
+toolchain: ps2-native-recomp
+desc:
+  es: "Bulletproof PC es un lanzador para Windows que recompila tu propia copia de 50 Cent: Bulletproof de PS2 en un programa nativo con ps2-native-recomp: el código del procesador principal se traduce a C++ y se compila en un ejecutable propio, sin emulación. Añade cámara con el ratón 1:1 (que modifica los ángulos de cámara del propio juego), cambio de arma con la rueda del ratón, 60 fps y pantalla panorámica de 16:9 en la versión estadounidense, teclas y ratón configurables desde el lanzador o el menú F1, Direct3D 12 o Vulkan, guardado rápido y las tarjetas de memoria compartidas entre compilaciones. Según el README, la versión estadounidense se compila bien en Windows y la europea no se ha confirmado en juego (va a 50 Hz como máximo); como el juego no está en la lista de juegos probados del recompilador, pueden aparecer cuelgues, pantallas negras o fallos de imagen y sonido. La primera compilación baja unos 312 MB de herramientas y el recompilador. La v0.9.2 es del 19 de diciembre. El repositorio no indica licencia."
+  en: "Bulletproof PC is a Windows launcher that recompiles your own copy of the PS2’s 50 Cent: Bulletproof into a native program with ps2-native-recomp: the main processor’s code is translated to C++ and compiled into a standalone executable, with no emulation. It adds 1:1 mouse camera control (which changes the game’s own camera angles), mouse wheel weapon cycling, 60 fps and 16:9 widescreen on the US release, keys and mouse configurable from the launcher or the F1 menu, Direct3D 12 or Vulkan, quick saves, and memory card saves shared across builds. According to the README, the US disc builds successfully on Windows and European gameplay is unconfirmed (it runs at 50 Hz at most); since the game isn’t on the recompiler’s tested list, crashes, black screens, or audio and visual glitches may occur. The first build downloads about 312 MB of build tools and the recompiler. v0.9.2 is from December 19. The repository doesn’t state a license."
+requirements:
+  es: "Una ISO de tu propio 50 Cent: Bulletproof de PS2: la estadounidense (SLUS-21315) o la europea (SLES-53734), sin confirmar. Windows con Direct3D 12 o Vulkan y conexión a internet en la primera compilación."
+  en: "An ISO of your own 50 Cent: Bulletproof for PS2: the US release (SLUS-21315) or the European one (SLES-53734), unconfirmed. Windows with Direct3D 12 or Vulkan and an internet connection for the first build."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - "60fps+"

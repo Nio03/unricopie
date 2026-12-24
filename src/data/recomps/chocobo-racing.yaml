@@ -1,0 +1,22 @@
+name: "Chocobo Racing (OpenChocobo99)"
+games: [chocobo-racing]
+console: ps1
+status: playable
+repo: Fedecrash02/OpenChocobo99
+author: "Fedecrash02"
+originalDeveloper: "Square"
+year: 1999
+toolchain: psxrecomp
+desc:
+  es: "OpenChocobo99 es un port nativo para Windows de Chocobo Racing (PlayStation, EE. UU., SLUS-008.44): el programa del juego se traduce a C++ desde tu disco con ps1-recomp y el hardware de la consola está escrito desde cero a su alrededor, sin BIOS de PlayStation. Añade carreras, menús e historia en 16:9 y 16:10 con el HUD en los bordes, carreras y menús a 60 fps, un Gran Premio con 10 corredores en vez de 6 (los corredores 7 a 10 aún no tienen sonido de motor), un renderizador OpenGL 3.3 a resolución nativa con filtrado bilineal y anisótropo, FXAA y precisión subpíxel, o el rasterizador por software original, más distancia de dibujado, cargas rápidas, scanlines opcionales, una opción para desbloquearlo todo, teclado o DualShock 4 y DualSense por USB, y un lanzador que verifica el disco. La 1.0.5, del 24 de diciembre, es la última de cuatro versiones; su ejecutable lleva unos iconos pequeños basados en los gráficos del juego para los personajes ocultos y los puestos 7 a 10, que no están en el repositorio. El README dice que se usó IA en todo el proceso: Claude como agente principal de programación y depuración y Gemini como asesor, con el autor dirigiendo el proyecto y probándolo en Windows."
+  en: "OpenChocobo99 is a native Windows port of Chocobo Racing (PlayStation, US, SLUS-008.44): the game’s program is translated to C++ from your disc with ps1-recomp, and the console’s hardware is written from scratch around it, with no PlayStation BIOS. It adds 16:9 and 16:10 races, menus, and story with the HUD at the edges, 60 fps races and menus, a Grand Prix with 10 racers instead of 6 (racers 7 to 10 don’t have engine sound yet), an OpenGL 3.3 renderer at native resolution with bilinear and anisotropic filtering, FXAA, and sub-pixel precision, or the original software rasterizer, plus a longer draw distance, fast loading, optional scanlines, an Unlock All toggle, keyboard or DualShock 4 and DualSense over USB, and a launcher that verifies the disc. Version 1.0.5, from December 24, is the latest of four releases; its executable carries small icons based on the game’s graphics for the hidden characters and the 7th to 10th positions, which aren’t in the repository. The README says AI was used throughout: Claude as the main coding and debugging agent and Gemini as an advisor, with the author directing the project and testing it on Windows."
+requirements:
+  es: "La imagen .bin de tu propio disco estadounidense (SLUS-008.44; el programa con MD5 dbddd86cda9d33ad59ac62955d1b7871). Windows 10 u 11 de 64 bits."
+  en: "The .bin image of your own US disc (SLUS-008.44; the program with MD5 dbddd86cda9d33ad59ac62955d1b7871). 64-bit Windows 10 or 11."
+tags:
+  - mips
+  - racing
+  - widescreen
+  - "60fps+"
+  - static-recomp
+  - ai-assisted

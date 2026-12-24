@@ -1,0 +1,21 @@
+name: "Radiant Historia"
+games: [radiant-historia]
+console: nds
+status: playable
+repo: billymonks/radiant-historia-recomp
+author: "billymonks"
+originalDeveloper: "Atlus"
+year: 2010
+desc:
+  es: "Ports nativos no oficiales de Radiant Historia (Nintendo DS, 2010) para PC y Dreamcast, con todo en una sola pantalla: el campo, los combates y el mapa del mundo la ocupan entera con su interfaz encima, y los menús están rehechos para caber. El código máquina del juego se traduce a C desde tu ROM, de antemano, y corre sobre un modelo del hardware de la DS escrito para cada plataforma; en Windows, el primer «Start Game» lo traduce y lo compila con TinyCC, que viene en la descarga. Dibuja el 3D a la resolución de tu pantalla, también ultrapanorámica, con FSR, MSAA y FXAA y a la frecuencia de tu monitor, con OpenGL, Vulkan o Direct3D (y un modo por software), y permite guardar en cualquier momento, con guardado rápido y automático. Desde la 0.3, del 22 de diciembre, admite la ROM parcheada con la traducción al español de Tales-Tra (v1.1), y el lanzador y los menús del port están en inglés y en español. Se ha probado desde el prólogo hasta el capítulo 1; los capítulos siguientes, todavía no. La versión de Dreamcast se ha probado en Flycast y en la consola, pero no tiene descarga, porque el disco llevaría el juego: la construyes tú desde tu ROM."
+  en: "Unofficial native ports of Radiant Historia (Nintendo DS, 2010) for PC and Dreamcast, with everything on a single screen: the field, battles, and world map fill it with their HUD on top, and the menus are rearranged to fit. The game’s machine code is translated to C from your ROM, ahead of time, and runs on a model of the DS hardware written for each platform; on Windows, the first “Start Game” translates it and compiles it with TinyCC, which comes in the download. It draws the 3D at your display’s resolution, ultrawide included, with FSR, MSAA, and FXAA and at your monitor’s refresh rate, with OpenGL, Vulkan, or Direct3D (plus a software fallback), and lets you save anywhere, with quick saves and autosaves. Since 0.3, from December 22, it accepts the ROM patched with the Tales-Tra Spanish translation (v1.1), and the launcher and the port’s menus are in English and Spanish. It has been tested from the prologue into Chapter 1; the later chapters haven’t been yet. The Dreamcast version has been tested in Flycast and on real hardware, but it has no download, because the disc would contain the game: you build it yourself from your ROM."
+requirements:
+  es: "Tu propio volcado del cartucho estadounidense de Radiant Historia (SHA-1 fa6d2b0e786ed196a911e9036e86d55027cf0fe2), o esa ROM parcheada por ti con la traducción al español de Tales-Tra. Windows para la versión publicada; la de Dreamcast se compila desde el código."
+  en: "Your own dump of the US Radiant Historia cartridge (SHA-1 fa6d2b0e786ed196a911e9036e86d55027cf0fe2), or that ROM patched by you with the Tales-Tra Spanish translation. Windows for the published build; the Dreamcast one is built from source."
+tags:
+  - arm9
+  - static-recomp
+  - rpg
+  - widescreen
+  - "60fps+"
+  - dreamcast

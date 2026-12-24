@@ -1,0 +1,17 @@
+name: "MHGU: Elzelion"
+games: [monster-hunter-generations-ultimate]
+kind: mod
+console: switch
+game: "Monster Hunter Generations Ultimate"
+base: "recomps/monster-hunter-generations-ultimate"
+repo: Ghostyy115/Elzelion-MHGU
+author: "Ghostyy115"
+status: beta
+desc:
+  es: "Mod para MHGU Recomp que trae a Elzelion, de Monster Hunter Frontier Z, con sus ataques, su arena y su música, siete misiones en el centro de reunión (en las páginas del rango G, que se abren al alcanzar cada rango), sus materiales y la armadura Elzelion GX. No incluye archivos de ningún juego: el instalador lo construye a partir de tu propia copia de Frontier Z, con un escalador Real-ESRGAN y herramientas de Python que van en el zip, y antes de actualizar copia tu partida. La versión 1.1.0, del 24 de diciembre, arregla el ataque de atracción, el aliento de fuego y los ataques giratorios, y añade recetas de armadura solo con partes de Elzelion. Está hecho para MHGU Recomp 0.22.2 y solo se ha probado en esa versión, jugando solo. El repositorio no indica licencia. El README dice que se hizo con mucha ayuda de IA (Claude)."
+  en: "A mod for MHGU Recomp that brings Elzelion from Monster Hunter Frontier Z, with its own attacks, arena, and music, seven quests in the hub (on the G rank pages, which open as your hunter reaches each rank), its materials, and the Elzelion GX armor. It includes no files from either game: the installer builds it from your own copy of Frontier Z, with a Real-ESRGAN upscaler and Python tools shipped in the zip, and backs up your save before updating. Version 1.1.0, from December 24, fixes the pull attack, the fire breath, and the spin attacks, and adds armor recipes that use only Elzelion parts. It is made for MHGU Recomp 0.22.2 and has only been tested on that version, in solo play. The repository doesn’t state a license. The README says it was made with a lot of help from AI (Claude)."
+requirements:
+  es: "MHGU Recomp 0.22.2 en Windows con tus propios datos del juego, forge 2.0.0 y mhgu-sdk (de super-wzk) activados en la carpeta mods, y tu propia copia de Monster Hunter Frontier Z (mhfo-hd.dll con SHA-256 0ad5b09c446ee63683de3e2f8c8c001d61da3bae0d7a16e61385dc797a709130; el instalador lo comprueba)."
+  en: "MHGU Recomp 0.22.2 on Windows with your own game data, forge 2.0.0 and super-wzk’s mhgu-sdk switched on in the mods folder, and your own copy of Monster Hunter Frontier Z (mhfo-hd.dll with SHA-256 0ad5b09c446ee63683de3e2f8c8c001d61da3bae0d7a16e61385dc797a709130; the installer checks it)."
+tags:
+  - ai-assisted

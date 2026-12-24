@@ -1,0 +1,22 @@
+name: "The Warriors (nekiklokan)"
+games: [the-warriors]
+console: xbox
+status: experimental
+repo: nekiklokan/warriors-recomp
+homepage: "https://nekiklokan.github.io/warriors-recomp/"
+author: "nekiklokan"
+originalDeveloper: "Rockstar Toronto"
+year: 2005
+toolchain: XboxXBE-Recomp
+forkOf:
+  label: "Matt-code-d/TheWarriorsRecomp"
+  url: "https://github.com/Matt-code-d/TheWarriorsRecomp"
+desc:
+  es: "Recompilación nativa para Windows de The Warriors de la Xbox original, con Xbox XBE Recomp, que parte del proyecto de Matt-code-d y le añade una capa propia para PC. Un mismo Warriors.exe sirve para las ediciones europea y estadounidense: la primera vez lee el default.xbe de tu copia y compila el juego en tu equipo, normalmente en menos de un minuto. Añade controles de teclado y ratón (con captura automática en el juego en 3D), los avisos del juego reescritos con las teclas, guardado y carga rápidos (F5 y F6), escalado FSR 1.0 con nitidez RCAS, varios acabados de imagen, filtrado anisotrópico, paquetes de texturas propios y volcado de texturas, y los vídeos de 1280 × 720 de la edición estadounidense (en la europea, desde tu copia estadounidense). La 0.4.1, del 22 de diciembre, suma una capa experimental para Linux con Wine o Proton, no una versión nativa. Es una alfa: se ha comprobado el arranque, los menús y el tutorial de Coney Island en las dos ediciones, pero no las misiones completas, los minijuegos, las escenas ni el mando. Tiene una web con el seguimiento del progreso. Licencia MIT."
+  en: "A native Windows recompilation of The Warriors for the original Xbox, with Xbox XBE Recomp, based on Matt-code-d’s project with the author’s own PC layer on top. The same Warriors.exe works with the European and US releases: the first time, it reads the default.xbe from your copy and builds the game on your computer, usually in under a minute. It adds keyboard and mouse controls (with automatic capture in 3D gameplay), the game’s prompts rewritten with the keys, quick save and quick load (F5 and F6), FSR 1.0 upscaling with RCAS sharpening, several image looks, anisotropic filtering, texture packs and texture dumping, and the US release’s 1280 × 720 movies (on the European release, from your US copy). Version 0.4.1, from December 22, adds an experimental Linux layer through Wine or Proton, not a native build. It’s an alpha: booting, the menus, and the Coney Island tutorial have been checked on both releases, but not full missions, minigames, cutscenes, or controllers. It has a website that tracks progress. MIT license."
+requirements:
+  es: "Tu propia copia de The Warriors para la Xbox original (ID de título 5454009B), europea o estadounidense, como ISO o con los archivos extraídos y el default.xbe, en la carpeta assets. Windows de 64 bits con Direct3D 12 y 1 GB libre para la compilación; en Linux, Wine o Proton con vkd3d-proton."
+  en: "Your own copy of The Warriors for the original Xbox (title ID 5454009B), European or US, as an ISO or as extracted files with default.xbe, in the assets folder. 64-bit Windows with Direct3D 12 and 1 GB free for the build; on Linux, Wine or Proton with vkd3d-proton."
+tags:
+  - x86
+  - action

@@ -1,0 +1,23 @@
+name: "Call of Duty Classic (Friends of Duty)"
+games: [call-of-duty-classic]
+console: ps3
+status: experimental
+repo: InfinityMP/FriendsOfDuty
+author: "InfinityMP"
+originalDeveloper: "Infinity Ward"
+year: 2009
+desc:
+  es: "Friends of Duty recompila el multijugador de Call of Duty Classic de PS3 a un programa nativo para Windows, Linux y Steam Deck, escrito entero en Rust con Vulkan a través de wgpu. Son cuatro programas: un lanzador que pide tus archivos (con su propio selector para usar con el mando en el modo juego de la Steam Deck), un exportador que lee tu paquete y tu licencia y convierte el código PowerPC del programa multijugador en código nativo en segundos, el juego, que reproduce la memoria, los hilos y las funciones de la consola, y un actualizador. La traducción está comprobada contra un intérprete, y funcionan los menús y las partidas en los mapas probados, con sonido, mandos, teclado y ratón; la red local solo se ha probado entre copias en un mismo ordenador, el juego en línea en su servicio Infinity (salas, amigos, invitaciones y clasificaciones) está en beta, y las voces no están empezadas. Incluye un ABI público para mods de código y de archivos, y el mod United Offensive a partir de tu propia copia. Ni el repositorio ni las versiones traen nada del juego, ni claves ni licencias: una prueba revisa cada archivo y la publicación se detiene si aparece algo. La 0.1.2, del 22 de diciembre, es la última de tres versiones. 15 de sus 16 commits llevan a Claude como coautor."
+  en: "Friends of Duty recompiles the multiplayer of the PS3 Call of Duty Classic into a native program for Windows, Linux, and Steam Deck, written entirely in Rust with Vulkan through wgpu. It’s four programs: a launcher that asks for your files (with its own picker for use with a controller in the Steam Deck’s Game Mode), an exporter that reads your package and license and turns the multiplayer program’s PowerPC code into native code in seconds, the game, which reproduces the console’s memory, threads, and system functions, and an updater. The translation is checked against an interpreter, and menus and matches work on the maps tried so far, with sound, controllers, keyboard, and mouse; local network play has only been tried between copies on one computer, online play on its Infinity service (rooms, friends, invitations, and leaderboards) is in beta, and voice chat hasn’t been started. It includes a public ABI for code and file mods, and the United Offensive mod from your own copy. Neither the repository nor the releases carry anything of the game, nor keys or licenses: a test checks every file, and publishing stops if anything turns up. Version 0.1.2, from December 22, is the latest of three releases. 15 of its 16 commits list Claude as a co-author."
+requirements:
+  es: "Tres cosas tuyas: el paquete .pkg de Call of Duty Classic para PS3, su licencia .rap de 16 bytes y un archivo de texto con las claves de la consola. Windows de 64 bits, o Linux x64 o Steam Deck."
+  en: "Three things of your own: the PS3 Call of Duty Classic .pkg package, its matching 16-byte .rap license, and a text file with the console’s keys. 64-bit Windows, or x64 Linux or Steam Deck."
+tags:
+  - powerpc
+  - fps
+  - multiplayer
+  - online
+  - mods
+  - vulkan
+  - auto-update
+  - ai-assisted

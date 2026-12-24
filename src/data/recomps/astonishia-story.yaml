@@ -1,0 +1,18 @@
+name: "Astonishia Story"
+games: [astonishia-story]
+console: psp
+status: experimental
+repo: NeonLightning/astonishia
+author: "NeonLightning"
+originalDeveloper: "Sonnori"
+year: 2005
+toolchain: PSPrism
+desc:
+  es: "Port nativo no oficial para Linux y Windows de la versión de PSP de Astonishia Story, por recompilación estática con PSPrism y Rengoku, del mismo autor, sin emulador de PSP: el constructor traduce el ejecutable de tu disco a código nativo en tu equipo, sin conexión, y las descargas traen el compilador y todo lo necesario. Tiene un launcher que se maneja con teclado o mando, partidas guardadas rápidas con F5 y F8, siete filtros de imagen con vista previa, modos de escalado, un alejamiento de los mapas de campo del 5 al 50 % (al 25 % se ven 600 × 340 píxeles de terreno) y seis trucos opcionales de vida, magia, dinero, ataque e inventario, desactivados de inicio. Según el registro de cambios, se ha probado en Linux y con Wine, y falta probarlo en Windows nativo, Proton y Steam Deck. La 0.1.3, del 17 de diciembre, acepta también imágenes CSO v1. Ni el repositorio ni las descargas traen código, archivos ni arte del juego. Licencia GPL-3.0."
+  en: "An unofficial native Linux and Windows port of the PSP version of Astonishia Story, by static recompilation with PSPrism and Rengoku, by the same author, with no PSP emulator: the builder translates your disc’s executable into native code on your computer, offline, and the downloads include the compiler and everything else needed. It has a launcher you can drive with keyboard or controller, quick saves on F5 and F8, seven image filters with a preview, scaling modes, a 5–50% zoom-out on field maps (at 25% you see 600 × 340 pixels of terrain), and six optional cheats for HP, MP, money, attack, and inventory, all off by default. According to the changelog, it has been tested on Linux and under Wine, while native Windows, Proton, and the Steam Deck are still untested. Version 0.1.3, from December 17, also accepts CSO v1 images. Neither the repository nor the downloads include game code, files, or artwork. GPL-3.0 license."
+requirements:
+  es: "Tu propia copia estadounidense de Astonishia Story para PSP (ULUS-10083, versión 1.02) sin modificar, como ISO o CSO v1. Un PC x86-64 con OpenGL 2.1 y al menos 3 GB libres."
+  en: "Your own unmodified US copy of Astonishia Story for PSP (ULUS-10083, version 1.02), as an ISO or CSO v1. An x86-64 PC with OpenGL 2.1 and at least 3 GB free."
+tags:
+  - mips
+  - rpg

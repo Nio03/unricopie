@@ -1,0 +1,21 @@
+name: "Universal Warrior Reborn"
+games: [universal-warrior]
+console: other
+status: playable
+repo: Baulehrer/universal-warrior-reborn
+author: "Baulehrer"
+originalDeveloper: "Zeppelin Games"
+year: 1993
+desc:
+  es: "Port nativo de Universal Warrior, el juego de acción con tanques para Amiga de 1993, para Windows, Linux (también ARM64, como Raspberry Pi), macOS y el navegador: el programa del juego se tradujo del original y se comporta exactamente igual. El repositorio incluye ese programa traducido a C (src/core/uw_lifted.c, de unos 8 MB), que el README excluye de la licencia, y las descargas lo llevan compilado; los gráficos y demás datos salen de tus archivos. Trae el juego completo con las 40 arenas de la edición original, o las 24 de la edición QTX, y la ciudad entre combates para reparar, mejorar, asegurar y apostar. Suma un menú de inicio y otro dentro del juego en inglés y alemán, teclado, ratón o mando con todos los controles reasignables, cinco aspectos (original, retro, retro con televisor curvo, mejorado y mejorado plus) a la resolución de tu pantalla, 4:3 con píxeles enteros o 16:9 que muestra más de cada arena y guardado en cualquier momento en seis ranuras. La versión para navegador es un único archivo HTML sin los datos del juego; la de macOS es una vista previa probada solo en máquinas virtuales. La 1.0.0 es del 24 de diciembre. Licencia MIT para el código propio. Sus 4 commits llevan a Claude como coautor."
+  en: "A native port of Universal Warrior, the 1993 Amiga tank action game, for Windows, Linux (ARM64 too, such as Raspberry Pi), macOS, and the browser: the game’s program was translated from the original and behaves exactly like it. The repository includes that program translated to C (src/core/uw_lifted.c, about 8 MB), which the README leaves out of the license, and the downloads carry it compiled; the graphics and other data come from your files. It has the complete game with all 40 arenas of the original edition, or the 24 of the QTX edition, and the city between fights to repair, refit, insure, and bet. It adds a start menu and an in-game menu in English and German, keyboard, mouse, or gamepad with every control rebindable, five looks (Original, Retro, Retro Plus with a curved TV, Enhanced, and Enhanced Plus) at your screen’s full resolution, 4:3 with whole pixels or 16:9 that shows more of each arena, and saving at any moment in six slots. The browser version is a single HTML file without the game’s data; the macOS one is a preview tested only on virtual machines. Version 1.0.0 is from December 24. MIT license for its own code. All 4 of its commits list Claude as a co-author."
+requirements:
+  es: "La edición original de Universal Warrior para Amiga como el archivo Disk.1 que genera WHDLoad (SPS 0597), o el disco de la edición QTX como ADF; con los dos tienes las 40 arenas. Windows 10 o posterior, Linux x86-64 o ARM64, macOS 11 o posterior, o un Firefox, Chrome o Edge actual."
+  en: "The original Amiga edition of Universal Warrior as the Disk.1 file that WHDLoad makes (SPS 0597), or the QTX edition’s disk as an ADF; with both you get all 40 arenas. Windows 10 or later, x86-64 or ARM64 Linux, macOS 11 or later, or a current Firefox, Chrome, or Edge."
+tags:
+  - "68000"
+  - static-recomp
+  - action
+  - widescreen
+  - build-web
+  - ai-assisted

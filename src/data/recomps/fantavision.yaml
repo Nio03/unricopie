@@ -1,0 +1,21 @@
+name: "Fantavision"
+games: [fantavision]
+console: ps2
+status: playable
+repo: Gowzers/FantavisionRecomp
+author: "Gowzers"
+originalDeveloper: "SCE Japan Studio"
+year: 2000
+toolchain: ps2-native-recomp
+desc:
+  es: "Recompilación no oficial de Fantavision (PS2, 2000) como juego nativo de Windows: ps2-native-recomp traduce a C++ el programa de tu imagen de disco y lo compila en tu equipo, sin BIOS. El lanzador comprueba la ISO, baja una vez unos 312 MB de herramientas y construye el juego en 5 a 10 minutos; el repositorio aporta además parches al recompilador para el menú Esc, la vibración y otros ajustes. Ofrece pantalla panorámica de 16:9 que se cambia al momento, resolución de 1x (480p) a 4x (4K), pantalla completa, vibración, varios mandos y teclado y ratón como jugador 1 o 2 para el modo versus. Según el README, se probaron a mano la introducción, el título y los menús, el modo de un jugador hasta la fase 3 o 4 y una partida perdida, el versus a dos jugadores, el guardado y la carga en la tarjeta de memoria y la vibración; las últimas fases y el final están sin probar. Solo admite el disco estadounidense; el europeo y el japonés todavía no. La v0.1.0 es del 22 de diciembre. Sus 39 commits llevan a Claude como coautor."
+  en: "An unofficial recompilation of Fantavision (PS2, 2000) as a native Windows game: ps2-native-recomp translates your disc image’s program to C++ and compiles it on your PC, with no BIOS. The launcher checks the ISO, downloads about 312 MB of build tools once, and builds the game in 5 to 10 minutes; the repository also adds patches to the recompiler for the Esc menu, rumble, and other settings. It offers 16:9 widescreen that switches instantly, 1x (480p) to 4x (4K) resolution, fullscreen, rumble, several controllers, and keyboard and mouse as player 1 or 2 for versus play. According to the README, hand testing covered the intro, title, and menus, single-player up to stage 3 or 4 and a game over, two-player versus, memory card saving and loading, and rumble; the later stages and the ending are untested. Only the US disc is supported; the European and Japanese ones aren’t yet. v0.1.0 is from December 22. All 39 of its commits list Claude as a co-author."
+requirements:
+  es: "Una ISO de tu propio disco estadounidense de Fantavision (SCUS-97105, 1.924.235.264 bytes, SHA-256 f2230e85dcc12c5f935b156d4796bc9f7e6aea1fa44df389fe9ac363d14d2012); no acepta .bin/.cue ni .chd. Windows 10 (1803 o posterior) u 11 de 64 bits con DirectX 12, unos 3 GB libres para compilar y conexión a internet la primera vez."
+  en: "An ISO of your own US Fantavision disc (SCUS-97105, 1,924,235,264 bytes, SHA-256 f2230e85dcc12c5f935b156d4796bc9f7e6aea1fa44df389fe9ac363d14d2012); .bin/.cue and .chd are refused. 64-bit Windows 10 (1803 or newer) or 11 with DirectX 12, about 3 GB free for the build, and an internet connection the first time."
+tags:
+  - emotion-engine
+  - puzzle
+  - widescreen
+  - multiplayer
+  - ai-assisted

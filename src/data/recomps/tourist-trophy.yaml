@@ -1,0 +1,19 @@
+name: "Tourist Trophy (PS2)"
+games: [tourist-trophy]
+console: ps2
+status: experimental
+repo: PipeKnight/tourist-trophy
+author: "PipeKnight"
+originalDeveloper: "Polyphony Digital"
+year: 2006
+toolchain: ps2-native-recomp
+desc:
+  es: "Lanzador que construye una versión nativa de Tourist Trophy (PS2) a partir de tu imagen del disco con ps2-native-recomp: el programa del Emotion Engine se reconstruye y se traduce en tu equipo, y corre sobre un runtime de compatibilidad con PS2 con un intérprete de las unidades vectoriales, bibliotecas VU compiladas en local, SDL2 y WebGPU. Parte del trabajo de AlexWooz sobre gt4-staticrecomp (la preparación del disco y el estudio de Tourist Trophy) y de ps2-web-recomp, y el repositorio aporta el lanzador (un ejecutable portátil para Windows, AppImage y .tar.gz para Linux y DMG o ZIP para macOS con Apple Silicon) y parches al conversor, sin archivos del juego. La primera instalación baja las herramientas, compila el juego y corre el primer circuito y Motegi sin tarjeta para dejar listos los programas. Tiene controles clásicos, gatillos analógicos para acelerar y frenar, volante con calibración (F6), menú rápido (F1), estados rápidos por región (F5 y F8), panorámica, resolución al doble con modo automático, perfiles para equipos modestos y elección entre Vulkan y Direct3D 12 en Windows; en docs/STATUS.md se listan las rutas probadas. La v0.1.1, del 24 de diciembre, añade el disco europeo; las pruebas automáticas cubren la instalación y el arranque, y el juego completo no se volvió a probar en cada sistema. Licencia MIT."
+  en: "A launcher that builds a native version of Tourist Trophy (PS2) from your disc image with ps2-native-recomp: the Emotion Engine program is rebuilt and translated on your PC, and it runs on a PS2 compatibility runtime with a vector unit interpreter, locally compiled VU libraries, SDL2, and WebGPU. It builds on AlexWooz’s work on gt4-staticrecomp (disc preparation and the Tourist Trophy study) and on ps2-web-recomp, and the repository provides the launcher (a portable executable for Windows, an AppImage and a .tar.gz for Linux, and a DMG or ZIP for Apple Silicon macOS) and patches to the converter, with no game files. The first setup downloads the tools, compiles the game, and runs the opening course and Motegi without a card to warm the programs. It has classic controls, analog triggers for throttle and brake, a wheel with calibration (F6), a quick menu (F1), per-region quick states (F5 and F8), widescreen, 2x resolution with an automatic mode, Low Spec profiles, and a choice of Vulkan or Direct3D 12 on Windows; the tested routes are listed in docs/STATUS.md. Version 0.1.1, from December 24, adds the European disc; the automated checks cover setup and launch, and full gameplay wasn’t retested on every platform. MIT license."
+requirements:
+  es: "Una imagen de tu propio disco de Tourist Trophy, estadounidense (SCUS-97502) o europeo (SCES-53372), accesible mientras juegas. Windows x64, Linux x64 o macOS con Apple Silicon (en Linux y macOS, Python 3.10 o posterior, CMake, Ninja, curl, SDL2 y Clang con C++20); conexión a internet en la primera instalación, que baja las herramientas de compilación."
+  en: "An image of your own Tourist Trophy disc, US (SCUS-97502) or European (SCES-53372), kept accessible while playing. x64 Windows, x64 Linux, or Apple Silicon macOS (on Linux and macOS, Python 3.10 or later, CMake, Ninja, curl, SDL2, and a C++20 Clang toolchain); an internet connection for the first setup, which downloads the build tools."
+tags:
+  - emotion-engine
+  - racing
+  - widescreen

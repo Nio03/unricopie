@@ -1,0 +1,23 @@
+name: "CROSS†CHANNEL ～FINAL COMPLETE～ (ccrt)"
+games: [cross-channel]
+category: fan-remake
+console: pc
+status: fully
+repo: Fran-co-F/ccrt
+author: "Fran-co-F"
+originalDeveloper: "WillPlus"
+year: 2014
+desc:
+  es: "ccrt: reimplementación en C, con SDL3 y libavcodec, del motor de la novela visual CROSS†CHANNEL ～FINAL COMPLETE～ (WillPlus, 2014), que lee las imágenes, el texto, el sonido y los vídeos de tu instalación del juego. Según el README se juega de principio a fin, validado contra el juego original corriendo en Wine: interpreta los 134 códigos de operación de su guion, con texto ADV y NVL con furigana, voces, música, efectos, vídeos, transiciones y capas con rotación 3D; tiene los menús del sistema, guardado y carga, historial, modo automático y saltos, los extras (álbum, música, historias y diario) y partidas en el mismo formato que el original, que funcionan en los dos sentidos. Una partida completa con 99 elecciones coincide en el 100 % de los registros con el original. Añade partidas sincronizables entre dispositivos, continuar desde la última partida, filtros de escalado (bicúbico y Anime4K), envío del texto a Yomitan y a Anki para estudiar japonés, mods con archivos sueltos y una herramienta para traducir el guion. Corre en Linux, Windows, Android y el navegador; las versiones publican un zip para Windows y un APK. La v0.3.1 es del 22 de diciembre. El README declara que el código, la ingeniería inversa y las herramientas de validación se escribieron con asistentes de IA (Claude, y Gemini en algunas partes), con dirección y pruebas de una persona."
+  en: "ccrt: a reimplementation in C, with SDL3 and libavcodec, of the engine of the visual novel CROSS†CHANNEL ～FINAL COMPLETE～ (WillPlus, 2014), reading the images, text, audio, and videos from your installed copy of the game. According to the README, it is playable from start to finish, validated against the original game running under Wine: it interprets all 134 opcodes of its script, with ADV and NVL text with furigana, voices, music, sound effects, videos, transitions, and layers with 3D rotation; it has the system menus, saving and loading, the backlog, auto mode and skips, the extras (album, music, stories, and diary), and saves in the original’s exact format, which work both ways. A full playthrough with 99 choices matches the original in 100% of the records. It adds saves that sync between devices, continuing from the newest save, scaling filters (bicubic and Anime4K), sending text to Yomitan and Anki for Japanese study, mods with loose files, and a tool for translating the script. It runs on Linux, Windows, Android, and in the browser; the releases provide a Windows zip and an APK. v0.3.1 is from December 22. The README states that the code, reverse engineering, and validation tools were written with AI assistants (Claude, and Gemini for some parts), directed and tested by a person."
+requirements:
+  es: "Tu propia copia instalada de CROSS†CHANNEL ～FINAL COMPLETE～ (la carpeta con cc.exe y data). Windows x64 (ccrt.exe y SDL3.dll en la carpeta del juego), Linux con SDL3 y FFmpeg, Android o un navegador."
+  en: "Your own installed copy of CROSS†CHANNEL ～FINAL COMPLETE～ (the folder with cc.exe and data). Windows x64 (ccrt.exe and SDL3.dll in the game folder), Linux with SDL3 and FFmpeg, Android, or a browser."
+tags:
+  - x86
+  - adventure
+  - reverse-engineering
+  - mods
+  - build-android
+  - build-web
+  - ai-assisted

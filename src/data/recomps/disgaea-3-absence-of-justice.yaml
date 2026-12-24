@@ -1,0 +1,21 @@
+name: "Disgaea 3: Absence of Justice"
+games: [disgaea-3-absence-of-justice]
+console: ps3
+status: playable
+repo: LUUKASR1/disgaea3-absence-of-justice-recomp
+author: "LUUKASR1"
+originalDeveloper: "Nippon Ichi Software"
+year: 2008
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para Windows de Disgaea 3: Absence of Justice (PS3) por recompilación estática con ps3recomp, con un renderizador de Direct3D 12. Es hermano del port de Disgaea D2 del mismo autor. Un launcher en cuatro idiomas extrae tu ISO, baja el compilador (unos 300 MB), convierte el código de tu disco y compila el juego en tu PC; si se interrumpe, sigue donde quedó, y en las versiones siguientes solo recompila lo que cambió. Funcionan las versiones 1.00 europea y estadounidense, y también sus actualizaciones (3.00 y 2.30, con trofeos y mapas nuevos) si pones tus propios archivos ya abiertos, con partidas aparte; el DLC todavía no. El juego va a 60 fps y el port dibuja fotogramas intermedios hasta la frecuencia del monitor, con resolución interna del 50 % al 200 %, FSR 1.0, HDR, formatos 21:9 y 32:9, filtros de nitidez, líneas de barrido y CRT, sprites píxel a píxel, en HD o como el original, y retratos, bustos e interfaz en HD opcionales, que se generan en tu PC a partir de tu disco. Trae además una traducción al portugués de Brasil de la historia, los menús, las guías, la narración y las viñetas, y un menú F1 con trucos y un editor de personajes. La versión europea se probó en Windows con una RTX 5070; la estadounidense, de momento, solo en Wine. La 1.4.0 es del 24 de diciembre. El README dice que se hizo con ayuda de IA, con dirección y pruebas humanas."
+  en: "A native Windows port of Disgaea 3: Absence of Justice (PS3) by static recompilation with ps3recomp, with a Direct3D 12 renderer. It is a sibling of the same author’s Disgaea D2 port. A launcher in four languages extracts your ISO, downloads the compiler (about 300 MB), converts the code from your disc, and builds the game on your PC; it resumes if interrupted, and later versions only recompile what changed. The European and US 1.00 releases work, and so do their updates (3.00 and 2.30, with trophies and new maps) if you provide your own already opened files, with separate saves; DLC isn’t supported yet. The game runs at 60 fps and the port draws in-between frames up to the monitor’s refresh rate, with 50% to 200% internal resolution, FSR 1.0, HDR, 21:9 and 32:9, sharpening, scanline, and CRT filters, pixel-perfect, HD, or original sprites, and optional HD portraits, busts, and interface, generated on your PC from your disc. It also includes a Brazilian Portuguese translation of the story, menus, guides, narration, and comic pages, and an F1 menu with cheats and a character editor. The European release was tested on Windows with an RTX 5070; the US one, so far, only under Wine. Version 1.4.0 is from December 24. The README says it was made with AI assistance under human direction and testing."
+requirements:
+  es: "Tu propia copia europea (BLES00452 1.00) o estadounidense (BLUS30181 1.00), como ISO ya descifrada o carpeta, más los archivos EBOOT.elf y NisGraphics.spu.elf ya descifrados de tu copia: el proyecto no descifra nada ni da claves. Windows de 64 bits, una tarjeta gráfica con DirectX 12 (Vulkan para las imágenes en HD), conexión a internet para bajar unos 300 MB y 5 GB libres (8 GB con la ISO)."
+  en: "Your own European (BLES00452 1.00) or US (BLUS30181 1.00) copy, as an already decrypted ISO or a folder, plus the already decrypted EBOOT.elf and NisGraphics.spu.elf files from your copy: the project decrypts nothing and provides no keys. 64-bit Windows, a DirectX 12 graphics card (Vulkan for the HD pictures), an internet connection to download about 300 MB, and 5 GB free (8 GB with the ISO)."
+tags:
+  - powerpc
+  - rpg
+  - widescreen
+  - 60fps+
+  - ai-assisted

@@ -1,0 +1,19 @@
+name: "Discworld (DW1Godot)"
+games: [discworld]
+category: fan-remake
+console: dos
+status: fully
+repo: RentedRubbery/DW1Godot
+author: "RentedRubbery"
+originalDeveloper: "Perfect Entertainment"
+year: 1995
+engine: "Godot"
+desc:
+  es: "DW1Godot es una reimplementación no oficial de Discworld (1995), la primera aventura gráfica de la serie, en el motor Godot: ejecuta los datos del juego original con un intérprete de su p-code, sin traer ningún archivo del juego, y según el README se puede jugar de principio a fin. Corrige muchos fallos del original en sprites, sonido y voces (y deja ver arte que el humo de la tienda del alquimista tapaba), y añade guardado automático, mando, pausa durante las escenas y los diálogos y unos créditos finales mejorados; los arreglos y añadidos se pueden apagar en el menú. La música se reproduce con el sintetizador que elijas: emulación de MT-32 con tus propias ROM, una SoundFont tuya o, en Windows, el Microsoft GS Wavetable Synth. Funciona en Windows y Linux de 64 bits (la versión de Linux, más nueva, está menos probada); no hay versión para macOS. Solo admite los archivos del CD v2 (.SCN) y solo se ha comprobado con la versión inglesa. La v1.1.5 es del 21 de diciembre. Licencia GPL-3.0 o posterior. El README declara que se usó IA sobre todo para pasar el juego a Godot, con todo verificado y probado por personas."
+  en: "DW1Godot is an unofficial re-implementation of Discworld (1995), the series’ first point-and-click adventure, in the Godot engine: it runs the original game data with an interpreter for its p-code, shipping no game files, and according to the README it’s playable from start to finish. It fixes many bugs from the original in sprites, sound, and speech (and reveals art that the alchemist shop’s smoke used to hide), and adds autosave, controller support, pausing during cutscenes and dialogue, and improved end credits; the fixes and additions can be switched off in the menu. Music plays through the renderer of your choice: MT-32 emulation with your own ROMs, your own SoundFont, or, on Windows, the Microsoft GS Wavetable Synth. It runs on 64-bit Windows and Linux (the newer Linux build has had less testing); there’s no macOS build. It only takes the CD v2 files (.SCN) and has only been verified with the English release. v1.1.5 is from December 21. GPL-3.0-or-later license. The README states that AI was used largely to move the game into Godot, with everything verified and tested by humans."
+requirements:
+  es: "La carpeta DISCWLD de tu propio Discworld 1 en CD v2 (archivos .SCN; la versión inglesa con el INDEX del 7 de mayo de 1995 es la comprobada). Windows o Linux x86-64; para la música de MT-32, tus propias ROM MT32_CONTROL.ROM y MT32_PCM.ROM."
+  en: "The DISCWLD folder from your own Discworld 1 CD v2 (.SCN files; the English release with the INDEX file dated May 7, 1995 is the verified one). x86-64 Windows or Linux; for MT-32 music, your own MT32_CONTROL.ROM and MT32_PCM.ROM."
+tags:
+  - adventure
+  - ai-assisted

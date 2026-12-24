@@ -1,0 +1,19 @@
+name: "Irem Arcade Collection Recompiled"
+games: [image-fight, ninja-spirit, battle-chopper, legend-of-hero-tonma]
+console: arcade
+status: fully
+repo: jnoundu89/irem-arcade-collection-recomp
+author: "jnoundu89"
+originalDeveloper: "Irem"
+year: 1988
+desc:
+  es: "Versiones nativas para Windows, Linux y Steam Deck de cuatro recreativas de Irem para la placa M72, Image Fight, Ninja Spirit, Battle Chopper y Legend of Hero Tonma, en un solo programa y del mismo autor que R-Type Collection Recompiled: el programa principal de cada juego se traduce de antemano a C a partir de tus ROM y se compila, con la lógica de la recreativa tal cual, ralentizaciones incluidas; el microcontrolador i8751 y el procesador de sonido Z80 corren en intérpretes propios. El traductor se basa en arcade-decomp, de cheviman, y en partes de MAME. Cada juego se compara fotograma a fotograma con MAME 0.289 (memoria, imagen y sonido) en partidas grabadas que incluyen una completa de cada uno, y todo coincide salvo una muestra de sonido de Battle Chopper. Se eligen en una fila de muebles de recreativa (generados con PixelLab) y ofrecen 9 ranuras de guardado, rebobinado, velocidad del 25 al 400 %, la tabla de récords y los ajustes de la placa, dos jugadores y menús en inglés y en francés; según el juego, también logros, modo arcade con segunda vuelta o la opción de quitar las ralentizaciones. La 1.0.1 es del 22 de diciembre; licencia BSD-3-Clause. El README declara que la mayor parte del código y la documentación se escribieron con IA (Claude) bajo la dirección del autor."
+  en: "Native Windows, Linux, and Steam Deck versions of four Irem arcade games for the M72 board, Image Fight, Ninja Spirit, Battle Chopper, and Legend of Hero Tonma, in one program and by the author of R-Type Collection Recompiled: each game’s main program is translated to C ahead of time from your ROMs and compiled, with the arcade game logic as it was, slowdown included; the i8751 microcontroller and the Z80 sound processor run on interpreters of its own. The translator is built on cheviman’s arcade-decomp and on parts of MAME. Each game is compared frame by frame with MAME 0.289 (memory, picture, and sound) on recorded sessions that include a full playthrough of each one, and everything matches except one sound sample in Battle Chopper. The games are picked from a row of arcade cabinets (generated with PixelLab) and offer 9 save slots, rewind, 25% to 400% speed, the board’s high score table and settings, two players, and English and French menus; depending on the game, also achievements, an arcade mode with a second loop, or an option to remove slowdown. Version 1.0.1 is from December 22; BSD-3-Clause license. The README states that most of the code and documentation was written with AI (Claude) under the maintainer’s direction."
+requirements:
+  es: "Tus propios archivos de MAME de uno o más de los cuatro juegos (ROMS.md del repositorio lista cada archivo con su CRC32). Windows 10 u 11 de 64 bits, o Linux de 64 bits y Steam Deck con SDL2 y glibc 2.35 o posterior."
+  en: "Your own MAME files for one or more of the four games (the repository’s ROMS.md lists every file with its CRC32). 64-bit Windows 10 or 11, or 64-bit Linux and the Steam Deck with SDL2 and glibc 2.35 or newer."
+tags:
+  - static-recomp
+  - shmup
+  - multiplayer
+  - ai-assisted

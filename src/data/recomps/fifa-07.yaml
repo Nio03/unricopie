@@ -1,0 +1,20 @@
+name: "FIFA 07"
+games: [fifa-07]
+console: x360
+status: playable
+repo: ChunchunQ/fifa07-pc
+author: "ChunchunQ"
+originalDeveloper: "EA Canada"
+year: 2006
+toolchain: ReXGlue
+desc:
+  es: "La versión de Xbox 360 de FIFA 07 como programa nativo de Windows: el código del juego se recompila de forma estática con ReXGlue y lo dibuja ReGPU sobre Direct3D 12. Llega a 4K y 240 fps con la velocidad de juego correcta, y las escenas y repeticiones ya no van fijas a 40 fps; dibuja la escena entera de 1280 x 720 y la escala, donde la consola dibujaba 1192 x 672 y la estiraba, así que el fondo del campo ya no se ve borroso. Tiene NVIDIA DLSS, DLAA y DLSS 5, AMD FSR, MSAA y filtrado anisótropo, botones de PlayStation o las teclas de tu teclado en los menús del juego, y en el primer arranque busca los shaders en los archivos del juego y los compila para tu tarjeta. Lo que se compila desde el repositorio juega sin conexión el partido rápido, el modo mánager, el modo desafío, el Lounge y la arena; la build lista de la release añade el juego en línea a través del servicio NOBK Online, un panel de ajustes (F1), menús en turco y actualizaciones automáticas, partes que no están en el repositorio. La release del 22 de diciembre es la 2026.12.22.1704."
+  en: "The Xbox 360 version of FIFA 07 as a native Windows program: the game’s code is statically recompiled with ReXGlue and drawn by ReGPU on Direct3D 12. It reaches 4K and 240 fps at the correct game speed, and cutscenes and replays are no longer held at 40 fps; it draws the full 1280x720 scene and scales it, where the console drew 1192x672 and stretched it, so the far side of the pitch is no longer blurred. It has NVIDIA DLSS, DLAA, and DLSS 5, AMD FSR, MSAA, and anisotropic filtering, PlayStation buttons or your keyboard keys in the game’s own menus, and on first start it finds the shaders in the game’s files and compiles them for your card. What you build from the repository plays offline Kick-off, Manager Mode, Challenge Mode, the Lounge, and the arena; the ready build in the release adds online play through the NOBK Online service, a settings panel (F1), Turkish menus, and automatic updates, parts that aren’t in the repository. The December 22 release is 2026.12.22.1704."
+requirements:
+  es: "Una copia (.iso o carpeta) hecha de tu propio disco europeo de FIFA 07 para Xbox 360; se probó con el inglés, sueco, noruego y danés. Windows 10 u 11 de 64 bits con una tarjeta gráfica con DirectX 12, o Steam Deck; DLSS 5 necesita una tarjeta RTX."
+  en: "A copy (.iso or folder) made from your own European FIFA 07 disc for Xbox 360; it was tested with the English, Swedish, Norwegian, and Danish one. 64-bit Windows 10 or 11 with a DirectX 12 graphics card, or a Steam Deck; DLSS 5 needs an RTX card."
+tags:
+  - powerpc
+  - sports
+  - 60fps+
+  - online

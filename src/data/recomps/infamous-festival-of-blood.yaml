@@ -1,0 +1,22 @@
+name: "inFAMOUS: Festival of Blood"
+games: [infamous-festival-of-blood]
+console: ps3
+status: fully
+repo: Kenny72/infamous-festival-of-blood-port
+author: "Kenny72"
+originalDeveloper: "Sucker Punch Productions"
+year: 2011
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para Windows de inFAMOUS: Festival of Blood (PS3) por recompilación estática, hecho sobre el port de inFAMOUS 2 de Sami Enazi, del que toma el motor, el Setup, el menú de ajustes y las herramientas, con ps3recomp debajo. El Setup copia tu versión de PSN, baja las herramientas del port (unos 50 MB de las releases del proyecto) y construye el juego una vez en tu PC, en unos 15 minutos; después no hace falta RPCS3. Ojo: además, el Setup baja unos 200 MB de los servidores de Sony, el software del sistema de PS3, del que usa tres módulos. Ofrece resoluciones de 720p a 4K con SMAA, FXAA o MSAA y nitidez, pantallas de 21:9, 32:9 y 16:10 sin estirar con control del campo de visión, cualquier mando con sus iconos, controles reasignables, apuntado con ratón, límite de fps y contador. Como los servidores de las misiones creadas por los jugadores ya no existen, deja desbloquear como trucos los cohetes adhesivos, las granadas de racimo y el traje de vampiro completo que se ganaban con ellas. Solo sirve la versión estadounidense de PSN por ahora. El autor dice que probó todos los ajustes y jugó la partida entera. La 1.1 es del 22 de diciembre. Licencia MIT. El README declara que todo el port se hizo con Claude, y 18 de sus 24 commits lo llevan como coautor."
+  en: "A native Windows port of inFAMOUS: Festival of Blood (PS3) by static recompilation, built on Sami Enazi’s inFAMOUS 2 port, which supplies its engine, Setup, settings menu, and tools, with ps3recomp underneath. Setup copies your PSN version, downloads the port’s tools (about 50 MB from the project’s releases), and builds the game once on your PC, in about 15 minutes; RPCS3 isn’t needed afterwards. Heads-up: Setup also downloads about 200 MB from Sony’s servers, the PS3 system software, of which it uses three modules. It offers 720p to 4K resolutions with SMAA, FXAA, or MSAA and sharpening, 21:9, 32:9, and 16:10 screens without stretching and a field-of-view slider, any controller with its own button glyphs, rebindable controls, mouse aiming, a frame-rate cap, and an fps counter. Since the servers for player-made missions are gone, it lets you unlock as cheats the Sticky Rockets, Cluster Grenades, and Full Vampire costume they used to award. Only the US PSN version works for now. The author says every setting has been tested and the game played through in full. Version 1.1 is from December 22. MIT license. The README states that the whole port was made with Claude, and 18 of its 24 commits list it as a co-author."
+requirements:
+  es: "Tu propia versión estadounidense de PSN de inFAMOUS: Festival of Blood (NPUA80657, versión 01.00), como paquete .pkg o carpeta NPUA80657, y tu licencia UP9000-NPUA80657_00-BLOODSHP10041043.rap. Conexión a internet durante la instalación. Windows 10 u 11 de 64 bits, una CPU de 64 bits (mejor con AVX2), una GPU con Vulkan, 16 GB de RAM y unos 10 GB libres en un disco local."
+  en: "Your own US PSN version of inFAMOUS: Festival of Blood (NPUA80657, version 01.00), as a .pkg package or the NPUA80657 folder, and your UP9000-NPUA80657_00-BLOODSHP10041043.rap license. An internet connection during setup. 64-bit Windows 10 or 11, a 64-bit CPU (AVX2 recommended), a Vulkan GPU, 16 GB of RAM, and about 10 GB free on a local drive."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - widescreen
+  - vulkan
+  - ai-assisted

@@ -1,0 +1,19 @@
+name: "SimEarth: The Living Planet (Lovelock)"
+games: [simearth-the-living-planet]
+console: dos
+status: playable
+repo: nicholasgower/Lovelock
+author: "nicholasgower"
+originalDeveloper: "Maxis"
+year: 1990
+toolchain: pcrecomp
+desc:
+  es: "Lovelock, antes SimEarthRecomp, es una recompilación estática de la versión de DOS de SimEarth: The Living Planet (Maxis, 1990) con pcrecomp: el ejecutable MZ de 16 bits en modo real y sus cuatro overlays .OVL pasan a C nativo que corre sobre un pequeño entorno de DOS, BIOS y EGA, para Windows y Linux de 64 bits. Arranca hasta la interfaz principal del planeta, y se han probado los menús, las pestañas del mapa, la ayuda, la creación de planetas (con la protección anticopia respondida sola a partir de datos planetarios públicos), los ocho planetas de escenario, los niveles de dificultad, la simulación y el guardado y la carga. Abre una ventana a la resolución del modo de vídeo, a 2x, y al agrandarla gana espacio de escritorio en vez de ampliar la imagen; añade escalado, filtros y relación 4:3, pantalla completa, capturas, teclas reasignables, guardados rápidos, un menú con F9 y un panel de ajustes, y sube el sonido del altavoz del PC al AdLib, además de sintetizar los modos Covox y Tandy. Los modos de vídeo alternativos y las pruebas en Mac y en hardware físico de Linux quedan pendientes. Las descargas no traen código del juego ni sus archivos: copian tu carpeta del juego y recompilan y compilan el programa en tu PC con las herramientas que incluyen, sin red, Python ni compilador del sistema. La 0.7.0, del 23 de diciembre, es la última de seis versiones publicadas desde el 20 de diciembre."
+  en: "Lovelock, formerly SimEarthRecomp, is a static recompilation of the DOS release of SimEarth: The Living Planet (Maxis, 1990) with pcrecomp: the 16-bit real-mode MZ executable and its four .OVL overlays become native C that runs on a small DOS, BIOS, and EGA runtime, for 64-bit Windows and Linux. It boots into the main planet interface, and menus, map tabs, Help, New Planet setup (with the copy protection answered automatically from public planetary facts), all eight scenario planets, the difficulty levels, the simulation, and saving and loading have been tested. It opens a window at the video mode’s resolution, at 2x, and making it larger gives more desktop space instead of zooming; it adds scaling, filters and 4:3 aspect, fullscreen, screenshots, remappable keys, quick saves, an F9 menu, and a settings overlay, and it upgrades PC speaker sound to AdLib, besides synthesizing the Covox and Tandy modes. The alternate video modes and tests on Macs and on physical Linux hardware are still to come. The downloads contain no game code or files: they copy your game folder and lift and compile the program on your PC with the tools they include, without network access, Python, or a system compiler. Version 0.7.0, from December 23, is the latest of six releases since December 20."
+requirements:
+  es: "Tu propia copia de la versión de DOS de 1990: una carpeta con SIMEARTH.EXE, los cuatro .OVL, SHARED.DAT/.NDX, HCEGAIA.DAT/.NDX y SIMEARTH.CFG. Windows de 64 bits, o Linux x64 con glibc 2.17 o posterior y X11 o Wayland."
+  en: "Your own copy of the 1990 DOS release: a folder with SIMEARTH.EXE, the four .OVL files, SHARED.DAT/.NDX, HCEGAIA.DAT/.NDX, and SIMEARTH.CFG. 64-bit Windows, or x64 Linux with glibc 2.17 or newer and X11 or Wayland."
+tags:
+  - x86
+  - simulation
+  - static-recomp

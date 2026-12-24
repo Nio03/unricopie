@@ -1,0 +1,22 @@
+name: "Evil Night"
+games: [evil-night]
+console: m2
+status: fully
+repo: QuietClubGames/ReNight
+author: "QuietClubGames"
+originalDeveloper: "Konami"
+year: 1998
+toolchain: ppcrecomp
+desc:
+  es: "ReNight: versión no oficial para Windows de Evil Night (Hell Night en Japón), el juego de pistola de Konami de 1998 para la placa recreativa Konami M2, para hasta tres jugadores. No es un emulador: el instalador traduce a C los dos programas PowerPC del disco (el juego y el de sonido) con un traductor propio escrito para este proyecto, ppcrecomp, y los compila en tu equipo; un runtime hecho a mano hace de la placa (el chip 3D, el sonido, la unidad de disco y las pistolas), siguiendo de cerca el controlador de Konami M2 de MAME. El ratón hace de pistola, cada jugador puede tener su ratón, mando o teclas, y redibuja el 3D en tu tarjeta gráfica a la resolución de tu pantalla (o deja la imagen original de 320 x 240), con filtros de monitor CRT, ocho ranuras de estados guardados y los ajustes del recreativo en un menú. Las pistolas de PC como Sinden o GUN4IR, las pistolas montadas en mueble, varios ratones o tres mandos a la vez y el cooperativo en línea con rollback son experimentales y solo se han probado con dispositivos y conexiones simulados. Según el README, en pruebas automáticas el juego se juega de principio a fin con tres jugadores por sus tres rutas; todavía no se ha comparado fotograma a fotograma con la placa. Es una versión de prueba: la 0.1.3 es del 21 de diciembre. Licencia MIT, y las partes de MAME con las suyas. Su README dice que se hizo con Claude, y sus 5 commits lo llevan como coautor."
+  en: "ReNight: an unofficial Windows version of Evil Night (Hell Night in Japan), Konami’s 1998 light-gun shooter for the Konami M2 arcade board, for up to three players. It isn’t an emulator: the installer translates the disc’s two PowerPC programs (the game and the sound program) to C with its own translator written for this project, ppcrecomp, and compiles them on your PC; a hand-written runtime stands in for the board (the 3D chip, sound, the disc drive, and the guns), closely following MAME’s Konami M2 driver. The mouse is your gun, each player can have their own mouse, controller, or keys, and it redraws the 3D on your graphics card at your screen’s resolution (or keeps the original 320x240 picture), with CRT monitor filters, eight save-state slots, and the arcade settings in a menu. PC light guns such as Sinden or GUN4IR, cabinet-mounted guns, several mice or three controllers at once, and online co-op with rollback are experimental and have only been tested with simulated devices and connections. According to the README, in automated tests the game plays from power-on to the ending with three players on all three routes; it hasn’t been compared frame by frame with the board yet. It’s a test release: version 0.1.3 is from December 21. MIT license, with the MAME parts under their own. Its README says it was made with Claude, and all 5 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia del juego tal como la tiene MAME: la imagen de disco 810uba02.chd (la versión estadounidense UBA, en CHD versión 5; las demás no funcionan) y el romset evilngt.zip. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 11 y 1 GB libre al instalar."
+  en: "Your own copy of the game as MAME has it: the disc image 810uba02.chd (the US version UBA, as a version 5 CHD; other versions don’t work) and the evilngt.zip ROM set. 64-bit Windows 10 or 11, a Direct3D 11 graphics card, and 1 GB free while installing."
+tags:
+  - powerpc
+  - arcade
+  - lightgun
+  - shooter
+  - online
+  - ai-assisted

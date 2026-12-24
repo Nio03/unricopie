@@ -1,0 +1,20 @@
+name: "D2 (Yuki no Hi)"
+games: [d2]
+console: dreamcast
+status: fully
+repo: Recompost/Yuki-no-Hi
+author: "Recompost"
+originalDeveloper: "WARP"
+year: 2000
+desc:
+  es: "Yuki no Hi («día de nieve» en japonés, en guiño al título japonés del primer juego) es una recompilación estática de la versión estadounidense de D2 (Dreamcast, 2000, WARP y SEGA) para Windows: el programa SH-4 del juego se traduce a C y se compila en tu PC, y un entorno nativo reproduce el hardware de la Dreamcast (gráficos, sonido, mandos y tarjeta de memoria); parte del sonido, del renderizador y del backend de Vulkan se portaron de las recompilaciones de Dreamcast de DCRecomp. Se ha jugado entero, de la introducción al final, con los cuatro discos. Al arrancar eliges el modo Original, como en la Dreamcast, o el Mejorado, y cada opción se puede cambiar por separado: escenas en tiempo real a doble velocidad, vídeos que se pueden saltar, cambio automático de disco, carga rápida, pantalla panorámica hasta 32:9 con la vista 3D ensanchada, hasta 8 veces la resolución de la Dreamcast con antialiasing, los 30 fps sostenidos donde la consola bajaba a 20-26, puntería con el ratón o el stick, cámara con el stick derecho, movimiento moderno, guardado rápido, vibración al pisar la nieve y ayudas opcionales (sin combates aleatorios, invencibilidad, munición infinita). Teclado y ratón funcionan en todo el juego. Solo se ha probado en un PC. La 1.0.2, del 20 de diciembre, es la última de tres versiones; cada instalación genera un YukiNoHi.exe idéntico byte a byte al oficial. El README dice que la IA hizo la traducción y la ingeniería y una persona lo jugó y probó, y 2 de sus 3 commits llevan a Claude como coautor."
+  en: "Yuki no Hi (Japanese for “snowy day,” a nod to the first game’s Japanese title) is a static recompilation of the US release of D2 (Dreamcast, 2000, WARP and SEGA) for Windows: the game’s SH-4 program is translated to C and compiled on your PC, and a native runtime reproduces the Dreamcast hardware (graphics, sound, controllers, and memory card); parts of the sound, the renderer, and the Vulkan backend were ported from DCRecomp’s Dreamcast recompilations. It has been played through in its entirety, from the opening to the ending, across all four discs. On first start you pick Original, as on the Dreamcast, or Enhanced, and every option can be changed on its own: real-time cutscenes at double speed, skippable movies, automatic disc swaps, fast loading, widescreen up to 32:9 with a wider 3D view, up to 8 times the Dreamcast’s resolution with anti-aliasing, a steady 30 fps where the console dropped to 20–26, mouse or stick aiming, a right-stick camera, modern movement, quick saves, rumble for footsteps in the snow, and optional assists (no random encounters, invincibility, infinite ammo). Keyboard and mouse work throughout. It has only been tested on one PC. Version 1.0.2, from December 20, is the latest of three releases; every install builds a YukiNoHi.exe byte-identical to the official one. The README says AI did the translation and the engineering while a person played and tested it, and 2 of its 3 commits list Claude as a co-author."
+requirements:
+  es: "Imágenes de los cuatro discos de tu propia copia estadounidense de D2 para Dreamcast (MK-51036, V1.000, del 7 de julio de 2000; las de Redump «D2 (USA) (Disc 1)» a «(Disc 4)»), en .gdi, .cue/.bin o .chd; la versión japonesa y las demás no sirven. Windows 10 u 11 de 64 bits, una GPU con Vulkan 1.3, unos 5,3 GB libres y conexión una vez para bajar el compilador (86 MB)."
+  en: "Images of all four discs of your own US copy of D2 for Dreamcast (MK-51036, V1.000, dated July 7, 2000; Redump’s “D2 (USA) (Disc 1)” to “(Disc 4)”), as .gdi, .cue/.bin, or .chd; the Japanese release and other versions aren’t supported. 64-bit Windows 10 or 11, a GPU with Vulkan 1.3, about 5.3 GB free, and an internet connection once to download the compiler (86 MB)."
+tags:
+  - sh-4
+  - horror
+  - widescreen
+  - vulkan
+  - ai-assisted

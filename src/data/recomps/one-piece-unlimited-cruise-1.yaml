@@ -1,0 +1,19 @@
+name: "One Piece: Unlimited Cruise 1 & 2"
+games: [one-piece-unlimited-cruise-1, one-piece-unlimited-cruise-2]
+console: wii
+status: playable
+repo: DoriftoSan/OPUC_1-2_Recomp
+author: "DoriftoSan"
+originalDeveloper: "Ganbarion"
+year: 2008
+desc:
+  es: "Port nativo para Windows de One Piece: Unlimited Cruise 1 – The Treasure Beneath the Waves y One Piece: Unlimited Cruise 2 – Awakening of a Hero, las versiones europeas de Wii, con las partidas enlazadas entre los dos juegos: el código PowerPC se traduce a C++ y se compila en tu PC, sin emulador. El repositorio solo trae el README y el manifiesto para lanzadores: el código del port no se publica y la release trae el lanzador, los programas ya compilados y el compilador (LLVM y Python), que reconstruye cada juego a partir de tu disco en unos minutos. Incluye además cachés de pipelines gráficos ya preparados para cada juego. Llega hasta 4K, con 21:9, 16:9 o 4:3, filtrado anisótropo y un shader de mejora de imagen (FXAA, nitidez, viveza, rayos de sol, viñeta), y los controles de Wiimote y Nunchuk (agitar, inclinar, esquivar, lanzar la caña) se pueden reasignar en mando y teclado. Tiene un menú propio (F10) en cinco idiomas, opciones de comodidad como la cámara con el stick derecho y correr con RT, y dos modos opcionales para nuevas partidas: Kaizo, con enemigos más rápidos y dañinos, y Nuzlocke, en el que un tripulante derrotado se pierde. Las partidas son compatibles con las de Wii. La v1.0.4 es del 21 de diciembre. El README declara que el port se hizo en gran parte con Claude Code."
+  en: "A native Windows port of One Piece: Unlimited Cruise 1 – The Treasure Beneath the Waves and One Piece: Unlimited Cruise 2 – Awakening of a Hero, the European Wii releases, with save data linked between the two games: the PowerPC code is translated to C++ and compiled on your PC, with no emulator. The repository only holds the README and the launcher manifest: the port’s code isn’t published, and the release contains the launcher, the already compiled programs, and the compiler (LLVM and Python), which rebuilds each game from your disc in a few minutes. It also includes prebuilt graphics pipeline caches for each game. It goes up to 4K, with 21:9, 16:9, or 4:3, anisotropic filtering, and an image enhancement shader (FXAA, sharpening, vibrance, sun rays, vignette), and the Wiimote and Nunchuk controls (shake, tilt, dodge, fishing cast) can be remapped on a controller and keyboard. It has its own menu (F10) in five languages, quality-of-life options such as right-stick camera and hold RT to run, and two optional modes for new games: Kaizo, with faster and harder-hitting enemies, and Nuzlocke, where a knocked-out crew member is lost for good. Saves are compatible with the Wii ones. Version 1.0.4 is from December 21. The README states that the port was built largely with Claude Code."
+requirements:
+  es: "Tus propios discos europeos de Wii, como .rvz, .iso, .wbfs, .ciso, .gcz o .wia: One Piece: Unlimited Cruise 1 (ROUPAF) y One Piece: Unlimited Cruise 2 (RIUPAF). Windows 10 u 11 de 64 bits con una GPU con DirectX 12 y unos 6 GB libres por juego."
+  en: "Your own European Wii discs, as .rvz, .iso, .wbfs, .ciso, .gcz, or .wia: One Piece: Unlimited Cruise 1 (ROUPAF) and One Piece: Unlimited Cruise 2 (RIUPAF). 64-bit Windows 10 or 11 with a DirectX 12 GPU and about 6 GB free per game."
+tags:
+  - powerpc
+  - action
+  - closed-source
+  - ai-assisted

@@ -1,0 +1,18 @@
+name: "Tetris The Grand Master Ace"
+games: [tetris-the-grand-master-ace]
+console: x360
+status: playable
+repo: sdiraimondo/tgma-recomp
+author: "sdiraimondo"
+originalDeveloper: "Arika"
+year: 2005
+toolchain: ReXGlue
+desc:
+  es: "Port no oficial a Linux nativo de Tetris The Grand Master Ace (Xbox 360, ID de título 434107D2), con la recompilación estática de PowerPC a C++ del SDK ReXGlue v0.10.0 y su emulación de la GPU de Xbox 360 sobre Vulkan. La v1.1, del 20 de diciembre, recompila el ejecutable entero, y según el README una sesión de juego completa (pantalla de título, selección de dispositivo, menú principal y partidas de Tetris) aguantó varios minutos sin cuelgues; funcionan los menús, la selección de modo, las opciones, el juego, la configuración y las partidas guardadas. Integra la traducción al inglés de aficionados de Sakimotor (308 textos de menús e interfaz), que se activa en config.ini y cambia los textos en memoria al cargar el juego, sin parchear el XEX; sin ese archivo el juego sale en japonés. Trae controles de teclado ajustados para el juego. Solo se ha probado con una gráfica integrada Intel HD 520 y con llvmpipe, donde va a unos 10 a 15 fps; el README recomienda una GPU de verdad para jugar con fluidez. Hace falta un dispositivo de audio, porque sin él el juego nunca llega a dibujar, y parte del código del juego sigue sustituido por funciones vacías. El archivo de la versión lleva el código del juego ya recompilado, pero no sus datos. Licencia BSD-3-Clause."
+  en: "An unofficial native Linux port of Tetris The Grand Master Ace (Xbox 360, title ID 434107D2), using the ReXGlue SDK v0.10.0’s static PowerPC-to-C++ recompilation and its Xbox 360 GPU emulation on Vulkan. Version 1.1, from December 20, recompiles the whole executable, and according to the README a full play session (title screen, device selection, main menu, and Tetris games) ran for several minutes without a crash; the menus, mode selection, options, gameplay, settings, and saves work. It integrates Sakimotor’s fan English translation (308 menu and UI strings), turned on in config.ini, which replaces the text in memory when the game loads, without patching the XEX; without that file the game is in Japanese. It has keyboard controls tuned for the game. It has only been tested on Intel HD 520 integrated graphics and llvmpipe, where it runs at about 10 to 15 fps; the README recommends a real GPU for smooth play. An audio device is required, since without one the game never renders, and some of the game’s code is still stubbed. The release archive contains the recompiled game code, but not the game’s data. BSD-3-Clause license."
+requirements:
+  es: "Tu propia copia de Xbox 360 de Tetris The Grand Master Ace (default.xex y sus datos). Linux x86-64 con Vulkan (o llvmpipe para dibujar por software) y un servidor de audio (PipeWire o PulseAudio)."
+  en: "Your own Xbox 360 copy of Tetris The Grand Master Ace (default.xex and its data). Linux x86-64 with Vulkan (or llvmpipe for software rendering) and a sound server (PipeWire or PulseAudio)."
+tags:
+  - powerpc
+  - puzzle

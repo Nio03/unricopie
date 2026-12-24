@@ -1,0 +1,19 @@
+name: "StarTopia (re-startopia)"
+games: [startopia]
+category: fan-remake
+console: pc
+status: experimental
+repo: maluramichael/re-startopia
+author: "maluramichael"
+originalDeveloper: "Mucky Foot Productions"
+year: 2001
+desc:
+  es: "re-startopia es un motor propio para StarTopia (Mucky Foot, 2001), escrito en C++ para Windows XP y posteriores; lee los archivos de datos de tu copia y no contiene código de los ejecutables originales ni datos del juego. Desde el menú principal se juegan las misiones 1 a 5 (el hospital, el puesto comercial, la prisión y la estación de investigación, entre otras), los tutoriales 1 a 3 y el modo libre; la campaña se corta tras la misión 5. Se construye como en el original (cajas teletransportadas, planos, salas de cualquier tamaño y scuzzers que construyen, reparan y limpian), llegan alienígenas que se pueden contratar y despedir, está la cubierta de ocio con motel y tiendas, y se guarda y carga con las pantallas del original y perfiles con su propio progreso. Admite cualquier tamaño de ventana hasta 4K o más, ventana, sin bordes o pantalla completa, una vista 3D más ancha en pantallas panorámicas e interfaz escalada, con Direct3D 9 o software. Faltan las misiones 6 a 10, los tutoriales 4 y 5, el multijugador, la cubierta biológica, el combate, buena parte de la economía y los efectos y la música dentro de las misiones. Trae un lanzador que encuentra la copia de GOG o Steam y un instalador; hay compilación para macOS para desarrollo. La 0.2.0 es del 23 de diciembre; licencia Apache 2.0."
+  en: "re-startopia is an engine of its own for StarTopia (Mucky Foot, 2001), written in C++ for Windows XP and later; it reads the data files of your copy and holds no code from the original executables and no game data. From the main menu you can play missions 1 to 5 (the hospital, the trading post, the prison, and the research station, among others), tutorials 1 to 3, and the sandbox; the campaign stops after mission 5. Building works as in the original (beamed-in crates, blueprints, berths of any size, and scuzzers that build, repair, and clean), aliens arrive and can be hired and fired, the entertainment deck has a motel and shops, and saving and loading use the original’s screens, with profiles that keep their own progress. It supports any window size up to 4K and beyond, windowed, borderless, or fullscreen, a wider 3D view on widescreens, and a scaled interface, with Direct3D 9 or software. Missions 6 to 10, tutorials 4 and 5, multiplayer, the bio deck, combat, much of the economy, and in-mission sound effects and music are missing. It comes with a launcher that finds a GOG or Steam copy and a setup; there’s a macOS build for development. Version 0.2.0 is from December 23; Apache 2.0 license."
+requirements:
+  es: "Tu propia copia instalada de StarTopia (la de GOG o Steam se detecta sola; si no, la carpeta con data, missions y text). Windows XP o posterior."
+  en: "Your own installed copy of StarTopia (a GOG or Steam copy is found automatically; otherwise, the folder with data, missions, and text). Windows XP or later."
+tags:
+  - x86
+  - simulation
+  - widescreen

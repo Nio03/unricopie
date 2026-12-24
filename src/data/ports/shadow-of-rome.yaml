@@ -1,0 +1,27 @@
+name: "Shadow of Rome (Reforged)"
+games: [shadow-of-rome]
+category: decomp-port
+console: ps2
+status: playable
+repo: howdoicodeplease/shadow-of-rome-reforged
+author: "howdoicodeplease"
+originalDeveloper: "Capcom"
+year: 2005
+desc:
+  es: "Shadow of Rome: Reforged es un port nativo para Windows de Shadow of Rome (PS2) reconstruido en Rust a partir de una decompilación: la lógica del juego se porta función a función desde la versión PAL decompilada y se comprueba contra el código original, y a su alrededor hay un motor de PC nuevo (gráficos con Vulkan o DirectX 12, controles, sonido, partidas y ajustes). El repositorio sube ese código portado. Todo lo añadido se puede apagar en el menú F1 para jugar como el original: cualquier resolución, panorámica y ultrapanorámica de 16:9 a 32:9, fotogramas intermedios hasta 1000 fps con la lógica a 60 Hz, TAA, DLSS, FSR y XeSS, trazado de rayos opcional, materiales PBR, guardar en cualquier sitio, importar partidas de PCSX2, niveles de dificultad, desvío de golpes opcional, minimapa con los conos de visión de los guardias, saltarse las misiones de sigilo de Octavianus, cooperativo local y en línea (por IP, hasta cuatro jugadores en pantalla compartida o partida), arena infinita, trucos, logros, VR por OpenXR (experimental) y mods con texturas, modelos y scripts en WebAssembly. El lanzador instala el juego desde tu imagen de disco y puede generar en tu equipo, a partir de tu copia, texturas mejoradas con IA (Real-ESRGAN), vídeos en HD y fondos de menú en 16:9. Según el README se puede jugar pero no está terminado. La v0.1.1, del 22 de diciembre, es una versión preliminar. Licencia MIT o Apache-2.0, a tu elección. 51 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Shadow of Rome: Reforged is a native Windows port of Shadow of Rome (PS2) rebuilt in Rust from a decompilation: the game’s logic is ported function by function from the decompiled PAL release and checked against the original code, and around it sits a new PC engine (Vulkan or DirectX 12 graphics, input, audio, saves, and settings). The repository carries that ported code. Every addition can be switched off in the F1 menu to play as the original: any resolution, widescreen and ultrawide from 16:9 to 32:9, in-between frames up to 1000 fps with the logic at 60 Hz, TAA, DLSS, FSR, and XeSS, optional ray tracing, PBR materials, save anywhere, PCSX2 save import, difficulty levels, an optional parry, a mini map with the guards’ vision cones, skipping Octavianus’s stealth missions, local and online co-op (by IP address, up to four players on a shared or split screen), an endless arena, cheats, achievements, VR through OpenXR (experimental), and mods with textures, models, and WebAssembly scripts. The launcher installs the game from your disc image and can generate on your PC, from your copy, AI-enhanced textures (Real-ESRGAN), HD movies, and 16:9 menu art. According to the README it plays but isn’t finished. v0.1.1, from December 22, is a pre-release. MIT or Apache-2.0 license, at your option. 51 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de disco (.iso) de tu propio Shadow of Rome de PS2, la versión PAL (SLES-52950). Windows 10 u 11 de 64 bits, una tarjeta gráfica con Vulkan 1.3 o DirectX 12 y unos 5 GB libres; DLSS necesita una NVIDIA RTX. Para el cooperativo en línea, el puerto 7777 abierto en el anfitrión."
+  en: "A disc image (.iso) of your own Shadow of Rome for PS2, the PAL release (SLES-52950). 64-bit Windows 10 or 11, a graphics card with Vulkan 1.3 or DirectX 12, and about 5 GB free; DLSS needs an NVIDIA RTX card. For online co-op, port 7777 open on the host."
+tags:
+  - decomp
+  - emotion-engine
+  - action
+  - widescreen
+  - 60fps+
+  - vulkan
+  - multiplayer
+  - online
+  - vr
+  - mods
+  - ai-assisted

@@ -1,0 +1,20 @@
+name: "MX Superfly"
+games: [mx-superfly]
+console: xbox
+status: playable
+repo: jeremybris/MXSuperfly-Recompiled
+author: "jeremybris"
+originalDeveloper: "Pacific Coast Power & Light"
+year: 2002
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de la Xbox original de MX Superfly (edición estadounidense), por recompilación estática con Xbox XBE Recomp: la primera vez que lo abres compila el código del juego en tu equipo, en unos 20 segundos en el PC en que se hizo. Es un trabajo en curso comprobado con entradas automáticas: arrancan los vídeos y los menús, las carreras de exhibición y de carrera, el modo libre y el minijuego Horse empiezan y se juegan, y una carrera de exhibición de tres vueltas llegó a la meta, los resultados y la repetición; ninguna prueba del modo carrera se ha terminado. Activa el modo panorámico de 16:9 que el juego tiene pero que la versión de Xbox no ofrecía en sus menús, y añade la resolución del escritorio, escala de renderizado, HDR, límite de fotogramas, modos para daltonismo, Direct3D 12, Direct3D 11 o Vulkan, MSAA, filtrado anisotrópico, paquetes y volcado de texturas, mandos de Xbox, PlayStation y Switch y opciones dentro del menú del juego. La 0.1.1 (23 de diciembre) corrigió tirones en las carreras. El repositorio no indica licencia. Sus 7 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the original Xbox version of MX Superfly (US release), by static recompilation with Xbox XBE Recomp: the first time you open it, it compiles the game’s code on your computer, in about 20 seconds on the PC it was made on. It’s a work in progress checked with scripted input: the movies and menus work, exhibition and career races, Freestyle, and the Horse minigame start and play, and a three-lap exhibition race ran to the finish, results, and replay; no career event has been finished. It turns on the game’s own 16:9 widescreen mode, which the Xbox version had no menu entry for, and adds the desktop resolution, render scale, HDR, a frame rate cap, color-blind modes, Direct3D 12, Direct3D 11, or Vulkan, MSAA, anisotropic filtering, texture packs and dumping, Xbox, PlayStation, and Switch controllers, and options inside the game’s menu. Version 0.1.1 (December 23) fixed stutter in races. The repository states no license. All 7 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia estadounidense de MX Superfly para la Xbox original, como imagen de disco (.iso) o con los archivos extraídos, en la carpeta assets. Windows 10 de 64 bits o posterior y una tarjeta gráfica con Direct3D 12, Direct3D 11 o Vulkan 1.3."
+  en: "Your own US copy of MX Superfly for the original Xbox, as a disc image (.iso) or extracted files, in the assets folder. 64-bit Windows 10 or later and a graphics card with Direct3D 12, Direct3D 11, or Vulkan 1.3."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - ai-assisted

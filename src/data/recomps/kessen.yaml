@@ -1,0 +1,20 @@
+name: "Kessen"
+games: [kessen]
+console: ps2
+status: playable
+repo: nacholuver1/Kessen1-Recomp
+author: "nacholuver1"
+originalDeveloper: "Koei"
+year: 2000
+toolchain: PS2Recomp
+desc:
+  es: "Kessen PC: port nativo para Windows de Kessen (Koei, PS2), la versión estadounidense, hecho con una recompilación estática del ejecutable del juego con PS2Recomp y un runtime reimplementado; los gráficos y las unidades vectoriales de la PS2 corren con código de PCSX2, a través de las librerías derivadas de KillzoneRecomp. En el primer arranque el programa construye el código del juego a partir de tu disco con el compilador que trae la descarga (unos 5 minutos en un PC de sobremesa). Ofrece resolución interna de 1x a 8x, antialiasing, filtrado anisótropo, más precisión de profundidad (sin el parpadeo de las armaduras) y panorámica de 16:9, 16:10, 21:9 y 32:9 con los menús y el HUD de batalla en su forma. De forma opcional, y en tu PC a partir de tu disco, mejora las imágenes de los menús y las texturas de batalla y reescala con IA las películas de la historia (horas de proceso y unos 11 GB). Tiene iconos de Xbox o PlayStation, teclado y ratón como mando y vibración. Quedan problemas conocidos: tirones breves en las películas, cortes de audio puntuales en la introducción y no se han visto en el juego las 124 películas. En Steam Deck y Linux (con Proton) está sin probar. La 1.1.1, del 24 de diciembre, arregla las escenas que se saltaban tras ver tres películas. El README declara que se escribió con Claude, con revisión de Codex, y sus 34 commits llevan a Claude como coautor."
+  en: "Kessen PC: a native Windows port of Kessen (Koei, PS2), the US release, made by statically recompiling the game’s executable with PS2Recomp and a reimplemented runtime; the PS2’s graphics and vector units run on PCSX2 code, through the libraries derived from KillzoneRecomp. On first start the program builds the game code from your disc with the compiler that comes in the download (about 5 minutes on a desktop PC). It offers 1x to 8x internal resolution, anti-aliasing, anisotropic filtering, finer depth (no armor flicker), and 16:9, 16:10, 21:9, and 32:9 widescreen with the menus and battle HUD kept in shape. Optionally, and on your PC from your disc, it sharpens menu pictures and battle textures and AI-upscales the story movies (hours of processing and about 11 GB). It has Xbox or PlayStation button icons, keyboard and mouse as a controller, and rumble. There are known issues: short stutters in movies, occasional audio hiccups in the opening, and not all 124 movies have been seen in the game. It’s untested on the Steam Deck and Linux (with Proton). Version 1.1.1, from December 24, fixes story scenes being skipped after three movies. The README states that it was written with Claude, with review by Codex, and all 34 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio disco estadounidense de Kessen (SLUS-20098). Windows 10 u 11 de 64 bits con un procesador con AVX2."
+  en: "An .iso image of your own US Kessen disc (SLUS-20098). 64-bit Windows 10 or 11 with an AVX2 CPU."
+tags:
+  - emotion-engine
+  - strategy
+  - widescreen
+  - ai-assisted

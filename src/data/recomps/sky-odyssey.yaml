@@ -1,0 +1,22 @@
+name: "Sky Odyssey (Ultimate Sky Odyssey Recomp)"
+games: [sky-odyssey]
+console: ps2
+status: experimental
+repo: CorrieDivitt/Ultimate-Sky-Odyssey-recomp
+author: "CorrieDivitt"
+year: 2000
+toolchain: ps2-native-recomp
+desc:
+  es: "Port nativo para Windows de Sky Odyssey (PS2, 2000, versión estadounidense SLUS-20134), para pantalla normal y para realidad virtual, hecho sobre ps2-native-recomp: el código del juego se recompila a un programa de PC y un renderizador Vulkan propio dibuja el mundo en 3D. Según el README está en desarrollo y es experimental. En VR muestra todas las vistas en estéreo con SteamVR (probado con un visor, el Steam Frame), con asiento, indicadores y mandos de cada avión, y bloqueo del horizonte y del cabeceo; en pantalla plana admite cualquier proporción hasta ultrapanorámica. Añade movimiento más fluido por encima de los 60 fps originales, tierra y paisaje hasta el borde del mundo con distancia de dibujado y niebla a elegir, mar, pájaros y lluvia nuevos, texturas más nítidas hechas a partir de tu disco, sombras del sol, un reloj de día y noche ajustable, guía de aterrizaje, un avión nuevo para el vuelo libre, guardado y carga rápidos, un menú de ajustes propio con el estilo del juego, editor del HUD, cronómetro para speedruns con fantasmas (en pruebas), cámara en el stick derecho, mando, teclado y HOTAS con botones reasignables. Un lanzador construye el juego desde tu disco en unos 8 minutos y baja unos 0,3 GB de herramientas en la primera instalación; la release solo trae el lanzador y los scripts. La v0.4.0-beta es del 24 de diciembre. 95 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A native Windows port of Sky Odyssey (PS2, 2000, US release SLUS-20134), for a normal screen and for virtual reality, built on ps2-native-recomp: the game’s code is recompiled into a PC program and the project’s own Vulkan renderer draws the 3D world. According to the README it’s a work in progress and experimental. In VR it shows every camera view in stereo through SteamVR (tested on one headset, the Steam Frame), with a seat, gauges, and controls for each plane, plus horizon and pitch lock; on a flat screen it supports any window shape up to ultrawide. It adds smooth motion above the original 60 fps, land and scenery out to the edge of the world with adjustable draw distance and fog, new sea, birds, and rain, sharper textures made from your own disc, sun shadows, an adjustable day-night clock, a landing guide, a new aircraft for Free Flight, quick save and quick load, its own settings menu in the game’s style, a HUD editor, a speedrun timer with ghosts (in testing), a right-stick camera, and gamepad, keyboard, and HOTAS with remappable buttons. A launcher builds the game from your disc in about 8 minutes and downloads about 0.3 GB of build tools on the first install; the release holds only the launcher and scripts. Version 0.4.0-beta is from December 24. 95 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco estadounidense de Sky Odyssey (SLUS-20134) como una sola imagen .iso de 2.298.281.984 bytes (MD5 c2c0bc4a5bd51cef46d7aafb1386530f); rechaza otras regiones e imágenes comprimidas. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Vulkan, unos 6 GB libres durante la instalación (quedan 2,1 GB), conexión a internet la primera vez y SteamVR para la versión de realidad virtual."
+  en: "Your own US Sky Odyssey disc (SLUS-20134) as a single .iso image of 2,298,281,984 bytes (MD5 c2c0bc4a5bd51cef46d7aafb1386530f); other regions and compressed images are refused. 64-bit Windows 10 or 11, a Vulkan graphics card, about 6 GB free during installation (2.1 GB stays), an internet connection the first time, and SteamVR for the virtual reality version."
+tags:
+  - emotion-engine
+  - flight
+  - vr
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

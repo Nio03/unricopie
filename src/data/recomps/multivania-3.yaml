@@ -1,0 +1,20 @@
+name: "Castlevania III: Dracula's Curse (Multivania III)"
+games: [castlevania-iii-draculas-curse]
+console: nes
+status: playable
+repo: jbar7037/Multivania-3
+author: "jbar7037"
+originalDeveloper: "Konami"
+year: 1990
+desc:
+  es: "Multivania III, que cierra la trilogía del primer Multivania y Multivania II, convierte Castlevania III: Dracula’s Curse de NES en un programa nativo para macOS con Apple Silicon, Windows y Linux, y le añade cooperativo para hasta cuatro jugadores (seis u ocho de forma experimental), con las reglas y el HUD del primer Multivania. No es un emulador: una herramienta lee el código 6502 de tu ROM y lo traduce a C en tu equipo, y se compila junto a un entorno propio que hace de chip gráfico, chip de sonido, mandos y chip MMC5. Cada jugador tiene su mando, su color, su vida, sus corazones, su arma secundaria, su látigo y sus vidas, sin límite de tiempo; todos son Trevor y cada uno puede cambiar con Select al compañero que haya reclutado el equipo (Sypha, Grant o Alucard), y los enemigos van a por el más cercano. También ofrece nueve estados guardados con imagen, además de las contraseñas del juego, quita las ralentizaciones y el parpadeo (se pueden volver a activar), permite reasignar todos los controles y trae filtros de imagen. No hay programa listo para bajar: la versión 1.0-beta, del 23 de diciembre, publica solo el código, porque cualquier compilación lleva código traducido del juego; se compila en un par de minutos con los guiones del proyecto. Licencia GPL-3.0. El README declara que la mayor parte del código, las herramientas y la documentación las escribió Claude, con una persona que dirigió y probó el juego."
+  en: "Multivania III, which completes the trilogy after the first Multivania and Multivania II, turns the NES Castlevania III: Dracula’s Curse into a native program for Apple silicon macOS, Windows, and Linux, and adds co-op for up to four players (six or eight as an experimental option), with the rules and HUD of the first Multivania. It isn’t an emulator: a tool reads the 6502 code from your ROM and translates it to C on your computer, and it is compiled together with a runtime of its own that stands in for the graphics chip, sound chip, controllers, and MMC5 chip. Each player has a controller, color, health, hearts, sub-weapon, whip, and lives of their own, with no time limit; everyone is Trevor and can switch with Select to the partner the team has recruited (Sypha, Grant, or Alucard), and enemies go after the nearest player. It also offers nine save states with pictures, on top of the game’s passwords, removes slowdown and flicker (both can be turned back on), lets you remap every control, and has picture filters. There’s no ready-made program to download: version 1.0-beta, from December 23, publishes only the source, because any build carries code translated from the game; the project’s scripts build it in a couple of minutes. GPL-3.0 license. The README states that most of the code, tools, and documentation were written by Claude, directed and play-tested by a person."
+requirements:
+  es: "Tu propia ROM de Castlevania III: Dracula’s Curse (EE. UU., MMC5); la japonesa Akumajō Densetsu y la europea no sirven (el README da su SHA-1). Para compilar: en macOS 11 o posterior con Apple Silicon, las Command Line Tools; en Linux, gcc, Python 3 y SDL2; la versión de Windows se compila desde Linux, macOS o WSL con MinGW-w64."
+  en: "Your own Castlevania III: Dracula’s Curse (USA, MMC5) ROM; the Japanese Akumajō Densetsu and the European release won’t work (the README gives its SHA-1). To build: on Apple silicon macOS 11 or later, the Command Line Tools; on Linux, gcc, Python 3, and SDL2; the Windows build is cross-compiled from Linux, macOS, or WSL with MinGW-w64."
+tags:
+  - "6502"
+  - static-recomp
+  - action
+  - multiplayer
+  - ai-assisted

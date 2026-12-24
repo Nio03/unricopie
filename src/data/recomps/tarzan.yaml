@@ -1,0 +1,19 @@
+name: "Disney's Tarzan"
+games: [tarzan]
+console: ps1
+status: experimental
+repo: nekiklokan/tarzan-recomp
+homepage: "https://nekiklokan.github.io/tarzan-recomp/"
+author: "nekiklokan"
+originalDeveloper: "Eurocom"
+year: 1999
+toolchain: psxrecomp
+desc:
+  es: "Recompilación estática de Disney’s Tarzan de PlayStation para Windows y Linux, hecha sobre psxrecomp: el ejecutable del juego y sus dos módulos de código se recompilan desde los archivos de tu disco y corren sobre la capa de hardware de PS1 de psxrecomp, con la BIOS libre OpenBIOS incluida. Según el README, va por un 70 %: arranca, pasa los logotipos y la cinemática a los menús, y en la nueva partida llega al nivel 1 con el marcador, correr, recoger objetos, saltar, agacharse, trepar y pausar; en las rutas probadas más del 99,97 % de las instrucciones son nativas. Los niveles 2 a 13, los jefes, los niveles extra, los finales, el combate, las lianas, nadar, guardar y cargar en la tarjeta de memoria y el sonido de oído están sin probar. La 0.1.1, del 22 de diciembre, es una versión alfa preliminar. Tiene licencia PolyForm Noncommercial, como psxrecomp, y una web que sigue la cobertura."
+  en: "A static recompilation of Disney’s Tarzan for the PlayStation to Windows and Linux, built on psxrecomp: the game’s executable and its two code overlays are recompiled from your disc’s files and run on psxrecomp’s PS1 hardware layer, with the free OpenBIOS included. According to the README, it’s about 70% done: it boots past the logos and the cinematic to the menus, and a new game reaches Level 1 with the HUD, running, pickups, jumping, crouching, climbing, and pausing; on the tested routes more than 99.97% of the instructions run natively. Levels 2 to 13, the bosses, the bonus levels, the endings, combat, vine swinging, swimming, memory card saves and loads, and listening to the audio are untested. Version 0.1.1, from December 22, is an alpha pre-release. It’s licensed under PolyForm Noncommercial, like psxrecomp, and has a website that tracks coverage."
+requirements:
+  es: "Tu propia copia estadounidense original de Disney’s Tarzan para PlayStation (SCUS-94456, también Greatest Hits) como CUE/BIN con las dos pistas en un solo .bin. Opcional, tu propia BIOS SCPH-5501. Windows x64 con OpenGL 3.3, o Linux x86-64 con glibc 2.36 o posterior y OpenGL 3.3."
+  en: "Your own original US copy of Disney’s Tarzan for the PlayStation (SCUS-94456, also Greatest Hits) as a CUE/BIN with both tracks in one .bin. Optionally, your own SCPH-5501 BIOS. x64 Windows with OpenGL 3.3, or x86-64 Linux with glibc 2.36 or later and OpenGL 3.3."
+tags:
+  - mips
+  - platformer

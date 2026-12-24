@@ -1,0 +1,23 @@
+name: "Thunder Force V (ProjectGauntlet)"
+games: [thunder-force-v]
+console: saturn
+status: playable
+repo: DanimanX/ProjectGauntlet
+author: "DanimanX"
+originalDeveloper: "Technosoft"
+year: 1997
+toolchain: sh2recomp
+desc:
+  es: "ProjectGauntlet es una decompilación y una recompilación estática de Thunder Force V para Sega Saturn, en su versión japonesa (T-1811G, V1.002). La decompilación, hecha con Ghidra, pasa a C las 283 funciones del arranque 0KERNEL.BIN, que compilan sin errores con GCC y con el compilador original de Hitachi; 15 de ellas son idénticas byte a byte. La recompilación traduce a C ese archivo y los módulos principales del juego para los dos procesadores SH-2 (el 87,3 % de las instrucciones del principal y el 99,85 % del secundario corren como código nativo) y los acompaña de una Saturn propia con SDL3 y Vulkan, sin BIOS. Añade un marco de 16:9 inspirado en los ports de M2 ShotTriggers, con diez indicadores que leen en directo la memoria del juego (fase, armas, vidas, puntuación, mandos), vídeo de 1x a 8x con xBR, filtro CRT y packs de texturas HD, un remasterizado opcional del sonido, la opción de cambiar la música del CD por tus propios archivos, carga rápida, diez ranuras de guardado rápido y controles reasignables para teclado y dos mandos. Hay versiones para Windows, Linux, macOS, Android, Switch y las portátiles Linux de PortMaster. La 0.0.10 es del 24 de diciembre. No trae datos del juego."
+  en: "ProjectGauntlet is a decompilation and a static recompilation of Thunder Force V for the Sega Saturn, in its Japanese release (T-1811G, V1.002). The decompilation, done with Ghidra, turns all 283 functions of the 0KERNEL.BIN boot file into C, which compiles with no errors under GCC and Hitachi’s original compiler; 15 of them are byte-identical. The recompilation translates that file and the game’s main modules to C for both SH-2 processors (87.3% of the main CPU’s instructions and 99.85% of the second one’s run as native code) and pairs them with its own Saturn host built on SDL3 and Vulkan, with no BIOS needed. It adds a 16:9 bezel inspired by M2’s ShotTriggers ports, with ten gadgets that read the game’s memory live (stage, weapons, lives, score, input), 1x to 8x video with xBR, a CRT filter, and HD texture packs, an optional audio remaster, the option to replace the CD music with your own files, fast loading, ten save state slots, and rebindable controls for the keyboard and two gamepads. There are builds for Windows, Linux, macOS, Android, the Switch, and PortMaster’s Linux handhelds. Version 0.0.10 is from December 24. It includes no game data."
+requirements:
+  es: "Tu propia imagen (.cue y .bin) del disco japonés de Thunder Force V para Saturn (T-1811G, V1.002). Windows de 64 bits, Linux x86-64, macOS (Intel o Apple), Android en ARM de 64 bits, una Switch con homebrew (.nro) o una portátil ARM64 compatible con PortMaster."
+  en: "Your own image (.cue and .bin) of the Japanese Thunder Force V disc for the Saturn (T-1811G, V1.002). 64-bit Windows, x86-64 Linux, macOS (Intel or Apple), Android on 64-bit ARM, a Switch running homebrew (.nro), or an ARM64 handheld supported by PortMaster."
+tags:
+  - sh-2
+  - static-recomp
+  - shmup
+  - widescreen
+  - vulkan
+  - build-android
+  - build-switch

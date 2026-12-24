@@ -1,0 +1,20 @@
+name: "ATV Offroad Fury 2"
+games: [atv-offroad-fury-2]
+console: ps2
+status: playable
+repo: Burrrrr1s/ATV-Offroad-Fury-2-recomp
+author: "Burrrrr1s"
+originalDeveloper: "Rainbow Studios"
+year: 2002
+desc:
+  es: "Versión nativa para Windows de ATV Offroad Fury 2 (PS2), una recompilación estática que traduce el programa del juego a C++ para jugarlo sin emulador, con un renderizador DirectX 11. Añade resoluciones de 720p a 2160p en 16:9 y cinco tamaños en 4:3 (las carreras se dibujan en 16:9, los menús, los vídeos y las pantallas de carga siguen en 4:3), pantalla completa y los botones de Xbox o de PlayStation según el mando, y acepta teclado, mandos XInput y DualSense. Si también tienes el primer ATV Offroad Fury, lee su disco y suma a los menús sus circuitos, sus 22 quads desbloqueados, sus 16 canciones y dos campeonatos más de Pro-Career, sin copiar nada a tu equipo. Hay pantalla dividida y, a partir del modo de dos consolas por cable i.LINK del juego, partidas en red local o por internet de hasta cuatro PC, cada uno con su copia (el servicio en línea original no está; la red solo se ha probado con varias copias en un mismo PC). La 1.0 es del 19 de diciembre; licencia MIT."
+  en: "A native Windows version of ATV Offroad Fury 2 (PS2), a static recompilation that translates the game’s program to C++ so it runs with no emulator, with a DirectX 11 renderer. It adds 720p to 2160p resolutions in 16:9 and five 4:3 sizes (races are drawn in 16:9, while menus, movies, and loading screens stay 4:3), full screen, and Xbox or PlayStation button pictures depending on the controller, and it takes keyboard, XInput controllers, and the DualSense. If you also own the first ATV Offroad Fury, it reads that disc and adds its tracks, its 22 quads unlocked, its 16 songs, and two more Pro-Career championships to the menus, without copying anything to your PC. There’s split screen and, built on the game’s own two-console i.LINK cable mode, LAN or internet races for up to four PCs, each with its own copy (the original online service isn’t included; network play has only been tested with several copies on one PC). Version 1.0 is from December 19; MIT license."
+requirements:
+  es: "Tu propia imagen .iso de ATV Offroad Fury 2 para PS2, versión estadounidense (SCUS-97211); la europea no sirve. Opcional: la de ATV Offroad Fury (SCUS-97104 o SCES-50293). Windows 10 u 11 de 64 bits con una gráfica DirectX 11."
+  en: "Your own .iso image of ATV Offroad Fury 2 for PS2, US release (SCUS-97211); the European one won’t work. Optional: one of ATV Offroad Fury (SCUS-97104 or SCES-50293). 64-bit Windows 10 or 11 with a DirectX 11 GPU."
+tags:
+  - emotion-engine
+  - static-recomp
+  - racing
+  - widescreen
+  - multiplayer

@@ -1,0 +1,23 @@
+name: "Spawn: In the Demon's Hand"
+games: [spawn-in-the-demons-hand]
+console: dreamcast
+status: playable
+repo: artem03r/spawn-demon-recomp
+author: "artem03r"
+originalDeveloper: "Capcom"
+year: 2000
+toolchain: dreamcomp
+desc:
+  es: "Recompilación estática de Spawn: In the Demon's Hand para Dreamcast (versión estadounidense T1216N, V1.000) a un programa nativo para Windows de 64 bits, hecha con dreamcomp: el 1ST_READ.BIN y los 29 módulos SH-4 que el juego carga aparte (entre ellos los 24 de las fases) se traducen a C++ y se compilan. Dibuja el chip PowerVR2 con Vulkan 1.3 a entre 1x y 8x la resolución original, con vídeos Sofdec, pantalla panorámica que amplía la vista (Hor+, hasta 32:9) y los menús y el HUD corregidos; va a 60 fps, como el original, con interpolación opcional de fotogramas (Auto o 120). Tiene efectos de sonido AICA, música y voces ADX, partidas en una VMU virtual, un lanzador y un menú de opciones dentro del juego, editor del HUD, los cuatro puertos de mando para jugar hasta cuatro en el mismo equipo, movimiento con el stick analógico, cámara opcional con el stick derecho o el ratón, cuatro niveles de zoom, un ajuste de teclado y ratón y una opción, desactivada por defecto, que desbloquea todos los personajes sin tocar tu partida. La v0.1.2 es del 20 de diciembre."
+  en: "A static recompilation of Spawn: In the Demon's Hand for the Dreamcast (US release T1216N, V1.000) into a native 64-bit Windows program, made with dreamcomp: the 1ST_READ.BIN and the 29 SH-4 modules the game loads separately (24 of them for the stages) are translated to C++ and compiled. It renders the PowerVR2 chip with Vulkan 1.3 at 1x to 8x the original resolution, with Sofdec movies, Hor+ widescreen up to 32:9, and corrected menus and HUD; it runs at 60 fps, like the original, with optional frame interpolation (Auto or 120). It has AICA sound effects, ADX music and voices, saves on a virtual VMU, a launcher and an in-game options menu, a HUD editor, all four controller ports for up to four players on one PC, analog stick movement, an optional camera on the right stick or mouse, four zoom levels, a keyboard-and-mouse preset, and an option, off by default, that unlocks every character without touching your save. Version 0.1.2 is from December 20."
+requirements:
+  es: "Tu propia imagen de disco de Spawn: In the Demon's Hand para Dreamcast, versión estadounidense (T1216N, V1.000), en .cue con sus .bin, .gdi o .chd. Windows 10 u 11 de 64 bits con una GPU con Vulkan 1.3."
+  en: "Your own disc image of Spawn: In the Demon's Hand for the Dreamcast, US release (T1216N, V1.000), as .cue with its .bin files, .gdi, or .chd. 64-bit Windows 10 or 11 with a Vulkan 1.3 GPU."
+tags:
+  - sh-4
+  - action
+  - widescreen
+  - vulkan
+  - 60fps+
+  - multiplayer
+  - static-recomp

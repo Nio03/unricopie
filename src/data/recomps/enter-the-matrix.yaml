@@ -1,0 +1,23 @@
+name: "Enter the Matrix (TheRealAfsan)"
+games: [enter-the-matrix]
+console: xbox
+status: playable
+repo: TheRealAfsan/Enter-the-Matrix-Remastered
+author: "TheRealAfsan"
+originalDeveloper: "Shiny Entertainment"
+year: 2003
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Enter the Matrix Remastered es un port nativo no oficial para Windows de Enter the Matrix (Xbox original, versión estadounidense Rev 1), hecho por recompilación estática con Xbox XBE Recomp de TGP482, que el repositorio incluye con cambios propios: el código del juego se traduce desde tu disco en tu equipo, sin emulador. Añade una cámara libre de 360 grados en tercera persona (F8 devuelve la original), movimiento relativo a la cámara, generación de fotogramas hasta la frecuencia del monitor (con Direct3D 12), pantallas ultrapanorámicas también en las escenas y las películas, sombras rehechas, oclusión ambiental y otros efectos, tres esquemas de control (el de Xbox, el de PS2 y teclado y ratón), botones reasignables, DualSense con la barra de luz como indicador de vida, guardado y carga rápidos sobre los puntos de control del juego, 48 logros, trucos y un lanzador que comprueba los 2140 archivos del disco y se abre sobre el juego con F1. Corrige problemas del original, como la cámara que atravesaba paredes y personajes o las cargas lentas; otros arreglos están puestos pero sin comprobar en partida. Aparte publica en las releases un paquete opcional de texturas HD: 7667 texturas sacadas del disco y ampliadas cuatro veces con Real-ESRGAN, en tres partes de unos 4,6 GB, más un arreglo de 694 MB. Siguen abiertos un cuelgue en un punto de la Oficina de Correos, trucos que pueden bloquear la partida, letras que faltan en algunos idiomas y el teclado y ratón poco probados. Usa Direct3D 12, con Direct3D 11 y Vulkan de reserva. La v1.0.5 es del 23 de diciembre. El README declara que Claude Code hizo buena parte del código, y 13 de sus 18 commits llevan a Claude como coautor."
+  en: "Enter the Matrix Remastered is an unofficial native Windows port of Enter the Matrix (original Xbox, USA Rev 1), made by static recompilation with TGP482’s Xbox XBE Recomp, which the repository bundles with its own changes: the game’s code is translated from your disc on your PC, with no emulator. It adds a free 360-degree third-person camera (F8 brings back the original), camera-relative movement, frame generation up to the monitor’s refresh rate (with Direct3D 12), ultrawide that also covers cutscenes and films, rebuilt shadows, ambient occlusion and other effects, three control schemes (Xbox, PS2, and keyboard and mouse), remappable buttons, DualSense support with the light bar as a health meter, quick save and quick load on the game’s own checkpoints, 48 achievements, cheats, and a launcher that checks all 2,140 files on the disc and opens over the game with F1. It fixes problems from the original, such as the camera clipping through walls and characters or slow loads; other fixes are in but not yet seen working in play. Separately, the releases offer an optional HD texture pack: 7,667 textures taken from the disc and upscaled four times with Real-ESRGAN, in three parts of about 4.6 GB, plus a 694 MB fix. Still open are a hang at one spot in the Post Office level, cheats that can block progress, missing letters in some languages, and little testing of keyboard and mouse. It uses Direct3D 12, with Direct3D 11 and Vulkan as backups. v1.0.5 is from December 23. The README states that Claude Code did much of the coding, and 13 of its 18 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Enter the Matrix para la Xbox original, la versión estadounidense Rev 1, como imagen xiso (.xiso.iso de 5.183.766.528 bytes, SHA-1 b0c5a9feebef7268e97ba7a32a2b3723785be690); no sirven las versiones de PS2, GameCube y PC ni otras regiones. Windows de 64 bits y una tarjeta gráfica con Direct3D 12 para los efectos nuevos y la generación de fotogramas."
+  en: "Your own Enter the Matrix for the original Xbox, USA Rev 1, as an xiso image (a 5,183,766,528-byte .xiso.iso, SHA-1 b0c5a9feebef7268e97ba7a32a2b3723785be690); the PS2, GameCube, and PC versions and other regions don’t work. 64-bit Windows and a Direct3D 12 graphics card for the new effects and frame generation."
+tags:
+  - x86
+  - static-recomp
+  - action
+  - widescreen
+  - 60fps+
+  - hd-assets
+  - ai-assisted

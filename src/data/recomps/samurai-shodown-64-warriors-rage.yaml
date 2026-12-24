@@ -1,0 +1,22 @@
+name: "Samurai Shodown 64: Warriors Rage"
+games: [samurai-shodown-64-warriors-rage]
+console: arcade
+status: playable
+repo: QuietClubGames/ReSho64-2
+author: "QuietClubGames"
+originalDeveloper: "SNK"
+year: 1998
+toolchain: N64Recomp
+desc:
+  es: "ReSho 64 2: versión no oficial para Windows de Samurai Shodown 64: Warriors Rage (Samurai Spirits 2: Asura Zanmaden en Japón), el juego de lucha de SNK de 1998 para la placa Hyper Neo Geo 64. No es un emulador: el instalador comprueba tus ROM y recompila el programa del recreativo en un programa de Windows en tu equipo, con N64Recomp, y las partes que hacen del hardware son ports del controlador de Hyper Neo Geo 64 de MAME. Sale de ReSho 64, la versión para PC del primer Samurai Shodown 64, con partes de ReFury, ReBuriki y ReLayer, del mismo grupo. Las peleas llenan una pantalla de 16:9 con más escenario por los lados, los luchadores y escenarios se redibujan en tu tarjeta gráfica a la resolución de tu pantalla (o deja la imagen original de 512 x 448), y tiene filtros de monitor CRT, mandos y sticks para dos jugadores con controles reasignables, ocho ranuras de estados guardados, los ajustes del recreativo en un menú, las cuatro regiones y un versus en línea experimental con rollback, probado solo con conexiones simuladas. Se ha comparado fotograma a fotograma con MAME y en pruebas automáticas largas, pero todavía se ha jugado poco a mano, y falta el efecto de eco del chip de sonido. Es una versión de prueba: la 0.1.1 es del 21 de diciembre. Licencia MIT, y las partes de MAME con las suyas. Su README dice que se hizo con Claude, y sus 2 commits lo llevan como coautor."
+  en: "ReSho 64 2: an unofficial Windows version of Samurai Shodown 64: Warriors Rage (Samurai Spirits 2: Asura Zanmaden in Japan), SNK’s 1998 fighting game for the Hyper Neo Geo 64 board. It isn’t an emulator: the installer checks your ROMs and recompiles the arcade program into a Windows program on your PC with N64Recomp, and the parts that stand in for the hardware are ports of MAME’s Hyper Neo Geo 64 driver. It grew from ReSho 64, the PC version of the first Samurai Shodown 64, with parts from ReFury, ReBuriki, and ReLayer, by the same group. Fights fill a 16:9 screen with more of the arena at the sides, fighters and stages are redrawn on your graphics card at your screen’s resolution (or it keeps the original 512x448 picture), and it has CRT monitor filters, pads and sticks for two players with remappable controls, eight save-state slots, the arcade settings in a menu, all four regions, and experimental online versus with rollback, only tested over simulated connections. It has been checked frame by frame against MAME and in long automated tests, but not yet played much by hand, and the sound chip’s echo effect is missing. It’s a test release: version 0.1.1 is from December 21. MIT license, with the MAME parts under their own. Its README says it was made with Claude, and both of its commits list Claude as a co-author."
+requirements:
+  es: "Tus propios romsets de MAME sams64_2.zip (Samurai Shodown 64: Warriors Rage) y hng64.zip (las ROM de sistema de Hyper Neo Geo 64, con el archivo de la placa de entrada y salida tmp87ph40an.bin), de cualquier versión de MAME siempre que estén completos. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 11 y unos 600 MB libres al instalar."
+  en: "Your own MAME ROM sets sams64_2.zip (Samurai Shodown 64: Warriors Rage) and hng64.zip (the Hyper Neo Geo 64 system ROMs, including the I/O board file tmp87ph40an.bin), from any MAME version as long as they’re complete. 64-bit Windows 10 or 11, a Direct3D 11 graphics card, and about 600 MB free while installing."
+tags:
+  - mips
+  - arcade
+  - fighting
+  - widescreen
+  - online
+  - ai-assisted

@@ -1,0 +1,22 @@
+name: "Red Alert 2 HD-2D"
+games: [command-and-conquer-red-alert-2, command-and-conquer-yuris-revenge]
+kind: mod
+console: pc
+game:
+  es: "Command & Conquer: Red Alert 2 y Yuri's Revenge (PC), sobre su recompilación estática"
+  en: "Command & Conquer: Red Alert 2 and Yuri’s Revenge (PC), on top of their static recompilation"
+base: "recomps/command-and-conquer-red-alert-2"
+repo: flamacore/redalert2-recomp-hd
+author: "flamacore"
+status: beta
+desc:
+  es: "Versión de la recompilación estática de Red Alert 2 y Yuri's Revenge de sp00nznet que les añade iluminación HD-2D y trazado de rayos, como el renderizador HD-2D que el mismo autor hizo para Median XL (Diablo II). Pone una cámara en perspectiva que da profundidad al campo de batalla (los edificios tienen paredes y tejados, lo cercano se ve más grande y los clics siguen cayendo donde apuntas), agua con olas, cielo, reflejos y espuma, clima y hora del día (sombras de nubes, rayos de luz, viento, lluvia con suelo mojado, nieve que cuaja, atardecer y luna), relieve sacado del propio arte, un sol que proyecta sombras de cada edificio, árbol, soldado y vehículo, luces de las lámparas, el fuego, las explosiones y los disparos con sus sombras, oclusión ambiental, luz rebotada, bloom, efecto miniatura y suavizado de movimiento. Con una GPU con DirectX Raytracing, el ayudante ra2rt.exe traza las sombras, la luz rebotada y los reflejos del agua. No añade arte nuevo: todo sale de lo que el juego dibuja. La interfaz queda igual, y un panel (Ctrl+Shift+H) ajusta cada valor, con ambientes como Día, Dramático, Atardecer, Noche, Tormenta o Ventisca. Solo funciona en Windows. El instalador busca el juego, instala las herramientas (preguntando antes) y compila los dos juegos desde tu copia en 30 a 60 minutos; la v0.2.0, del 23 de diciembre, avisa de que las banderas siguen brillando de noche y de que lo muy alto al borde de la pantalla puede emborronar el suelo. 87 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A version of sp00nznet’s static recompilation of Red Alert 2 and Yuri’s Revenge that adds HD-2D lighting and ray tracing, like the HD-2D renderer the same author made for Median XL (Diablo II). It adds a perspective camera that gives the battlefield depth (buildings get walls and roofs, near things look larger, and clicks still land where you point), water with waves, sky, reflections, and foam, weather and time of day (cloud shadows, light shafts, wind, rain with wet ground, settling snow, golden hour, and moonlight), relief read from the art itself, a sun that casts shadows from every building, tree, soldier, and vehicle, lights from lamps, fire, explosions, and shots with their own shadows, ambient occlusion, bounced light, bloom, tilt-shift, and motion smoothing. With a DirectX Raytracing GPU, the ra2rt.exe helper traces the shadows, bounced light, and water reflections. It adds no new art: everything comes from what the game draws. The interface stays as it was, and a panel (Ctrl+Shift+H) tunes every value, with looks such as Day, Dramatic, Golden hour, Night, Storm, and Blizzard. It’s Windows only. The setup finds the game, installs the tools (asking first), and builds both games from your copy in 30 to 60 minutes; version 0.2.0, from December 23, notes that flags stay bright at night and that very tall things at the screen’s edge can smear the ground. 87 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Command & Conquer: Red Alert 2 and Yuri's Revenge de Steam o de la EA App, Windows y 6 GB libres para compilar. El trazado de rayos pide DirectX Raytracing 1.1 (NVIDIA RTX 20 o posterior, AMD RX 6000 o posterior, Intel Arc) y Windows 10 2004 o posterior; sin él, la iluminación HD-2D usa sus propias pasadas."
+  en: "Your own copy of Command & Conquer: Red Alert 2 and Yuri’s Revenge from Steam or the EA App, Windows, and 6 GB free to build. Ray tracing needs DirectX Raytracing 1.1 (NVIDIA RTX 20 series or later, AMD RX 6000 or later, Intel Arc) and Windows 10 2004 or later; without it, HD-2D lighting uses its own passes."
+tags:
+  - ray-tracing
+  - rts
+  - mods
+  - ai-assisted

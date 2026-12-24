@@ -1,0 +1,19 @@
+name: "Chicken Run"
+games: [chicken-run]
+console: ps1
+status: experimental
+repo: nekiklokan/chickenrun-recomp
+homepage: "https://nekiklokan.github.io/chickenrun-recomp/"
+author: "nekiklokan"
+originalDeveloper: "Blitz Games"
+year: 2000
+toolchain: psxrecomp
+desc:
+  es: "Recompilación estática de Chicken Run de PlayStation para Windows y Linux, hecha con psxrecomp: el código MIPS R3000A se traduce a C de antemano, se compila como un ejecutable normal y corre sobre la capa de hardware de PS1 de psxrecomp, con la BIOS libre OpenBIOS incluida. Según el README, va por un 70 %: en Windows y Linux arranca, pasa los logotipos y el vídeo de introducción, llega a la pantalla de título, al menú de la cabaña de Fowler y a la escena de la nueva partida, y empieza a jugarse con el marcador, el movimiento y las acciones; los cinco módulos de código del disco están recompilados y el 99,98 % de las instrucciones de la ruta probada son nativas. Los actos 2 y 3, los jefes, los minijuegos, los finales, las partidas completas, el modo a dos jugadores y guardar en la tarjeta de memoria están sin probar, y el sonido no se ha revisado de oído. La 0.1.2, del 22 de diciembre, es una versión preliminar. Tiene licencia PolyForm Noncommercial, como psxrecomp, y una web que sigue la cobertura."
+  en: "A static recompilation of Chicken Run for the PlayStation to Windows and Linux, made with psxrecomp: the MIPS R3000A code is translated ahead of time to C, compiled into a normal executable, and run on psxrecomp’s PS1 hardware layer, with the free OpenBIOS included. According to the README, it’s about 70% done: on Windows and Linux it boots past the logos and the intro movie to the title screen, Fowler’s hut menu, and the new-game cutscene, and gameplay starts with the HUD, movement, and actions; all five code overlays on the disc are recompiled, and 99.98% of the instructions on the tested route run natively. Acts 2 and 3, the bosses, the minigames, the endings, full playthroughs, two-player mode, and memory card saves are untested, and the audio hasn’t been checked by ear. Version 0.1.2, from December 22, is a pre-release. It’s licensed under PolyForm Noncommercial, like psxrecomp, and has a website that tracks coverage."
+requirements:
+  es: "Tu propia copia estadounidense de Chicken Run para PlayStation (SLUS-01304) como .cue y .bin (las .chd hay que extraerlas antes). Opcional, tu propia BIOS SCPH-5501. Windows x64, o Linux x86-64 con glibc 2.36 o posterior, y OpenGL 3.3."
+  en: "Your own US copy of Chicken Run for the PlayStation (SLUS-01304) as .cue and .bin (.chd has to be extracted first). Optionally, your own SCPH-5501 BIOS. x64 Windows, or x86-64 Linux with glibc 2.36 or later, and OpenGL 3.3."
+tags:
+  - mips
+  - action

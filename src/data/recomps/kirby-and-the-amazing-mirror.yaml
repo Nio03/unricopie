@@ -1,0 +1,26 @@
+name: "Kirby & The Amazing Mirror (KAMO-EU)"
+games: [kirby-and-the-amazing-mirror]
+console: gba
+status: playable
+repo: Xaicon-coder/KAMO-EU
+author: "Xaicon-coder"
+forkOf:
+  label: OmegaElMegadivo/KAMO
+  url: https://github.com/OmegaElMegadivo/KAMO
+originalDeveloper: "HAL Laboratory"
+year: 2004
+toolchain: gbarecomp
+desc:
+  es: "KAMO-EU adapta a la versión europea (B8KP) KAMO, el proyecto de OmegaElMegadivo para la versión estadounidense de Kirby & The Amazing Mirror (Game Boy Advance): el código máquina del juego se traduce a C++ de antemano desde tu ROM con GBARecomp y corre nativo, sin emular la CPU, mientras el entorno de GBARecomp reproduce los gráficos, el sonido, los temporizadores y el cable link. Sustituye el cable link por internet para el cooperativo de cuatro jugadores: salas públicas o privadas, partidas en línea que se pueden continuar y, en pruebas, salas por red local o IP directa. Según el README, el modo de un jugador se puede jugar y el cooperativo en línea a dos se probó entre dos PC; el de tres o cuatro y la pantalla panorámica de 16:9 siguen en pruebas. Tiene instalador con actualizaciones automáticas, menús con mando, estados de guardado y la interfaz en inglés, español, italiano, francés y alemán. Hay versión para Windows y, desde la 1.2.0, para Android; macOS y Linux se compilan desde el código, sin probar. La 1.2.1 es del 24 de diciembre. El código propio de KAMO tiene licencia MIT; GBARecomp, PolyForm Noncommercial. 25 de sus 48 commits llevan a Claude como coautor."
+  en: "KAMO-EU adapts KAMO, OmegaElMegadivo’s project for the US version of Kirby & The Amazing Mirror (Game Boy Advance), to the European release (B8KP): the game’s machine code is translated to C++ ahead of time from your ROM with GBARecomp and runs natively, with no CPU emulation, while the GBARecomp runtime reproduces the graphics, sound, timers, and link cable. It replaces the link cable with the internet for four-player co-op: public or private rooms, online matches that can be resumed, and, in testing, LAN or direct-IP rooms. According to the README, single player is playable and two-player online co-op has been tested between two PCs; three- and four-player co-op and true 16:9 widescreen are still in testing. It has an installer with automatic updates, gamepad-friendly menus, save states, and an interface in English, Spanish, Italian, French, and German. There is a Windows version and, since 1.2.0, an Android one; macOS and Linux are built from source and untested. Version 1.2.1 is from December 24. KAMO’s own code is MIT-licensed; GBARecomp is under PolyForm Noncommercial. 25 of its 48 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM europea de Kirby & The Amazing Mirror (En, Fr, De, Es, It; SHA-1 6f478a455383a2a12378f292581dfd7300300700); no hace falta BIOS. Windows 10 o posterior de 64 bits, o un teléfono Android de 64 bits con Android 9 o posterior."
+  en: "Your own European ROM of Kirby & The Amazing Mirror (En, Fr, De, Es, It; SHA-1 6f478a455383a2a12378f292581dfd7300300700); no BIOS needed. 64-bit Windows 10 or later, or a 64-bit Android phone with Android 9 or later."
+tags:
+  - arm7
+  - platformer
+  - online
+  - multiplayer
+  - widescreen
+  - build-android
+  - ai-assisted

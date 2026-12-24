@@ -1,0 +1,20 @@
+name: "Malicious Fallen"
+games: [malicious-fallen]
+category: native-layer
+console: ps4
+status: playable
+repo: Everton30/malicious-fallen-pc-port
+author: "Everton30"
+originalDeveloper: "Alvion"
+year: 2017
+desc:
+  es: "Port nativo no oficial para Windows de la versión de PS4 de Malicious Fallen (CUSA07611), de Everton1989, construido sobre ps4_core, el núcleo común de los ports de PS4 de HayatoG: el código x86-64 de tu volcado corre directamente en el procesador, un entorno en C responde a las llamadas del sistema y una capa de GPU derivada de shadPS4 traduce los gráficos a Vulkan. Ofrece resolución de 720p a 4K con el menú y el HUD a pantalla completa, AMD FSR 1, mandos de Xbox, DualShock y DualSense además de teclado y ratón, un lanzador y un menú de ajustes dentro del juego, y la carga de la caché de sombreadores antes de jugar; en la primera partida prepara el juego a partir de tu volcado en unos segundos. Según sus notas de desarrollo, en un PC con una RTX 3060 Ti se jugó la primera fase de la historia (Triumphal Square) con combate, enemigos, jefe, derrota y continuación a 60 FPS, y se abrieron las cinco primeras fases; la versión del 23 de diciembre corrige la cara y las manos negras del personaje y un cierre con el código 23. Hay también versiones para Steam Deck que aún no se han probado en uno de verdad. La 2.1 es del 24 de diciembre; licencia GPL-2.0. 43 de sus 54 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the PS4 version of Malicious Fallen (CUSA07611), by Everton1989, built on ps4_core, the shared core of HayatoG’s PS4 ports: the x86-64 code from your dump runs directly on the CPU, a C runtime answers the system calls, and a GPU layer derived from shadPS4 translates the graphics to Vulkan. It offers 720p to 4K resolution with the menus and HUD filling the screen, AMD FSR 1, Xbox, DualShock, and DualSense controllers plus keyboard and mouse, a launcher and an in-game settings menu, and shader cache loading before play; on the first run it prepares the game from your dump in a few seconds. According to its development notes, on a PC with an RTX 3060 Ti the first story stage (Triumphal Square) was played with combat, enemies, the boss, the defeat screen, and Continue at 60 FPS, and the first five stages were opened; the December 23 build fixes the character’s black face and hands and an exit with code 23. There are also Steam Deck builds that haven’t been tested on a real one yet. Version 2.1 is from December 24; GPL-2.0 license. 43 of its 54 commits list Claude as a co-author."
+requirements:
+  es: "Un volcado completo de tu propia copia de Malicious Fallen para PS4: la carpeta CUSA07611, versión 01.00, con eboot.bin. Windows de 64 bits y una gráfica con Vulkan."
+  en: "A complete dump of your own copy of Malicious Fallen for PS4: the CUSA07611 folder, version 01.00, with eboot.bin. 64-bit Windows and a Vulkan GPU."
+tags:
+  - x86
+  - action
+  - vulkan
+  - ai-assisted

@@ -1,0 +1,25 @@
+name: "Capcom Fighting Jam / Evolution"
+games: [capcom-fighting-evolution]
+category: decomp-port
+console: ps2
+status: playable
+repo: gibletto/capcom-fighting-jam-decomp
+author: "gibletto"
+originalDeveloper: "Capcom"
+year: 2004
+decomp: gibletto/capcom-fighting-jam-decomp
+desc:
+  es: "Decompilación de Capcom Fighting Jam (Capcom Fighting Evolution en Estados Unidos y Europa) que reconstruye en C, byte a byte, cuatro programas desde un mismo código: la recreativa JAM1 Ver. A para System 246 de Namco (el fghtjam de MAME), hecha con piezas de PS2, y los discos de PS2 estadounidense (SLUS-20950), japonés (SLPM-65794) y europeo (SLES-52854). La mayoría de los nombres son los de Capcom, sacados del prototipo de PS2 de Capcom Fighting Evolution, que conservaba símbolos e información de depuración. Con ese código, los ports juegan las cuatro versiones como programas nativos de Windows, Linux (un AppImage de 32 bits que sirve en Steam Deck) y MiSTer con el núcleo Pinedra GPU, con menús en inglés o japonés, controles reasignables para teclado y mando, opciones de resolución, escalado y filtro, el menú de test de la recreativa y actualizaciones firmadas. Trae juego en red con rollback o retardo entre las tres plataformas, con sala pública, salas privadas con código y servidores intermedios para no mostrar tu IP. En el MiSTer todavía llegan tarde algunos fotogramas al empezar los asaltos y en partidas en red con mucha latencia. El repositorio trae un logotipo y un icono para el port sin decir de dónde salen. La 0.6.0, del 24 de diciembre, añade los menús en japonés, baja el ping y arregla las partidas entre MiSTer y PC que se paraban. Licencia AGPL-3.0. El README declara que se hizo con Claude."
+  en: "A decompilation of Capcom Fighting Jam (Capcom Fighting Evolution in the US and Europe) that rebuilds four programs in C, byte for byte, from one source tree: the JAM1 Ver. A arcade game for Namco’s System 246 (MAME’s fghtjam), built from PS2 parts, and the US (SLUS-20950), Japanese (SLPM-65794), and European (SLES-52854) PS2 discs. Most names are Capcom’s, taken from Capcom Fighting Evolution’s PS2 prototype, which kept its symbols and debug information. From that code, the ports play all four versions as native programs for Windows, Linux (a 32-bit AppImage that works on Steam Deck), and MiSTer with the Pinedra GPU core, with English or Japanese menus, rebindable keyboard and gamepad controls, resolution, scaling, and filter options, the arcade’s test menu, and signed updates. It has rollback or delay-based netplay across all three platforms, with a public lobby, private lobbies with codes, and relays that keep your IP hidden. On the MiSTer, a few frames still come late as rounds start and in netplay over long connections. The repository includes a logo and an icon for the port without saying where they come from. Version 0.6.0, from December 24, adds Japanese menus, lowers the ping, and fixes matches between the MiSTer and a PC that stopped partway through. AGPL-3.0 license. The README states that it was made with Claude."
+requirements:
+  es: "La recreativa: jam1-dvd0.chd de MAME (o una ISO extraída de él) y fghtjam.zip con la tarjeta de seguridad. Las versiones de PS2: tu propio disco estadounidense (SLUS-20950), japonés (SLPM-65794) o europeo (SLES-52854) en ISO, BIN, CHD o carpeta con sus archivos. Windows, Linux con las bibliotecas de 32 bits de Steam, o MiSTer con Pinedra GPU 20261207 o posterior."
+  en: "The arcade version: MAME’s jam1-dvd0.chd (or an ISO extracted from it) and fghtjam.zip with the security card. The PS2 versions: your own US (SLUS-20950), Japanese (SLPM-65794), or European (SLES-52854) disc as ISO, BIN, CHD, or a folder of its files. Windows, Linux with Steam’s 32-bit libraries, or MiSTer with Pinedra GPU 20261207 or later."
+tags:
+  - emotion-engine
+  - arcade
+  - matching
+  - fighting
+  - multiplayer
+  - netplay
+  - online
+  - ai-assisted

@@ -1,0 +1,20 @@
+name: "Castlevania II: Simon's Quest (Multivania II)"
+games: [castlevania-ii-simons-quest]
+console: nes
+status: playable
+repo: jbar7037/Multivania-2
+author: "jbar7037"
+originalDeveloper: "Konami"
+year: 1987
+desc:
+  es: "Multivania II convierte Castlevania II: Simon’s Quest de NES, en la retraducción al inglés de Bisqwit, en un programa nativo para macOS con Apple Silicon, Windows y Linux, y le añade cooperativo para hasta cuatro jugadores (seis u ocho de forma experimental), con las reglas y el HUD del primer Multivania. No es un emulador: una herramienta lee el código 6502 de tu ROM y lo traduce a C en tu equipo, y se compila junto a un entorno propio que hace de chip gráfico, chip de sonido, mandos, chip MMC4 y memoria con batería. Cada jugador tiene su mando, su color, su vida, sus corazones y sus vidas; la experiencia, el látigo y los objetos son del equipo, cualquiera puede llevar al grupo por una puerta y los enemigos van a por el más cercano. También guarda partidas con el Save Game de la retraducción y nueve estados con imagen, quita las ralentizaciones y el parpadeo (se pueden volver a activar), permite reasignar todos los controles, ofrece filtros de imagen y suaviza los finales: el mejor se logra hasta el día 11 y el intermedio hasta el 21 (en el original, el 7 y el 14). No hay programa listo para bajar: la versión 1.0-beta, del 21 de diciembre, publica solo el código, porque cualquier compilación lleva código traducido del juego; se compila en un par de minutos con los guiones del proyecto. Licencia GPL-3.0. El README declara que la mayor parte del código, las herramientas y la documentación las escribió Claude, con una persona que dirigió y probó el juego."
+  en: "Multivania II turns the NES Castlevania II: Simon’s Quest, in Bisqwit’s English re-translation, into a native program for Apple silicon macOS, Windows, and Linux, and adds co-op for up to four players (six or eight as an experimental option), with the rules and HUD of the first Multivania. It isn’t an emulator: a tool reads the 6502 code from your ROM and translates it to C on your computer, and it is compiled together with a runtime of its own that stands in for the graphics chip, sound chip, controllers, MMC4 chip, and battery RAM. Each player has a controller, color, health, hearts, and lives of their own; experience, the whip, and items belong to the team, anyone can lead the group through a door, and enemies go after the nearest player. It also keeps games with the re-translation’s Save Game and nine save states with pictures, removes slowdown and flicker (both can be turned back on), lets you remap every control, offers picture filters, and makes the endings kinder: the best one by day 11 and the middle one by day 21 (originally days 7 and 14). There’s no ready-made program to download: version 1.0-beta, from December 21, publishes only the source, because any build carries code translated from the game; the project’s scripts build it in a couple of minutes. GPL-3.0 license. The README states that most of the code, tools, and documentation were written by Claude, directed and play-tested by a person."
+requirements:
+  es: "Tu propia ROM de Castlevania II: Simon’s Quest (EE. UU.) parcheada con la retraducción al inglés de Bisqwit, versión 2.12.0.1 en inglés, NTSC y MMC4 (el parche no viene incluido; el README da su SHA-1). Para compilar: en macOS 11 o posterior con Apple Silicon, las Command Line Tools; en Linux, gcc, Python 3 y SDL2; la versión de Windows se compila desde Linux, macOS o WSL con MinGW-w64."
+  en: "Your own Castlevania II: Simon’s Quest (USA) ROM patched with Bisqwit’s English re-translation, version 2.12.0.1 in English, NTSC, and MMC4 (the patch isn’t included; the README gives its SHA-1). To build: on Apple silicon macOS 11 or later, the Command Line Tools; on Linux, gcc, Python 3, and SDL2; the Windows build is cross-compiled from Linux, macOS, or WSL with MinGW-w64."
+tags:
+  - "6502"
+  - static-recomp
+  - action
+  - multiplayer
+  - ai-assisted

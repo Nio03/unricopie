@@ -1,0 +1,24 @@
+name: "Twisted Metal (Calypso)"
+games: [twisted-metal-2012]
+console: ps3
+status: playable
+repo: TheEvilMF/Calypso
+author: "TheEvilMF"
+originalDeveloper: "Eat Sleep Play"
+year: 2012
+toolchain: ps3recomp
+desc:
+  es: "Calypso convierte tu disco de Twisted Metal (PS3, 2012) en un programa nativo de Windows por recompilación estática, sin consola ni emulador. Parte de ps3recomp y del port twistedmetal de sp00nznet. Un lanzador lee tu disco, baja de los servidores de Sony la actualización oficial 1.06 (165 MB) y compila el juego en tu PC en 10 a 30 minutos. Según el README se juega el juego entero: la historia (también a dos en la misma pantalla), los desafíos, la pantalla partida de hasta cuatro y el juego en línea sin abrir puertos, con hasta 14 bots, entrada a partidas en curso y la opción de usar el equilibrio de los coches del disco o el último oficial. Añade tres coches nuevos (Crazy 8, Yellow Jacket y Twister), cuyos modelos vienen en la descarga y no en el código; un taller de pintura con letras, pegatinas e imágenes propias que los demás ven en línea; y Evil HD, que redibuja en tu PC las texturas del juego con dos a cuatro veces más detalle y añade luz, sombras y reflejos. También ofrece más de 30 fps, formatos 4:3, 16:10, 21:9 y 32:9 hasta 4K, HDR, AMD FSR, Intel XeSS, teclado y ratón reasignables, mandos de Xbox, PlayStation y Switch, y mods para jugar sin conexión. De momento solo se ha probado en un PC con una NVIDIA RTX 4070 SUPER. La 1.1.2, del 24 de diciembre, arregla las partidas que se congelaban en equipos de 12 hilos o menos. Sus 4 commits llevan a Claude como coautor."
+  en: "Calypso turns your Twisted Metal (PS3, 2012) disc into a native Windows program by static recompilation, with no console or emulator. It builds on ps3recomp and on sp00nznet’s twistedmetal port. A launcher reads your disc, downloads the official 1.06 update (165 MB) from Sony’s servers, and builds the game on your PC in 10 to 30 minutes. According to the README, the whole game is playable: the story (also for two on one screen), the challenges, split screen for up to four, and online play with no ports to open, with up to 14 bots, joining matches in progress, and a choice between the disc’s car balance and the last official one. It adds three new cars (Crazy 8, Yellow Jacket, and Twister), whose models come in the download and not in the source; a paint shop with lettering, stickers, and your own pictures that others see online; and Evil HD, which redraws the game’s textures on your PC with two to four times the detail and adds lighting, shadows, and reflections. It also offers more than 30 fps, 4:3, 16:10, 21:9, and 32:9 up to 4K, HDR, AMD FSR, Intel XeSS, rebindable keyboard and mouse, Xbox, PlayStation, and Switch controllers, and mods for offline play. So far it has only been tested on one PC with an NVIDIA RTX 4070 SUPER. Version 1.1.2, from December 24, fixes matches that froze on PCs with 12 threads or fewer. All 4 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco estadounidense de Twisted Metal para PS3 (BCUS-98106), como imagen .iso o como carpeta; los discos europeos y asiáticos no sirven. Windows 11, o Windows 10 de mayo de 2020 en adelante, de 64 bits; una tarjeta gráfica con DirectX 12, 16 GB de memoria, un Intel Core de 2013 en adelante o cualquier AMD Ryzen, y 17 GB libres. Evil HD pide 11 GB más mientras se genera (9 GB al final) y una tarjeta gráfica dedicada con 4 GB."
+  en: "Your own US Twisted Metal disc for PS3 (BCUS-98106), as an .iso image or a folder; European and Asian discs don’t work. Windows 11, or Windows 10 from May 2020 on, 64-bit; a DirectX 12 graphics card, 16 GB of memory, an Intel Core from 2013 on or any AMD Ryzen, and 17 GB free. Evil HD takes 11 GB more while it is generated (9 GB in the end) and a dedicated graphics card with 4 GB."
+tags:
+  - powerpc
+  - action
+  - online
+  - multiplayer
+  - widescreen
+  - 60fps+
+  - mods
+  - ai-assisted

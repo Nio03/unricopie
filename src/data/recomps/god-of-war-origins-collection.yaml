@@ -1,0 +1,20 @@
+name: "God of War: Origins Collection (Recompiled At Dawn)"
+games: [god-of-war-chains-of-olympus, god-of-war-ghost-of-sparta]
+console: ps3
+status: playable
+repo: FrankHardman/Recompiled-At-Dawn
+author: "FrankHardman"
+originalDeveloper: "Ready at Dawn"
+year: 2011
+toolchain: ps3recomp
+desc:
+  es: "Recompiled At Dawn es una recompilación estática anticipada de God of War: Origins Collection para PS3 (la versión estadounidense BCUS98289, v1.00) a programas nativos de Windows x64: traduce a x86-64 el código PPU y SPU del procesador Cell de God of War: Chains of Olympus y God of War: Ghost of Sparta, y suma un reproductor nativo para el documental God of War: Game Directors Live que viene en el disco. Está hecha sobre ps3recomp y ps3kit, con un lanzador adaptado del de GoW-Ascension-Recomp que descifra los ejecutables y saca de tu disco el arte, la música del menú y los trofeos. Dibuja con Direct3D 12 desde 360p hasta 5K, con filtrado anisótropo hasta 16x, nitidez RCAS, la opción real de quitar el bloom, antialiasing SMAA o FSR 3.1, generación de fotogramas FSR 3.1 o, en las RTX 40 o posteriores, DLSS (el lanzador baja las DLL oficiales de NVIDIA si aceptas su licencia), y perfiles de 30 a 60 fps, incluido uno para equipos modestos. Tiene los 72 trofeos de los dos juegos con aviso al estilo de PS3, mandos de Xbox y PlayStation, teclado y ratón reasignables, menú de gráficos en el juego (F1), copias de seguridad de las partidas y un actualizador que solo baja los archivos cambiados. La 1.1.2, del 24 de diciembre, corrige tres fallos de sonido en los dos juegos. Faltan versiones para Linux y Steam Deck, que son lo siguiente, y pulir la compatibilidad en partidas completas. El repositorio trae unos pocos sonidos de interfaz para el diálogo de guardado; el código traducido se genera en tu equipo."
+  en: "Recompiled At Dawn is an ahead-of-time static recompilation of God of War: Origins Collection for PS3 (the US release BCUS98289, v1.00) into native Windows x64 programs: it lifts the Cell PPU and SPU code of God of War: Chains of Olympus and God of War: Ghost of Sparta to x86-64, and adds a native player for the God of War: Game Directors Live documentary on the disc. It is built on ps3recomp and ps3kit, with a launcher adapted from GoW-Ascension-Recomp’s that decrypts the executables and takes the artwork, menu music, and trophies from your disc. It renders with Direct3D 12 from 360p up to 5K, with anisotropic filtering up to 16x, RCAS sharpening, a real bloom toggle, SMAA or FSR 3.1 anti-aliasing, FSR 3.1 frame generation or, on RTX 40-series and newer cards, DLSS (the launcher downloads NVIDIA’s official DLLs if you accept their license), and 30 to 60 fps presets, including one for low-end PCs. It has all 72 trophies from both games with PS3-style pop-ups, Xbox and PlayStation controllers, rebindable keyboard and mouse, an in-game graphics menu (F1), save backups, and an updater that downloads only the changed files. Version 1.1.2, from December 24, fixes three sound issues in both games. Linux and Steam Deck builds are next, and full-playthrough compatibility still needs polish. The repository includes a few interface sounds for the save dialog; the translated code is generated on your PC."
+requirements:
+  es: "Tu propia copia de God of War: Origins Collection de EE. UU. (BCUS98289, v1.00), como imagen .iso descifrada o carpeta PS3_GAME. Windows 10 u 11 de 64 bits, un procesador x86-64 con AVX2 y al menos 4 núcleos (de 6 a 8 para 60 fps fijos) y una tarjeta gráfica con DirectX 12."
+  en: "Your own US copy of God of War: Origins Collection (BCUS98289, v1.00), as a decrypted .iso image or a PS3_GAME folder. 64-bit Windows 10 or 11, an x86-64 CPU with AVX2 and at least 4 cores (6 to 8 for a locked 60 fps), and a DirectX 12 graphics card."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - 60fps+

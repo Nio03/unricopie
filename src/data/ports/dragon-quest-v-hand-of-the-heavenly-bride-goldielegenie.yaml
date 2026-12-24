@@ -1,0 +1,21 @@
+name: "Dragon Quest V: Hand of the Heavenly Bride (GoldieLeGenie)"
+games: [dragon-quest-v-hand-of-the-heavenly-bride]
+category: decomp-port
+console: nds
+status: playable
+repo: GoldieLeGenie/DQV-Recompiled
+author: "GoldieLeGenie"
+originalDeveloper: "ArtePiazza"
+year: 2008
+desc:
+  es: "DQV-Recompiled: la versión europea de Dragon Quest V para Nintendo DS, compilada desde su decompilación, que viene en el propio repositorio junto con las partes de los SDK de DS que usa, y convertida en un programa nativo de Windows con su propia capa para PC (ventana, render en HD, sonido, archivos y controles); es del mismo autor que DQIV-Recompiled. El instalador toma tu ROM y construye un DragonQuestV.exe con los datos del juego dentro, que se puede mover solo. Une las dos pantallas en una imagen 16:9 en pueblos, mazmorras, combates y mapa del mundo (las escenas que necesitan las dos, como el casino, van lado a lado), dibuja el 3D a la resolución de la ventana con supermuestreo y texturas y personajes suavizados (se pueden desactivar), pasa de 60 fps con fotogramas interpolados y añade zoom de cámara. En los combates, nombres, objetivos y daño siguen a los monstruos, y la velocidad llega a x4 sin cambiar el ritmo de la música. El sonido de la DS lo reproduce una reimplementación de su hardware a 48 kHz, y con el archivo .obb de la versión de Android puedes usar su música y efectos en HD. Trae ajustes dentro de los menús del juego, teclado y mando reasignables y los 74 logros del conjunto de RetroAchievements, con sus insignias. Nadie ha jugado aún la historia entera. La 1.0 es del 24 de diciembre. El repositorio no tiene licencia."
+  en: "DQV-Recompiled: the European Nintendo DS version of Dragon Quest V, compiled from its decompilation, which ships in the repository itself along with the parts of the DS SDKs it uses, and turned into a native Windows program with its own PC layer (window, HD rendering, sound, files, and controls); it’s by the same author as DQIV-Recompiled. The installer takes your ROM and builds a DragonQuestV.exe with the game’s data inside, which can be moved on its own. It joins both screens into one 16:9 picture in towns, dungeons, battles, and the world map (scenes that need both, such as the casino, go side by side), draws the 3D at the window’s resolution with supersampling and smoothed textures and characters (both can be turned off), goes above 60 fps with interpolated frames, and adds camera zoom. In battles, names, targets, and damage follow the monsters, and speed goes up to x4 without changing the music’s tempo. DS sound is played by a reimplementation of its hardware at 48 kHz, and with the Android version’s .obb file you can use its HD music and sound effects. It has settings inside the game’s menus, rebindable keyboard and gamepad, and the 74 achievements of the RetroAchievements set, with their badges. Nobody has played the whole story yet. Version 1.0 is from December 24. The repository has no license."
+requirements:
+  es: "Tu propia ROM europea de Dragon Quest V para Nintendo DS (código YV5P), en .nds o dentro de un .zip; si quieres el sonido en HD, también los archivos main y patch .obb de la versión de Android. Windows de 64 bits (el ejecutable es de 32 bits); para compilarlo, Visual Studio 2022 o 2026 con la carga de trabajo «Desarrollo para el escritorio con C++» y conexión a internet la primera vez."
+  en: "Your own European Dragon Quest V ROM for Nintendo DS (game code YV5P), as .nds or inside a .zip; for HD sound, also the Android version’s main and patch .obb files. 64-bit Windows (the executable is 32-bit); to build it, Visual Studio 2022 or 2026 with the “Desktop development with C++” workload and an internet connection the first time."
+tags:
+  - arm9
+  - decomp
+  - rpg
+  - widescreen
+  - 60fps+

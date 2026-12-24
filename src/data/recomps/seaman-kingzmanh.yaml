@@ -1,0 +1,19 @@
+name: "Seaman (kingzmanh)"
+games: [seaman]
+console: dreamcast
+status: playable
+repo: kingzmanh/seaman-dreamcast-pc-native
+author: "kingzmanh"
+originalDeveloper: "Vivarium"
+year: 2000
+desc:
+  es: "Versión nativa para Windows del Seaman de Dreamcast (EE. UU., 2000), con micrófono: el programa SH-4 del juego se traduce a C de antemano con un recompilador propio, una función de C por cada función del juego, y se compila en Seaman.exe, mientras que el software de sistema, los gráficos, el sonido, el lector de discos, el mando, la tarjeta de memoria y el micrófono de la Dreamcast se sustituyen por código de PC, sin emulador. Puedes hablarle a Seaman con cualquier micrófono del PC, a través del propio reconocimiento de voz del juego, y desde la 1.1 escucha 66 palabras que están en el disco pero que el juego original nunca usaba. Añade varios hábitats en paralelo, cualquier mando que reconozca SDL3 o el teclado, el 3D al doble de la resolución original con las capas transparentes ordenadas por píxel como el chip original, avance rápido y pantalla completa; el juego sigue el reloj del PC, así que las criaturas viven y tienen hambre aunque esté cerrado. La 1.1, del 22 de diciembre, es un instalador que copia tu disco en la carpeta del juego y no trae datos del juego. Sus 2 commits llevan a Claude como coautor."
+  en: "A native Windows version of the Dreamcast Seaman (US, 2000), microphone included: the game’s SH-4 program is translated to C ahead of time with its own recompiler, one C function per game function, and compiled into Seaman.exe, while the Dreamcast’s system software, graphics, sound, disc drive, controller, memory card, and microphone are replaced by PC code, with no emulator. You can talk to Seaman through any PC microphone, using the game’s own speech recognition, and since 1.1 he listens for 66 words that are on the disc but the original game never used. It adds several habitats side by side, any controller SDL3 knows or the keyboard, 3D at twice the original resolution with see-through layers sorted per pixel like the original chip, fast-forward, and fullscreen; the game follows the PC’s clock, so your creatures live on, and get hungry, while it’s closed. Version 1.1, from December 22, is an installer that copies your disc into the game folder and contains no game data. Both of its commits list Claude as a co-author."
+requirements:
+  es: "La imagen de tu propio disco estadounidense de Seaman para Dreamcast (.gdi o .cue con sus pistas); la instalación ocupa alrededor de 1 GB. Windows y un micrófono para hablar con Seaman."
+  en: "An image of your own US Seaman disc for Dreamcast (.gdi or .cue with its track files); the install takes about 1 GB. Windows, and a microphone to talk to Seaman."
+tags:
+  - sh-4
+  - simulation
+  - static-recomp
+  - ai-assisted

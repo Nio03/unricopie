@@ -1,0 +1,21 @@
+name: "PaRappa the Rapper 2"
+games: [parappa-the-rapper-2]
+console: ps2
+status: playable
+repo: Skysverse/parappa2-recomp
+author: "Skysverse"
+originalDeveloper: "NanaOn-Sha"
+year: 2001
+desc:
+  es: "Versión nativa no oficial para Windows de la edición estadounidense de PaRappa the Rapper 2 (PS2, SCUS-97167): un recompilador propio en Python traduce a C++ el código del juego, el microcódigo de VU1 y los módulos de sonido del IOP al compilar, y un runtime en C++ hace de resto de la consola, sin incluir nada del disco. Mantiene el ritmo, la música y la puntuación del original y ofrece 120 fps con imágenes intermedias reales (o 60, como el original), gráficos de la imagen original de PS2 hasta 2560x1792 con texturas más nítidas y bordes suavizados, y formato estirado, 4:3 o panorámico con más escena a los lados; todo se cambia al momento con F1. Admite teclado, mandos compatibles con Xbox y un segundo mando para el jugador 2. Según su archivo de progreso, las fases 1 a 8, las rondas extra, el final y los créditos se completan con un jugador de pruebas automático, igual que el guardado, las repeticiones y los modos contra la CPU y contra el jugador 2; nadie ha escuchado el sonido a oído. La v1.0, del 23 de diciembre, es solo código: no hay programa para bajar. Licencia MIT. 16 de sus 64 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows version of the US release of PaRappa the Rapper 2 (PS2, SCUS-97167): its own Python recompiler translates the game code, the VU1 microcode, and the IOP sound modules to C++ at build time, and a C++ runtime stands in for the rest of the console, with nothing from the disc included. It keeps the original’s timing, music, and scoring and offers 120 fps with real in-between frames (or 60, like the original), graphics from the original PS2 picture up to 2560x1792 with sharper textures and smoothed edges, and stretched, 4:3, or widescreen framing that shows more of the scene at the sides; everything changes live with F1. It supports keyboard, Xbox-compatible gamepads, and a second gamepad for player 2. According to its progress file, stages 1 to 8, the bonus rounds, the ending, and the credits play through with an automated test player, as do saving, replays, and the versus-computer and versus-player-2 modes; nobody has listened to the sound by ear. v1.0, from December 23, is source only: there’s no program to download. MIT license. 16 of its 64 commits list Claude as a co-author."
+requirements:
+  es: "Una ISO de tu propio PaRappa the Rapper 2 estadounidense (SCUS-97167), para compilar y para jugar. Windows 10 u 11 de 64 bits con una CPU con AVX2, unos 1 GB libres, LLVM (clang), CMake, Ninja, Python 3 y las Build Tools de Visual Studio 2022 con C++."
+  en: "An ISO of your own US PaRappa the Rapper 2 (SCUS-97167), to build and to play. 64-bit Windows 10 or 11 with an AVX2 CPU, about 1 GB free, LLVM (clang), CMake, Ninja, Python 3, and the Visual Studio 2022 Build Tools with C++."
+tags:
+  - emotion-engine
+  - rhythm
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - ai-assisted

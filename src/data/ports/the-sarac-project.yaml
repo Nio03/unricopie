@@ -1,0 +1,19 @@
+name: "The SARAC Project (OpenSARAC)"
+games: [the-sarac-project]
+category: fan-remake
+console: pc
+status: playable
+repo: rparitydev/opensarac
+author: "rparitydev"
+desc:
+  es: "OpenSARAC es una reimplementación de The SARAC Project (1999/2000), un juego submarino de comercio, recolección y combate con un mundo persistente en línea. Trae un cliente para macOS, Linux y Windows con todo el modo para un jugador (ciudades, tienda, dique seco, astillero, recolección con el rayo tractor, animales, policía, refinerías, puestos avanzados, armas, navegación, piloto automático, teletransportadores y partidas guardadas) y un servidor propio para el multijugador, con combate, remolque, comercio, radio y chat privado, economía de las ciudades, guerras, propiedad de refinerías y puestos, y arenas por equipos o todos contra todos; el servidor comprueba cada mensaje con las reglas del cliente y guarda el estado en una base de datos. Dibuja por software con el aspecto del original a 640×480 o más. Es solo el motor: no incluye archivos del juego, que lee de tu copia como OpenMW hace con Morrowind. Se ha probado con la edición alemana; la inglesa debería funcionar pero no se ha probado, y la japonesa carga sin sus diseños propios ni la entrada de doble byte. El propio README avisa de que la arquitectura todavía no es buena. La 1.0.1 es del 20 de diciembre; licencia GPL 3.0 o posterior. El README dice que la mayor parte del código, las pruebas y la documentación los escribió Claude Code bajo la dirección de una persona, y sus 3 commits lo llevan como coautor."
+  en: "OpenSARAC is a reimplementation of The SARAC Project (1999/2000), an underwater trading, harvesting, and combat game with a persistent online world. It comes with a client for macOS, Linux, and Windows that has the whole single-player game (cities, goods store, dry dock, shipyard, harvesting with the tractor beam, animals, police, refineries, outposts, weapons, navigation, autopilot, teleporters, and save games) and its own server for multiplayer, with combat, towing, trading, radio and private chat, city economies, wars, refinery and outpost ownership, and team or free-for-all arenas; the server checks every message against the client’s rules and keeps the state in a database. It renders in software with the original’s look at 640×480 and above. It’s an engine only: it ships no game files and reads them from your copy, the way OpenMW uses Morrowind’s. It’s been tested with the German edition; the English one should work but is untested, and the Japanese one loads without its own layouts or double-byte input. The README itself warns that the architecture isn’t good yet. Version 1.0.1 is from December 20; GPL 3.0 or later license. The README says most of the code, tests, and documentation were written by Claude Code under a person’s direction, and its 3 commits list it as a co-author."
+requirements:
+  es: "Tu propia copia de The SARAC Project (la carpeta con SARAC.EXE y DATA.ALL). Windows 10 o posterior, Linux x86-64 con glibc 2.38 o posterior, OpenSSL 3 y SQLite 3 (Ubuntu 24.04, Debian 13, Fedora 39 o posteriores) o macOS 15 o posterior en Apple silicon."
+  en: "Your own copy of The SARAC Project (the folder with SARAC.EXE and DATA.ALL). Windows 10 or later, x86-64 Linux with glibc 2.38 or newer, OpenSSL 3, and SQLite 3 (Ubuntu 24.04, Debian 13, Fedora 39, or later), or macOS 15 or later on Apple silicon."
+tags:
+  - x86
+  - simulation
+  - multiplayer
+  - online
+  - ai-assisted

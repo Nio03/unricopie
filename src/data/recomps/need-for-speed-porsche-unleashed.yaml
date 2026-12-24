@@ -1,0 +1,22 @@
+name: "Need for Speed: Porsche Unleashed"
+games: [need-for-speed-porsche-unleashed]
+console: pc
+status: playable
+repo: Buyukcaglar/nfspu
+author: "Buyukcaglar"
+originalDeveloper: "EA Canada"
+year: 2000
+desc:
+  es: "Port nativo de Need for Speed: Porsche Unleashed (2000; Porsche 2000 en Europa), con el parche no oficial v1.0.6 de Verok, para Windows, PlayStation 3 y PS Vita. Al arrancar, el port une tu nfs5.exe y tu nfs5.dll del parche de Verok en una sola imagen, aplicando antes los cambios que la DLL hace al cargarse, y el recompilador estático propio del proyecto traduce a C cada función x86, con los accesos a memoria independientes del orden de bytes para que el mismo código corra en la PS3; un entorno propio sustituye las funciones de Windows que usa el juego (DirectInput, DirectSound, Winsock…) y unos módulos nativos reemplazan su controlador de gráficos y su sonido, sin emulador ni capa de compatibilidad. La pantalla panorámica es la del parche de Verok. La carrera va a la resolución de la pantalla en Windows (4K en una pantalla 4K), a 1920×1080 en PS3 y a 960×544 en PS Vita, con el HUD escalado; en PS3 corre a unos 25-35 fps y en PS Vita a unos 20. Añade los ajustes gráficos al máximo, mipmaps, filtrado anisótropo y antialiasing, mandos con dirección, acelerador y freno analógicos y vibración, volantes con force feedback (en PS3, los Logitech por USB), carreras en red local entre PC, PS3 y PS Vita y partidas por IP entre PC. Sirven los datos de todas las ediciones de PC. La 1.0.1, del 22 de diciembre, es la última de dos versiones. El README dice que se hizo con ayuda de Claude, y sus 6 commits lo llevan como coautor."
+  en: "A native port of Need for Speed: Porsche Unleashed (2000; Porsche 2000 in Europe), with Verok’s unofficial patch v1.0.6, for Windows, PlayStation 3, and PS Vita. At startup the port combines your nfs5.exe and nfs5.dll from Verok’s patch into one image, applying ahead of time the changes the DLL makes when it loads, and the project’s own static recompiler translates every x86 function to C, with every memory access byte-order neutral so the same code runs on the PS3; its own runtime stands in for the Windows functions the game calls (DirectInput, DirectSound, Winsock…), and native modules replace its renderer driver and sound, with no emulator or compatibility layer. The widescreen view is Verok’s patch’s. Races run at the screen’s own resolution on Windows (4K on a 4K screen), 1920×1080 on PS3, and 960×544 on PS Vita, with the HUD scaled; the PS3 runs at about 25–35 fps and the PS Vita at about 20. It adds the game’s best settings from the start, mipmaps, anisotropic filtering, and anti-aliasing, controllers with analog steering, gas, and brake and rumble, force-feedback steering wheels (Logitech wheels on USB on PS3), LAN races between PCs, PS3s, and PS Vitas, and IP games between PCs. Game data from every PC disc release works. Version 1.0.1, from December 22, is the latest of two releases. The README says it was made with Claude’s assistance, and its 6 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de PC de Need for Speed: Porsche Unleashed (Estados Unidos y sus reediciones) o de Porsche 2000 (Europa, su prensaje Alt y su reedición): las carpetas FEDATA y GAMEDATA y el archivo FE.TXT, con el parche v1.0.6 de Verok (nfs5verok106.zip) descomprimido encima; el port comprueba que nfs5.exe y nfs5.dll sean los de ese parche. Windows 10 o posterior de 64 bits con OpenGL 2.1, una PS3 con firmware que admita homebrew (CFW o HEN) o una PS Vita con HENkaku o Ensō y VitaShell."
+  en: "Your own PC disc of Need for Speed: Porsche Unleashed (USA and its re-releases) or Porsche 2000 (Europe, its Alt pressing, and its re-release): the FEDATA and GAMEDATA folders and the FE.TXT file, with Verok’s patch v1.0.6 (nfs5verok106.zip) unpacked over them; the port checks that nfs5.exe and nfs5.dll are that patch’s. 64-bit Windows 10 or later with OpenGL 2.1, a PS3 with homebrew-enabled firmware (CFW or HEN), or a PS Vita with HENkaku or Ensō and VitaShell."
+tags:
+  - x86
+  - static-recomp
+  - racing
+  - widescreen
+  - multiplayer
+  - build-vita
+  - ai-assisted

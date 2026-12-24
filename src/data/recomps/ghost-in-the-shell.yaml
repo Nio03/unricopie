@@ -1,0 +1,20 @@
+name: "Ghost in the Shell"
+games: [ghost-in-the-shell]
+console: ps1
+status: playable
+repo: E-Limes69/Ghost-in-the-Shell-Recompiled
+author: "E.Limes"
+originalDeveloper: "Exact"
+year: 1997
+toolchain: psxrecomp
+desc:
+  es: "Versión nativa para Windows del Ghost in the Shell de PlayStation (EE. UU., SLUS-00552), por recompilación estática del código MIPS a C con PSXRecomp, que arranca con OpenBIOS y no necesita la BIOS de Sony. Un lanzador propio comprueba tu disco y construye el juego en tu PC con el compilador que trae, en unos 30 minutos (con LTO y PGO) o algo menos con la compilación rápida; los módulos de las misiones se sacan de tu disco y la descarga solo guarda sus direcciones y sumas de comprobación. Según el README, todas las misiones van a 60 fps fijos en un i7-6700 con una RTX 3060, con resolución interna de hasta 8x. Añade resolución automática, modelos de pantalla CRT, compuesto o Trinitron con scanlines, mando o teclado reasignables, gestión de tarjetas de memoria, guardados rápidos y repeticiones con 12 ranuras, un contador de fps y un menú de ajustes con el estilo del juego, y carga la imagen del disco en memoria para evitar pausas. La 1.1 se jugó en directo hasta la misión 9, y la 1.3, del 21 de diciembre, solo mejora el rendimiento. El código del port va dentro de la descarga y no en el repositorio, que no tiene licencia; PSXRecomp usa la licencia PolyForm Noncommercial. El lanzador trae arte de Motoko y una música que el README llama archivos personales del autor. El README dice que el port está «vibecodeado» por E.Limes con Claude."
+  en: "A native Windows version of the PlayStation Ghost in the Shell (US, SLUS-00552), by static recompilation of its MIPS code to C with PSXRecomp, booting on OpenBIOS with no Sony BIOS needed. Its own launcher checks your disc and builds the game on your PC with the bundled compiler, in about 30 minutes (with LTO and PGO) or a little less with the quick build; the mission modules are cut from your disc, and the download only keeps their addresses and hashes. According to the README, every mission runs at a locked 60 fps on an i7-6700 with an RTX 3060, at up to 8x internal resolution. It adds automatic resolution, CRT, composite, or Trinitron screen models with scanlines, a rebindable controller or keyboard, memory card management, save states and replays with 12 slots, an FPS counter, and a settings menu styled after the game, and it loads the disc image into memory to avoid pauses. Version 1.1 was played live up to mission 9, and version 1.3, from December 21, only improves performance. The port’s code ships inside the download rather than in the repository, which has no license; PSXRecomp uses the PolyForm Noncommercial license. The launcher carries Motoko art and a music track the README calls the author’s personal files. The README says the port was “vibecoded” by E.Limes with Claude."
+requirements:
+  es: "Una imagen de tu propio disco estadounidense (.bin y .cue; la pista 01 con MD5 6926d77ff2737521a132ead8ab1cc844). Windows 10 u 11 de 64 bits con Edge o Chrome para el lanzador, unos 4 GB libres y 16 GB de RAM para la compilación."
+  en: "An image of your own US disc (.bin and .cue; track 01 with MD5 6926d77ff2737521a132ead8ab1cc844). 64-bit Windows 10 or 11 with Edge or Chrome for the launcher, about 4 GB free, and 16 GB of RAM for the build."
+tags:
+  - mips
+  - action
+  - static-recomp
+  - ai-assisted

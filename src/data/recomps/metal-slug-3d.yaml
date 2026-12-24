@@ -1,0 +1,24 @@
+name: "Metal Slug 3D (Mr. Brent Edition)"
+games: [metal-slug-3d]
+console: ps2
+status: playable
+repo: MrBrentSke/MetalSlug3D-Recomp
+author: "MrBrentSke"
+originalDeveloper: "SNK Playmore"
+year: 2006
+toolchain: ps2-native-recomp
+desc:
+  es: "Versión nativa no oficial para Windows de Metal Slug 3D, el juego de PS2 de 2006 que solo salió en Japón, hecha con ps2-native-recomp: el lanzador construye el juego en tu equipo a partir de tu disco, sin emulador ni BIOS de PlayStation, tras bajar una vez unos 312 MB de herramientas y el parche panorámico de la colección de PCSX2. Se puede jugar en inglés, francés, alemán, italiano, español o japonés (los idiomas estaban escondidos en el disco), en 16:9 y a 60 o 120 imágenes por segundo a la velocidad original. Añade gráficos nuevos (materiales físicos, sol y sombras, reflejos, oclusión ambiental, bloom, profundidad de campo, niebla y momento del día), AMD FSR 3.1, explosiones nuevas, un HUD y unos menús nuevos o el aspecto original de PS2, dos jugadores en el mismo PC con pantalla dividida cuando se separan, y el menú de mods de Mr. Brent (cámara libre, atravesar paredes, trucos, filtros de color, modo foto, jugar como un objeto), además de un visor para guardar y sustituir texturas y un estudio de modelos 3D que exporta a OBJ. Es una alfa: se han jugado las primeras misiones, no el juego entero. La 0.1.0 es del 23 de diciembre. El README declara que el código de los mods, el lanzador, la mayoría de las imágenes y la propia página se hicieron con ayuda de Claude."
+  en: "An unofficial native Windows version of Metal Slug 3D, the 2006 PS2 game that only came out in Japan, made with ps2-native-recomp: the launcher builds the game on your PC from your disc, with no emulator or PlayStation BIOS, after downloading once about 312 MB of build tools and the widescreen patch from PCSX2’s patch collection. It can be played in English, French, German, Italian, Spanish, or Japanese (the languages were hidden on the disc), in 16:9 and at 60 or 120 frames per second at the original game speed. It adds new graphics (physically based materials, sun and shadows, reflections, ambient occlusion, bloom, depth of field, fog, and time of day), AMD FSR 3.1, new explosions, a new HUD and menus or the original PS2 look, two players on one PC with split screen when they move apart, and the Mr. Brent mod menu (freecam, no-clip, cheats, color filters, photo mode, playing as an object), plus a viewer to save and replace textures and a 3D model studio that exports to OBJ. It is an alpha: the first missions have been played, not the whole game. Version 0.1.0 is from December 23. The README states that the mod code, the launcher, most of the pictures, and the page itself were made with the help of Claude."
+requirements:
+  es: "Tu propio disco japonés de Metal Slug 3D sin modificar (SLPS-25650), en .iso. Windows 10 u 11 de 64 bits, una gráfica con DirectX 12, 8 GB libres y conexión a internet para la primera construcción."
+  en: "Your own unmodified Japanese Metal Slug 3D disc (SLPS-25650), as an .iso. 64-bit Windows 10 or 11, a DirectX 12 GPU, 8 GB free, and an internet connection for the first build."
+tags:
+  - emotion-engine
+  - static-recomp
+  - action
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - mods
+  - ai-assisted

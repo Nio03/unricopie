@@ -1,0 +1,20 @@
+name: "NCAA Football 2004"
+games: [ncaa-football-2004]
+console: xbox
+status: playable
+repo: digitalpigskin/college-football-2004
+author: "digitalpigskin"
+originalDeveloper: "EA Tiburon"
+year: 2003
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Recompilación estática en curso de NCAA Football 2004 de la Xbox original (edición estadounidense) a un programa nativo de Linux y Windows, sobre el entorno de XboxXBERecomp: el código x86 del juego se traduce a C++ y se compila en tu equipo la primera vez que lo abres, sin emulador, BIOS ni Wine. Según el README arranca, recorre todos los menús y modos de juego, juega partidos enteros hasta la pantalla final y guarda y carga, a 60 fps. Dibuja con Vulkan (o Direct3D 12 en Windows) a 16:9 como máximo, admite hasta cuatro mandos con los botones analógicos sensibles a la presión y el teclado y el ratón como mando del jugador 1, y abre en un launcher con el estilo de los menús del juego. Como los jugadores del juego no tienen nombre, puede cargar plantillas, escuelas creadas y dinastías guardadas en Xbox, PlayStation 2 o GameCube, y crear una plantilla de todos los jugadores desde tu copia para rellenar los nombres; el proyecto no trae ninguno. Todas las versiones son de prueba; la última, la 0.3.2 del 23 de diciembre, mantiene 60 fps en gráficos integrados. Licencia GPL-3.0."
+  en: "A work-in-progress static recompilation of NCAA Football 2004 for the original Xbox (US release) into a native Linux and Windows program, on the XboxXBERecomp runtime: the game’s x86 code is translated to C++ and compiled on your computer the first time you open it, with no emulator, BIOS, or Wine. According to the README it boots, goes through every menu and game mode, plays whole games to the post-game screen, and saves and loads, at 60 fps. It renders with Vulkan (or Direct3D 12 on Windows) at 16:9 at most, supports up to four controllers with pressure-sensitive analog buttons and keyboard and mouse as player 1’s pad, and opens in a launcher styled like the game’s menus. Since the game’s players have no names, it can load rosters, created schools, and dynasties saved on an Xbox, PlayStation 2, or GameCube, and build a template of every player from your copy to fill in the names; the project ships none. Every release is a test build; the latest, 0.3.2 from December 23, holds 60 fps on integrated graphics. GPL-3.0 license."
+requirements:
+  es: "Tu propia copia de NCAA Football 2004 para la Xbox original, edición estadounidense, como imagen de disco (.iso) o archivos extraídos; solo se admite esa versión (el README da el SHA-1 del default.xbe). Linux x86-64 con glibc 2.38, la libstdc++ de GCC 13 y Vulkan, o Windows 10 u 11."
+  en: "Your own copy of NCAA Football 2004 for the original Xbox, US release, as a disc image (.iso) or extracted files; only that version is supported (the README gives the default.xbe SHA-1). x86-64 Linux with glibc 2.38, GCC 13’s libstdc++, and Vulkan, or Windows 10 or 11."
+tags:
+  - x86
+  - sports
+  - 60fps+
+  - multiplayer

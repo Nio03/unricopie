@@ -1,0 +1,22 @@
+name: "Peggle (Gay Unicorn)"
+games: [peggle]
+console: psp
+status: experimental
+repo: nikita-crt/GayUnicorn
+author: "nikita-crt"
+originalDeveloper: "PopCap Games"
+year: 2007
+toolchain: PSPRecomp
+desc:
+  es: "Gay Unicorn es una recompilación estática de la versión de PSP de Peggle (NPEG00038): el código MIPS del juego se traduce a C++ por adelantado y se compila para tu procesador, sin emulador ni JIT, y un entorno de emulación de alto nivel responde a las llamadas al sistema de la PSP (lee los archivos del disco, suena con SAS y ATRAC3+ y dibuja con Vulkan). Se apoya en el traductor y el entorno de Ocean Crab, Cyborg Kitty y Spooky Cerberus, del mismo autor. Según el README pasa los logos y la pantalla de título, crea un perfil con el teclado del juego, guarda en la tarjeta de memoria y se juega la primera fase del modo Aventura; la música y los efectos suenan, y el resto del juego no se ha comprobado. El lanzador toma tu ISO y el EBOOT descifrado, compila el juego en tu equipo y trae un «museo» que, a partir de tu copia, muestra los 68 tableros, reproduce y guarda la música y los efectos, busca en el texto de los cinco idiomas, exporta texturas y lista el contenido sin usar. Pendientes: más resolución, panorámico, 60 fps y reasignar controles. La 1.0.0 es del 22 de diciembre. 91 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Gay Unicorn is a static recompilation of the PSP version of Peggle (NPEG00038): the game’s MIPS code is translated to C++ ahead of time and compiled for your CPU, with no emulator or JIT, and a high-level emulation runtime answers the PSP’s system calls (it reads the disc’s files, plays sound through SAS and ATRAC3+, and draws with Vulkan). It builds on the translator and runtime of Ocean Crab, Cyborg Kitty, and Spooky Cerberus, by the same author. According to the README it gets through the logos and the title screen, makes a profile with the game’s keyboard, saves to the memory stick, and the first Adventure stage can be played; music and sound effects play, and the rest of the game hasn’t been checked. The launcher takes your ISO and decrypted EBOOT, builds the game on your PC, and has a “museum” that, from your copy, shows the 68 boards, plays and saves the music and sound effects, searches the text in five languages, exports textures, and lists unused content. Still to come: higher resolution, widescreen, 60 fps, and controller remapping. Version 1.0.0 is from December 22. 91 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Peggle para PSP (NPEG00038) como ISO y su EBOOT descifrado, que se saca con PPSSPP (Ajustes > Herramientas > Herramientas de desarrollo > volcar el EBOOT.BIN descifrado al arrancar). Linux x86-64 o Windows, con Vulkan."
+  en: "Your own copy of Peggle for PSP (NPEG00038) as an ISO and its decrypted EBOOT, which you get with PPSSPP (Settings > Tools > Developer tools > Dump decrypted EBOOT.BIN on game boot). x86-64 Linux or Windows, with Vulkan."
+tags:
+  - mips
+  - psp
+  - vulkan
+  - static-recomp
+  - puzzle
+  - ai-assisted

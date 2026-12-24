@@ -1,0 +1,25 @@
+name: "EarthBound Beginnings / Mother (pelcountryballs-ui)"
+games: [earthbound-beginnings]
+console: nes
+status: playable
+repo: pelcountryballs-ui/Mother1NESRecomp
+author: "pelcountryballs-ui"
+forkOf:
+  label: mstan/Mother1NESRecomp
+  url: https://github.com/mstan/Mother1NESRecomp
+originalDeveloper: "APE / Pax Softnica"
+year: 1989
+toolchain: nesrecomp
+desc:
+  es: "Versión ampliada del andamiaje de mstan para Mother (EarthBound Beginnings) de NES: una recompilación estática con el modo exacto por ciclos de nesrecomp para Windows de 64 bits, que según el README ejecuta en C nativo más del 95 % del juego, con un lanzador y un menú de Dear ImGui. Añade un mapa del mundo panorámico de verdad (16:9, 21:9 o 32:9; el título, los nombres y los combates quedan centrados), movimiento suavizado a 60 o 120 fps sin el parpadeo de los sprites, un selector de ROM para jugar en inglés, en japonés o con traducciones como la brasileña (que cambia en caliente), y el menú del port en inglés o portugués. Ofrece ajustes de dificultad con preajustes (vida y ataque de los enemigos, multiplicadores de experiencia y dinero, coste de PP, frecuencia de encuentros), combates más justos sin ataques de muerte instantánea, carrera automática, PP llenos al guardar, texto de combate rápido, avance rápido con el tono de la música intacto, controles configurables, paquetes de mods y packs HD compatibles con Mesen, que se consiguen aparte. Trae la carátula estadounidense de Switch Online para el lanzador. La v1.0.4 es del 19 de diciembre. Licencia PolyForm Noncommercial 1.0.0, como el original. 1 de sus 22 commits lleva a Claude como coautor."
+  en: "An expanded take on mstan’s scaffold for the NES Mother (EarthBound Beginnings): a static recompilation with nesrecomp’s cycle-accurate backend for 64-bit Windows that, according to the README, runs over 95% of the game as native C, with a Dear ImGui launcher and menu. It adds a true widescreen overworld (16:9, 21:9, or 32:9; the title, naming, and battle screens stay centered), smooth 60 or 120 fps motion without sprite flicker, a ROM selector for playing in English, Japanese, or translations such as the Brazilian Portuguese one (which swaps live), and the port’s menu in English or Portuguese. It offers difficulty settings with presets (enemy HP and attack, EXP and money multipliers, PP cost, encounter rate), fairer battles without instant-death attacks, auto-run, full PP on save, fast battle text, fast forward that keeps the music’s pitch, remappable controls, mod packages, and Mesen-compatible HD packs, obtained separately. It includes the North American Switch Online cover art for the launcher. v1.0.4 is from December 19. Licensed under PolyForm Noncommercial 1.0.0, like the original. 1 of its 22 commits lists Claude as a co-author."
+requirements:
+  es: "Tu propia ROM del prototipo estadounidense de Earth Bound (.nes, 524.304 bytes, CRC32 F5EF5002), o la japonesa de Mother (393.232 bytes, CRC32 282A5CAA) o una traducción basada en la estadounidense. Windows de 64 bits; hay un script para compilarlo en Linux o macOS."
+  en: "Your own ROM of the US Earth Bound prototype (.nes, 524,304 bytes, CRC32 F5EF5002), or the Japanese Mother (393,232 bytes, CRC32 282A5CAA) or a translation based on the US one. 64-bit Windows; there is a script to build it on Linux or macOS."
+tags:
+  - "6502"
+  - rpg
+  - widescreen
+  - "60fps+"
+  - mods
+  - ai-assisted

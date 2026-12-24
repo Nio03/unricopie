@@ -1,0 +1,21 @@
+name: "Mortal Kombat: Special Forces (OpenMKSF)"
+games: [mortal-kombat-special-forces]
+console: ps1
+status: experimental
+repo: CodaLilitari/OpenMKSF
+author: "CodaLilitari"
+originalDeveloper: "Midway"
+year: 2000
+toolchain: psyq-recomp
+desc:
+  es: "OpenMKSF es un port nativo para PC de Mortal Kombat: Special Forces (PlayStation) hecho con psyq-recomp, del mismo autor: el código MIPS del juego se traduce de antemano a C desde tu disco, y las llamadas a las bibliotecas PSY-Q que llegarían al hardware de la consola caen en código nativo, comparado con el original. Admite dos versiones como destinos distintos: la estadounidense de junio de 2000 (SLUS-00824), con sus 18 niveles, y el prototipo de Midway del 11 de mayo de 1999, con Jax y Sonya jugables, menús recortados en la versión final y 15 niveles, la mayoría nunca publicados; los dos se pueden empezar desde un selector de niveles. Ofrece mayor resolución interna, pantalla panorámica de 16:9 que amplía el campo de visión, packs de texturas HD, apuntado directo con el ratón en primera persona y cargas más cortas; faltan los estados de guardado y reasignar teclas. Hay pruebas con guion de los vídeos, las pantallas de título y las primeras zonas de juego con los dos personajes del prototipo, pero ninguna partida completa verificada. Para Windows hay un lanzador por edición que verifica tu imagen, hace una copia privada y construye el juego sin conexión, con Python, el compilador y SDL incluidos. La vista previa 3 (0.1.0-preview.3), del 22 de diciembre, añade el selector de niveles; las vistas previas 1 y 2 están retiradas. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenMKSF is a native PC port of Mortal Kombat: Special Forces (PlayStation) built with psyq-recomp, by the same author: the game’s MIPS code is translated ahead of time to C from your disc, and the PSY-Q library calls that would reach the console’s hardware land in native code, checked against the original. It supports two versions as separate targets: the June 2000 US retail release (SLUS-00824), with its 18 levels, and Midway’s May 11, 1999 prototype, with Jax and Sonya playable, menus cut from the final game, and 15 levels, most never released; both can be started from a level select. It offers higher internal resolution, 16:9 widescreen that widens the field of view, HD texture packs, direct first-person mouse aiming, and shorter loads; save states and key rebinding are still missing. There are scripted checks of the movies, the title screens, and the first gameplay areas with both prototype characters, but no full playthrough has been verified. On Windows there is one launcher per edition that verifies your image, makes a private copy, and builds the game offline, with Python, the compiler, and SDL included. Preview 3 (0.1.0-preview.3), from December 22, adds the level select; previews 1 and 2 are withdrawn. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propia imagen en BIN (o CUE de una sola pista MODE2/2352 con su BIN) del disco estadounidense de Mortal Kombat: Special Forces (SLUS-00824) o del prototipo del 11 de mayo de 1999, que debe coincidir con los hashes del proyecto. Windows 10 u 11 de 64 bits con .NET Framework 4.8 y unos 650 MB de espacio de trabajo por edición."
+  en: "Your own BIN image (or a single-track MODE2/2352 CUE with its BIN) of the US Mortal Kombat: Special Forces disc (SLUS-00824) or of the May 11, 1999 prototype, matching the project’s hashes. 64-bit Windows 10 or 11 with .NET Framework 4.8 and about 650 MB of working space per edition."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - ai-assisted

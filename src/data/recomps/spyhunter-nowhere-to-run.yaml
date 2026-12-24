@@ -1,0 +1,21 @@
+name: "SpyHunter: Nowhere to Run"
+games: [spyhunter-nowhere-to-run]
+console: xbox
+status: experimental
+repo: jeremybris/SpyHunterNTR-Recompiled
+author: "jeremybris"
+originalDeveloper: "Terminal Reality"
+year: 2006
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de la Xbox original de SpyHunter: Nowhere to Run (edición estadounidense), por recompilación estática con Xbox XBE Recomp: el código x86 del juego se traduce a C++ y se compila para 64 bits en tu equipo la primera vez que lo abres, y el núcleo de la Xbox, Direct3D 8 y DirectSound están implementados de forma nativa. Según el README funcionan los menús, los vídeos, las partidas guardadas y la primera misión, con sonido y a los 30 fps del juego; terminar esa misión y las siguientes está sin probar. Los ajustes están en el propio menú de opciones del juego y en F10: modo de pantalla, escala de renderizado, MSAA, filtrado anisotrópico, Direct3D 12, Direct3D 11 o Vulkan, sonido, HDR y el modo panorámico de 16:9 del juego. Admite mandos de Xbox, PlayStation y Switch, y el teclado hace de mando 1. La 0.1.1 (23 de diciembre) corrigió tirones. El repositorio no indica licencia. Sus 7 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the original Xbox version of SpyHunter: Nowhere to Run (US release), by static recompilation with Xbox XBE Recomp: the game’s x86 code is translated to C++ and compiled as 64-bit code on your computer the first time you open it, and the Xbox kernel, Direct3D 8, and DirectSound are implemented natively. According to the README the menus, movies, saves, and the first mission work, with sound and at the game’s own 30 fps; finishing that mission and the ones after it are untested. The settings are in the game’s own options menu and on F10: display mode, render scale, MSAA, anisotropic filtering, Direct3D 12, Direct3D 11, or Vulkan, sound, HDR, and the game’s own 16:9 widescreen mode. It supports Xbox, PlayStation, and Switch controllers, and the keyboard acts as controller 1. Version 0.1.1 (December 23) fixed stutters. The repository states no license. All 7 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia estadounidense de SpyHunter: Nowhere to Run para la Xbox original (título 4D570037), como imagen de disco (.iso) o con los archivos extraídos, en la carpeta assets. Windows de 64 bits y una tarjeta gráfica con Direct3D 12, Direct3D 11 o Vulkan."
+  en: "Your own US copy of SpyHunter: Nowhere to Run for the original Xbox (title 4D570037), as a disc image (.iso) or extracted files, in the assets folder. 64-bit Windows and a graphics card with Direct3D 12, Direct3D 11, or Vulkan."
+tags:
+  - x86
+  - action
+  - racing
+  - widescreen
+  - ai-assisted

@@ -1,0 +1,24 @@
+name: "Breath of Fire IV (Yorae Project)"
+games: [breath-of-fire-iv]
+console: ps1
+status: playable
+repo: richenberg/yorae-breath-of-fire-iv-recomp
+homepage: https://richenberg.github.io/yorae-breath-of-fire-iv-recomp/
+author: "richenberg"
+originalDeveloper: "Capcom"
+year: 2000
+forkOf:
+  label: "plaught-armor/bof4-recomp"
+  url: https://github.com/plaught-armor/bof4-recomp
+desc:
+  es: "Yorae Project es un port nativo para Windows de Breath of Fire IV (PS1), la versión estadounidense, por recompilación estática: el código MIPS del juego se traduce a Odin y corre sobre una PS1 reimplementada (CPU, GTE, GPU, sonido, CD-ROM, vídeo y mandos), sin núcleo de emulador ni BIOS. Parte de bof4-recomp, de plaught-armor, y le añade un panel de opciones (F1) en inglés o portugués, panorámica real hasta 21:9 y 32:9, una traducción al portugués de Brasil con una fuente TrueType, la banda sonora de la versión de PC si tienes la de GOG, un aspecto HD-2D (tilt-shift, resplandor, sprites iluminados), filtro CRT, nitidez FidelityFX CAS, turbo, salto de escenas, modo foto, bestiario, 33 logros, opciones de accesibilidad y contenido recortado que se puede recuperar, como la tienda Dengeki y el pueblo de pruebas de Noritake. Las texturas y el vídeo de apertura se pueden extraer de tu disco, reescalar y cargar como packs HD. El instalador baja las herramientas que falten (Visual Studio Build Tools y Odin) y recompila el juego en tu equipo; el README lista fallos conocidos, como sombras mal dibujadas en batalla o menús descolocados en panorámica, que se pueden desactivar y que, según el autor, no impiden terminar el juego. La v1.0.0, la primera, es del 22 de diciembre. Sus últimos 100 commits llevan a Claude como coautor."
+  en: "Yorae Project is a native Windows port of Breath of Fire IV (PS1), the US release, by static recompilation: the game’s MIPS code is translated to Odin and runs on a reimplemented PS1 (CPU, GTE, GPU, sound, CD-ROM, video, and pads), with no emulator core or BIOS. It builds on plaught-armor’s bof4-recomp and adds an options panel (F1) in English or Portuguese, real widescreen up to 21:9 and 32:9, a Brazilian Portuguese translation drawn in a TrueType font, the PC release’s soundtrack if you own the GOG version, an HD-2D look (tilt-shift, glow, lit sprites), a CRT filter, FidelityFX CAS sharpening, turbo, scene skip, a photo mode, a bestiary, 33 achievements, accessibility options, and restorable cut content such as the Dengeki store and the Noritake’s Town test village. Textures and the opening movie can be extracted from your disc, upscaled, and loaded as HD packs. The installer fetches any missing tools (Visual Studio Build Tools and Odin) and recompiles the game on your machine; the README lists known issues, such as battle shadows drawn wrong or misplaced menus in widescreen, which can be turned off and, according to the author, don’t stop a playthrough. Version 1.0.0, the first, is from December 22. Its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco estadounidense de Breath of Fire IV (SLUS-01324) como imagen .cue con sus .bin, y, si quieres su banda sonora, tu Breath of Fire IV de GOG. Windows 10 u 11 de 64 bits, unos 10 GB de RAM libres durante la instalación y Vulkan 1.3 para dibujar con la GPU."
+  en: "Your own US Breath of Fire IV disc (SLUS-01324) as a .cue image with its .bin files, and, for its soundtrack, your GOG Breath of Fire IV. 64-bit Windows 10 or 11, about 10 GB of free RAM while installing, and Vulkan 1.3 to draw on the GPU."
+tags:
+  - mips
+  - rpg
+  - widescreen
+  - vulkan
+  - ai-assisted

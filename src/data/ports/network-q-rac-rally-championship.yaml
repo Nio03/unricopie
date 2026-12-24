@@ -1,0 +1,24 @@
+name: "Network Q RAC Rally Championship"
+games: [network-q-rac-rally-championship]
+category: native-layer
+console: dos
+status: playable
+repo: framerateuk/racrally-recomp
+author: "framerateuk"
+forkOf:
+  label: "Rick-Barber/ScreamerRally-Recomp"
+  url: https://github.com/Rick-Barber/ScreamerRally-Recomp
+originalDeveloper: "Magnetic Fields"
+year: 1996
+desc:
+  es: "Network Q RAC Rally Championship (Magnetic Fields y Europress, 1996) corriendo de forma nativa en Windows 10 y 11 y en la Steam Deck, sin DOSBox ni emulador, con la versión acelerada en 3D que el juego nunca tuvo. A pesar del nombre no es una recompilación: el programa original de DOS de 32 bits se carga sin cambios y corre en tu procesador, mientras que DOS y su memoria, los temporizadores, la tarjeta gráfica, el sonido, la unidad de CD y el joystick están reescritos en Rust, sobre el runtime de ScreamerRally-Recomp, del que es una bifurcación. La primera vez instala el juego por ti a partir de la imagen de tu CD. Un renderizador moderno de Direct3D 11 dibuja en la GPU las etapas, los coches, el humo, el polvo, la lluvia y la nieve a la resolución de tu pantalla, con panorámica Hor+ hasta ultrapanorámica, instrumentos repartidos por los bordes y 60 fps o la frecuencia de tu pantalla (la conducción sigue a 50 pasos por segundo). Añade iluminación nocturna nueva (suave o con faros modernos), 108 sombreadores CRT de RetroArch, primera marcha automática en la salida, un menú de pausa, mandos XInput con dirección y pedales analógicos y un menú de ajustes; el dibujo por software original sigue disponible. Los menús, las películas y el salpicadero del coche siguen en 4:3. En la Steam Deck funciona con Proton 11. La 0.1.0 es del 23 de diciembre. El README dice que se hizo con Claude Code."
+  en: "Network Q RAC Rally Championship (Magnetic Fields and Europress, 1996) running natively on Windows 10 and 11 and the Steam Deck, with no DOSBox or emulator, as the 3D-accelerated version the game never got. Despite the name, it isn’t a recompilation: the original 32-bit DOS program is loaded unchanged and runs on your processor, while DOS and its memory, the timers, the graphics card, the sound, the CD drive, and the joystick are rewritten in Rust, on the runtime of ScreamerRally-Recomp, of which it is a fork. On first run it installs the game for you from your CD image. A modern Direct3D 11 renderer draws the stages, cars, smoke, dust, rain, and snow on the GPU at your display’s resolution, with Hor+ widescreen up to ultrawide, instruments spread to the edges, and 60 fps or your display’s refresh rate (the driving still runs at 50 steps a second). It adds new night lighting (smooth or with modern headlights), 108 RetroArch CRT shaders, automatic first gear at the start, a pause menu, XInput controllers with analog steering and pedals, and a settings menu; the original software drawing is still available. The menus, films, and in-car dashboard stay 4:3. On the Steam Deck it runs with Proton 11. Version 0.1.0 is from December 23. The README says it was developed with Claude Code."
+requirements:
+  es: "Una imagen de tu propio CD de Network Q RAC Rally Championship (.cue y .bin para tener la música; un .iso funciona sin música), o tu carpeta RALLYC ya instalada junto a la imagen del CD. Windows 10 u 11, o una Steam Deck con Proton 11."
+  en: "An image of your own Network Q RAC Rally Championship CD (.cue and .bin for the music; an .iso works without music), or your already installed RALLYC folder next to the CD image. Windows 10 or 11, or a Steam Deck with Proton 11."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

@@ -1,0 +1,23 @@
+name: "The Settlers I–IV (Wusel Engine)"
+games: [the-settlers-iv, the-settlers-iii, the-settlers-ii-veni-vidi-vici, the-settlers]
+category: fan-remake
+console: pc
+status: playable
+repo: wusel-engine/wusel-engine
+homepage: "https://warpzone.gg/games/wusel-engine"
+author: "Wusel Engine"
+originalDeveloper: "Blue Byte"
+year: 2001
+desc:
+  es: "Motor nuevo y de código abierto, en Rust, para The Settlers I, II, III y IV, además de Widelands: carga los mapas, gráficos, sonidos, vídeos y textos de tu instalación y corre de forma nativa en Windows, Linux, macOS y Android a cualquier resolución, con una versión experimental para consolas portátiles con PortMaster. Empezó por The Settlers IV, que se juega entero con todas las tribus, campañas, expansiones y partidas en red, y según el README los otros ya se pueden jugar, aunque el I, el III y Widelands siguen verdes. Se escribió a partir de los formatos de archivo de los juegos, de sus datos, de cómo se comportan y de proyectos abiertos como Return to the Roots, JSettlers, monoSettlers, Settlers.ts y Widelands, cuyo código en parte incorpora; no contiene código de los juegos originales. Tiene tres preajustes (Vanilla, Vanilla+ y Recomendado) y suma, si quieres, partidas con tribus de varios juegos en un mismo mapa, los gráficos de un juego en otro, tribus del III en el IV y al revés (con edificios que faltaban dibujados por el proyecto), la Tribu Oscura jugable, sin límite de jugadores, editor y generador de mapas, reglas propias, gráficos HD si tienes el parche de Settlers United, pantalla partida, partidas en red local o por dirección sin servidor y en línea por Warpzone, y un menú para ratón, pantalla táctil y mando. La versión de macOS se compila en Linux y no se ha probado en un Mac. La 0.5.1209, del 24 de diciembre, es la última de 14 versiones publicadas desde el 20 de diciembre. El README dice que lo dirige la IA: agentes de IA, enviados y supervisados por una persona, escriben el código, lo revisan, lo prueban y responden a los issues; 79 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A new open-source engine, written in Rust, for The Settlers I, II, III, and IV, plus Widelands: it loads the maps, graphics, sounds, videos, and texts of your own installation and runs natively on Windows, Linux, macOS, and Android at any resolution, with an experimental build for handhelds through PortMaster. It started with The Settlers IV, which plays completely with every tribe, campaign, add-on, and network game, and according to the README the others are playable too, though I, III, and Widelands are still young. It was written from the games’ file formats, their data, their observed behavior, and open projects such as Return to the Roots, JSettlers, monoSettlers, Settlers.ts, and Widelands, part of whose code it includes; it contains no code of the original games. It has three presets (Vanilla, Vanilla+, and Recommended) and, if you want them, adds matches with tribes of several games on one map, one game’s graphics in another, the tribes of III in IV and the other way around (with missing buildings drawn by the project), a playable Dark Tribe, no player limit, a map editor and generator, your own rules, HD graphics if you have the Settlers United patch, split screen, network games on a local network or by address without a server and online through Warpzone, and a menu for mouse, touch, and controller. The macOS build is made on Linux and hasn’t been tried on a Mac. Version 0.5.1209, from December 24, is the latest of 14 releases since December 20. The README says it is AI-led: AI agents, sent and supervised by a human maintainer, write the code, review it, test it, and answer issues; 79 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de al menos uno de los juegos, en la History Edition de Ubisoft o la edición de GOG (Widelands es gratis y se descarga desde el juego). Windows de 64 bits, Linux, macOS (Apple Silicon o Intel) o Android de 64 bits (ARM); en Android hay que copiar antes la carpeta del juego desde el ordenador."
+  en: "Your own copy of at least one of the games, in Ubisoft’s History Edition or GOG’s edition (Widelands is free and is downloaded from inside the game). 64-bit Windows, Linux, macOS (Apple silicon or Intel), or 64-bit Android (ARM); on Android you have to copy the game’s folder from your computer first."
+tags:
+  - rts
+  - multiplayer
+  - online
+  - mods
+  - build-android
+  - ai-assisted

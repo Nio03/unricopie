@@ -1,0 +1,22 @@
+name: "Sonic the Hedgehog (Mega Drive, Gaster0215)"
+games: [sonic-the-hedgehog]
+console: megadrive
+status: playable
+repo: Gaster0215/sonic1-recomp
+author: "Gaster0215"
+originalDeveloper: "Sonic Team"
+year: 1991
+desc:
+  es: "Recompilación estática de Sonic the Hedgehog (Mega Drive, 1991) a un programa nativo para Windows y Linux (también Steam Deck): un recompilador propio, escrito en Python, traduce a C el código 68000 de tu ROM en tu equipo, y un pequeño entorno de ejecución reproduce el VDP, el mando y el sonido (YM2612, PSG y el controlador de sonido Z80 del propio juego, sobre un pequeño núcleo de Z80). La lógica sigue a 60 Hz, pero la imagen va sin límite de fotogramas, con el movimiento interpolado, y admite cualquier relación de aspecto hasta 32:9 con escenario real a los lados, porque las rutinas que dibujan los niveles y hacen aparecer los objetos están parcheadas; la fase especial también se ensancha. Un lanzador, para Windows o como AppImage para Linux, traduce tu ROM, compila el juego y lo arranca, con ajustes de forma de imagen, tamaño de ventana, límite de fotogramas, pantalla completa y sincronía vertical; en Windows baja la primera vez lo que necesita (Python y un compilador portátiles y SDL2, unos 250 MB). También se puede compilar a mano en macOS. El sonido es nuevo y, según el README, solo se comprobó numéricamente; no hay estados guardados ni precisión de ciclo, y solo se admite la revisión REV00 (las otras se traducen, pero sin la pantalla ancha). El lanzador trae arte de Sega, los sprites del anillo y el icono, como decoración. La v1.0 es del 22 de diciembre. Licencia MIT. El README dice que se hizo con ayuda de Claude, y 3 de sus 11 commits lo llevan como coautor."
+  en: "A static recompilation of Sonic the Hedgehog (Mega Drive, 1991) into a native program for Windows and Linux (Steam Deck too): the project’s own recompiler, written in Python, translates your ROM’s 68000 code to C on your machine, and a small runtime reproduces the VDP, the controller, and the sound (YM2612, PSG, and the game’s own Z80 sound driver, on a small Z80 core). The logic still runs at 60 Hz, but the picture is uncapped, with interpolated motion, and it supports any aspect ratio up to 32:9 with real level graphics at the sides, because the routines that draw the levels and spawn objects are patched; the special stage is widened too. A launcher, for Windows or as a Linux AppImage, translates your ROM, builds the game, and starts it, with settings for picture shape, window size, frame limit, fullscreen, and V-Sync; on Windows it downloads what it needs the first time (portable Python and compiler and SDL2, about 250 MB). It can also be built by hand on macOS. The sound is new and, according to the README, was only checked numerically; there are no save states and no cycle accuracy, and only the REV00 revision is supported (others translate, but without widescreen). The launcher includes Sega artwork, the ring sprites and the icon, as decoration. Version 1.0 is from December 22. MIT license. The README says it was built with assistance from Claude, and 3 of its 11 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM de Sonic the Hedgehog para Mega Drive, la revisión REV00 (cabecera GM 00001009-00, suma de control 264A, 524.288 bytes, en .bin, .md o .gen). Windows 10 o posterior, con conexión a internet la primera vez, o Linux x86-64 con Python 3 y gcc."
+  en: "Your own Sonic the Hedgehog ROM for the Mega Drive, revision REV00 (header GM 00001009-00, checksum 264A, 524,288 bytes, as .bin, .md, or .gen). Windows 10 or later, with an internet connection the first time, or x86-64 Linux with Python 3 and gcc."
+tags:
+  - "68000"
+  - static-recomp
+  - platformer
+  - sonic
+  - widescreen
+  - "60fps+"
+  - ai-assisted

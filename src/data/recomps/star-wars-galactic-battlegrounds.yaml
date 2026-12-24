@@ -1,0 +1,21 @@
+name: "Star Wars: Galactic Battlegrounds (OpenGalacticBattlegrounds)"
+games: [star-wars-galactic-battlegrounds]
+console: pc
+status: playable
+repo: CodaLilitari/OpenGalacticBattlegrounds
+author: "CodaLilitari"
+originalDeveloper: "LucasArts"
+year: 2001
+toolchain: pcrecomp
+desc:
+  es: "OpenGalacticBattlegrounds es una recompilación de Star Wars: Galactic Battlegrounds (LucasArts, 2001) y su expansión Clone Campaigns (2002) para ejecutarlos en nativo en Linux (de 64 y 32 bits) y Windows de 64 bits, con la idea de cambiar después el código traducido, pieza a pieza, por C legible con los nombres de las funciones del juego, al estilo de OpenJKDF2. Las herramientas traducen los ejecutables de Windows de la versión 1.1 con una variante propia de pcrecomp, sin arreglos para un juego concreto, y les ponen nombre a unas 5100 funciones de cada uno (el 78 %) a partir de la versión de Mac de 2003, que conservaba casi todos los nombres. Según el README se han comprobado todos los menús, escaramuzas completas hasta la victoria o la derrota, guardar y cargar a mitad de partida, las misiones de las campañas, el editor de escenarios, la música en Ogg Vorbis o desde el CD y partidas en red local de dos jugadores, también con Clone Campaigns. Las releases solo traen el lanzador y las herramientas: el lanzador toma tu carpeta de Steam, GOG o la versión en caja, o importa las imágenes de los discos, construye el juego en tu equipo y lo arranca; la importación de discos aún no se ha probado con un disco original. La 0.1.2 del lanzador es del 22 de diciembre. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenGalacticBattlegrounds is a recompilation of Star Wars: Galactic Battlegrounds (LucasArts, 2001) and its Clone Campaigns expansion (2002) to run them natively on Linux (64- and 32-bit) and 64-bit Windows, with the aim of then replacing the translated code, piece by piece, with readable C under the game’s own function names, in the spirit of OpenJKDF2. The tools translate the version 1.1 Windows executables with its own pcrecomp fork, with no per-game hacks, and name about 5,100 functions in each (78%) from the 2003 Mac release, which kept nearly all the names. According to the README, every menu, full skirmishes through victory or defeat, mid-match save and load, campaign missions, the scenario editor, music as Ogg Vorbis or from the CD, and two-player LAN matches have been verified, Clone Campaigns included. The releases ship only the launcher and the tools: the launcher takes your Steam, GOG, or retail folder, or imports the disc images, builds the game on your PC, and starts it; disc import hasn’t been tried on a retail disc yet. Launcher version 0.1.2 is from December 22. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propia copia de Star Wars: Galactic Battlegrounds (y, si quieres, Clone Campaigns) en la versión 1.1 de Windows: la Saga de Steam, la de GOG o la edición en caja de dos discos de EE. UU.; los ejecutables de Steam hay que dárselos sin el envoltorio SteamStub. Python 3.10 o posterior, un compilador de C, SDL2 y SDL2_ttf, y la variante de pcrecomp del autor. Linux de 64 o 32 bits o Windows de 64 bits."
+  en: "Your own copy of Star Wars: Galactic Battlegrounds (and, if you want, Clone Campaigns) in Windows version 1.1: the Steam Saga, GOG, or the US two-disc retail release; the Steam executables must be given without their SteamStub wrapper. Python 3.10 or later, a C compiler, SDL2 and SDL2_ttf, and the author’s pcrecomp fork. 64- or 32-bit Linux or 64-bit Windows."
+tags:
+  - x86
+  - static-recomp
+  - rts
+  - multiplayer
+  - ai-assisted

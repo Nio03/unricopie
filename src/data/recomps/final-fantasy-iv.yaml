@@ -1,0 +1,19 @@
+name: "Final Fantasy II / Final Fantasy IV (Easy on the Eyes)"
+games: [final-fantasy-iv]
+console: snes
+status: playable
+repo: gabbycat4/FinalFantasyIIRecomp
+author: "gabbycat4"
+originalDeveloper: "Square"
+year: 1991
+toolchain: snesrecomp
+desc:
+  es: "Final Fantasy II Recompiled: Easy on the Eyes es un port nativo de Final Fantasy II de SNES (la versión estadounidense del juego que en Japón se llama Final Fantasy IV), hecho con una bifurcación de SNESRecomp: el código 65816 del juego se recompila a C y corre a la velocidad de la consola, con añadidos pensados para jugar cómodo en pantallas modernas. La tarjeta gráfica compone 120 o 240 imágenes por segundo a partir de las capas de cada fotograma, y cada fotograma se compara píxel a píxel con el del juego (si algo difiere, se muestra el original); hay un modo para televisores de plasma o CRT a 60 Hz. El mapa del mundo desde la aeronave se dibuja a la resolución de tu pantalla a partir del propio mapa del juego, sin el parpadeo de los bosques y con despegues y aterrizajes suaves. Añade cámara y menús que se deslizan, movimiento uniforme de personajes, agua y niebla, suavizado de los arranques y paradas, carrera, combates a 2x o 3x, menos combates aleatorios (sin tocar jefes ni partidas), una opción para quitar el zoom antes del combate, los destellos del hechizo Exit y el temblor de Titán, estados guardados con imagen, rebobinado y mandos. Según el README se ha jugado desde el principio hasta el monte Ordeals, y con partidas posteriores hasta el subterráneo lunar, pero no de principio a fin. La 0.1.0, del 16 de diciembre, solo trae versión para Linux (AppImage); la de Windows hay que compilarla. Tiene licencia PolyForm Noncommercial 1.0.0: se puede usar y compartir, pero no vender."
+  en: "Final Fantasy II Recompiled: Easy on the Eyes is a native port of the SNES Final Fantasy II (the US release of the game known in Japan as Final Fantasy IV), made with a fork of SNESRecomp: the game’s 65816 code is recompiled to C and runs at the console’s speed, with additions for comfortable play on modern screens. The graphics card puts together 120 or 240 pictures a second from each frame’s layers, and every frame is checked pixel for pixel against the game’s own (if anything differs, the original is shown); there’s a mode for 60 Hz plasma or CRT TVs. The world map seen from the airship is drawn at your screen’s resolution from the game’s own map, without the sparkling forests and with smooth take-offs and landings. It adds a gliding camera and menus, even movement for townspeople, water, and mist, softened starts and stops, dash, 2x or 3x battle speed, fewer random battles (bosses and saves untouched), options to remove the pre-battle zoom, the Exit spell flashes, and Titan’s screen shake, save states with pictures, rewind, and controllers. According to the README it has been played from a new game to Mt. Ordeals, and with later saves up to the Lunar Subterrane, but not from start to finish. Version 0.1.0, from December 16, only ships a Linux build (AppImage); the Windows one has to be built yourself. It’s licensed under the PolyForm Noncommercial License 1.0.0: free to use and share, but not to sell."
+requirements:
+  es: "Tu propia ROM de Final Fantasy II (EE. UU.), versión 1.1 (SHA-256 414bacc05a18a6137c0de060b4094ab6d1b75105342b0bb36a42e45d945a0e4d, CRC32 23084fcd); rechaza la versión 1.0. Un Linux x86-64 actual (CachyOS, Arch, el último Fedora o parecidos) con OpenGL 3.3."
+  en: "Your own Final Fantasy II (USA) ROM, version 1.1 (SHA-256 414bacc05a18a6137c0de060b4094ab6d1b75105342b0bb36a42e45d945a0e4d, CRC32 23084fcd); version 1.0 is refused. A current x86-64 Linux (CachyOS, Arch, the latest Fedora, or similar) with OpenGL 3.3."
+tags:
+  - "65816"
+  - rpg
+  - 60fps+

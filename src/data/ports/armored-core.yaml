@@ -1,0 +1,24 @@
+name: "Armored Core"
+games: [armored-core]
+category: decomp-port
+console: ps1
+status: experimental
+repo: Aftonstjarna/Armored-Core-PC
+author: "Aftonstjarna"
+originalDeveloper: "FromSoftware"
+year: 1997
+desc:
+  es: "Port nativo para Linux y Windows de x86-64 de Armored Core (PlayStation, versión estadounidense), que ejecuta el código C de la decompilación con matching de nin9ball sobre un entorno PsyQ propio con SDL3 y Vulkan, basado en el de DW2-PC de Wyrelade; está pensado para que Project Phantasma y Master of Arena compartan después el mismo entorno. Lee tu imagen de disco directamente o extrae sus archivos con su propio instalador, sin herramientas aparte. Según el README cubre las misiones de la campaña, el AC Test, el modo VS a pantalla partida y un VS por red local que sustituye al cable link. Ofrece un renderizador por GPU (o por software) de 1x a 8x, encuadres de 4:3, 16:10 o 16:9, PGXP, filtros y líneas de barrido, 30, 60, 120 fps o sin límite con el combate a sus 22 Hz originales, controles analógicos con dos sticks, menús de opciones nativos, logros, 99 ranuras de guardado con autoguardado, migración de tarjetas de memoria de PS1, música y vídeos propios, y modo portátil. Es una versión temprana: el README avisa de que las funciones se marcan como pendientes hasta que una persona las pruebe en el juego, y la versión de Windows se probó en una Steam Deck. La v0.1.2 es del 24 de diciembre. Licencia CC0 1.0. El README declara que se desarrolla con ayuda de IA."
+  en: "A native x86-64 Linux and Windows port of Armored Core (PlayStation, US version) that runs the C code of nin9ball’s matching decompilation on its own PsyQ runtime with SDL3 and Vulkan, based on the one from Wyrelade’s DW2-PC; it is laid out so that Project Phantasma and Master of Arena can share the same runtime later. It reads your disc image directly or extracts its files with its own installer, with no separate tools. According to the README it covers the campaign missions, the AC Test, split-screen VS mode, and a LAN VS mode replacing the link cable. It offers a GPU (or software) renderer at 1x to 8x, 4:3, 16:10, or 16:9 framing, PGXP, filters and scanlines, 30, 60, 120 fps or unlocked with combat kept at its original 22 Hz, twin-stick analog controls, native options menus, achievements, 99 save slots with an autosave, PS1 memory card migration, custom music and cutscenes, and a portable mode. It is an early release: the README warns that features stay marked as pending until a person tests them in-game, and the Windows build was tested on a Steam Deck. v0.1.2 is from December 24. CC0 1.0 license. The README states that it is developed with AI coding assistance."
+requirements:
+  es: "Una imagen limpia de tu propio Armored Core estadounidense de PlayStation (SCUS-94182 o SLUS-01323) en .chd, .cue/.bin o .bin (MODE2/2352). Linux o Windows de x86-64, también la Steam Deck."
+  en: "A clean image of your own US PlayStation Armored Core (SCUS-94182 or SLUS-01323) as .chd, .cue/.bin, or .bin (MODE2/2352). x86-64 Linux or Windows, including the Steam Deck."
+tags:
+  - mips
+  - decomp
+  - action
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - vulkan
+  - ai-assisted

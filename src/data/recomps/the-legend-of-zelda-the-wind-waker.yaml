@@ -1,0 +1,19 @@
+name: "The Legend of Zelda: The Wind Waker (Nagi)"
+games: [the-legend-of-zelda-the-wind-waker]
+console: gamecube
+status: experimental
+repo: coye2/nagi
+author: "coye2"
+originalDeveloper: "Nintendo EAD"
+year: 2002
+desc:
+  es: "Nagi: port nativo para Windows de The Legend of Zelda: The Wind Waker (GameCube) que funciona como un programa normal, no en un emulador. El instalador traduce a C el código PowerPC de tu disco con sus propias herramientas, lo compila en tu PC con Zig y lo pone a correr sobre un runtime propio (hilos, hardware, disco, tarjeta de memoria, sonido y gráficos con Aurora, Dawn y SDL); para eso baja sus herramientas y la lista de funciones de zeldaret/tww. Ofrece panorámica que se adapta a cualquier ventana con más campo de visión, texturas HD generadas con Real-ESRGAN a partir de tu disco y compatibilidad con packs de texturas de Dolphin, iconos de botones de Xbox, PlayStation o teclado, controles reasignables, cinemáticas aceleradas o saltadas, y partidas de tarjeta de memoria con copia de seguridad. Es una beta probada solo hasta la primera isla en un PC, así que más adelante puede romperse; no tiene el enlace con la GBA (Tingle Tuner). La v0.1.0-beta, del 23 de diciembre, se baja como el zip del código."
+  en: "Nagi: a native Windows port of The Legend of Zelda: The Wind Waker (GameCube) that runs as an ordinary program, not in an emulator. Setup translates the PowerPC code on your disc to C with its own tools, compiles it on your PC with Zig, and runs it on its own runtime (threads, hardware, disc, memory card, sound, and graphics through Aurora, Dawn, and SDL); for that it downloads its tools and zeldaret/tww’s function list. It offers widescreen that fits any window with a wider view, HD textures made with Real-ESRGAN from your disc and support for Dolphin texture packs, Xbox, PlayStation, or keyboard button icons, remappable controls, sped-up or skipped cutscenes, and memory card saves with a backup. It’s a beta tested only up to the first island on one PC, so later parts may break; the GBA link (Tingle Tuner) isn’t supported. Version 0.1.0-beta, from December 23, is downloaded as the source code zip."
+requirements:
+  es: "Tu propia imagen de disco de The Wind Waker (.rvz, .iso, .gcm o .ciso); solo se ha probado la europea (GZLP01), y la estadounidense y la japonesa se aceptan sin probar. Windows 10 u 11 de 64 bits, conexión a internet para la primera instalación y varios GB libres."
+  en: "Your own disc image of The Wind Waker (.rvz, .iso, .gcm, or .ciso); only the European disc (GZLP01) has been tested, and the US and Japanese ones are accepted but untested. 64-bit Windows 10 or 11, an internet connection for the first setup, and several GB free."
+tags:
+  - powerpc
+  - zelda
+  - widescreen
+  - static-recomp

@@ -1,0 +1,19 @@
+name: "All-Pro Football 2K8"
+games: [all-pro-football-2k8]
+console: x360
+status: playable
+repo: AlpineStatic/Alpines2k8Recomp
+author: "AlpineStatic"
+originalDeveloper: "Visual Concepts"
+year: 2007
+toolchain: ReXGlue
+desc:
+  es: "Alpines2k8Recomp: recompilación estática de la versión estadounidense de Xbox 360 de All-Pro Football 2K8 a un programa nativo de Windows x64, hecha con ReXGlue 0.13.1 y que dibuja con Direct3D 12. Ofrece resolución interna al doble (1440p reducida), filtrado anisótropo de 16x, mandos de Xbox por XInput y de PlayStation, Switch Pro y otros por SDL3, y un cargador de mods de archivos sueltos (.iff y .cdf) que no toca tus archivos, con orientación de los adhesivos de cascos y hombreras por equipo. Arregla el nombre de tu equipo que parpadeaba en el cuadro de playoffs y un cuelgue al arrancar, y trae mejoras experimentales de juego y de modos, desactivadas por defecto, y un modo alternativo de render para las gráficas Direct3D 12 que muestran motas verdes en las paredes. El instalador comprueba tu disco, extrae los archivos necesarios e instala el juego. La v0.5.0 es del 24 de diciembre."
+  en: "Alpines2k8Recomp: a static recompilation of the US Xbox 360 version of All-Pro Football 2K8 into a native x64 Windows program, made with ReXGlue 0.13.1 and rendering with Direct3D 12. It offers 2x internal resolution (1440p downsampled), 16x anisotropic filtering, Xbox controllers through XInput and PlayStation, Switch Pro, and other pads through SDL3, and a loose-file mod loader (.iff and .cdf) that leaves your files untouched, with per-team helmet and shoulder decal orientation. It fixes your team name blinking in the playoff bracket and a startup crash, and it includes experimental gameplay and mode enhancements, off by default, and an alternative render mode for Direct3D 12 GPUs that show green specks on walls. The installer checks your disc, extracts the files it needs, and installs the game. Version 0.5.0 is from December 24."
+requirements:
+  es: "Tu propio All-Pro Football 2K8 estadounidense de Xbox 360 (ID de título 54540807, versión 0.0.0.2, default.xex con SHA-1 b03f8b477aa1af88d386d79f83c28277a47588a0), como ISO o como carpeta con default.xex, 0A, 0B, 1A y 1B. Windows 10 u 11 x64 con una GPU con Direct3D 12."
+  en: "Your own US Xbox 360 All-Pro Football 2K8 (title ID 54540807, version 0.0.0.2, default.xex with SHA-1 b03f8b477aa1af88d386d79f83c28277a47588a0), as an ISO or a folder with default.xex, 0A, 0B, 1A, and 1B. x64 Windows 10 or 11 with a Direct3D 12 GPU."
+tags:
+  - powerpc
+  - sports
+  - mods

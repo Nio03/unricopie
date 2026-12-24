@@ -1,0 +1,21 @@
+name: "Hillsea Lido Reborn"
+games: [hillsea-lido]
+category: fan-remake
+console: other
+status: playable
+repo: Baulehrer/hillsea-lido-reborn
+author: "Baulehrer"
+originalDeveloper: "Vulcan Software"
+year: 1995
+desc:
+  es: "Port nativo de Hillsea Lido, el juego de gestión de un balneario de Vulcan Software para Amiga (1995), para Windows, Linux (también ARM64, como Raspberry Pi), macOS y el navegador. Está escrito de nuevo, sin emular, y se comparó paso a paso con el programa original; lee los datos de tus dos discos y trae el juego completo: paseo marítimo, playa, los dos catálogos, mayorista, personal, banco, el teatro con sus seis números, premios, música y sonido. Suma un menú de inicio y otro dentro del juego en inglés y alemán, teclado, ratón o mando, cinco aspectos (original, retro, retro con televisor curvo, mejorado y mejorado plus) siempre a la resolución de tu pantalla, 4:3 con píxeles enteros o 16:9 que muestra más paseo y playa, cuatro velocidades (Amiga 500, Amiga 1200, rápida y turbo) y continuar donde lo dejaste, además de las cinco ranuras del original. No pide cambiar de disco, y la fuente de la línea de mensajes es nueva salvo que pongas tu ROM de Kickstart. La versión para navegador es un único archivo HTML sin el juego, que guarda todo en el propio navegador; la de macOS es una vista previa probada solo en máquinas virtuales. La 1.0.0 es del 24 de diciembre. Licencia MIT para el código propio. Sus 11 commits llevan a Claude como coautor."
+  en: "A native port of Hillsea Lido, Vulcan Software’s seaside resort management game for the Amiga (1995), for Windows, Linux (ARM64 too, such as Raspberry Pi), macOS, and the browser. It’s written anew, not emulated, and compared step by step with the original program; it reads the data from your two disks and has the complete game: promenade, beach, both catalogues, wholesaler, staff, bank, the theatre with all six acts, awards, music, and sound. It adds a start menu and an in-game menu in English and German, keyboard, mouse, or gamepad, five looks (Original, Retro, Retro Plus with a curved TV, Enhanced, and Enhanced Plus) always at your screen’s full resolution, 4:3 with whole pixels or 16:9 that shows more of the promenade and beach, four speeds (Amiga 500, Amiga 1200, fast, and turbo), and continue where you stopped, on top of the original’s five slots. It never asks to change disks, and the message line uses a new font unless you supply your Kickstart ROM. The browser version is a single HTML file without the game that keeps everything in the browser; the macOS one is a preview tested only on virtual machines. Version 1.0.0 is from December 24. MIT license for its own code. All 11 of its commits list Claude as a co-author."
+requirements:
+  es: "Tus dos discos de Hillsea Lido para Amiga, edición inglesa o alemana, como archivos ADF; las versiones comprimidas en un solo disco no sirven. Opcional: tu ROM de Kickstart para ver la fuente original. Windows 10 o posterior, Linux x86-64 o ARM64, macOS 11 o posterior, o un Firefox, Chrome o Edge actual."
+  en: "Your two Hillsea Lido disks for Amiga, English or German edition, as ADF files; compressed single-disk versions won’t work. Optional: your Kickstart ROM to see the original font. Windows 10 or later, x86-64 or ARM64 Linux, macOS 11 or later, or a current Firefox, Chrome, or Edge."
+tags:
+  - "68000"
+  - simulation
+  - widescreen
+  - build-web
+  - ai-assisted

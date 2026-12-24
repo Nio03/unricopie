@@ -1,0 +1,22 @@
+name: "Sword of the Berserk: Guts' Rage"
+games: [sword-of-the-berserk-guts-rage]
+console: dreamcast
+status: playable
+repo: artem03r/berserk-recomp
+author: "artem03r"
+originalDeveloper: "Yuke's"
+year: 1999
+toolchain: dreamcomp
+desc:
+  es: "Recompilación estática de Sword of the Berserk: Guts' Rage para Dreamcast (versión estadounidense T-36805N, V1.000) a un programa nativo para Windows de 64 bits, hecha con dreamcomp: el 1ST_READ.BIN del disco, el único ejecutable SH-4 del juego, se traduce a C++ y se compila. Según el README no quedan llamadas sin traducir en el combate, la pausa, las escenas ni la pantalla de continuar, y las notas de versión ya corrigen fallos de jefes y de niveles avanzados. Dibuja el chip PowerVR2 con Vulkan 1.3 a entre 1x y 8x la resolución original, con 16:9 que amplía la vista (Hor+) y el HUD centrado en 4:3; el juego va a 30 fps y los vídeos a 60 Hz, como en la consola, con interpolación opcional de fotogramas (Auto o 120). Tiene sonido AICA con audio ADX y vídeos SFD, partidas en una VMU virtual, un lanzador y un menú de opciones dentro del juego, editor de la posición del HUD, cámara orbital opcional con el stick derecho o el ratón y cuatro niveles de zoom, movimiento analógico en 360 grados y controles reasignables con un ajuste de teclado y ratón. La v0.1.3 es del 23 de diciembre."
+  en: "A static recompilation of Sword of the Berserk: Guts' Rage for the Dreamcast (US release T-36805N, V1.000) into a native 64-bit Windows program, made with dreamcomp: the disc’s 1ST_READ.BIN, the game’s only SH-4 executable, is translated to C++ and compiled. According to the README there are no untranslated calls left in combat, pause, cutscenes, or the continue screen, and the release notes already fix bugs in boss fights and late levels. It renders the PowerVR2 chip with Vulkan 1.3 at 1x to 8x the original resolution, with Hor+ 16:9 widescreen and the HUD centered in 4:3; gameplay runs at 30 fps and movies at 60 Hz, as on the console, with optional frame interpolation (Auto or 120). It has AICA sound with ADX audio and SFD movies, saves on a virtual VMU, a launcher and an in-game options menu, a HUD layout editor, an optional orbit camera on the right stick or mouse with four zoom levels, 360-degree analog movement, and remappable controls with a keyboard-and-mouse preset. Version 0.1.3 is from December 23."
+requirements:
+  es: "Tu propia imagen de disco de Sword of the Berserk: Guts' Rage para Dreamcast, versión estadounidense (T-36805N, V1.000), en .cue con sus .bin, .gdi o .chd. Windows 10 u 11 de 64 bits con una GPU con Vulkan 1.3."
+  en: "Your own disc image of Sword of the Berserk: Guts' Rage for the Dreamcast, US release (T-36805N, V1.000), as .cue with its .bin files, .gdi, or .chd. 64-bit Windows 10 or 11 with a Vulkan 1.3 GPU."
+tags:
+  - sh-4
+  - action
+  - widescreen
+  - vulkan
+  - 60fps+
+  - static-recomp

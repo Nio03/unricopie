@@ -1,0 +1,19 @@
+name: "Transformers: Dark of the Moon"
+games: [transformers-dark-of-the-moon]
+console: x360
+status: experimental
+repo: MrPinkMMIII/DOTM-Recompiled
+author: "MrPinkMMIII"
+originalDeveloper: "High Moon Studios"
+year: 2011
+toolchain: ReXGlue
+desc:
+  es: "DOTM Recompiled: recompilación estática no oficial de la versión de Xbox 360 de Transformers: Dark of the Moon para Windows x64, hecha con ReXGlue y un renderizador de Direct3D 12 modificado; en Steam Deck se usa la compilación de Windows con Proton. Es una vista previa en código fuente: el script de compilación construye el lanzador de opciones (en inglés y en ruso), los shaders de cómputo y el complemento gráfico, genera el C++ a partir de tus archivos del juego y compila el programa en tu PC. Los cambios de Direct3D 12 tocan las transferencias de render targets, las resoluciones directas, la reutilización de texturas, las consultas de oclusión, la traducción de shaders y la caché de pipelines, y el trabajo sobre la tasa de fotogramas parte del parche para Xbox 360 de Sowa_95. La configuración incluida usa 16:10, y se puede elegir 16:9, la proporción original. Según las notas de la v0.1.0-d3d12-preview, del 21 de diciembre, la compilación de Windows llegó a la primera misión con Direct3D 12 en una gráfica AMD Radeon; la Steam Deck está por comprobar. El repositorio no tiene licencia propia."
+  en: "DOTM Recompiled: an unofficial static recompilation of the Xbox 360 version of Transformers: Dark of the Moon for Windows x64, made with ReXGlue and a modified Direct3D 12 renderer; on Steam Deck the Windows build runs through Proton. It is a source preview: the build script builds the settings launcher (in English and Russian), the compute shaders, and the graphics plugin, generates the C++ from your game files, and compiles the program on your PC. The Direct3D 12 changes cover render target transfers, direct resolves, texture reuse, occlusion queries, shader translation, and pipeline caching, and the frame rate work draws on Sowa_95’s Xbox 360 patch. The included configuration uses 16:10, and 16:9, the original aspect ratio, can be selected. According to the v0.1.0-d3d12-preview notes, from December 21, the Windows build reached the first mission with Direct3D 12 on AMD Radeon graphics; Steam Deck is yet to be checked. The repository has no license of its own."
+requirements:
+  es: "Tu propia copia de Xbox 360 de Transformers: Dark of the Moon, extraída (default.xex y TransGame/); la revisión probada es la del ID de título 415608A4, ID de medio 262F2D45, versión 0.0.0.2. Windows x64 con AVX2, FMA y BMI2 y una GPU con Direct3D 12, más Visual Studio con las herramientas de C++ x64, LLVM (clang++ y lld), el SDK de Windows con fxc, Ninja, CMake 3.25 o posterior, PowerShell 7 y el SDK de ReXGlue en la revisión bd833a2."
+  en: "Your own extracted Xbox 360 copy of Transformers: Dark of the Moon (default.xex and TransGame/); the tested revision is title ID 415608A4, media ID 262F2D45, version 0.0.0.2. Windows x64 with AVX2, FMA, and BMI2 and a Direct3D 12 GPU, plus Visual Studio C++ x64 tools, LLVM (clang++ and lld), the Windows SDK with fxc, Ninja, CMake 3.25 or later, PowerShell 7, and the ReXGlue SDK at revision bd833a2."
+tags:
+  - powerpc
+  - action
+  - widescreen

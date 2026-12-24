@@ -1,0 +1,22 @@
+name: "Persona 3: Dancing in Moonlight"
+games: [persona-3-dancing-in-moonlight]
+console: ps4
+status: playable
+repo: bar-shemtov/PersonaDancingRecomp
+author: "bar-shemtov"
+originalDeveloper: "Atlus"
+year: 2018
+desc:
+  es: "Persona Dancing Recomp: port nativo de la versión de PS4 de Persona 3: Dancing in Moonlight para macOS, iOS, iPadOS y Linux. El código del juego se traduce de antemano a C con una versión ampliada de PS4Recomp y se compila como programa nativo para cada sistema, sin emulador ni JIT; un entorno de ejecución sustituye las bibliotecas del sistema de PS4, y la parte de vídeo de shadPS4 dibuja el juego con Vulkan, directamente en Linux y sobre Metal con el controlador KosmicKrisp en los equipos de Apple. Según el README se juega en macOS con Apple silicon (historia, canciones, DLC, partidas guardadas, mandos, hasta 4K y 240 Hz) y en iPhone y iPad con una compilación personal instalada por sideload, con controles táctiles; la versión de Linux es nueva y experimental: llega a la historia con entradas guionizadas y las canciones están sin probar. Persona 5: Dancing in Starlight arranca en Linux hasta el tutorial, pero todavía no se ha terminado ninguna canción. Cuando el port encuentra código que no sabe tratar, detiene el juego con un error en vez de saltárselo. La aplicación de Mac y el AppImage de Linux construyen el juego en tu equipo a partir de tu carpeta del juego descifrada, y la de Mac también prepara el paquete para iPhone y iPad. Las versiones son compilaciones nocturnas marcadas como preliminares; la última es del 20 de diciembre. Licencia GPL-2.0. 45 de sus 93 commits llevan a Claude como coautor."
+  en: "Persona Dancing Recomp: a native port of the PS4 version of Persona 3: Dancing in Moonlight for macOS, iOS, iPadOS, and Linux. The game’s code is translated ahead of time to C with an extended PS4Recomp and compiled as a native program for each system, with no emulator and no JIT; a runtime replaces the PS4 system libraries, and shadPS4’s video core draws the game through Vulkan, natively on Linux and on Metal through the KosmicKrisp driver on Apple devices. According to the README, it is playable on Apple silicon Macs (story, songs, DLC, saves, controllers, up to 4K and 240 Hz) and on iPhone and iPad from a personal sideloaded build with touch controls; the Linux version is new and experimental: it reaches the story with scripted input, and songs are untested. Persona 5: Dancing in Starlight boots on Linux to the tutorial, but no song has been completed yet. When the port meets code it doesn’t handle, it stops the game with an error instead of skipping it. The Mac app and the Linux AppImage build the game on your machine from your decrypted game folder, and the Mac app also builds the package for iPhone and iPad. The releases are nightly builds marked as prereleases; the latest is from December 20. GPL-2.0 license. 45 of its 93 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Persona 3: Dancing in Moonlight de PS4, versión estadounidense (CUSA12636, 01.00), volcado y descifrado por ti; no se aceptan archivos cifrados. Un Mac con Apple silicon y macOS 26 o posterior (también para la versión de iPhone y iPad), o Linux x86-64 con glibc 2.28 o posterior, un compilador de C y Vulkan."
+  en: "Your own US PS4 Persona 3: Dancing in Moonlight (CUSA12636, 01.00), dumped and decrypted yourself; encrypted input is rejected. An Apple silicon Mac with macOS 26 or later (also for the iPhone and iPad build), or Linux x86-64 with glibc 2.28 or later, a C compiler, and Vulkan."
+tags:
+  - x86
+  - static-recomp
+  - vulkan
+  - metal
+  - rhythm
+  - build-ios
+  - ai-assisted

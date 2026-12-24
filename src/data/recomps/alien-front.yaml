@@ -1,0 +1,22 @@
+name: "Alien Front (N-Gage)"
+games: [alien-front]
+console: mobile
+status: playable
+repo: ONLYUSEmeFEET/alien-front-ngaged
+author: "ONLYUSEmeFEET"
+originalDeveloper: "Lavastorm Engineering"
+year: 2004
+desc:
+  es: "Recompilación estática para Windows de 64 bits del Alien Front cancelado de Nokia N-Gage (prototipo de Sega y Lavastorm Engineering, beta 0.5), con su restauración: el código ARM del juego corre de forma nativa, sin emulación, y arranca en la pantalla de título y las campañas a la resolución original de 176×208 y 30 fps. Recupera el multijugador 1 contra 1 por red local UDP o a pantalla partida en una sola ventana, el modelo 3D del aerodeslizador alienígena, los restos de tanques y los hangares 3D sin usar y ocho voces que no sonaban, cambia los enemigos de campaña planos por sus modelos 3D, tapa agujeros del suelo y une las costuras de colisión de las arenas. Añade un modo Arcade con fases contrarreloj y su propia tabla de récords, resolución doble o 16:9, 60 fps opcionales, filtros de pantalla LCD de N-Gage de RazvanG, teclas reasignables, mandos con SDL2, la música de Alien Front Online de Dreamcast si tienes su disco y un parcheador .bps que convierte tus archivos en una versión Arcade para la propia N-Gage. Ojo: el repositorio incluye el código C generado por el recompilador a partir del juego. La 1.1.0, del 18 de diciembre, trae el ejecutable y gráficos propios del modo Arcade, sin archivos del juego. El README dice que se desarrolló con ayuda de Gemini en Google Antigravity."
+  en: "A static recompilation for 64-bit Windows of the canceled Nokia N-Gage Alien Front (a Sega and Lavastorm Engineering prototype, beta 0.5), with its restoration: the game’s ARM code runs natively, with no emulation, booting into the title screen and campaigns at the original 176×208 and 30 fps. It brings back 1v1 multiplayer over UDP LAN or as split screen in one window, the 3D alien hovercraft model, the unused tank wrecks and 3D hangars, and eight voice clips that never played, swaps the flat campaign enemies for their 3D models, patches holes in the ground, and welds the arenas’ collision seams. It adds an Arcade Mode with timed stages and its own high score table, double resolution or 16:9, optional 60 fps, RazvanG’s N-Gage LCD display filters, rebindable keys, controllers through SDL2, the music of the Dreamcast Alien Front Online if you have its disc, and a .bps patcher that turns your files into an Arcade version for the N-Gage itself. Heads-up: the repository includes the C code the recompiler generated from the game. Version 1.1.0, from December 18, ships the executable and the Arcade Mode’s own graphics, without game files. The README says it was developed with help from Gemini in Google Antigravity."
+requirements:
+  es: "Tus propios archivos de la beta 0.5 de Alien Front para N-Gage (AF.APP y AFO.cfl). Windows 11 de 64 bits. Opcional: tu disco de Alien Front Online para Dreamcast (.gdi), para su música."
+  en: "Your own files of the Alien Front beta 0.5 for N-Gage (AF.APP and AFO.cfl). 64-bit Windows 11. Optional: your Alien Front Online disc for Dreamcast (.gdi), for its music."
+tags:
+  - arm
+  - action
+  - multiplayer
+  - widescreen
+  - "60fps+"
+  - static-recomp
+  - ai-assisted

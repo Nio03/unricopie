@@ -1,0 +1,20 @@
+name: "Run and Gun 2"
+games: [run-and-gun-2]
+console: arcade
+status: playable
+repo: lovemakerz/Run-And-Gun-2-Recomp
+author: "lovemakerz"
+originalDeveloper: "Konami"
+year: 1996
+desc:
+  es: "Recompilación nativa para Windows y Linux de Run and Gun 2, el juego de baloncesto de Konami para la placa recreativa Konami GX: el script de compilación traduce a C los programas del procesador principal y del de sonido, y también el del DSP de sonido, a partir de tus ROM, sin lanzar MAME. Se juega en 16:9 o 4:3, con resolución interna de 1x, 2x o 3x, perfiles Original y HD, shaders CRT de Vulkan y un menú de pausa (Esc, o Start y Select) con el menú de servicio de la placa y la elección de idioma; la release trae además el manifiesto para lanzadores. La primera vez arranca en 16:9 con el estilo original. La v1.1.0, del 17 de diciembre, añade mejoras de mando y menú, perfiles CRT y la versión para Linux. El README declara que el desarrollo y la depuración se hicieron con ayuda de ChatGPT."
+  en: "A native Windows and Linux recompilation of Run and Gun 2, Konami’s basketball game for the Konami GX arcade board: the build script translates the main and sound processor programs, as well as the sound DSP program, to C from your ROMs, without running MAME. It plays in 16:9 or 4:3, at 1x, 2x, or 3x internal resolution, with Original and HD presets, Vulkan CRT shaders, and a pause menu (Esc, or Start and Select) with the board’s service menu and a language choice; the release also includes the manifest for launchers. The first launch uses 16:9 in the original style. Version 1.1.0, from December 17, adds controller and menu improvements, CRT profiles, and the Linux build. The README states that development and debugging were assisted by ChatGPT."
+requirements:
+  es: "Tus propios romsets de MAME rungun2.zip y konamigx.zip, en la carpeta roms. Windows x64, o Linux x64 con SDL 3.2 o posterior, Python 3.10 o posterior, ALSA y X11 o Wayland."
+  en: "Your own MAME ROM sets rungun2.zip and konamigx.zip, in the roms folder. x64 Windows, or x64 Linux with SDL 3.2 or later, Python 3.10 or later, ALSA, and X11 or Wayland."
+tags:
+  - "68000"
+  - arcade
+  - sports
+  - widescreen
+  - ai-assisted

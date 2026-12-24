@@ -1,0 +1,20 @@
+name: "NBA 2K20"
+games: [nba-2k20]
+category: game-engine
+console: mobile
+status: playable
+repo: BlueCode10/nba2k20-pc-port
+author: "BlueCode10"
+originalDeveloper: "Visual Concepts"
+year: 2019
+desc:
+  es: "Cargador para Windows hecho para un solo juego, la versión de Android de NBA 2K20 (la 98.0.2): no emula Android entero, sino que carga él mismo las bibliotecas ARM64 del juego, traduce su código a x86-64 con el JIT de dynarmic (con un parche propio que hace funcionar en Windows su modo W^X y corrige un fallo de banderas) y responde a las llamadas de Android y Linux del juego con las de Windows; el OpenGL ES del juego pasa a Direct3D con ANGLE, que viene en la descarga. Se juegan los menús, los partidos y las carreras, con partidas guardadas y sonido, de 540p a 4K, en ventana o a pantalla completa, con límite opcional de 30, 60 o 90 fps. Los menús van con el ratón (un clic es un toque) y los partidos con teclado reasignable o con mando de Xbox o de PlayStation (DualShock 4 y DualSense, por USB o Bluetooth), sin los botones en pantalla del móvil; R3 activa el Takeover, y X + Y hace un alley-oop a uno mismo. Va más fluido en procesadores modestos sin FMA (como los Intel Apollo Lake) sin bajar los gráficos. Admite APK modificados con sus propias bibliotecas y vídeos de menú, incluido el menú flotante del mod 12 SB, que corre con permiso de su autor. Su lanzador pide el APK y los dos OBB y se actualiza solo desde GitHub. Solo se ha probado la versión 98.0.2, con un APK modificado se ha visto un cierre poco frecuente al cargar un partido (más o menos una de cada diez cargas) y no hay funciones en línea: el acceso a la red del juego se bloquea a propósito. La v0.2.1, del 24 de diciembre, es la última de 12 versiones. Licencia MIT. Sus 17 commits llevan a Claude como coautor."
+  en: "A Windows loader made for a single game, the Android version of NBA 2K20 (v98.0.2): rather than emulating all of Android, it loads the game’s ARM64 libraries itself, translates their code to x86-64 with the dynarmic JIT (with its own patch that makes dynarmic’s W^X mode work on Windows and fixes a flags bug), and answers the game’s Android and Linux calls with Windows ones; the game’s OpenGL ES goes to Direct3D through ANGLE, which comes in the download. Menus, matches, and careers work, with saves and sound, from 540p to 4K, windowed or fullscreen, with an optional 30, 60, or 90 fps cap. Menus use the mouse (a click is a touch) and matches use remappable keys or an Xbox or PlayStation controller (DualShock 4 and DualSense, over USB or Bluetooth), with the phone’s on-screen buttons hidden; R3 starts Takeover, and X + Y does a self alley-oop. It runs more smoothly on low-end CPUs without FMA (such as Intel Apollo Lake) without lowering graphics settings. It supports modded APKs with their own add-on libraries and menu videos, including the 12 SB mod’s floating menu, which runs with its author’s permission. Its launcher asks for the APK and both OBBs and updates itself from GitHub. Only v98.0.2 has been tested, a rare crash while a match loads has been seen with a modded APK (about 1 in 10 loads), and there are no online features: the game’s network access is blocked on purpose. v0.2.1, from December 24, is the latest of 12 releases. MIT license. All 17 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio NBA 2K20 para Android, versión 98.0.2: el APK y los dos archivos OBB (el principal y el de parche), por ejemplo sacados de tu propio teléfono. Windows de 64 bits; para compilarlo, llvm-mingw, CMake, Ninja, Git y las cabeceras de Boost."
+  en: "Your own NBA 2K20 for Android, version 98.0.2: the APK and both OBB files (main and patch), for example exported from your own phone. 64-bit Windows; building it takes llvm-mingw, CMake, Ninja, Git, and the Boost headers."
+tags:
+  - arm64
+  - sports
+  - mods
+  - ai-assisted

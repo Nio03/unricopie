@@ -1,0 +1,20 @@
+name: "Ninja Baseball Bat Man"
+games: [ninja-baseball-bat-man]
+console: arcade
+status: experimental
+repo: vornoff/nbbm-recomp
+author: "vornoff"
+originalDeveloper: "Irem"
+year: 1993
+desc:
+  es: "Recompilación estática de la versión mundial de la recreativa Ninja Baseball Bat Man (Irem, 1993) para Linux y Windows: la primera vez, el lanzador traduce a C y compila los dos programas de la placa, el principal de la V33 y el de sonido cifrado de la V35, a partir de tus ROM, en medio minuto, y durante la partida no se interpreta ninguna instrucción del juego. El hardware que los rodea sí se emula: el chip de vídeo con sus sprites y capas, el chip FM YM2151, la reproducción de muestras, los temporizadores, las interrupciones y los controles. Añade sombreadores CRT con librashader, escalado entero o ajustado, 60,01 Hz para pantallas VRR, controles reasignables para hasta cuatro jugadores, mueble de 2 o 4 jugadores, 10 ranuras de guardado rápido, rebobinado, run-ahead, avance rápido, récords guardados, práctica desde cualquiera de las siete fases, los ajustes DIP del mueble, juego en línea con rollback para hasta cuatro jugadores (experimental) y actualizaciones desde el propio lanzador. El README lo presenta como un proyecto en fase temprana, poco jugado por personas, con el tiempo y el sonido aproximados. La 0.2, del 21 de diciembre, no trae datos del juego."
+  en: "A static recompilation of the World version of the arcade game Ninja Baseball Bat Man (Irem, 1993) for Linux and Windows: on first start, the launcher translates the board’s two programs, the V33 main program and the encrypted V35 sound program, into C from your ROMs and compiles them, in about half a minute, and no game instruction is interpreted while you play. The hardware around them is still emulated: the video chip with its sprites and layers, the YM2151 FM chip, sample playback, timers, interrupts, and inputs. It adds CRT shaders through librashader, integer or fit scaling, 60.01 Hz for VRR displays, rebindable controls for up to four players, a 2- or 4-player cabinet, 10 save state slots, rewind, run-ahead, fast forward, kept high scores, practice from any of the seven stages, the cabinet’s DIP settings, online play with rollback for up to four players (experimental), and updates from inside the launcher. The README calls it an early-stage project, little played by people so far, with approximate timing and sound. Version 0.2, from December 21, contains no game data."
+requirements:
+  es: "Tu propia copia del set de ROM de la versión mundial (nbbatman). Windows 10 u 11 de 64 bits con OpenGL 3.3, o Linux x86-64 con OpenGL, python3 y un compilador de C (GCC o Clang)."
+  en: "Your own copy of the World version’s ROM set (nbbatman). 64-bit Windows 10 or 11 with OpenGL 3.3, or x86-64 Linux with OpenGL, python3, and a C compiler (GCC or Clang)."
+tags:
+  - static-recomp
+  - action
+  - multiplayer
+  - netplay
+  - auto-update

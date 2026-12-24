@@ -1,0 +1,22 @@
+name: "Terranigma (Terraformer)"
+games: [terranigma]
+console: snes
+status: experimental
+repo: Zurai/Terraformer
+author: "Zurai"
+originalDeveloper: "Quintet"
+year: 1995
+toolchain: snesrecomp
+desc:
+  es: "Terraformer es un randomizador de Terranigma (Super Nintendo, versión europea en inglés) que funciona como port nativo para Windows hecho con snesrecomp: no es un parche de ROM, sino un programa que ejecuta tu ROM y le incorpora el randomizador, con menú dentro del juego, rastreadores y semillas creadas en la propia partida. Baraja cofres, recompensas de las torres, cristales de Magirock, regalos de personajes y tiendas, y convierte en objetos los continentes, Mu y Polinesia, el portal, el barco, el avión y los renacimientos de plantas, aves, viento, animales y humanos; tiene inicio aleatorio, armas y armaduras progresivas, enemigos escalados al nivel de Ark, un enemizer experimental, un juego más corto y códigos que guardan la semilla y sus ajustes para compartirla o correr carreras. La opción «Normal Game» arranca el juego sin cambios. Añade rastreadores de lugares, de mapa y de objetos (también superpuestos, para retransmitir), pantalla panorámica de 16:9 a 21:9, estados guardados con vista previa, rebobinado, avance rápido, menos ralentizaciones y música barajada con las pistas del juego. Es una versión temprana de prueba: el juego europeo corre a 60 Hz en lugar de 50 y todavía nadie ha jugado una partida completa con todas las opciones nuevas. La última versión es la 0.23.0 (preliminar), del 24 de diciembre, y no trae la ROM. Licencia PolyForm Noncommercial 1.0.0. 97 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Terraformer is a randomizer for Terranigma (Super Nintendo, European English version) that works as a native Windows port built with snesrecomp: it isn’t a ROM patch but a program that runs your ROM and builds the randomizer into it, with an in-game menu, trackers, and seeds made inside the game. It shuffles chests, tower rewards, Magirock crystals, NPC gifts, and shops, and turns into items the continents, Mu and Polynesia, the portal, the ship, the airplane, and the revivals of plants, birds, wind, animals, and humans; it has a random start, progressive weapons and armor, enemies scaled to Ark’s level, an experimental enemizer, a shorter game, and codes that hold the seed and its settings to share it or run races. The “Normal Game” option starts the unchanged game. It adds location, map, and item trackers (also as an overlay, for streams), 16:9 to 21:9 widescreen, save states with previews, rewind, fast forward, less slowdown, and shuffled music from the game’s own tracks. It’s an early test version: the European game runs at 60 Hz instead of 50, and no one has played a complete run with all of the newest options yet. The latest version is 0.23.0 (a pre-release), from December 24, and it includes no ROM. License: PolyForm Noncommercial 1.0.0. 97 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM de Terranigma europea en inglés (4 MiB sin cabecera de copiador, CRC32 974523ff); rechaza las demás versiones y los hacks. Windows 10 u 11 de 64 bits con OpenGL."
+  en: "Your own ROM of the European English Terranigma (4 MiB without a copier header, CRC32 974523ff); other versions and hacks are refused. 64-bit Windows 10 or 11 with OpenGL."
+tags:
+  - "65816"
+  - rpg
+  - randomizer
+  - widescreen
+  - static-recomp
+  - ai-assisted

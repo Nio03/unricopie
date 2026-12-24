@@ -1,0 +1,24 @@
+name: "Shrek SuperSlam"
+games: [shrek-superslam]
+console: ps2
+status: playable
+repo: unbalanced69/ShrekSuperSlamRecomp
+author: "unbalanced69"
+originalDeveloper: "Shaba Games"
+year: 2005
+toolchain: BozoEngine
+desc:
+  es: "Port nativo para Windows de DreamWorks Shrek SuperSlam (PS2, EE. UU., SLUS-21197): el ejecutable del Emotion Engine se recompila de forma estática a C++ con BozoEngine y se enlaza con su entorno de ejecución, que responde de forma nativa a las llamadas del juego a sus bibliotecas, sin emular el hardware de la PS2. El controlador de sonido del disco y los programas de VU1 del motor gráfico se traducen también desde tu disco al compilar, y los vídeos se decodifican con FFmpeg. Un Setup.cmd comprueba e instala las herramientas que faltan, te pide la imagen del disco, verifica sus archivos y construye el juego en tu equipo. Según el README se juega todo: el modo historia con sus escenas, Melee y los demás modos, a 60 fps en un PC rápido, con sonido, vídeos, las dos tarjetas de memoria y cuatro jugadores. Su lanzador al estilo de PlayStation tiene una página de mods con pantalla panorámica y ultrapanorámica (16:9, 16:10, 21:9 y 32:9), packs de texturas y desbloquear todo, y juego en red para hasta cuatro PC en una red local o una VPN, con salas y chat; el juego en red por internet sin VPN todavía no existe. Algunos menús con fondo 3D conservan esquinas negras en panorámico, y las partidas en red van siempre en 4:3. La 0.1.1 es del 18 de diciembre. El repositorio no declara ninguna licencia. 19 de sus 20 commits llevan a Claude como coautor."
+  en: "A native Windows port of DreamWorks Shrek SuperSlam (PS2, USA, SLUS-21197): the Emotion Engine executable is statically recompiled to C++ with BozoEngine and linked against its runtime, which answers the game’s library calls natively, with no PS2 hardware emulated. The disc’s sound driver and the graphics engine’s VU1 programs are also translated from your disc at build time, and movies are decoded with FFmpeg. A Setup.cmd checks for and installs the missing tools, asks for your disc image, verifies its files, and builds the game on your PC. According to the README the whole game is playable: Story mode with its cutscenes, Melee, and the other modes, at 60 fps on a fast PC, with sound, movies, both memory card slots, and four players. Its PlayStation-style launcher has a Mods page with widescreen and ultrawide (16:9, 16:10, 21:9, and 32:9), texture packs, and Unlock Everything, and network play for up to four PCs on a home network or a VPN, with rooms and chat; online play over the internet without a VPN doesn’t exist yet. Some menus with a 3D backdrop keep black corners in widescreen, and online matches are always 4:3. Version 0.1.1 is from December 18. The repository doesn’t state a license. 19 of its 20 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen del disco estadounidense de Shrek SuperSlam para PS2 (SLUS-21197), en .iso de 2048 bytes por sector o .cue con .bin. Windows 10 u 11 de 64 bits con Git, Python 3.8 o posterior y Visual Studio 2022 con las herramientas Clang de C++ (o MSYS2 con GCC 13), que el instalador ofrece instalar, y los archivos de desarrollo de FFmpeg, que puede bajar (unos 90 MB)."
+  en: "Your own image of the US Shrek SuperSlam disc for PS2 (SLUS-21197), as a 2048-byte-sector .iso or a .cue with its .bin. 64-bit Windows 10 or 11 with Git, Python 3.8 or later, and Visual Studio 2022 with the C++ Clang tools (or MSYS2 with GCC 13), which the setup offers to install, and FFmpeg’s development files, which it can download (about 90 MB)."
+tags:
+  - emotion-engine
+  - static-recomp
+  - fighting
+  - widescreen
+  - multiplayer
+  - netplay
+  - mods
+  - ai-assisted

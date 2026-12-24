@@ -1,0 +1,20 @@
+name: "T.R.A.G.: Mission of Mercy"
+games: [trag-mission-of-mercy]
+console: ps1
+status: experimental
+repo: E-Limes69/TRAG-Mission-of-Mercy-Recompiled
+author: "E.Limes"
+originalDeveloper: "Sunsoft"
+year: 1998
+toolchain: psxrecomp
+desc:
+  es: "Versión nativa para Windows de T.R.A.G.: Mission of Mercy (PlayStation, EE. UU., SLUS-00813), conocido en Europa y Japón como Hard Edge, por recompilación estática del código MIPS a C con PSXRecomp, que arranca con OpenBIOS y no necesita la BIOS de Sony. Un lanzador propio comprueba tu disco y construye el juego en tu PC con el compilador que trae, en unos 30 a 40 minutos: traduce el programa de arranque y además saca de tu disco y traduce los 104 módulos de las salas, los cuatro personajes y los 55 de las escenas, para que nada se ejecute por la vía lenta. Añade opciones de pantalla y gráficos, mando o teclado reasignables, tarjetas de memoria, guardados rápidos y repeticiones, un contador de fps y un menú de ajustes con el estilo del juego, y carga la imagen del disco en memoria para evitar pausas. La 1.0, del 21 de diciembre, es una versión de prueba: se jugaron los pisos 26 y 25 con todas sus escenas y vídeos, pero falta una partida completa con los cuatro personajes, los jefes y los finales, y los discos europeo y japonés aún no sirven. El código del port va dentro de la descarga y no en el repositorio, que no tiene licencia; PSXRecomp usa la licencia PolyForm Noncommercial. El lanzador trae arte y una música que el README llama archivos personales del autor. El README dice que el port está «vibecodeado» por E.Limes con Claude."
+  en: "A native Windows version of T.R.A.G.: Mission of Mercy (PlayStation, US, SLUS-00813), known in Europe and Japan as Hard Edge, by static recompilation of its MIPS code to C with PSXRecomp, booting on OpenBIOS with no Sony BIOS needed. Its own launcher checks your disc and builds the game on your PC with the bundled compiler, in about 30 to 40 minutes: it translates the boot program and also cuts from your disc and translates the 104 room modules, the four characters, and the 55 cutscene modules, so nothing falls back to slow code. It adds display and graphics options, a rebindable controller or keyboard, memory cards, save states and replays, an FPS counter, and a settings menu styled after the game, and it loads the disc image into memory to avoid pauses. Version 1.0, from December 21, is a test build: floors 26 and 25 were played with all their cutscenes and movies, but a full play-through with all four characters, bosses, and endings is still to come, and the European and Japanese discs aren’t supported yet. The port’s code ships inside the download rather than in the repository, which has no license; PSXRecomp uses the PolyForm Noncommercial license. The launcher carries art and a music track the README calls the author’s personal files. The README says the port was “vibecoded” by E.Limes with Claude."
+requirements:
+  es: "Una imagen de tu propio disco estadounidense (.bin y .cue; la pista 01 de 742.879.200 bytes con MD5 9be21b3be61779d7721dedd03bc24305). Windows 10 u 11 de 64 bits con Edge o Chrome para el lanzador, unos 4 GB libres y 16 GB de RAM para la compilación."
+  en: "An image of your own US disc (.bin and .cue; track 01 of 742,879,200 bytes with MD5 9be21b3be61779d7721dedd03bc24305). 64-bit Windows 10 or 11 with Edge or Chrome for the launcher, about 4 GB free, and 16 GB of RAM for the build."
+tags:
+  - mips
+  - action
+  - static-recomp
+  - ai-assisted

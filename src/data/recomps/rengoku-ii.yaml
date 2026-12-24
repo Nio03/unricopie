@@ -1,0 +1,26 @@
+name: "Rengoku II: The Stairway to H.E.A.V.E.N. (Cyborg Kitty)"
+games: [rengoku-ii]
+console: psp
+status: experimental
+repo: nikita-crt/CyborgKitty
+forkOf:
+  label: "nikita-crt/OceanCrab"
+  url: https://github.com/nikita-crt/OceanCrab
+author: "nikita-crt"
+originalDeveloper: "Neverland"
+year: 2006
+toolchain: PSPRecomp
+desc:
+  es: "Cyborg Kitty es una recompilación estática de Rengoku II: The Stairway to H.E.A.V.E.N. (PSP, ULUS-10127): el código MIPS del juego se traduce a C++ por adelantado y se compila para tu procesador, sin emulador ni JIT. Es un fork de Ocean Crab, la recompilación de SpongeBob’s Truth or Square, cuyo traductor PSPRecomp, renderizador Vulkan del chip gráfico de la PSP, ventana y controles SDL, audio y tarjeta de memoria reutiliza. Según el README el juego arranca, pasa los logos y la pantalla de título, deja poner el nombre y llega al primer nivel y los menús, con vídeos y música; faltan las fuentes, el guardado, el resto del juego y el DLC. Las notas de versión añaden un selector de piso de la torre, 18 logros propios, un cronómetro para speedruns compatible con LiveSplit, saltar fotogramas en equipos lentos y el modo Purgatorium multijugador (con ad hoc de la PSP emulado: en local, por LAN o por internet con códigos de sala de seis letras). El lanzador toma tu .iso y el EBOOT descifrado, compila el juego en tu equipo en cerca de un minuto con su propio compilador e incluye un visor de modelos y niveles y una página de historia del juego. La v0.3.3 es del 22 de diciembre. 97 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Cyborg Kitty is a static recompilation of Rengoku II: The Stairway to H.E.A.V.E.N. (PSP, ULUS-10127): the game’s MIPS code is translated to C++ ahead of time and compiled for your CPU, with no emulator or JIT. It’s a fork of Ocean Crab, the SpongeBob’s Truth or Square recomp, and reuses its PSPRecomp translator, Vulkan renderer for the PSP’s graphics chip, SDL window and controls, audio, and memory stick. According to the README the game boots, gets past the logos and the title screen, lets you enter your name, and reaches the first level and the menus, with movies and music; fonts, saving, the rest of the game, and the DLC are still missing. The release notes add a floor select for the tower, 18 achievements of its own, a speedrun timer that can drive LiveSplit, frame skipping on slow PCs, and Purgatorium Mode multiplayer (with emulated PSP ad hoc: local, over LAN, or online with six-letter room codes). The launcher takes your .iso and decrypted EBOOT, builds the game on your PC in about a minute with its own compiler, and includes a model and level viewer and a page on the game’s history. Version 0.3.3 is from December 22. 97 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Rengoku II para PSP, versión estadounidense (ULUS-10127), como .iso, y su EBOOT descifrado, que se saca con PPSSPP (Ajustes > Herramientas > Herramientas de desarrollo > volcar el EBOOT.BIN descifrado al arrancar); el DLC se usa si su carpeta está junto al .iso. Linux x86-64 con glibc 2.35 o posterior (Ubuntu 22.04 en adelante) o Windows, con Vulkan."
+  en: "Your own copy of Rengoku II for PSP, US release (ULUS-10127), as an .iso, and its decrypted EBOOT, which you get with PPSSPP (Settings > Tools > Developer tools > Dump decrypted EBOOT.BIN on game boot); the DLC is used if its folder sits next to the .iso. x86-64 Linux with glibc 2.35 or newer (Ubuntu 22.04 and later) or Windows, with Vulkan."
+tags:
+  - mips
+  - psp
+  - vulkan
+  - static-recomp
+  - multiplayer
+  - online
+  - ai-assisted

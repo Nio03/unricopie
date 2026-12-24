@@ -1,0 +1,20 @@
+name: "Lucky & Wild (Reloaded HD)"
+games: [lucky-and-wild]
+console: arcade
+status: fully
+repo: LUCKYnWILD/Lucky-and-Wild-Reloaded-HD
+author: "LUCKYnWILD"
+originalDeveloper: "Namco"
+year: 1992
+desc:
+  es: "Lucky & Wild Reloaded HD es una recompilación estática para Windows de Lucky & Wild, la recreativa de Namco para la placa System 2 en la que uno conduce y el otro dispara. Un recompilador propio en Python sigue el programa de sus dos CPU 68000 desde los puntos de entrada y desde una lista de direcciones grabada jugando (sin datos del juego), y traduce cada instrucción (unas 19.400 en la principal y 11.400 en la secundaria) a C a partir de la descripción del núcleo Musashi; lo que no encuentra de antemano pasa por el intérprete de Musashi. El resto de la placa (los planos de fondo, la capa de rotación y zoom, el generador de la carretera, los sprites, la CPU de sonido 6809 con sus chips YM2151 y C140 y el microcontrolador de entradas) está escrito en C. El juego se construye en tu equipo a partir de tus ROM, y el compilador (w64devkit) y SDL2 se bajan solos. Se ha jugado entero con un jugador, con una pistola Sinden y con mando, con sonido y música. Ofrece resolución interna de 1x a 10x (la carretera, los fondos y los coches escalados se dibujan a esa resolución), renderizador por GPU (OpenGL) o por CPU, efecto de tubo CRT, imagen a 60, 120 o 144 Hz o sin límite, teclado, ratón, una o dos pistolas Sinden, mandos con vibración, volantes con force feedback, juego libre y 9 ranuras de estados guardados. Las dos pistolas, los volantes, la vibración y el force feedback solo se han probado con dispositivos simulados. La 0.1.0 es del 20 de diciembre; tiene licencia BSD-3-Clause."
+  en: "Lucky & Wild Reloaded HD is a static recompilation for Windows of Lucky & Wild, Namco’s System 2 arcade game in which one player drives and the other shoots. A recompiler of its own, in Python, follows the program of its two 68000 CPUs from their entry points and from a list of addresses recorded while playing (no game data), and translates each instruction (about 19,400 on the main CPU and 11,400 on the sub CPU) to C from the Musashi core’s description; anything it doesn’t find ahead of time goes through the Musashi interpreter. The rest of the board (the tilemaps, the rotate and zoom layer, the road generator, the sprites, the 6809 sound CPU with its YM2151 and C140 chips, and the I/O microcontroller) is written in C. The game is built on your PC from your ROMs, and the compiler (w64devkit) and SDL2 download by themselves. The whole game has been played through in one-player mode, with a Sinden lightgun and with a controller, with sound and music. It offers 1x to 10x internal resolution (the road, backgrounds, and scaled cars are drawn at that resolution), a GPU (OpenGL) or CPU renderer, a CRT tube effect, display output at 60, 120, or 144 Hz or uncapped, keyboard, mouse, one or two Sinden guns, controllers with rumble, racing wheels with force feedback, free play, and 9 save state slots. The two-gun mode, wheels, rumble, and force feedback have only been tested with simulated devices. Version 0.1.0 is from December 20; it is licensed under BSD-3-Clause."
+requirements:
+  es: "Tus propios archivos de MAME luckywld.zip (el juego) y namcoc68.zip (la ROM del chip de entradas C68 de Namco), que se comprueban con las sumas de MAME. Windows 10 u 11 y Python 3; la primera compilación tarda unos minutos y baja el compilador (unos 65 MB) y SDL2."
+  en: "Your own MAME files luckywld.zip (the game) and namcoc68.zip (the Namco C68 I/O chip ROM), checked against MAME’s checksums. Windows 10 or 11 and Python 3; the first build takes a few minutes and downloads the compiler (about 65 MB) and SDL2."
+tags:
+  - "68000"
+  - static-recomp
+  - lightgun
+  - racing
+  - "60fps+"

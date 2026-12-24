@@ -1,0 +1,23 @@
+name: "Super Mario Party Jamboree"
+games: [super-mario-party-jamboree]
+console: switch
+status: experimental
+repo: AngeloAscheri/super-mario-party-jamboree-recomp
+author: "AngeloAscheri"
+originalDeveloper: "Nintendo Cube"
+year: 2024
+desc:
+  es: "Recompilación estática de Super Mario Party Jamboree (Switch, actualización 2.3.0) a un programa nativo para Linux: el código AArch64 del juego se traduce de antemano a C++ y un entorno de ejecución hecho para este port sustituye el núcleo, los servicios y el controlador gráfico de la consola (NVN sobre Vulkan). El recompilador y el entorno de ejecución vienen de SuperWonders, el recomp de Super Mario Bros. Wonder, y los shaders los traduce el traductor de Ryujinx. Está en una fase temprana: unos scripts jugaron una partida entera en el tablero Mega Wiggler’s Tree Party, con sus diez turnos con minijuegos hasta los resultados, sin cuelgues; los otros seis tableros arrancan y juegan el primer turno, y los 112 minijuegos funcionan, aunque casi todo se comprobó con capturas y no se ha probado con un mando real. Añade resolución interna de hasta 4K, sombras más nítidas, filtrado anisotrópico, panorámica 21:9, 32:9 y 16:10 y más de 60 fps a la velocidad correcta (20 minijuegos siguen a 60). El port no tiene juego en línea ni abre ninguna conexión. La versión es una AppImage que, la primera vez, recompila y compila el juego en tu equipo a partir de tus carpetas exefs y romfs. El código heredado de la base corre también en Windows, macOS y Android, pero nadie lo prueba con este juego. La v0.1.1 es del 24 de diciembre."
+  en: "A static recompilation of Super Mario Party Jamboree (Switch, update 2.3.0) into a native Linux program: the game’s AArch64 code is translated ahead of time to C++, and a runtime written for this port stands in for the console’s kernel, services, and graphics driver (NVN on Vulkan). The recompiler and runtime come from SuperWonders, the Super Mario Bros. Wonder recomp, and the shaders are translated by Ryujinx’s translator. It is at an early stage: scripts played a whole party on Mega Wiggler’s Tree Party, its ten turns with their minigames up to the results, without a crash; the other six boards start and play their first turn, and all 112 minigames run, though most of it was checked from screenshots and it hasn’t been tested with a real controller. It adds internal resolution up to 4K, sharper shadows, anisotropic filtering, 21:9, 32:9, and 16:10 widescreen, and more than 60 fps at the right speed (20 minigames stay at 60). The port has no online play and opens no connection. The release is an AppImage that, on first start, recompiles and builds the game on your machine from your exefs and romfs folders. The code inherited from the base also runs on Windows, macOS, and Android, but nobody is testing it with this game. v0.1.1 is from December 24."
+requirements:
+  es: "Tu propio volcado de Super Mario Party Jamboree (título 0100965017338000) con la actualización 2.3.0 (v458752), ya descifrado y extraído en exefs y romfs; otras versiones no funcionan. Linux x86-64 con glibc 2.35 o posterior, una GPU con Vulkan 1.3 (solo se ha probado con AMD y Mesa) y unos 11 GB libres."
+  en: "Your own dump of Super Mario Party Jamboree (title 0100965017338000) with update 2.3.0 (v458752), already decrypted and extracted to exefs and romfs; other versions don’t work. Linux x86-64 with glibc 2.35 or later, a Vulkan 1.3 GPU (only tested on AMD with Mesa), and about 11 GB free."
+tags:
+  - arm64
+  - static-recomp
+  - vulkan
+  - mario
+  - party
+  - minigames
+  - widescreen
+  - 60fps+

@@ -1,0 +1,21 @@
+name: "Custom Robo Arena (Hadron)"
+games: [custom-robo-arena]
+category: fan-remake
+console: nds
+status: fully
+repo: Glaeruina/hadron-releases
+author: "Glaeruina"
+originalDeveloper: "Noise"
+year: 2006
+desc:
+  es: "Hadron es una reimplementación nativa en Rust de Custom Robo Arena (Nintendo DS, 2006) para Windows: no ejecuta el código original, sino que reconstruye su comportamiento a partir del estudio del juego, comparándolo paso a paso con el original, y lee todos los datos de tu ROM al arrancar. También reproduce por software el hardware de la consola: el 3D, comparado píxel a píxel con capturas, los dos motores 2D, el sonido y el códec de vídeo del juego. Según el README, el juego entero se puede jugar, de los logotipos al poscampaña: los combates con sus 274 piezas y 46 arenas, la historia de 23 días con sus 181 mapas, el Garaje, todos los modos sin conexión y el final; su autor jugó la historia completa. Opcionalmente añade 16:9 en el mapa, el Garaje, las tiendas, los menús y los vídeos, 3D hasta seis veces la resolución de la DS con antialiasing, más fotogramas, cinco idiomas (con la ROM europea), tres ranuras con autoguardado, avance rápido, controles configurables con vibración, el lápiz en el ratón o el stick derecho, un mapa del mundo y un menú de ajustes con la tipografía del juego. Solo se compila y prueba en Windows. La versión 1.0, del 22 de diciembre, es la primera oficial, y el lanzador se actualiza solo. Licencia GPL-3.0. El README dice que usó IA como ayuda."
+  en: "Hadron is a native Rust reimplementation of Custom Robo Arena (Nintendo DS, 2006) for Windows: it doesn’t run the original code but rebuilds its behavior from a study of the game, checked step by step against the original, and reads all the data from your ROM at launch. It also reproduces the console’s hardware in software: the 3D, compared pixel by pixel with captures, both 2D engines, the sound, and the game’s video codec. According to the README, the whole game is playable, from the boot logos to the post-game: combat with all 274 parts and 46 arenas, the 23-day story with its 181 maps, the Garage, every offline side mode, and the ending; its author played the full story. Optionally it adds 16:9 on the map, in the Garage, shops, menus, and movies, 3D at up to six times the DS resolution with antialiasing, higher frame rates, five languages (with the European ROM), three save slots with autosave, fast forward, remappable controls with rumble, the stylus on the mouse or right stick, a world map, and a settings menu drawn with the game’s own font. It is only built and tested on Windows. Version 1.0, from December 22, is the first official release, and the launcher updates itself. GPL-3.0 license. The README says AI was used to help."
+requirements:
+  es: "Tu propia ROM estadounidense de Custom Robo Arena (SHA-1 E031BD8819E646354468DA1D778FAC3E335E3D04); la europea es opcional, para el texto en francés, alemán, español e italiano. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Direct3D 12 o Vulkan."
+  en: "Your own US ROM of Custom Robo Arena (SHA-1 E031BD8819E646354468DA1D778FAC3E335E3D04); the European one is optional, for French, German, Spanish, and Italian text. 64-bit Windows 10 or 11 with a Direct3D 12 or Vulkan graphics card."
+tags:
+  - rust
+  - action
+  - widescreen
+  - "60fps+"
+  - ai-assisted

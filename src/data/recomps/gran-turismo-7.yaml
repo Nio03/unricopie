@@ -1,0 +1,21 @@
+name: "Gran Turismo 7 (armGT)"
+games: [gran-turismo-7]
+console: ps4
+status: playable
+repo: 0xbiel/armGT
+author: "0xbiel"
+originalDeveloper: "Polyphony Digital"
+year: 2022
+toolchain: "Rellume"
+desc:
+  es: "armGT ejecuta Gran Turismo 7 de PS4 (CUSA24769, versión 1.71) en los Mac con Apple Silicon por recompilación anticipada: el código x86-64 del juego se traduce a ARM64 en tu Mac con Rellume y LLVM, y el resultado corre como proceso nativo, sin Wine ni Rosetta. Para jugar recomienda el renderizador shadGT, que traduce los shaders a Metal con SPIRV-Cross; hay otro renderizador directo, experimental, más lento y con errores. Según el README, las versiones de desarrollo completaron cuatro vueltas en Blue Moon Bay y dos con lluvia en Spa, y funcionan el mapa del mundo, el garaje y GT Auto; hay perfiles locales, coches usados con el stock que trae la 1.71, pantalla dividida y LAN Battle (estos dos, experimentales), gráficos de PS4 Pro a 1080p, 1440p o 1800p, el volante Logitech G923 con force feedback y controles de teclado configurables. Los objetos pueden verse tarde u oscuros mientras se compilan los shaders y no garantiza 60 fps estables. La aplicación compila tu propio juego en unos 10 a 40 minutos y se actualiza sola. La versión 0.3.17 es del 24 de diciembre. Licencia GPL-2.0 o posterior."
+  en: "armGT runs the PS4’s Gran Turismo 7 (CUSA24769, version 1.71) on Apple Silicon Macs through ahead-of-time recompilation: the game’s x86-64 code is translated to ARM64 on your Mac with Rellume and LLVM, and the result runs as a native process, with no Wine or Rosetta. For gameplay it recommends the shadGT renderer, which translates the shaders to Metal with SPIRV-Cross; a second, experimental direct renderer is slower and has visual errors. According to the README, development builds completed four laps at Blue Moon Bay and two wet laps at Spa, and the World Map, the Garage, and GT Auto work; there are local profiles, Used Cars with the stock included in 1.71, split screen and LAN Battle (both experimental), PS4 Pro graphics at 1080p, 1440p, or 1800p, the Logitech G923 wheel with force feedback, and remappable keyboard controls. Objects may appear late or dark while shaders compile, and a steady 60 fps isn’t guaranteed. The app builds your own game in about 10 to 40 minutes and updates itself. Version 0.3.17 is from December 24. Licensed under GPL-2.0 or later."
+requirements:
+  es: "Tu propio Gran Turismo 7 de PS4 (CUSA24769) con la actualización 1.71, con los ELF descifrados (eboot.bin y sce_module/*.prx); armGT no los descifra. Un Mac con Apple Silicon y macOS 14 o posterior, las Command Line Tools de Xcode, FreeType y unos 5 GB libres para compilar el juego."
+  en: "Your own PS4 Gran Turismo 7 (CUSA24769) with the 1.71 update, with decrypted ELF files (eboot.bin and sce_module/*.prx); armGT can’t decrypt them. An Apple Silicon Mac with macOS 14 or later, the Xcode Command Line Tools, FreeType, and about 5 GB free to build the game."
+tags:
+  - x86
+  - static-recomp
+  - racing
+  - metal
+  - multiplayer

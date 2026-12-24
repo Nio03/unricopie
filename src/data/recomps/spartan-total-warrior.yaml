@@ -1,0 +1,19 @@
+name: "Spartan: Total Warrior (Andr995)"
+games: [spartan-total-warrior]
+console: xbox
+status: playable
+repo: Andr995/SpartanRecomp-Win-
+author: "Andr995"
+originalDeveloper: "The Creative Assembly"
+year: 2005
+desc:
+  es: "SpartanRecomp-Win es un port nativo para Windows x86_64 de la recompilación estática de Spartan: Total Warrior (Xbox original, versión europea PAL) que ze-castro hizo para macOS con Apple Silicon: el lanzador extrae tu disco, traduce a C las unas 28.300 funciones x86 del juego y las compila en tu equipo. La traducción, el modelo del núcleo de la Xbox y de la GPU NV2A y el mezclador de sonido son del proyecto original; este añade un renderizador Direct3D 11 con traductores de sombreadores a HLSL, un lanzador Win32 de cuatro pestañas, ratón por Raw Input, hasta cuatro mandos XInput con vibración, sonido por WinMM, la compilación del código traducido por trozos en paralelo para no quedarse sin memoria, FXAA 3.11, MSAA de 2x a 8x, filtro anisotrópico hasta 16x, nitidez AMD CAS, cuatro perfiles de color y otros efectos, un selector de idioma de la versión PAL (italiano, inglés, francés, alemán y español), resoluciones hasta 2160p en 4:3 o 16:9 y atajos para cambiarlo todo durante la partida. Según su página de estado, heredada del original y probada en un Mac con M4, funcionan el arranque, los vídeos, los menús, la partida nueva, guardar y cargar, el primer nivel, las escenas y el modo arena; el resto del juego no se ha comprobado, y a veces Intro no responde en menús y escenas. La 1.0.1 es del 23 de diciembre; su licencia es la Unlicense (dominio público)."
+  en: "SpartanRecomp-Win is a native Windows x86_64 port of ze-castro’s static recompilation of Spartan: Total Warrior (original Xbox, European PAL release) for Apple silicon macOS: the launcher extracts your disc, translates the game’s roughly 28,300 x86 functions to C, and compiles them on your PC. The translation, the model of the Xbox kernel and NV2A GPU, and the sound mixer come from the original project; this one adds a Direct3D 11 renderer with shader translators to HLSL, a four-tab Win32 launcher, Raw Input mouse look, up to four XInput controllers with rumble, WinMM audio, chunked parallel compilation of the translated code so it doesn’t run out of memory, FXAA 3.11, 2x to 8x MSAA, up to 16x anisotropic filtering, AMD CAS sharpening, four color profiles and other effects, a PAL language selector (Italian, English, French, German, and Spanish), resolutions up to 2160p in 4:3 or 16:9, and hotkeys to change it all while playing. According to its status page, inherited from the original and tested on an M4 Mac, boot, the intro movies, menus, new game, saving and loading, level 1, cutscenes, and the arena mode work; the rest of the game hasn’t been checked, and Enter sometimes doesn’t register in menus and cutscenes. Version 1.0.1 is from December 23; it is licensed under the Unlicense (public domain)."
+requirements:
+  es: "Tu propia copia europea (PAL) de Spartan: Total Warrior para Xbox, como imagen .iso o carpeta extraída con default.xbe. Windows 10 u 11 de 64 bits con una gráfica Direct3D 11, un compilador de C en el PATH (MinGW-w64 GCC o Clang), Python 3.9 o posterior, Git y unos 12 GB libres."
+  en: "Your own European (PAL) copy of Spartan: Total Warrior for Xbox, as an .iso image or an extracted folder with default.xbe. 64-bit Windows 10 or 11 with a Direct3D 11 GPU, a C compiler in PATH (MinGW-w64 GCC or Clang), Python 3.9 or later, Git, and about 12 GB free."
+tags:
+  - x86
+  - static-recomp
+  - action
+  - widescreen

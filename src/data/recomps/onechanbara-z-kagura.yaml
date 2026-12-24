@@ -1,0 +1,18 @@
+name: "Onechanbara Z: Kagura (OneeChanZ)"
+games: [onechanbara-z-kagura]
+console: x360
+status: playable
+repo: d4rksp4rt4n/OneeChanZ
+author: "d4rksp4rt4n"
+originalDeveloper: "Tamsoft"
+year: 2012
+toolchain: ReXGlue
+desc:
+  es: "OneeChanZ es un port nativo para Windows de la versión de Xbox 360 de Onechanbara Z: Kagura (título 445007F4), hecho con una recompilación estática del ejecutable con el SDK de ReXGlue, parcheado por el proyecto. Su novedad principal es una traducción al inglés, que se monta a partir de los archivos de tu juego: menús, objetos, trajes, habilidades, mensajes, subtítulos de las escenas, los 60 logros y el texto dibujado en las imágenes, con espaciado proporcional; las voces siguen en japonés y se puede volver al japonés original. Además ofrece resolución interna de 720p, 1440p o 2160p, escalado AMD FSR 1 o CAS, filtrado anisotrópico, FXAA, mipmaps generados y desenfoque a distancia para que el fondo no parpadee, sombras suaves y 60 fps estables (el original se quedaba en unos 57). Corrige personajes que tiemblan, texturas cruzadas de Saaya y Kagura y la escena casi negra; acelera el arranque, añade una opción para salir desde el menú, admite los DLC desde tus propios paquetes, mando de Xbox o teclado reasignable y un lanzador de ajustes. No incluye los extras de la versión de PS3 (With NoNoNo!). Un instalador de 0,5 MB baja el código, el SDK parcheado y unas herramientas de compilación portátiles (1,6 GB, con las bibliotecas de Microsoft tras aceptar su licencia) y compila el juego en tu equipo; su versión 1.0 es del 23 de diciembre."
+  en: "OneeChanZ is a native Windows port of the Xbox 360 version of Onechanbara Z: Kagura (title 445007F4), made by statically recompiling the executable with the ReXGlue SDK, patched by the project. Its main addition is an English translation, built from your own game files: menus, items, costumes, skills, messages, cutscene subtitles, all 60 achievements, and the text drawn into pictures, with proportional spacing; the voices stay Japanese and you can switch back to the original Japanese. It also offers 720p, 1440p, or 2160p internal resolution, AMD FSR 1 or CAS upscaling, anisotropic filtering, FXAA, generated mipmaps, and distance blur so distant surfaces don’t shimmer, soft shadows, and a steady 60 fps (the original held at about 57). It fixes twitching characters, Saaya being drawn with parts of Kagura, and the near-black 3D; it starts faster, adds a quit option to the main menu, supports DLC from your own packages, an Xbox controller or a remappable keyboard, and a settings launcher. The PS3 version’s extras (With NoNoNo!) aren’t included. A 0.5 MB setup downloads the source, the patched SDK, and a portable build toolchain (1.6 GB, with Microsoft’s libraries once you accept their license) and builds the game on your PC; setup version 1.0 is from December 23."
+requirements:
+  es: "Tu propia copia de Onechanbara Z: Kagura para Xbox 360, como imagen .iso o con sus archivos extraídos, y su actualización de título 0.0.2.3 (un archivo TU_…), sin la que no funciona; los DLC son opcionales. Windows 10 u 11 de 64 bits con una GPU con Direct3D 12 y unos 22 GB libres."
+  en: "Your own copy of Onechanbara Z: Kagura for Xbox 360, as an .iso image or its extracted files, and its title update 0.0.2.3 (a TU_… file), without which it doesn’t work; DLC is optional. 64-bit Windows 10 or 11 with a Direct3D 12 GPU and about 22 GB free."
+tags:
+  - powerpc
+  - action

@@ -1,0 +1,24 @@
+name: "Super Mario Galaxy 2 (SuperNova2)"
+games: [super-mario-galaxy-2]
+console: switch
+status: playable
+repo: gminustwo/SuperNova2
+author: "gminustwo"
+originalDeveloper: "Nintendo EAD"
+year: 2025
+toolchain: "LAS Recomp"
+desc:
+  es: "SuperNova2 ejecuta la versión de Nintendo Switch de Super Mario Galaxy 2 (2025) de forma nativa en Windows y Linux, incluida la Steam Deck. El código ARM64 del juego se recompila estáticamente en tu equipo a partir de tu copia, y los gráficos van sobre Vulkan. Está hecho sobre TTYDRecomp y PrimeRecomp, que vienen de LAS Recomp, y se apoyó en Garigari y Petari, las decompilaciones de los juegos de Wii, para entender cómo funciona por dentro. Su gemelo, SuperNova1, hace lo mismo con el primer Super Mario Galaxy. Añade 60 fps o más (90, 120, 144…) con fotogramas intermedios, la imagen con la forma de tu ventana hasta 32:9 o en 16:10 como la de la Steam Deck, la resolución de tu pantalla (4K y más) sin las bajadas de resolución de la Switch, HDR, el puntero estelar con el stick izquierdo, el ratón o el giroscopio, rayos, bolas estelares y planeadores sin giroscopio, ayuda para apuntar con la lengua de Yoshi, escenas que se pueden saltar, avance rápido, botones reasignables con los iconos de tu mando, un menú propio (F1), partidas importadas de emuladores o de una copia de la Switch, mods de Switch y packs de texturas de Dolphin, un Wiimote con Nunchuk y barra de sensores, y logros: 84 de los 100 del conjunto de RetroAchievements para el juego de Wii, que se pueden enviar a tu cuenta. La 0.0.3, del 17 de diciembre, es la última de tres versiones y admite la actualización 1.4.0 del juego. 93 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "SuperNova2 runs the Nintendo Switch release of Super Mario Galaxy 2 (2025) natively on Windows and Linux, the Steam Deck included. The game’s ARM64 code is statically recompiled on your computer from your copy, and the graphics run on Vulkan. It is built on TTYDRecomp and PrimeRecomp, which come from LAS Recomp, and it relied on Garigari and Petari, the decompilations of the Wii games, to learn how the game works inside. Its twin, SuperNova1, does the same for the first Super Mario Galaxy. It adds 60 fps or more (90, 120, 144…) with in-between frames, the picture in your window’s shape up to 32:9 or at 16:10 like the Steam Deck’s, your display’s resolution (4K and up) without the Switch’s resolution drops, HDR, the Star Pointer on the left stick, the mouse, or a gyro, rays, star balls, and gliders without a gyro, aim help for Yoshi’s tongue, skippable cutscenes, fast-forward, rebindable buttons with your controller’s prompts, its own menu (F1), saves imported from emulators or a Switch backup, Switch mods and Dolphin texture packs, a Wii Remote with Nunchuk and a sensor bar, and achievements: 84 of the 100 in RetroAchievements’ set for the Wii game, which can be sent to your account. Version 0.0.3, from December 17, is the latest of three releases and supports the game’s 1.4.0 update. 93 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Super Mario Galaxy 2 para Nintendo Switch con la actualización 1.2.0 o 1.4.0 (la 1.3.0 y la 1.3.1 no sirven), volcada de tu consola y extraída en las carpetas exefs y romfs. Windows 10 u 11 de 64 bits o Linux de 64 bits (también la Steam Deck), una CPU con SSE4.2 (mejor con AVX2), una GPU con controlador Vulkan 1.1 o posterior, 8 GB de memoria y unos 3 GB libres."
+  en: "Your own copy of Super Mario Galaxy 2 for Nintendo Switch with its 1.2.0 or 1.4.0 update (1.3.0 and 1.3.1 don’t work), dumped from your console and extracted to exefs and romfs folders. 64-bit Windows 10 or 11 or 64-bit Linux (the Steam Deck included), a CPU with SSE4.2 (better with AVX2), a GPU with a Vulkan 1.1 driver or newer, 8 GB of memory, and about 3 GB free."
+tags:
+  - arm64
+  - platformer
+  - mario
+  - widescreen
+  - "60fps+"
+  - mods
+  - vulkan
+  - ai-assisted

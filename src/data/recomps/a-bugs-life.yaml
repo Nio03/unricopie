@@ -1,0 +1,19 @@
+name: "A Bug's Life"
+games: [a-bugs-life]
+console: ps1
+status: playable
+repo: nekiklokan/bugslife-recomp
+homepage: "https://nekiklokan.github.io/bugslife-recomp/"
+author: "nekiklokan"
+originalDeveloper: "Traveller’s Tales"
+year: 1998
+toolchain: psxrecomp
+desc:
+  es: "Recompilación estática de A Bug’s Life de PlayStation para Windows y Linux, hecha con psxrecomp: el código MIPS R3000A se traduce a C, se compila de forma nativa y corre sobre la capa de hardware de PS1 de psxrecomp (renderizador OpenGL, sonido, CD-ROM, vídeos, GTE, mandos y tarjetas de memoria). Admite tres ediciones: la reedición estadounidense, la europea (a 49,75 Hz) y la estadounidense original. Según el README, en Windows la reedición y la europea se juegan hasta el final del nivel 1 con teclado o mando y guardan en la tarjeta de memoria; las tres ediciones arrancan, reproducen los vídeos, muestran el selector de niveles y juegan el nivel de entrenamiento. Los niveles posteriores, el final y el modo a dos jugadores no se han probado, y el código que no se cubrió de forma estática pasa a un intérprete. En Windows, un pequeño constructor detecta tu edición, comprueba la BIOS, baja el compilador si falta y compila el juego en tu equipo; para Linux hay builds ya compiladas. La 0.5.0-alpha, del 22 de diciembre, es una versión preliminar. Tiene licencia PolyForm Noncommercial, como psxrecomp, y una web que sigue la cobertura."
+  en: "A static recompilation of A Bug’s Life for the PlayStation to Windows and Linux, made with psxrecomp: the MIPS R3000A code is translated to C, compiled natively, and run on psxrecomp’s PS1 hardware layer (OpenGL renderer, audio, CD-ROM, movies, GTE, controllers, and memory cards). It supports three releases: the US rerelease, the European one (at 49.75 Hz), and the original US one. According to the README, on Windows the rerelease and the European release play through the end of Level 1 with keyboard or controller and save to the memory card; all three releases boot, play the movies, show the level select, and play the Training Level. Later levels, the ending, and two-player mode haven’t been tested, and code not covered statically falls back to an interpreter. On Windows, a small builder detects your release, checks the BIOS, downloads the compiler if it’s missing, and builds the game on your computer; Linux gets prebuilt builds. Version 0.5.0-alpha, from December 22, is a pre-release. It’s licensed under PolyForm Noncommercial, like psxrecomp, and has a website that tracks coverage."
+requirements:
+  es: "Tu propio disco de A Bug’s Life para PlayStation, como .cue y .bin o como .chd: reedición estadounidense (SLUS-01538), europea (SCES-01489) o estadounidense original (SCUS-94288); el README da los hashes de cada una. Además, la BIOS de tu consola que corresponda: SCPH-5501 para las estadounidenses o SCPH-5502/5552 para la europea. Windows de 64 bits con Python 3.11 y .NET Framework 4, o Linux x86-64 con OpenGL 3.3 y glibc 2.35."
+  en: "Your own A Bug’s Life disc for the PlayStation, as .cue and .bin or as .chd: the US rerelease (SLUS-01538), the European release (SCES-01489), or the original US release (SCUS-94288); the README gives the hashes for each. Plus the matching BIOS from your console: SCPH-5501 for the US releases or SCPH-5502/5552 for the European one. 64-bit Windows with Python 3.11 and .NET Framework 4, or x86-64 Linux with OpenGL 3.3 and glibc 2.35."
+tags:
+  - mips
+  - platformer

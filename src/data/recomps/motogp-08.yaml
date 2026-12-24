@@ -1,0 +1,21 @@
+name: "MotoGP 08"
+games: [motogp-08]
+console: ps2
+status: experimental
+repo: PotatoRecomp/MotoGP08-PS2Recomp
+author: "PotatoRecomp"
+originalDeveloper: "Milestone"
+year: 2008
+toolchain: PS2-ELFRecomp
+desc:
+  es: "Port nativo no oficial de MotoGP 08 (PS2, versión estadounidense) para Android ARM64 y Windows x64, hecho por recompilación estática con PS2-ELFRecomp, el SDK propio de PotatoRecomp. En Windows, la primera vez que lo abres compila el código del juego en tu PC. Está en desarrollo: casi todas las pruebas se han hecho en Android, la versión de Windows se ha probado menos y todavía puede haber fallos gráficos y caídas de fotogramas. Ofrece pantalla panorámica de verdad con el HUD de carrera en los bordes, más resolución interna (dinámica en Android), antialiasing y filtros de escalado, controles táctiles pensados para carreras, mandos con botones reasignables y vibración, tarjetas de memoria con importación y exportación en Android e informes de diagnóstico. Dibuja con Direct3D 12, Direct3D 11 o Vulkan en Windows y con Vulkan en Android. La v0.1.0 es del 24 de diciembre. El repositorio no tiene licencia."
+  en: "An unofficial native port of MotoGP 08 (PS2, US version) for Android ARM64 and Windows x64, made by static recompilation with PS2-ELFRecomp, PotatoRecomp’s own SDK. On Windows, the first launch compiles the game code on your PC. It is in development: most testing has been on Android, the Windows version has been tested less, and graphical glitches and frame drops may still occur. It offers true widescreen with the race HUD at the screen edges, higher internal resolution (dynamic on Android), anti-aliasing and scaling filters, touch controls made for racing, controllers with button mapping and vibration, memory cards with import and export on Android, and diagnostic reports. It renders with Direct3D 12, Direct3D 11, or Vulkan on Windows and Vulkan on Android. v0.1.0 is from December 24. The repository has no license."
+requirements:
+  es: "Tu propio MotoGP 08 estadounidense para PS2 (SLUS_218.11), como imagen .iso o .chd o el archivo SLUS_218.11. Windows 10 o posterior de 64 bits con una GPU con Direct3D 11, Direct3D 12 o Vulkan 1.1, o Android 10 o posterior (ARM64) con Vulkan 1.1."
+  en: "Your own US MotoGP 08 for PS2 (SLUS_218.11), as an .iso or .chd image or the SLUS_218.11 file. 64-bit Windows 10 or later with a Direct3D 11, Direct3D 12, or Vulkan 1.1 GPU, or Android 10 or later (ARM64) with Vulkan 1.1."
+tags:
+  - emotion-engine
+  - racing
+  - widescreen
+  - vulkan
+  - build-android

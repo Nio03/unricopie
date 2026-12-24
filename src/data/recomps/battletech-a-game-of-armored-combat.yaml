@@ -1,0 +1,19 @@
+name: "BattleTech: A Game of Armored Combat"
+games: [battletech-a-game-of-armored-combat]
+console: megadrive
+status: playable
+repo: Buyukcaglar/battletech
+author: "Buyukcaglar"
+originalDeveloper: "Malibu Interactive"
+year: 1994
+desc:
+  es: "BattleTech 64bit convierte el BattleTech de Mega Drive (la versión de la consola de Sega de MechWarrior 3050) en un programa nativo de Windows de 64 bits por recompilación estática, a partir de tu copia del cartucho estadounidense. El recompilador del proyecto sigue el código desde una lista de direcciones y escribe una función de C por bloque; lo que no está recompilado pasa por un intérprete propio, y un entorno propio reproduce el hardware de la Mega Drive (el VDP y el sonido). Para ver más allá de la pantalla, pide prestadas las rutinas del propio juego y dibuja más mapa alrededor sin que el juego lo note: así ofrece pantalla panorámica, zum y movimiento suave entre los ciclos del juego, además de filtro CRT, píxeles de televisión o cuadrados, escalado entero y teclado o mando con botones reasignables. El instalador no trae nada del juego: baja un compilador (unos 210 MB, que borra al acabar) y construye el juego en tu PC; también hay una versión portátil en zip. En la 1.0, del 23 de diciembre, todas las campañas arrancan y el final se alcanza en pruebas automáticas, pero nadie ha informado todavía de una partida completa a mano. Sus 4 commits llevan a Claude como coautor."
+  en: "BattleTech 64bit turns the Genesis BattleTech (the Sega console’s version of MechWarrior 3050) into a native 64-bit Windows program by static recompilation, from your copy of the US cartridge. The project’s recompiler follows the code from a list of addresses and writes one C function per block; whatever isn’t recompiled goes through its own interpreter, and its own runtime reproduces the hardware of the Genesis (the VDP and sound). To see beyond the screen, it borrows the game’s own routines to draw more of the map around without the game noticing: that gives widescreen, zoom, and smooth motion between the game’s ticks, plus a CRT filter, TV or square pixels, integer scaling, and keyboard or controller with rebindable buttons. The installer contains nothing of the game: it downloads a compiler (about 210 MB, removed afterwards) and builds the game on your PC; there’s also a portable zip. In version 1.0, from December 23, every campaign starts and the ending is reached in scripted tests, but no complete playthrough by hand has been reported yet. Its 4 commits list Claude as a co-author."
+requirements:
+  es: "La imagen de tu propio cartucho estadounidense de BattleTech para Mega Drive/Genesis (.bin, .md, .gen o .zip; SHA-1 ee22ae12053928b652f9b9f513499181b01c8429). Windows 10 u 11 de 64 bits y 2,5 GB libres durante la instalación."
+  en: "The image of your own US BattleTech cartridge for the Genesis (.bin, .md, .gen, or .zip; SHA-1 ee22ae12053928b652f9b9f513499181b01c8429). 64-bit Windows 10 or 11 and 2.5 GB free during setup."
+tags:
+  - "68000"
+  - action
+  - widescreen
+  - ai-assisted

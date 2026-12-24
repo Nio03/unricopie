@@ -1,0 +1,24 @@
+name: "Screamer 2"
+games: [screamer-2]
+category: native-layer
+console: dos
+status: playable
+repo: framerateuk/screamer2-recomp
+author: "framerateuk"
+forkOf:
+  label: "Rick-Barber/ScreamerRally-Recomp"
+  url: https://github.com/Rick-Barber/ScreamerRally-Recomp
+originalDeveloper: "Milestone"
+year: 1996
+desc:
+  es: "Screamer 2 (Milestone, 1996) corriendo de forma nativa en Windows 10 y 11 y en la Steam Deck, sin DOSBox ni emulador. A pesar del nombre no es una recompilación: el programa original de DOS de 32 bits, la versión para tarjetas 3dfx (S2_3DFX.EXE), se carga sin cambios y corre en tu procesador, mientras que DOS, DOS/4GW, los temporizadores, la biblioteca de sonido HMI, MSCDEX y la tarjeta 3dfx Glide están reimplementados en Rust. Es una bifurcación de ScreamerRally-Recomp, que hace lo mismo con Screamer Rally (1997): los dos juegos comparten casi todo el motor, y un mapa de direcciones traduce cada parte de un programa al otro. Ofrece un renderizador moderno de Direct3D 11 con alta resolución y el triple de distancia de dibujado, pantalla panorámica Hor+ con cualquier proporción, 60 fps con fotogramas intermedios (la física sigue a 33 pasos por segundo), mandos XInput con vibración, sombreadores CRT, la música del CD y, si lo prefieres, el renderizador Glide original. A veces un edificio lejano o un tramo de carretera aparece tarde. En la Steam Deck funciona con Proton 11. La 0.2.1 es del 22 de diciembre. El README dice que el trabajo sobre Screamer 2 se hizo con Claude Code."
+  en: "Screamer 2 (Milestone, 1996) running natively on Windows 10 and 11 and the Steam Deck, with no DOSBox or emulator. Despite the name, it isn’t a recompilation: the original 32-bit DOS program, the version for 3dfx cards (S2_3DFX.EXE), is loaded unchanged and runs on your processor, while DOS, DOS/4GW, the timers, the HMI sound library, MSCDEX, and the 3dfx Glide card are reimplemented in Rust. It is a fork of ScreamerRally-Recomp, which does the same for Screamer Rally (1997): the two games share most of their engine, and an address map translates each part of one program to the other. It offers a modern Direct3D 11 renderer with high resolution and three times the draw distance, Hor+ widescreen at any aspect ratio, 60 fps with in-between frames (the physics still run at 33 steps a second), XInput controllers with vibration, CRT shaders, the CD music, and, if you prefer, the original Glide renderer. Now and then a distant building or a stretch of road appears late. On the Steam Deck it runs with Proton 11. Version 0.2.1 is from December 22. The README says the Screamer 2 work was developed with Claude Code."
+requirements:
+  es: "Tu propio Screamer 2: la versión de GOG (la carpeta con GAME.GOG) o una imagen de tu CD (.cue y .bin para tener la música, .iso o .mds) más una imagen de tu CD de Screamer Rally, que trae el parche 3dfx de Virgin con S2_3DFX.EXE (o ese archivo suelto). Windows 10 u 11, o una Steam Deck con Proton 11."
+  en: "Your own Screamer 2: the GOG release (the folder with GAME.GOG) or an image of your CD (.cue and .bin for the music, .iso, or .mds) plus an image of your Screamer Rally CD, which carries Virgin’s 3dfx patch with S2_3DFX.EXE (or that file on its own). Windows 10 or 11, or a Steam Deck with Proton 11."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

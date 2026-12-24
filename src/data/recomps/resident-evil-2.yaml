@@ -1,0 +1,18 @@
+name: "Resident Evil 2 (PS1)"
+games: [resident-evil-2]
+console: ps1
+status: playable
+repo: amrshreef525-tech/RE2-USA-Recomp
+author: "Amr Shreef"
+originalDeveloper: "Capcom"
+year: 1998
+toolchain: psxrecomp
+desc:
+  es: "Kit para Windows que recompila de forma estática los dos discos estadounidenses de Resident Evil 2 de PlayStation con PSXRecomp (el entorno del paquete de Crash2Recomp, con OpenBIOS) y los convierte en dos programas nativos, uno por campaña. La primera vez que lo abres reconstruye las campañas de Leon y de Claire a partir de tus discos, que comparten tarjetas de memoria. El launcher, en inglés y con aspecto de televisor CRT, ofrece movimiento relativo a la cámara (o los controles clásicos, con F4), una colección de 50 trofeos sin conexión, trucos y una pantalla de mandos. El renderizador OpenGL dibuja las escenas de 320 × 240 hasta 9 veces más grandes (2880 × 2160) manteniendo el 4:3, con filtrado de texturas, FXAA, PGXP, presentación hasta 144 Hz por interpolación y efectos opcionales de nitidez RCAS y de SweetFX; los fondos, los modelos y los vídeos son los originales del juego. La 1.0.1 (19 de diciembre) corrigió una pantalla negra tras las puertas azules del ala este de la comisaría, y la última es la 1.0.2-rc3, del 22 de diciembre. Licencia MIT; PSXRecomp tiene licencia PolyForm Noncommercial."
+  en: "A Windows kit that statically recompiles the two US discs of Resident Evil 2 for the PlayStation with PSXRecomp (the framework from the Crash2Recomp package, with OpenBIOS) and turns them into two native programs, one per campaign. The first time you open it, it rebuilds Leon’s and Claire’s campaigns from your discs, which share memory cards. The launcher, in English and styled like a CRT TV, offers camera-relative movement (or the classic controls, with F4), a collection of 50 offline trophies, cheats, and a controller screen. The OpenGL renderer draws the 320 × 240 scenes up to 9 times larger (2880 × 2160) while keeping 4:3, with texture filtering, FXAA, PGXP, presentation up to 144 Hz through interpolation, and optional RCAS sharpening and SweetFX effects; the backgrounds, models, and movies are the game’s originals. Version 1.0.1 (December 19) fixed a black screen after the blue doors to the police station’s east wing, and the latest is 1.0.2-rc3, from December 22. MIT license; PSXRecomp is under the PolyForm Noncommercial license."
+requirements:
+  es: "Tus dos discos originales estadounidenses de Resident Evil 2 para PlayStation, Leon (SLUS-00421) y Claire (SLUS-00592), cada uno en un ZIP con su CUE y sus dos pistas BIN y con los nombres que pide el README (comprueba nombres, CRC y el hash del ejecutable); las ediciones europea y Dual Shock no sirven. Windows de 64 bits, .NET Framework 4 y una tarjeta gráfica con OpenGL 3.3."
+  en: "Your own two original US Resident Evil 2 discs for the PlayStation, Leon (SLUS-00421) and Claire (SLUS-00592), each in a ZIP with its CUE and two BIN tracks and named as the README asks (it checks names, CRCs, and the executable hash); the European and Dual Shock editions don’t work. 64-bit Windows, .NET Framework 4, and an OpenGL 3.3 graphics card."
+tags:
+  - mips
+  - horror

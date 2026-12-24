@@ -1,0 +1,20 @@
+name: "Jaleco Rally: Big Run"
+games: [jaleco-rally-big-run]
+console: snes
+status: playable
+repo: Ivanprestef2/BigRunRecomp
+author: "Ivanprestef2"
+originalDeveloper: "Jaleco"
+year: 1991
+toolchain: snesrecomp
+desc:
+  es: "BigRunRecomp: port nativo para Windows, Linux y Android de Jaleco Rally Big Run – The Supreme 4WD Challenge – 13e Rallye, la versión japonesa de Super Famicom, por recompilación estática con SNESRecomp y el lanzador recomp-ui, sobre SDL3. Según el README se recorre el juego completo, de la etapa SS1 a la SS9 hasta la pantalla final, con los menús de patrocinador, equipo, tienda, carga y reparación comprobados; en esas rutas casi todo el código corre nativo, y algunas partes, como el procesador de sonido SPC700, se siguen interpretando. Mantiene la imagen original en 4:3, sin más resolución ni panorámica para no romper el juego, y añade un menú en juego, cuatro ranuras de estados guardados (el juego no tiene guardado), autoguardado al salir, monitor de FPS y controles táctiles movibles en Android. La ruta recomendada es compilarlo tú con tu copia mediante COMPILAR-TODO.sh, probado en Linux Mint; los binarios de la release son la variante solo intérprete, sin código generado del juego, más lenta. La v0.1.0 es del 23 de diciembre. Licencia PolyForm Noncommercial 1.0.0. El README declara que gran parte del código, los parches y la documentación se hicieron con Muse, el asistente de IA de Meta."
+  en: "BigRunRecomp: a native Windows, Linux, and Android port of Jaleco Rally Big Run – The Supreme 4WD Challenge – 13e Rallye, the Japanese Super Famicom version, by static recompilation with SNESRecomp and the recomp-ui launcher, on SDL3. According to the README the whole game can be played through, from stage SS1 to SS9 and the ending screen, with the sponsor, team, shop, load, and repair menus checked; on those paths almost all the code runs natively, and some parts, such as the SPC700 sound processor, are still interpreted. It keeps the original 4:3 picture, with no higher resolution or widescreen so as not to break the game, and adds an in-game menu, four save-state slots (the game has no save), autosave on exit, an FPS monitor, and movable touch controls on Android. The recommended route is to build it yourself from your copy with COMPILAR-TODO.sh, tested on Linux Mint; the release binaries are the slower interpreter-only variant, without generated game code. Version 0.1.0 is from December 23. PolyForm Noncommercial 1.0.0 license. The README states that much of the code, the patches, and the documentation were made with Muse, Meta’s AI assistant."
+requirements:
+  es: "Tu propia copia japonesa del cartucho (título interno BIG RUN, LoROM de 1 MiB sin cabecera, SHA-256 44e1b0434c9ceed6d94f26518955597a3ad91d02d8f4270795360eb80a7f0023); las demás versiones se rechazan. Windows, Linux o Android 9 o posterior en arm64-v8a; para compilarlo, Linux Mint con el script COMPILAR-TODO.sh, que instala lo que falte."
+  en: "Your own Japanese cartridge copy (internal title BIG RUN, 1 MiB LoROM with no header, SHA-256 44e1b0434c9ceed6d94f26518955597a3ad91d02d8f4270795360eb80a7f0023); other versions are refused. Windows, Linux, or Android 9 or later on arm64-v8a; to build it, Linux Mint with the COMPILAR-TODO.sh script, which installs whatever is missing."
+tags:
+  - "65816"
+  - racing
+  - build-android
+  - ai-assisted

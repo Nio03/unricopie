@@ -1,0 +1,23 @@
+name: "Hyper Duel (BusterGear)"
+games: [hyper-duel]
+console: saturn
+status: playable
+repo: DanimanX/BusterGear
+author: "DanimanX"
+originalDeveloper: "Technosoft"
+year: 1996
+toolchain: sh2recomp
+desc:
+  es: "BusterGear es una decompilación y una recompilación estática de Hyper Duel para Sega Saturn, en su versión japonesa (T-1809G, V1.001), con sus dos modos, Saturn y Arcade. Sigue el método de ProjectGauntlet, del mismo autor: la decompilación, hecha con Ghidra, pasa a C las 302 funciones del arranque 0KERNEL.BIN, que compilan sin errores con GCC y con el compilador original de Hitachi (11 son idénticas byte a byte), y la recompilación traduce a C ese archivo y los 15 módulos del juego para los dos procesadores SH-2, que corren casi por completo como código nativo (el 99,86 % de las instrucciones del principal y el 100 % del secundario), sobre una Saturn propia con SDL3 y Vulkan, sin BIOS. Añade un marco de 16:9 de cabina de robot con indicadores que leen en directo la memoria del juego, vídeo de 1x a 8x con xBR, filtro CRT y packs de texturas HD, un remasterizado opcional del sonido, la opción de cambiar la música del CD por tus propios archivos, carga rápida, diez ranuras de guardado rápido y controles reasignables para teclado y dos mandos. Hay versiones para Windows, Linux, macOS, Android, Switch y las portátiles Linux de PortMaster. La 0.0.7 es del 23 de diciembre. No trae datos del juego."
+  en: "BusterGear is a decompilation and a static recompilation of Hyper Duel for the Sega Saturn, in its Japanese release (T-1809G, V1.001), with both its Saturn and Arcade modes. It follows the method of ProjectGauntlet, by the same author: the decompilation, done with Ghidra, turns all 302 functions of the 0KERNEL.BIN boot file into C, which compiles with no errors under GCC and Hitachi’s original compiler (11 are byte-identical), and the recompilation translates that file and the game’s 15 modules to C for both SH-2 processors, which run almost entirely as native code (99.86% of the main CPU’s instructions and 100% of the second one’s), on its own Saturn host built on SDL3 and Vulkan, with no BIOS needed. It adds a 16:9 mecha cockpit bezel with gadgets that read the game’s memory live, 1x to 8x video with xBR, a CRT filter, and HD texture packs, an optional audio remaster, the option to replace the CD music with your own files, fast loading, ten save state slots, and rebindable controls for the keyboard and two gamepads. There are builds for Windows, Linux, macOS, Android, the Switch, and PortMaster’s Linux handhelds. Version 0.0.7 is from December 23. It includes no game data."
+requirements:
+  es: "Tu propia imagen (.cue y .bin) del disco japonés de Hyper Duel para Saturn (T-1809G, V1.001). Windows de 64 bits, Linux x86-64, macOS (Intel o Apple), Android en ARM de 64 bits, una Switch con homebrew (.nro) o una portátil ARM64 compatible con PortMaster."
+  en: "Your own image (.cue and .bin) of the Japanese Hyper Duel disc for the Saturn (T-1809G, V1.001). 64-bit Windows, x86-64 Linux, macOS (Intel or Apple), Android on 64-bit ARM, a Switch running homebrew (.nro), or an ARM64 handheld supported by PortMaster."
+tags:
+  - sh-2
+  - static-recomp
+  - shmup
+  - widescreen
+  - vulkan
+  - build-android
+  - build-switch

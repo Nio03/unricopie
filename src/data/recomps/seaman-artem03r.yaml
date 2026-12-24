@@ -1,0 +1,21 @@
+name: "Seaman (artem03r)"
+games: [seaman]
+console: dreamcast
+status: playable
+repo: artem03r/seaman-recomp
+author: "artem03r"
+originalDeveloper: "Vivarium"
+year: 1999
+toolchain: dreamcomp
+desc:
+  es: "Recompilación estática de Seaman para Dreamcast (versión estadounidense MK-51048, V1.001) a un programa nativo para Windows de 64 bits, hecha con dreamcomp: el 1ST_READ.BIN del disco, el único ejecutable SH-4 del juego, se traduce a C++ y se compila, con un renderizador Vulkan 1.3 del chip PowerVR2. Imita el micrófono de la Dreamcast con el de tu PC, para hablarle a Seaman, con selección de dispositivo, ganancia, modo siempre activo o pulsar para hablar, silencio e indicador de nivel. Sincroniza el reloj de la consola con el de tu equipo y deja adelantarlo 1, 6, 12 o 24 horas desde el propio juego (con un aviso, porque Seaman reacciona si el reloj vuelve atrás). Ofrece 16:9 por defecto con el HUD en los bordes o el 4:3 original, un lanzador y un menú de opciones dentro del juego, partidas en una VMU virtual, sonido AICA con voces y música ADX, y teclado y ratón o mando. La v0.1.0 es del 21 de diciembre."
+  en: "A static recompilation of Seaman for the Dreamcast (US release MK-51048, V1.001) into a native 64-bit Windows program, made with dreamcomp: the disc’s 1ST_READ.BIN, the game’s only SH-4 executable, is translated to C++ and compiled, with a Vulkan 1.3 renderer for the PowerVR2 chip. It stands in for the Dreamcast microphone with your PC’s, so you can talk to Seaman, with device selection, gain, always-on or push-to-talk modes, mute, and a level meter. It syncs the console clock with your computer’s and lets you move it forward by 1, 6, 12, or 24 hours from within the game (with a warning, since Seaman reacts when the clock goes back). It offers 16:9 by default with the HUD at the edges or the original 4:3, a launcher and an in-game options menu, saves on a virtual VMU, AICA sound with ADX speech and music, and keyboard and mouse or a gamepad. Version 0.1.0 is from December 21."
+requirements:
+  es: "Tu propia imagen de disco de Seaman para Dreamcast, versión estadounidense (MK-51048), en .cue con sus .bin, .gdi o .chd. Windows 10 u 11 de 64 bits con una GPU con Vulkan 1.3, y un micrófono para hablar con Seaman."
+  en: "Your own disc image of Seaman for the Dreamcast, US release (MK-51048), as .cue with its .bin files, .gdi, or .chd. 64-bit Windows 10 or 11 with a Vulkan 1.3 GPU, and a microphone to talk to Seaman."
+tags:
+  - sh-4
+  - simulation
+  - widescreen
+  - vulkan
+  - static-recomp

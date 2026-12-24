@@ -1,0 +1,19 @@
+name: "Quicker Boots Swap (Ocarina of Time, Switch 2)"
+games: [the-legend-of-zelda-ocarina-of-time-2026]
+kind: mod
+console: switch2
+game: "The Legend of Zelda: Ocarina of Time"
+base: "recomps/zelda-ocarina-of-time-switch-2"
+repo: ostapvelgan/quicker-boots-swap
+author: "ostapvelgan"
+status: usable
+desc:
+  es: "Mod de HSML para los ports a PC de The Legend of Zelda: Ocarina of Time de Switch 2 que da a las botas de Link adulto el mismo cajón rápido que Hyrule Masquerade, de PixelSage, da a las máscaras: mantienes pulsada la cruceta abajo, eliges un par y sueltas. Una pulsación corta sigue poniendo o quitando las botas seleccionadas, como en el juego; manteniéndola se abre la selección rápida del propio juego con una casilla por cada par que tengas (Botas Levitadoras y Botas de Hierro), y al soltar sobre el otro par Link se lo pone. A marca la casilla para ponerse o quitarse ese par, B cancela, y todos los cambios pasan por la función del propio juego, así que el cajón no puede llegar a un estado imposible desde la pantalla de equipo. No se abre con Link niño, en menús ni en escenas, convive con los cajones de otros mods (Hyrule Masquerade, Hyrule Armory Sync) y no escribe nada en las partidas ni en los archivos del juego. Si la compilación del juego no es la esperada, el mod lo anota una vez y deja la cruceta como en el original. La versión 1.0.1 trae una DLL de Windows para Longshot y Hookshot y un .so de Linux; se ha jugado con Triforce en Linux, y la DLL de Windows está compilada pero todavía no se ha jugado. Es un mod independiente, no forma parte de Hyrule HUD Suite. El código del mod es MIT, y la DLL y el .so compilados son GPL-3.0 o posterior por el código de HSML que llevan dentro. Sus 36 commits llevan a Claude como coautor."
+  en: "An HSML mod for the PC ports of The Legend of Zelda: Ocarina of Time for Switch 2 that gives adult Link’s boots the same quick drawer that PixelSage’s Hyrule Masquerade gives masks: hold D-pad Down, pick a pair, and release. A short press still puts the selected boots on or takes them off, as in the game; holding it opens the game’s own Quick Select with one tile per pair you own (Hover Boots and Iron Boots), and releasing on the other pair makes Link wear it. A marks the tile to put that pair on or take it off, B cancels, and every change goes through the game’s own equip call, so the drawer can’t reach a state the Equipment screen couldn’t. It doesn’t open for child Link, in menus, or during events, it coexists with other mods’ drawers (Hyrule Masquerade, Hyrule Armory Sync), and it writes nothing to saves or the game’s files. If the game build isn’t the expected one, the mod logs it once and leaves D-pad Down as in the original. Version 1.0.1 ships a Windows DLL for Longshot and Hookshot and a Linux .so; it has been played on Triforce on Linux, and the Windows DLL is built but not yet played. It is an independent mod, not part of the Hyrule HUD Suite. The mod’s code is MIT, and the built DLL and .so are GPL-3.0-or-later because of the HSML runtime code inside them. All 36 of its commits list Claude as a co-author."
+requirements:
+  es: "Un port a PC de Ocarina of Time de Switch 2 con el cargador de mods HSML: Triforce en Linux, o Longshot o Hookshot en Windows, con la compilación del juego que espera el mod (build id e0f3ccfa)."
+  en: "A PC port of Ocarina of Time for Switch 2 with the HSML mod loader: Triforce on Linux, or Longshot or Hookshot on Windows, with the game build the mod expects (build id e0f3ccfa)."
+tags:
+  - arm64
+  - zelda
+  - ai-assisted

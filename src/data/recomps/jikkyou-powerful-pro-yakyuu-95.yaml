@@ -1,0 +1,19 @@
+name: "Jikkyou Powerful Pro Yakyuu '95"
+games: [jikkyou-powerful-pro-yakyuu-95]
+console: ps1
+status: playable
+repo: Wndwsqrrl/powerpro95-recomp
+author: "Wndwsqrrl"
+originalDeveloper: "Diamond Head"
+year: 1994
+toolchain: psxrecomp
+desc:
+  es: "Power Pro '95 Recomp es un port nativo para Windows de Jikkyou Powerful Pro Yakyuu '95 (PlayStation), hecho por recompilación estática con psxrecomp, con una traducción al inglés que se puede apagar. El texto (menús, nombres de equipos y jugadores, estadísticas, mensajes de la tarjeta de memoria, el marcador del partido y el modo Escenario) y los gráficos en inglés se activan por separado; el logotipo, el fondo del menú, las banderas de los equipos y la publicidad de los estadios se quedan en japonés a propósito. El repositorio trae los gráficos de la traducción: unas 470 texturas de reemplazo, versiones de los gráficos del juego redibujadas con el texto en inglés. Se dibuja a 4x por defecto, hasta 8x, con filtro CRT opcional, mando o teclado, estados guardados y avance rápido, y no necesita BIOS. Según la lista de problemas conocidos se han comprobado los menús, los partidos de Versus, las pantallas de la liga y los escenarios, pero no todos los equipos y estadios ni una temporada completa, y solo se ha probado en Windows. La v1.0 es del 20 de diciembre. El código del repositorio es MIT; psxrecomp tiene su propia licencia no comercial, que también cubre el programa compilado."
+  en: "Power Pro ’95 Recomp is a native Windows port of Jikkyou Powerful Pro Yakyuu ’95 (PlayStation), made by static recompilation with psxrecomp, with an English translation you can switch off. The text (menus, team and player names, stats, memory card messages, the match display, and Scenario mode) and the English graphics are toggled separately; the title logo, menu wallpaper, team flags, and stadium adverts stay in Japanese on purpose. The repository carries the translation’s graphics: about 470 replacement textures, the game’s artwork redrawn with English text. It draws at 4x by default, up to 8x, with an optional CRT filter, controller or keyboard, save states, and fast forward, and needs no BIOS. According to the known issues list, the menus, Versus matches, pennant screens, and scenarios have been checked, but not every team and stadium nor a full season, and it has only been tested on Windows. v1.0 is from December 20. The repository’s code is MIT; psxrecomp has its own noncommercial license, which also covers the built program."
+requirements:
+  es: "Tu propio disco japonés de Jikkyou Powerful Pro Yakyuu '95 para PlayStation, SLPS-00016 (Rev 1), en .cue y .bin (MD5 de la pista de datos: 5ccb0070440fc50c618b26c3c53cd3b5); otras versiones no funcionan. Windows de 64 bits."
+  en: "Your own Japanese Jikkyou Powerful Pro Yakyuu ’95 disc for PlayStation, SLPS-00016 (Rev 1), as .cue and .bin (data track MD5: 5ccb0070440fc50c618b26c3c53cd3b5); other versions don’t work. 64-bit Windows."
+tags:
+  - mips
+  - static-recomp
+  - sports

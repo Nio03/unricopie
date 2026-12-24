@@ -1,0 +1,22 @@
+name: "Pokémon Stadium 2 (GSBall)"
+games: [pokemon-stadium-2]
+console: n64
+status: playable
+repo: AkikoKumagara/GSBall
+author: "AkikoKumagara"
+originalDeveloper: "HAL Laboratory / Nintendo EAD"
+year: 2000
+toolchain: N64Recomp
+desc:
+  es: "GSBall es un port no oficial de Pokémon Stadium 2 (Nintendo 64, versión estadounidense) para Windows, Linux, macOS y también PS Vita y PlayStation TV, hecho por recompilación estática con N64Recomp: el código del juego se traduce de antemano a programas nativos y los gráficos, el sonido, los controles y el multijugador se construyen alrededor. Dibuja el 3D a la resolución que elijas, con un contorno de dibujo animado (activado de serie) y un filtro de televisor CRT opcionales, y suaviza las juntas de los menús y fondos. Simula el Transfer Pak con tus propios Pokémon Rojo, Azul, Amarillo, Oro, Plata y Cristal, hasta cuatro cartuchos a la vez, y la GB Tower juega esos juegos de Game Boy dentro de Stadium 2. Admite de dos a cuatro jugadores, cada uno en su dispositivo, en combates y minijuegos, mezclando Windows, Linux, macOS y Vita, por red local, Ad-Hoc entre Vitas, por IP o en línea con un código de sala. La versión de macOS no está firmada por Apple y hay que compilarla en tu Mac. La 0.1.1 es del 21 de diciembre. El README declara que se hizo con ayuda de ChatGPT Codex y Claude."
+  en: "GSBall is an unofficial port of Pokémon Stadium 2 (Nintendo 64, US version) to Windows, Linux, macOS, and also the PS Vita and PlayStation TV, made by static recompilation with N64Recomp: the game’s code is translated ahead of time into native programs, and graphics, sound, input, and multiplayer are built around it. It draws the 3D at a resolution you choose, with an optional cartoon outline (on by default) and CRT filter, and smooths the seams in the menus and backgrounds. It simulates the Transfer Pak with your own Pokémon Red, Blue, Yellow, Gold, Silver, and Crystal, up to four cartridges at once, and the GB Tower plays those Game Boy games inside Stadium 2. It supports two to four players, each on their own device, in battles and mini-games, mixing Windows, Linux, macOS, and Vita, over a local network, Ad-Hoc between Vitas, by IP address, or online with a room code. The macOS version isn’t signed by Apple and has to be built on your Mac. Version 0.1.1 is from December 21. The README states that it was made with the help of ChatGPT Codex and Claude."
+requirements:
+  es: "Tu propia ROM de Pokémon Stadium 2, versión estadounidense 1.0; otras regiones y versiones no funcionan. Windows 10 u 11 de 64 bits, Linux x86-64 con glibc 2.35 o posterior y Vulkan, macOS 11 o posterior (compilado por ti) o una PS Vita o PlayStation TV con HENkaku/Ensō."
+  en: "Your own ROM of Pokémon Stadium 2, US version 1.0; other regions and versions don’t work. 64-bit Windows 10 or 11, x86-64 Linux with glibc 2.35 or newer and Vulkan, macOS 11 or newer (built by you), or a PS Vita or PlayStation TV with HENkaku/Ensō."
+tags:
+  - mips
+  - pokemon
+  - multiplayer
+  - online
+  - build-vita
+  - ai-assisted

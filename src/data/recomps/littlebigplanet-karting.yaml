@@ -1,0 +1,21 @@
+name: "LittleBigPlanet Karting"
+games: [littlebigplanet-karting]
+console: ps3
+status: experimental
+repo: samuelMadureira23/lbp-karting-port
+author: "samuelMadureira23"
+originalDeveloper: "United Front Games"
+year: 2012
+toolchain: ps3recomp
+desc:
+  es: "Port nativo no oficial para Windows de LittleBigPlanet Karting (PS3), hecho por recompilación estática con ps3recomp: el código de PS3 del juego se traduce a C/C++ y se compila para tu PC, y las bibliotecas del sistema de la PS3 se reimplementan. Un lanzador en Python prepara el juego una sola vez en tu equipo, de 20 a 60 minutos: busca tu copia y tu licencia, instala con tu permiso las herramientas de compilación que falten y lo compila, sin tocar tu carpeta original. Se juega con mandos de Xbox, DualShock 4 y DualSense o con teclado, con controles reasignables, un menú propio (F3) y un contador de fps, y tiene un modo en línea experimental por Radmin VPN con un servidor propio que corre en el PC del anfitrión, sin pasar por los servidores de Sony. Es una vista previa experimental: el arranque, el Pod, el menú de historia y la carrera The Wedding (historia y versus) se han jugado muchas veces hasta los resultados, pero los demás circuitos, el editor de niveles y la pantalla partida no se han comprobado, y hay tirones, sobre todo en la primera carrera mientras se monta la caché de sombreadores. En el PC del autor (Ryzen 7 7700, RTX 5070, 1440p) va de 54 a 74 fps de media. La v0.1.1-exp4, del 24 de diciembre, es una versión preliminar. Licencia MIT."
+  en: "An unofficial native Windows port of LittleBigPlanet Karting (PS3), made by static recompilation with ps3recomp: the game’s PS3 code is translated to C/C++ and compiled for your PC, and the PS3 system libraries are reimplemented. A Python launcher prepares the game once on your PC, in 20 to 60 minutes: it finds your copy and your license, installs any missing build tools with your permission, and compiles it, without touching your original folder. It plays with Xbox, DualShock 4, and DualSense controllers or a keyboard, with remappable controls, its own menu (F3), and an fps counter, and it has an experimental online mode over Radmin VPN with its own server running on the host’s PC, bypassing Sony’s servers. It’s an experimental preview: the boot, the Pod, the story menu, and The Wedding race (story and versus) have been played many times to the results screen, but the other tracks, the level editor, and split screen haven’t been checked, and there’s stutter, especially in the first race while the shader cache builds. On the author’s PC (Ryzen 7 7700, RTX 5070, 1440p) it averages 54 to 74 fps. v0.1.1-exp4, from December 24, is a pre-release. MIT license."
+requirements:
+  es: "Tu propia copia digital estadounidense de LittleBigPlanet Karting (NPUA80848) actualizada a la versión 1.20: tus .pkg y tu licencia (.rap), o el juego ya instalado en RPCS3; la versión en disco no sirve. Si te faltan actualizaciones, el lanzador pregunta antes de bajarlas del servidor oficial de Sony. Windows 10 u 11 de 64 bits, una tarjeta gráfica con DirectX 12, Python 3.11 o posterior con tcl/tk, unos 20 GB libres durante la compilación (luego ocupa 3 GB), 16 GB de RAM recomendados e internet la primera vez; para jugar en línea, Radmin VPN."
+  en: "Your own US digital copy of LittleBigPlanet Karting (NPUA80848) updated to version 1.20: your .pkg files and your license (.rap), or the game already installed in RPCS3; the disc version doesn’t work. If you’re missing updates, the launcher asks before downloading them from Sony’s official server. 64-bit Windows 10 or 11, a DirectX 12 graphics card, Python 3.11 or newer with tcl/tk, about 20 GB free during the build (3 GB afterward), 16 GB of RAM recommended, and internet the first time; for online play, Radmin VPN."
+tags:
+  - powerpc
+  - static-recomp
+  - racing
+  - multiplayer
+  - online

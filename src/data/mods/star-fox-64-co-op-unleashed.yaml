@@ -1,0 +1,21 @@
+name: "Starship: Co-op Unleashed (Star Fox 64)"
+games: [star-fox-64]
+kind: mod
+console: n64
+game: "Star Fox 64"
+base: "ports/starship"
+repo: RionRage/starfox64-starship-coop
+author: "RionRage"
+status: usable
+desc:
+  es: "Versión modificada de Starship, el port para PC de Star Fox 64 de HarbourMasters, que añade una campaña cooperativa para 2 a 4 jugadores en el mismo PC, con pantalla partida, en Windows, Steam Deck y Linux. Los compañeros juegan la campaña entera junto a Falco, Slippy y Peppy, con todos los planetas, jefes y rutas alternativas; cada piloto tiene sus mejoras de láser, bombas, escudos, retícula, HUD y radar, el ritmo de los niveles sobre raíles es común, la puntuación es de equipo y cada nave tiene su color de motor y disparos. Hay varias distribuciones de pantalla (lado a lado, arriba y abajo, cuadrícula de 2×2 o una ventana por jugador para varios monitores), una opción para que los enemigos aguanten de 2 a 4 veces más y un control de vuelo independiente experimental. La 1.0, del 23 de diciembre, añade realidad virtual con SteamVR para el jugador 1 mientras los demás juegan en el monitor, portada del Starship-VR de SgtBilko76 y RionRage; también trae efectos de posproceso, luces dinámicas, más distancia de dibujado y 3D estereoscópico para televisores 3D (sin probar en uno real), todo opcional y para DirectX 11. Conserva las opciones de Starship. El paquete para Steam Deck y Linux sigue en la 0.9.0. Licencia CC0-1.0. 69 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A modified build of Starship, HarbourMasters’ Star Fox 64 PC port, that adds a co-op campaign for 2 to 4 players on one PC, in split screen, on Windows, Steam Deck, and Linux. Your friends play the whole campaign alongside Falco, Slippy, and Peppy, with every planet, boss, and alternate route; each pilot has their own laser upgrades, bombs, shields, reticle, HUD, and radar, the on-rails pace is shared, the score is a team score, and each ship has its own engine and shot color. There are several screen layouts (side by side, over and under, a 2×2 grid, or one window per player for several monitors), an option for enemies to take 2 to 4 times as many hits, and experimental independent flight controls. Version 1.0, from December 23, adds VR through SteamVR for Player 1 while the others play on the monitor, ported from SgtBilko76 and RionRage’s Starship-VR; it also brings post effects, dynamic lights, a longer draw distance, and stereo 3D for 3D TVs (not yet checked on a real one), all optional and for DirectX 11. Starship’s options are kept. The Steam Deck and Linux package is still at 0.9.0. CC0-1.0 license. 69 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM de Star Fox 64 (EE. UU. 1.0 o 1.1, .z64) y un mando por jugador. Windows 10 u 11, o Steam Deck y Linux (con Proton); la realidad virtual pide SteamVR y un visor."
+  en: "Your own Star Fox 64 ROM (US 1.0 or 1.1, .z64) and a controller for each player. Windows 10 or 11, or Steam Deck and Linux (with Proton); VR needs SteamVR and a headset."
+tags:
+  - libultraship
+  - shmup
+  - multiplayer
+  - vr
+  - ai-assisted

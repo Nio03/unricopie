@@ -1,0 +1,22 @@
+name: "Armored Core 2: Another Age (Deimos)"
+games: [armored-core-2-another-age]
+console: ps2
+status: playable
+repo: Zexyen/Deimos
+author: "Zexyen"
+originalDeveloper: "FromSoftware"
+year: 2001
+toolchain: ps2-port-engine
+desc:
+  es: "Deimos es un port nativo para Windows y Linux de Armored Core 2: Another Age (PS2, versión estadounidense SLUS-202.49) hecho por recompilación estática sobre ps2-port-engine, de Daniel Gomes Vieira: el código MIPS del juego se traduce a C++, se comprueba contra el código máquina original y se compila en un ejecutable x86-64, sin emulador. Parte de Phobos, la recompilación de Armored Core 2 del mismo autor, y forma parte de su lanzador NEST. Los microprogramas de las unidades vectoriales se compilan de antemano (con un JIT para los que no estaban registrados), y el sonido del IOP y los vídeos MPEG-2 se reemplazan por versiones nativas. Ofrece hasta 6 veces la resolución (4K), cualquier relación de aspecto hasta 32:9 con el HUD anclado a las esquinas y los menús ensanchados, 60, 120 o 144 fps o sin límite con la simulación a 60, HDR, un pack de texturas HD generado en la GPU a partir de las tuyas y packs propios, fuentes HD rediseñadas, saltar escenas, guardado rápido, audio espacial, mando DualShock 2 con vibración y un esquema moderno, teclado y ratón, partidas y emblemas importados de Phobos, un lanzador integrado y un panel de ajustes (F9). La 0.6, del 21 de diciembre, es la sexta versión de prueba en cuatro días. 11 de sus 51 commits llevan a Claude como coautor."
+  en: "Deimos is a native Windows and Linux port of Armored Core 2: Another Age (PS2, US release SLUS-202.49) made by static recompilation on Daniel Gomes Vieira’s ps2-port-engine: the game’s MIPS code is lifted to C++, checked against the original machine code, and compiled into an x86-64 executable, with no emulator. It started from Phobos, the same author’s Armored Core 2 recompilation, and is part of their NEST launcher. The vector unit microcode is compiled ahead of time (with a JIT for unrecorded microcode), and the IOP sound and MPEG-2 video are replaced with native versions. It offers up to 6x resolution (4K), any aspect ratio up to 32:9 with a corner-anchored HUD and widened menus, 60, 120, or 144 fps or unlocked with the simulation kept at 60, HDR, an HD texture pack upscaled on the GPU from your own textures plus custom packs, redesigned HD fonts, cutscene skipping, fast saving, spatial audio, DualShock 2 support with rumble and a modern layout, keyboard and mouse, saves and emblems imported from Phobos, a built-in launcher, and a settings panel (F9). Version 0.6, from December 21, is the sixth preview release in four days. 11 of its 51 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de tu propio disco estadounidense de Armored Core 2: Another Age (SLUS-202.49) en .iso, .chd o .cue/.bin; el lanzador comprueba el SHA-256 del ejecutable. Windows 10 u 11 de 64 bits o Linux x86-64, una GPU con Vulkan 1.1 o posterior y una CPU de 64 bits con SSE4.1 (mejor con AVX2)."
+  en: "An image of your own US Armored Core 2: Another Age disc (SLUS-202.49) as .iso, .chd, or .cue/.bin; the launcher checks the executable’s SHA-256. 64-bit Windows 10 or 11 or x86-64 Linux, a GPU with Vulkan 1.1 or later, and a 64-bit CPU with SSE4.1 (AVX2 recommended)."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - "60fps+"
+  - vulkan
+  - ai-assisted

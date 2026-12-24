@@ -1,0 +1,21 @@
+name: "Midnight Club 3: DUB Edition (victorgbd)"
+games: [midnight-club-3-dub-edition]
+console: xbox
+status: experimental
+repo: victorgbd/MC3-Remix-Recomp
+author: "victorgbd"
+originalDeveloper: "Rockstar San Diego"
+year: 2005
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port no oficial de Midnight Club 3: DUB Edition Remix de la Xbox original como aplicación UWP para Xbox One y Xbox Series en modo desarrollador, que también corre en Windows 10 y 11: el código x86 del juego se recompila de antemano a C++ con Xbox XBE Recomp y se compila como ejecutable x64, con Direct3D 12, XAudio2 y Windows.Gaming.Input. La base de la aplicación, las capas de Direct3D 8 y DirectSound y el empaquetado vienen de su port de Need for Speed: Most Wanted Black Edition, y lo que se sabe del juego, de mc3port. Antes del juego abre un launcher manejable con mando, con explorador de archivos, gráficos, copias de seguridad de las partidas en .zip y diez idiomas. En el juego activa el panorámico de 16:9 del propio juego y formas más anchas (21:9 y 32:9), mantiene redondos el radar y los indicadores, corrige la velocidad para correr a 60 fps o más, y añade campo de visión, FSR 1.0, un panel de ajustes, un indicador de rendimiento y caché de shaders. Según el README, en una Xbox One real y en un PC funcionan los vídeos, los menús y las carreras Arcade (varios minutos en San Diego sin cierres); el modo historia, Tokyo Challenge, el editor de carreras y el juego en red están sin probar, y en Xbox Series también. La 0.1.0, del 19 de diciembre, es una versión preliminar. Licencia GPL-3.0. Su único commit lleva a Claude como coautor."
+  en: "An unofficial port of Midnight Club 3: DUB Edition Remix for the original Xbox as a UWP app for Xbox One and Xbox Series in Developer Mode, which also runs on Windows 10 and 11: the game’s x86 code is recompiled ahead of time to C++ with Xbox XBE Recomp and built as an x64 executable, with Direct3D 12, XAudio2, and Windows.Gaming.Input. The app host, the Direct3D 8 and DirectSound layers, and the packaging come from the author’s Need for Speed: Most Wanted Black Edition port, and what is known about the game itself comes from mc3port. Before the game it opens a controller-driven launcher with a file browser, graphics settings, .zip save backups, and ten languages. In game it turns on the game’s own 16:9 widescreen and wider shapes (21:9 and 32:9), keeps the radar and dials round, fixes the timing so races run at 60 fps or more, and adds field of view, FSR 1.0, a settings panel, a performance overlay, and a shader cache. According to the README, on a real Xbox One and on a PC the movies, menus, and Arcade races work (several minutes in San Diego with no crash); career, Tokyo Challenge, the Race Editor, and networking are untested, and so is the Xbox Series. Version 0.1.0, from December 19, is a pre-release. GPL-3.0 license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Tu propia copia europea de Midnight Club 3: DUB Edition Remix para la Xbox original, como imagen .iso o carpeta del disco extraído. Una Xbox One o Xbox Series en modo desarrollador, o Windows 10 u 11 (instalando antes el certificado .cer de la release y dando a la aplicación acceso a tus archivos)."
+  en: "Your own European copy of Midnight Club 3: DUB Edition Remix for the original Xbox, as an .iso image or an extracted disc folder. An Xbox One or Xbox Series in Developer Mode, or Windows 10 or 11 (installing the release’s .cer certificate first and giving the app access to your files)."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

@@ -1,0 +1,20 @@
+name: "Skylanders: Giants (Giants RT)"
+games: [skylanders-giants]
+console: x360
+status: experimental
+repo: axtrough/giants-rt
+author: "axtrough"
+originalDeveloper: "Toys for Bob"
+year: 2012
+toolchain: ReXGlue
+desc:
+  es: "Giants RT es un port no oficial para Windows de Skylanders: Giants (Xbox 360) por recompilación estática, con un fork del SDK de ReXGlue, y un renderizador nuevo de Direct3D 12 con trazado de rayos que dibuja cada fotograma desde los modelos, texturas y luces del propio juego: sombras del sol, luz del cielo y luz rebotada, lámparas, fuego y cristales que iluminan su entorno, y reflejos en el agua, el metal y las gemas. Ofrece AMD FSR con Ray Regeneration y Frame Generation, Anti-Lag 2, HDR y, en tarjetas de NVIDIA, DLSS con Ray Reconstruction, Frame Generation y Reflex (todavía sin probar en NVIDIA), además de un portal virtual para poner las figuras sin el real, guardado en cualquier punto con capturas y autoguardado cada 5 minutos, y la imagen original para comparar. Las texturas HD y los mapas de materiales opcionales se generan en tu PC a partir de tu disco con dos redes de escalado CC0 que la release ofrece aparte. El instalador construye el juego desde tu disco en unos minutos e instala las herramientas que faltan. Es un trabajo en curso: según el README, el nivel tutorial se revisó a fondo y de los otros 18 solo el comienzo de cada uno; se hizo y probó con una Radeon RX 9070 XT. La v0.1.0 es del 24 de diciembre. Sus últimos 100 commits llevan a Claude como coautor."
+  en: "Giants RT is an unofficial Windows port of Skylanders: Giants (Xbox 360) by static recompilation, with a fork of the ReXGlue SDK, and a new ray-traced Direct3D 12 renderer that draws every frame from the game’s own models, textures, and lights: sun shadows, sky light, and bounced light, lamps, fire, and crystals lighting what’s around them, and reflections in water, metal, and gems. It offers AMD FSR with Ray Regeneration and Frame Generation, Anti-Lag 2, HDR, and, on NVIDIA cards, DLSS with Ray Reconstruction, Frame Generation, and Reflex (not yet tried on NVIDIA), plus a virtual portal for placing figures without the real one, saving anywhere with pictures and an autosave every 5 minutes, and the original picture for comparison. The optional HD textures and material maps are made on your PC from your disc with two CC0 upscaling networks that the release offers separately. The setup builds the game from your disc in a few minutes and installs the missing tools. It is a work in progress: according to the README, the tutorial level has been checked closely and of the other 18 only the start of each; it was made and tested on a Radeon RX 9070 XT. v0.1.0 is from December 24. Its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Xbox 360 de Skylanders: Giants, europeo o norteamericano, como ISO o carpeta; las versiones de Wii, PS3 y otras no sirven. Windows 10 u 11 con unos 30 GB libres para compilar, el modo de desarrollador activado y una tarjeta gráfica con trazado de rayos de DirectX 12."
+  en: "Your own Xbox 360 disc of Skylanders: Giants, European or North American, as an ISO or a folder; the Wii, PS3, and other versions don’t work. Windows 10 or 11 with about 30 GB free for the build, Developer Mode turned on, and a graphics card with DirectX 12 ray tracing."
+tags:
+  - powerpc
+  - action
+  - ray-tracing
+  - ai-assisted

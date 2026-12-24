@@ -89,6 +89,24 @@
   year: 2009
   platforms: [x360]
 
+50-cent-bulletproof:
+  name: "50 Cent: Bulletproof"
+  igdb: 4011
+  year: 2005
+  platforms: [ps2]
+
+a-bugs-life:
+  name: "A Bug's Life"
+  igdb: 2847
+  year: 1998
+  platforms: [ps1]
+
+a-nightmare-on-elm-street:
+  name: A Nightmare on Elm Street
+  igdb: 129595
+  year: 1990
+  platforms: [nes]
+
 abuse:
   name: Abuse
   igdb: 586
@@ -227,6 +245,24 @@ alice-madness-returns:
   year: 2011
   platforms: [pc]
 
+alien-front:
+  name: Alien Front
+  igdb: 206107
+  year: 2004
+  platforms: [mobile]
+
+alien-front-online:
+  name: Alien Front Online
+  igdb: 3711
+  year: 2001
+  platforms: [dreamcast]
+
+alien-nations:
+  name: Alien Nations
+  igdb: 11259
+  year: 1999
+  platforms: [pc]
+
 alien-resurrection:
   name: Alien Resurrection
   igdb: 44995
@@ -244,6 +280,12 @@ aliens-versus-predator:
   igdb: 9979
   year: 1999
   platforms: [pc]
+
+all-pro-football-2k8:
+  name: "All-Pro Football 2K8"
+  igdb: 5481
+  year: 2007
+  platforms: [x360]
 
 alone-in-the-dark:
   name: Alone in the Dark
@@ -268,6 +310,10 @@ alundra:
   igdb: 1175
   year: 1997
   platforms: [ps1]
+
+amaranth-kh:
+  name: "阿曼尼斯开国启示录：革命 (Amaranth KH)"
+  platforms: [dos]
 
 american-mcgees-alice:
   name: "American McGee's Alice"
@@ -335,6 +381,24 @@ ape-escape:
   year: 1999
   platforms: [ps1]
 
+ape-escape-3:
+  name: Ape Escape 3
+  igdb: 6064
+  year: 2005
+  platforms: [ps2]
+
+arabian-fight:
+  name: Arabian Fight
+  igdb: 39362
+  year: 1992
+  platforms: [arcade]
+
+arcade-america:
+  name: Arcade America
+  igdb: 18636
+  year: 1996
+  platforms: [pc]
+
 arctic-thunder:
   name: Arctic Thunder
   igdb: 3703
@@ -353,6 +417,18 @@ armadillo-racing:
   year: 1997
   platforms: [arcade]
 
+armored-core:
+  name: Armored Core
+  igdb: 4144
+  year: 1997
+  platforms: [ps1]
+
+armored-core-2-another-age:
+  name: "Armored Core 2: Another Age"
+  igdb: 46029
+  year: 2001
+  platforms: [ps2]
+
 armored-core-4:
   name: Armored Core 4
   igdb: 5491
@@ -364,6 +440,18 @@ armored-core-for-answer:
   igdb: 5493
   year: 2008
   platforms: [ps3, x360]
+
+armored-core-master-of-arena:
+  name: "Armored Core: Master of Arena"
+  igdb: 19424
+  year: 1999
+  platforms: [ps1]
+
+armored-core-project-phantasma:
+  name: "Armored Core: Project Phantasma"
+  igdb: 19428
+  year: 1997
+  platforms: [ps1]
 
 army-men-sarges-heroes:
   name: "Army Men: Sarge's Heroes"
@@ -413,6 +501,12 @@ asterix-obelix:
   year: 1995
   platforms: [dos, snes]
 
+astonishia-story:
+  name: Astonishia Story
+  igdb: 23001
+  year: 2005
+  platforms: [psp]
+
 astral-chain:
   name: Astral Chain
   igdb: 115283
@@ -454,6 +548,12 @@ atomic-bomberman:
   igdb: 18153
   year: 1997
   platforms: [pc]
+
+atv-offroad-fury-2:
+  name: ATV Offroad Fury 2
+  igdb: 8270
+  year: 2002
+  platforms: [ps2]
 
 automobili-lamborghini:
   name: Automobili Lamborghini
@@ -527,11 +627,23 @@ batman-arkham-city:
   year: 2011
   platforms: [pc]
 
+battalion-wars:
+  name: Battalion Wars
+  igdb: 3797
+  year: 2005
+  platforms: [gamecube]
+
 battle-arena-toshinden:
   name: Battle Arena Toshinden
   igdb: 1413
   year: 1995
   platforms: [ps1]
+
+battle-chopper:
+  name: Battle Chopper
+  igdb: 38542
+  year: 1987
+  platforms: [arcade]
 
 battlefield-1943:
   name: Battlefield 1943
@@ -550,6 +662,12 @@ battletanx-global-assault:
   igdb: 47685
   year: 1999
   platforms: [n64, ps1]
+
+battletech-a-game-of-armored-combat:
+  name: "BattleTech: A Game of Armored Combat"
+  igdb: 19186
+  year: 1994
+  platforms: [megadrive]
 
 battlezone-rise-of-the-black-dogs:
   name: "Battlezone: Rise of the Black Dogs"
@@ -575,6 +693,12 @@ beetle-adventure-racing:
   year: 1999
   platforms: [n64]
 
+ben-10-protector-of-earth:
+  name: "Ben 10: Protector of Earth"
+  igdb: 2799
+  year: 2007
+  platforms: [wii]
+
 ben-10-ultimate-alien-cosmic-destruction:
   name: "Ben 10 Ultimate Alien: Cosmic Destruction"
   igdb: 2807
@@ -586,6 +710,12 @@ betrayal-at-krondor:
   igdb: 2211
   year: 1993
   platforms: [dos]
+
+beyblade-vforce-super-tournament-battle:
+  name: "Beyblade VForce: Super Tournament Battle"
+  igdb: 3807
+  year: 2002
+  platforms: [gamecube]
 
 big-bumpin:
   name: "Big Bumpin'"
@@ -610,6 +740,12 @@ biomenace:
   igdb: 8491
   year: 1993
   platforms: [dos]
+
+bionicle-heroes:
+  name: BIONICLE Heroes
+  igdb: 248509
+  year: 2006
+  platforms: [gamecube]
 
 bioshock:
   name: BioShock
@@ -658,6 +794,12 @@ blast-corps:
   igdb: 3424
   year: 1997
   platforms: [n64]
+
+blasto:
+  name: Blasto
+  igdb: 86213
+  year: 1998
+  platforms: [ps1]
 
 blinx-2-masters-of-time-and-space:
   name: "Blinx 2: Masters of Time and Space"
@@ -725,6 +867,12 @@ body-harvest:
   year: 1998
   platforms: [n64]
 
+bodycount:
+  name: Bodycount
+  igdb: 6924
+  year: 2011
+  platforms: [x360]
+
 bomberman-64:
   name: Bomberman 64
   igdb: 3451
@@ -773,6 +921,12 @@ boss-rally:
   year: 1999
   platforms: [pc]
 
+brain-age:
+  name: "Brain Age: Train Your Brain in Minutes a Day!"
+  igdb: 2712
+  year: 2005
+  platforms: [nds]
+
 brave-fencer-musashi:
   name: Brave Fencer Musashi
   igdb: 1810
@@ -784,6 +938,24 @@ breakdown:
   igdb: 5756
   year: 2004
   platforms: [xbox]
+
+breath-of-fire:
+  name: Breath of Fire
+  igdb: 11617
+  year: 1993
+  platforms: [snes]
+
+breath-of-fire-ii:
+  name: Breath of Fire II
+  igdb: 6337
+  year: 1994
+  platforms: [snes]
+
+breath-of-fire-iv:
+  name: Breath of Fire IV
+  igdb: 1280
+  year: 2000
+  platforms: [ps1]
 
 bubble-bobble:
   name: Bubble Bobble
@@ -851,6 +1023,12 @@ burnout-3-takedown:
   year: 2004
   platforms: [ps2, xbox]
 
+burnout-paradise:
+  name: Burnout Paradise
+  igdb: 620
+  year: 2008
+  platforms: [x360]
+
 burnout-revenge:
   name: Burnout Revenge
   igdb: 2626
@@ -899,6 +1077,12 @@ call-of-duty-3:
   year: 2006
   platforms: [x360]
 
+call-of-duty-classic:
+  name: Call of Duty Classic
+  igdb: 43029
+  year: 2009
+  platforms: [ps3]
+
 call-of-duty-finest-hour:
   name: "Call of Duty: Finest Hour"
   igdb: 3761
@@ -929,11 +1113,35 @@ cannon-fodder-2:
   year: 1994
   platforms: [dos]
 
+capcom-fighting-evolution:
+  name: Capcom Fighting Evolution
+  igdb: 99551
+  year: 2004
+  platforms: [ps2]
+
+capcom-vs-snk-millennium-fight-2000-pro:
+  name: "Capcom vs. SNK: Millennium Fight 2000 Pro"
+  igdb: 45829
+  year: 2001
+  platforms: [arcade, dreamcast]
+
 carmageddon:
   name: Carmageddon
   igdb: 626
   year: 1997
   platforms: [pc]
+
+cars:
+  name: Cars
+  igdb: 3849
+  year: 2006
+  platforms: [gamecube]
+
+castle-crashers:
+  name: Castle Crashers
+  igdb: 3153
+  year: 2008
+  platforms: [x360]
 
 castlevania-64:
   name: Castlevania 64
@@ -965,6 +1173,18 @@ castlevania-harmony-of-despair:
   year: 2010
   platforms: [x360]
 
+castlevania-ii-simons-quest:
+  name: "Castlevania II: Simon's Quest"
+  igdb: 1116
+  year: 1987
+  platforms: [nes]
+
+castlevania-iii-draculas-curse:
+  name: "Castlevania III: Dracula's Curse"
+  igdb: 1119
+  year: 1990
+  platforms: [nes]
+
 castlevania-legacy-of-darkness:
   name: "Castlevania: Legacy of Darkness"
   igdb: 1131
@@ -975,6 +1195,12 @@ castlevania-order-of-ecclesia:
   name: "Castlevania: Order of Ecclesia"
   igdb: 1141
   year: 2008
+  platforms: [nds]
+
+castlevania-portrait-of-ruin:
+  name: "Castlevania: Portrait of Ruin"
+  igdb: 1138
+  year: 2006
   platforms: [nds]
 
 castlevania-rondo-of-blood:
@@ -988,6 +1214,12 @@ castlevania-symphony-of-the-night:
   igdb: 1128
   year: 1997
   platforms: [ps1, x360]
+
+castlevania-the-dracula-x-chronicles:
+  name: "Castlevania: The Dracula X Chronicles"
+  igdb: 21888
+  year: 2007
+  platforms: [psp]
 
 catacomb-3-d:
   name: Catacomb 3-D
@@ -1043,11 +1275,23 @@ chex-quest-3:
   year: 2008
   platforms: [pc]
 
+chicken-run:
+  name: Chicken Run
+  igdb: 6723
+  year: 2000
+  platforms: [ps1]
+
 chinese-paladin-sword-and-fairy:
   name: "Chinese Paladin: Sword and Fairy"
   igdb: 18928
   year: 1995
   platforms: [dos]
+
+chocobo-racing:
+  name: Chocobo Racing
+  igdb: 22896
+  year: 1999
+  platforms: [ps1]
 
 chris-sawyers-locomotion:
   name: "Chris Sawyer's Locomotion"
@@ -1084,6 +1328,12 @@ clayfighter-sculptors-cut:
   igdb: 3461
   year: 1998
   platforms: [n64]
+
+cobra-the-arcade:
+  name: Cobra The Arcade
+  igdb: 303967
+  year: 2005
+  platforms: [ps2]
 
 colin-mcrae-rally-2-0:
   name: Colin McRae Rally 2.0
@@ -1187,6 +1437,12 @@ conkers-bad-fur-day:
   year: 2001
   platforms: [n64]
 
+contra-hard-corps:
+  name: "Contra: Hard Corps"
+  igdb: 20192
+  year: 1994
+  platforms: [megadrive]
+
 contra-iii-the-alien-wars:
   name: "Contra III: The Alien Wars"
   igdb: 6351
@@ -1277,6 +1533,12 @@ crazy-taxi:
   year: 1999
   platforms: [dreamcast, x360]
 
+crimson-gem-saga:
+  name: Crimson Gem Saga
+  igdb: 19640
+  year: 2008
+  platforms: [psp]
+
 crimsonland:
   name: Crimsonland
   igdb: 253323
@@ -1288,6 +1550,12 @@ cro-mag-rally:
   igdb: 92404
   year: 1998
   platforms: [mac]
+
+cross-channel:
+  name: Cross Channel
+  igdb: 78650
+  year: 2003
+  platforms: [pc]
 
 crusader-no-remorse:
   name: "Crusader: No Remorse"
@@ -1313,6 +1581,12 @@ cubis-2:
   year: 2004
   platforms: [other]
 
+custom-robo-arena:
+  name: Custom Robo Arena
+  igdb: 3466
+  year: 2006
+  platforms: [nds]
+
 cyber-commando:
   name: Cyber Commando
   igdb: 63704
@@ -1336,6 +1610,12 @@ d:
   igdb: 4319
   year: 1995
   platforms: [ps1]
+
+d2:
+  name: D2
+  igdb: 36736
+  year: 1999
+  platforms: [dreamcast]
 
 dance-central-3:
   name: Dance Central 3
@@ -1361,6 +1641,12 @@ dark-cloud-2:
   year: 2002
   platforms: [ps2]
 
+dark-seraphim:
+  name: Dark Seraphim
+  igdb: 314614
+  year: 1995
+  platforms: [dos]
+
 darkstalkers-the-night-warriors:
   name: "Darkstalkers: The Night Warriors"
   igdb: 20009
@@ -1384,6 +1670,12 @@ daytona-usa:
   igdb: 17245
   year: 1993
   platforms: [arcade, x360]
+
+dead-block:
+  name: Dead Block
+  igdb: 10170
+  year: 2011
+  platforms: [x360, ps3, pc]
 
 dead-cells:
   name: Dead Cells
@@ -1521,7 +1813,7 @@ desert-strike-return-to-the-gulf:
   name: "Desert Strike: Return to the Gulf"
   igdb: 6798
   year: 1992
-  platforms: [megadrive]
+  platforms: [megadrive, dos]
 
 despiria:
   name: deSPIRIA
@@ -1589,6 +1881,12 @@ diddy-kong-racing:
   year: 1997
   platforms: [n64]
 
+digimon-all-star-rumble:
+  name: "Digimon All-Star Rumble"
+  igdb: 9286
+  year: 2014
+  platforms: [ps3]
+
 digimon-world:
   name: Digimon World
   igdb: 8614
@@ -1637,11 +1935,29 @@ discord-times:
   year: 2004
   platforms: [pc]
 
+discworld:
+  name: Discworld
+  igdb: 8291
+  year: 1995
+  platforms: [dos]
+
+disgaea-3-absence-of-justice:
+  name: "Disgaea 3: Absence of Justice"
+  igdb: 7297
+  year: 2008
+  platforms: [ps3]
+
 disgaea-d2-a-brighter-darkness:
   name: "Disgaea D2: A Brighter Darkness"
   igdb: 7299
   year: 2013
   platforms: [ps3]
+
+disneys-atlantis-the-lost-empire:
+  name: "Disney's Atlantis: The Lost Empire"
+  igdb: 9056
+  year: 2001
+  platforms: [ps1]
 
 disneys-hercules:
   name: "Disney's Hercules"
@@ -1726,6 +2042,12 @@ donkey-kong-country-tropical-freeze:
   igdb: 85576
   year: 2018
   platforms: [switch]
+
+donkey-kong-nes:
+  name: "Donkey Kong (NES)"
+  igdb: 141959
+  year: 1983
+  platforms: [nes]
 
 donpachi:
   name: DonPachi
@@ -1823,6 +2145,12 @@ dragon-age-origins:
   year: 2009
   platforms: [pc, x360]
 
+dragon-ball-fusions:
+  name: Dragon Ball Fusions
+  igdb: 19314
+  year: 2016
+  platforms: [3ds]
+
 dragon-ball-gt-final-bout:
   name: "Dragon Ball GT: Final Bout"
   igdb: 2558
@@ -1846,6 +2174,12 @@ dragon-ball-z-budokai-3:
   igdb: 288870
   year: 2012
   platforms: [x360]
+
+dragon-ball-z-budokai-3-2004:
+  name: "Dragon Ball Z: Budokai 3"
+  igdb: 2566
+  year: 2004
+  platforms: [ps2]
 
 dragon-ball-z-budokai-tenkaichi-2:
   name: "Dragon Ball Z: Budokai Tenkaichi 2"
@@ -1883,6 +2217,18 @@ dragon-ball-z-the-legacy-of-goku-ii:
   year: 2003
   platforms: [gba]
 
+dragon-ball-z-the-legend:
+  name: "Dragon Ball Z: The Legend"
+  igdb: 2579
+  year: 1996
+  platforms: [ps1]
+
+dragon-knight-4:
+  name: Dragon Knight 4
+  igdb: 45959
+  year: 1996
+  platforms: [dos]
+
 dragon-quest-iv-chapters-of-the-chosen:
   name: "Dragon Quest IV: Chapters of the Chosen"
   igdb: 1815
@@ -1895,11 +2241,33 @@ dragon-quest-ix-sentinels-of-the-starry-skies:
   year: 2009
   platforms: [nds]
 
+dragon-quest-v-2004:
+  name: "Dragon Quest V: Tenkuu no Hanayome"
+  igdb: 144540
+  year: 2004
+  platforms: [ps2]
+
+dragon-quest-v-hand-of-the-heavenly-bride:
+  name: "Dragon Quest V: Hand of the Heavenly Bride"
+  igdb: 16585
+  year: 2008
+  platforms: [nds]
+
 dragon-quest-viii-journey-of-the-cursed-king:
   name: "Dragon Quest VIII: Journey of the Cursed King"
   igdb: 1819
   year: 2004
   platforms: [ps2]
+
+dragon-sango:
+  name: "Dragon Sango (龙腾三国)"
+  platforms: [dos]
+
+dragon-warrior-monsters:
+  name: Dragon Warrior Monsters
+  igdb: 24818
+  year: 1998
+  platforms: [gbc]
 
 dragons-crown-pro:
   name: "Dragon's Crown Pro"
@@ -1960,6 +2328,12 @@ duke-nukem-zero-hour:
   igdb: 8503
   year: 1999
   platforms: [n64]
+
+dune:
+  name: Dune
+  igdb: 85
+  year: 1992
+  platforms: [dos]
 
 dune-2000:
   name: Dune 2000
@@ -2039,6 +2413,12 @@ earthbound-beginnings:
   year: 1989
   platforms: [nes]
 
+earthbound-beginnings-remake:
+  name: EarthBound Beginnings Remake
+  igdb: 311014
+  year: 2026
+  platforms: [snes]
+
 earthsiege-2:
   name: Earthsiege 2
   igdb: 11229
@@ -2057,11 +2437,23 @@ earthworm-jim-hd:
   year: 2010
   platforms: [x360]
 
+ehrgeiz-god-bless-the-ring:
+  name: "Ehrgeiz: God Bless the Ring"
+  igdb: 1361
+  year: 1998
+  platforms: [ps1]
+
 einhander:
   name: Einhander
   igdb: 1360
   year: 1997
   platforms: [ps1]
+
+emergency-call-ambulance:
+  name: Emergency Call Ambulance
+  igdb: 39446
+  year: 1999
+  platforms: [arcade]
 
 emperor-battle-for-dune:
   name: "Emperor: Battle for Dune"
@@ -2069,11 +2461,27 @@ emperor-battle-for-dune:
   year: 2001
   platforms: [pc]
 
+emperor-huangdi:
+  name: "Emperor (皇帝)"
+  platforms: [dos]
+
+empire-of-angels-ii:
+  name: Empire of Angels II
+  igdb: 56124
+  year: 1994
+  platforms: [dos]
+
 enchanted-arms:
   name: Enchanted Arms
   igdb: 6988
   year: 2006
   platforms: [x360]
+
+enter-the-matrix:
+  name: Enter the Matrix
+  igdb: 1003
+  year: 2003
+  platforms: [xbox]
 
 espn-nfl-2k5:
   name: ESPN NFL 2K5
@@ -2092,6 +2500,18 @@ eternal-sonata:
   igdb: 6990
   year: 2007
   platforms: [x360]
+
+evil-islands-curse-of-the-lost-soul:
+  name: "Evil Islands: Curse of the Lost Soul"
+  igdb: 13156
+  year: 2000
+  platforms: [pc]
+
+evil-night:
+  name: Evil Night
+  igdb: 94718
+  year: 1998
+  platforms: [m2]
 
 evil-zone:
   name: Evil Zone
@@ -2153,6 +2573,12 @@ f-zero:
   year: 1990
   platforms: [snes]
 
+f-zero-gx:
+  name: "F-Zero GX"
+  igdb: 3492
+  year: 2003
+  platforms: [gamecube]
+
 f-zero-x:
   name: F-Zero X
   igdb: 3489
@@ -2171,6 +2597,12 @@ fable-ii:
   year: 2008
   platforms: [x360]
 
+fairytale-fights:
+  name: Fairytale Fights
+  igdb: 6991
+  year: 2009
+  platforms: [x360]
+
 fallout:
   name: Fallout
   igdb: 13
@@ -2183,6 +2615,12 @@ fallout-2:
   year: 1998
   platforms: [pc]
 
+fallout-4:
+  name: Fallout 4
+  igdb: 9630
+  year: 2015
+  platforms: [pc]
+
 fallout-new-vegas:
   name: "Fallout: New Vegas"
   igdb: 16
@@ -2193,6 +2631,18 @@ fallout-tactics-brotherhood-of-steel:
   name: "Fallout Tactics: Brotherhood of Steel"
   igdb: 17
   year: 2001
+  platforms: [pc]
+
+fantavision:
+  name: FantaVision
+  igdb: 10392
+  year: 2000
+  platforms: [ps2]
+
+far-cry-3:
+  name: Far Cry 3
+  igdb: 529
+  year: 2012
   platforms: [pc]
 
 far-cry-instincts:
@@ -2237,6 +2687,12 @@ fear-effect-2-retro-helix:
   year: 2001
   platforms: [ps1]
 
+fifa-07:
+  name: FIFA 07
+  igdb: 240290
+  year: 2006
+  platforms: [x360]
+
 fifa-09:
   name: FIFA 09
   igdb: 3134
@@ -2265,7 +2721,7 @@ fight-night-round-3:
   name: Fight Night Round 3
   igdb: 5836
   year: 2006
-  platforms: [x360]
+  platforms: [x360, xbox]
 
 fighting-layer:
   name: Fighting Layer
@@ -2290,6 +2746,12 @@ final-fantasy-crystal-chronicles-echoes-of-time:
   igdb: 23016
   year: 2009
   platforms: [nds]
+
+final-fantasy-iv:
+  name: Final Fantasy IV
+  igdb: 16587
+  year: 1991
+  platforms: [snes]
 
 final-fantasy-iv-the-after-years:
   name: "Final Fantasy IV: The After Years"
@@ -2333,6 +2795,12 @@ final-fight:
   year: 1989
   platforms: [arcade]
 
+finding-nemo:
+  name: Finding Nemo
+  igdb: 3781
+  year: 2003
+  platforms: [gamecube]
+
 fire-emblem-fortunes-weave:
   name: "Fire Emblem: Fortune's Weave"
   igdb: 366896
@@ -2363,11 +2831,35 @@ fire-emblem-the-sacred-stones:
   year: 2004
   platforms: [gba]
 
+first-queen-iv-varcia-senki:
+  name: "First Queen IV: Varcia Senki"
+  igdb: 152384
+  year: 1994
+  platforms: [dos]
+
+fist-of-the-north-star-kens-rage-2:
+  name: "Fist of the North Star: Ken's Rage 2"
+  igdb: 5313
+  year: 2012
+  platforms: [x360]
+
 fist-of-the-north-star-lost-paradise:
   name: "Fist of the North Star: Lost Paradise"
   igdb: 55112
   year: 2018
   platforms: [ps4]
+
+flatout:
+  name: FlatOut
+  igdb: 2667
+  year: 2004
+  platforms: [xbox]
+
+flatout-2:
+  name: FlatOut 2
+  igdb: 2668
+  year: 2006
+  platforms: [xbox]
 
 flow:
   name: flOw
@@ -2435,17 +2927,41 @@ freespace-2:
   year: 1999
   platforms: [pc]
 
+friday-the-13th:
+  name: Friday the 13th
+  igdb: 8530
+  year: 1989
+  platforms: [nes]
+
 futurama:
   name: Futurama
   igdb: 5822
   year: 2003
   platforms: [xbox]
 
+future-cop-lapd:
+  name: "Future Cop: L.A.P.D."
+  igdb: 11235
+  year: 1998
+  platforms: [ps1, pc]
+
 galerians:
   name: Galerians
   igdb: 54552
   year: 1999
   platforms: [ps1]
+
+gangstar-west-coast-hustle:
+  name: "Gangstar: West Coast Hustle"
+  igdb: 23263
+  year: 2009
+  platforms: [mobile]
+
+gauntlet-legends:
+  name: Gauntlet Legends
+  igdb: 3501
+  year: 1998
+  platforms: [n64]
 
 gears-of-war:
   name: Gears of War
@@ -2470,6 +2986,18 @@ gears-of-war-judgment:
   igdb: 1319
   year: 2013
   platforms: [x360]
+
+gekido-advance-kintaros-revenge:
+  name: "Gekido Advance: Kintaro's Revenge"
+  igdb: 6418
+  year: 2002
+  platforms: [gba]
+
+gekido-urban-fighters:
+  name: "Gekido: Urban Fighters"
+  igdb: 4128
+  year: 2000
+  platforms: [ps1]
 
 genma-onimusha:
   name: Genma Onimusha
@@ -2501,11 +3029,23 @@ geometry-wars-retro-evolved-2:
   year: 2008
   platforms: [x360]
 
+gex-3-deep-cover-gecko:
+  name: "Gex 3: Deep Cover Gecko"
+  igdb: 3505
+  year: 1999
+  platforms: [ps1, n64]
+
 gex-enter-the-gecko:
   name: "Gex: Enter the Gecko"
   igdb: 3506
   year: 1998
   platforms: [n64]
+
+ghost-in-the-shell:
+  name: Ghost in the Shell
+  igdb: 8336
+  year: 1997
+  platforms: [ps1]
 
 ghosts-n-goblins:
   name: "Ghosts'n Goblins"
@@ -2577,13 +3117,13 @@ god-of-war-chains-of-olympus:
   name: "God of War: Chains of Olympus"
   igdb: 552
   year: 2008
-  platforms: [psp]
+  platforms: [psp, ps3]
 
 god-of-war-ghost-of-sparta:
   name: "God of War: Ghost of Sparta"
   igdb: 550
   year: 2010
-  platforms: [psp]
+  platforms: [psp, ps3]
 
 god-of-war-ii:
   name: God of War II
@@ -2645,6 +3185,18 @@ goldeneye-007-reloaded:
   year: 2011
   platforms: [x360]
 
+goldeneye-rogue-agent:
+  name: "GoldenEye: Rogue Agent"
+  igdb: 1632
+  year: 2004
+  platforms: [xbox]
+
+golgo-13-top-secret-episode:
+  name: "Golgo 13: Top Secret Episode"
+  igdb: 48059
+  year: 1988
+  platforms: [nes]
+
 gothic-ii-night-of-the-raven:
   name: "Gothic II: Night of the Raven"
   igdb: 2481
@@ -2675,6 +3227,12 @@ gran-turismo-5-prologue:
   year: 2007
   platforms: [ps3]
 
+gran-turismo-7:
+  name: Gran Turismo 7
+  igdb: 101006
+  year: 2022
+  platforms: [ps4]
+
 gran-turismo-sport:
   name: Gran Turismo Sport
   igdb: 14363
@@ -2685,7 +3243,7 @@ grand-theft-auto:
   name: Grand Theft Auto
   igdb: 980
   year: 1997
-  platforms: [pc]
+  platforms: [pc, ps1]
 
 grand-theft-auto-chinatown-wars:
   name: "Grand Theft Auto: Chinatown Wars"
@@ -2896,6 +3454,18 @@ heart-of-darkness:
   year: 1998
   platforms: [pc]
 
+heavenly-sword:
+  name: Heavenly Sword
+  igdb: 7318
+  year: 2007
+  platforms: [ps3]
+
+hellboy-the-science-of-evil:
+  name: "Hellboy: The Science of Evil"
+  igdb: 7007
+  year: 2008
+  platforms: [x360]
+
 hellnight:
   name: Hellnight
   igdb: 14160
@@ -2937,6 +3507,28 @@ hexen-ii:
   igdb: 6637
   year: 1997
   platforms: [pc]
+
+hi-octane:
+  name: "Hi-Octane"
+  igdb: 12434
+  year: 1995
+  platforms: [dos]
+
+high-reward:
+  name: "High Reward (高报酬战将)"
+  platforms: [dos]
+
+hillsea-lido:
+  name: Hillsea Lido
+  igdb: 70326
+  year: 1995
+  platforms: [other]
+
+hiouden-ii:
+  name: Hiouden II
+  igdb: 297548
+  year: 1993
+  platforms: [dos]
 
 hitman-blood-money:
   name: "Hitman: Blood Money"
@@ -2980,6 +3572,10 @@ hover:
   year: 1995
   platforms: [pc]
 
+huishi-chuanshuo-mojie-zhi-quan:
+  name: "灰石传说～魔界之泉～"
+  platforms: [dos]
+
 hybrid-heaven:
   name: Hybrid Heaven
   igdb: 3513
@@ -2997,6 +3593,12 @@ hydro-thunder-hurricane:
   igdb: 3704
   year: 2010
   platforms: [x360]
+
+hyper-duel:
+  name: Hyper Duel
+  igdb: 45459
+  year: 1993
+  platforms: [saturn]
 
 hyper-street-fighter-ii:
   name: Hyper Street Fighter II
@@ -3022,6 +3624,18 @@ hyrule-warriors-definitive-edition:
   year: 2018
   platforms: [switch]
 
+ibara:
+  name: Ibara
+  igdb: 44623
+  year: 2005
+  platforms: [arcade]
+
+ibara-kuro-black-label:
+  name: "Ibara Kuro: Black Label"
+  igdb: 91793
+  year: 2006
+  platforms: [arcade]
+
 icewind-dale:
   name: Icewind Dale
   igdb: 753
@@ -3045,6 +3659,12 @@ ico:
   igdb: 7170
   year: 2001
   platforms: [ps2]
+
+image-fight:
+  name: Image Fight
+  igdb: 10452
+  year: 1988
+  platforms: [arcade]
 
 imsa-world-championship-racing:
   name: "IMSA World Championship Racing"
@@ -3213,6 +3833,12 @@ jak-ii:
   year: 2003
   platforms: [ps2]
 
+jaleco-rally-big-run:
+  name: "Jaleco Rally: Big Run - The Supreme 4WD Challenge"
+  igdb: 38169
+  year: 1991
+  platforms: [snes]
+
 james-pond-2-codename-robocod:
   name: "James Pond 2: Codename RoboCod"
   igdb: 4443
@@ -3230,6 +3856,12 @@ jazz-jackrabbit-2:
   igdb: 764
   year: 1998
   platforms: [pc]
+
+jeremy-mcgraths-offroad:
+  name: "Jeremy McGrath's Offroad"
+  igdb: 20828
+  year: 2012
+  platforms: [x360]
 
 jersey-devil:
   name: Jersey Devil
@@ -3255,6 +3887,22 @@ jet-set-radio-future:
   year: 2002
   platforms: [xbox]
 
+jianxia-qingyuan:
+  name: "剑侠情缘"
+  platforms: [dos]
+
+jikkyou-powerful-pro-yakyuu-95:
+  name: "Jikkyou Powerful Pro Yakyuu '95"
+  igdb: 63563
+  year: 1994
+  platforms: [ps1]
+
+joe-montana-ii-sports-talk-football:
+  name: "Joe Montana II: Sports Talk Football"
+  igdb: 19491
+  year: 1991
+  platforms: [megadrive]
+
 jojos-bizarre-adventure-heritage-for-the-future:
   name: "JoJo's Bizarre Adventure: Heritage for the Future"
   igdb: 75962
@@ -3267,6 +3915,12 @@ juiced-2-hot-import-nights:
   year: 2007
   platforms: [x360]
 
+jumanji:
+  name: Jumanji
+  igdb: 70578
+  year: 2006
+  platforms: [ps2]
+
 jump-ultimate-stars:
   name: Jump Ultimate Stars
   igdb: 40263
@@ -3277,13 +3931,19 @@ jungle-strike:
   name: Jungle Strike
   igdb: 4368
   year: 1993
-  platforms: [megadrive, snes]
+  platforms: [megadrive, snes, dos]
 
 kameo-elements-of-power:
   name: "Kameo: Elements of Power"
   igdb: 7029
   year: 2005
   platforms: [x360]
+
+kessen:
+  name: Kessen
+  igdb: 10092
+  year: 2000
+  platforms: [ps2]
 
 kileak-the-dna-imperative:
   name: "Kileak: The DNA Imperative"
@@ -3369,6 +4029,12 @@ kirby-64-the-crystal-shards:
   year: 2000
   platforms: [n64]
 
+kirby-and-the-amazing-mirror:
+  name: "Kirby & the Amazing Mirror"
+  igdb: 3721
+  year: 2004
+  platforms: [gba]
+
 kirby-and-the-forgotten-land:
   name: Kirby and the Forgotten Land
   igdb: 172427
@@ -3386,6 +4052,12 @@ kirbys-epic-yarn:
   igdb: 2184
   year: 2010
   platforms: [wii]
+
+kirbys-extra-epic-yarn:
+  name: "Kirby's Extra Epic Yarn"
+  igdb: 109460
+  year: 2019
+  platforms: [3ds]
 
 kknd:
   name: KKnD
@@ -3459,6 +4131,12 @@ legacy-of-kain-soul-reaver:
   year: 1999
   platforms: [ps1]
 
+legend-of-hero-tonma:
+  name: Legend of Hero Tonma
+  igdb: 10453
+  year: 1989
+  platforms: [arcade]
+
 legend-of-legaia:
   name: Legend of Legaia
   igdb: 13676
@@ -3470,6 +4148,10 @@ legend-of-mana:
   igdb: 14986
   year: 1999
   platforms: [ps1]
+
+legend-of-the-galactic-heroes-iv-ex:
+  name: "Legend of the Galactic Heroes IV EX (银河英雄传说 IV EX)"
+  platforms: [dos]
 
 legendary-wings:
   name: Legendary Wings
@@ -3488,6 +4170,12 @@ lego-dimensions:
   igdb: 11077
   year: 2015
   platforms: [x360, ps4]
+
+lego-harry-potter-years-1-4:
+  name: "LEGO Harry Potter: Years 1-4"
+  igdb: 237596
+  year: 2010
+  platforms: [psp, nds]
 
 lego-island:
   name: LEGO Island
@@ -3513,9 +4201,21 @@ lego-star-wars-iii-the-clone-wars:
   year: 2011
   platforms: [wii]
 
+linda-cube-again:
+  name: "Linda³ Again"
+  igdb: 65761
+  year: 1997
+  platforms: [ps1]
+
 link-the-faces-of-evil:
   name: "Link: The Faces of Evil"
   igdb: 8532
+  year: 1993
+  platforms: [other]
+
+lionheart:
+  name: Lionheart
+  igdb: 73452
   year: 1993
   platforms: [other]
 
@@ -3531,17 +4231,33 @@ littlebigplanet-3:
   year: 2014
   platforms: [ps4]
 
+littlebigplanet-karting:
+  name: LittleBigPlanet Karting
+  igdb: 8186
+  year: 2012
+  platforms: [ps3]
+
 lollipop-chainsaw:
   name: Lollipop Chainsaw
   igdb: 1284
   year: 2012
   platforms: [x360]
 
+london-seirei-tanteidan:
+  name: London Seirei Tanteidan
+  igdb: 62874
+  year: 1999
+  platforms: [ps1]
+
 looney-tunes-b-ball:
   name: Looney Tunes B-Ball
   igdb: 42585
   year: 1995
   platforms: [snes]
+
+lords-of-ancient-kingdom:
+  name: "Lords of Ancient Kingdom (古文明霸王传)"
+  platforms: [dos]
 
 lost:
   name: Lost
@@ -3565,6 +4281,12 @@ loveplus:
   year: 2010
   platforms: [nds]
 
+lucky-and-wild:
+  name: "Lucky & Wild"
+  igdb: 13898
+  year: 1992
+  platforms: [arcade]
+
 lufia-ii-rise-of-the-sinistrals:
   name: "Lufia II: Rise of the Sinistrals"
   igdb: 1178
@@ -3576,6 +4298,12 @@ luigis-mansion:
   igdb: 2485
   year: 2001
   platforms: [gamecube]
+
+lunatic-dawn-ii:
+  name: Lunatic Dawn II
+  igdb: 66182
+  year: 1994
+  platforms: [dos]
 
 madden-football-64:
   name: Madden Football 64
@@ -3589,11 +4317,21 @@ madden-nfl-08:
   year: 2007
   platforms: [x360]
 
+madden-nfl-94:
+  name: "Madden NFL '94"
+  igdb: 4381
+  year: 1993
+  platforms: [megadrive]
+
 magic-ball-2:
   name: Magic Ball 2
   igdb: 54374
   year: 2005
   platforms: [pc]
+
+magic-dynasty:
+  name: "Magic Dynasty (风雪江山)"
+  platforms: [dos]
 
 magical-tetris-challenge:
   name: Magical Tetris Challenge
@@ -3606,6 +4344,18 @@ magiczna-kula-papatki:
   igdb: 398702
   year: 2006
   platforms: [pc]
+
+malicious-fallen:
+  name: Malicious Fallen
+  igdb: 26499
+  year: 2017
+  platforms: [ps4]
+
+manhunt:
+  name: Manhunt
+  igdb: 1971
+  year: 2003
+  platforms: [xbox]
 
 marathon:
   name: Marathon
@@ -3625,11 +4375,29 @@ marathon-infinity:
   year: 1996
   platforms: [mac]
 
+marc-eckos-getting-up:
+  name: "Marc Ecko's Getting Up: Contents Under Pressure"
+  igdb: 5909
+  year: 2006
+  platforms: [xbox]
+
 mario-and-luigi-brothership:
   name: "Mario & Luigi: Brothership"
   igdb: 306137
   year: 2024
   platforms: [switch]
+
+mario-and-luigi-superstar-saga-bowsers-minions:
+  name: "Mario & Luigi: Superstar Saga + Bowser's Minions"
+  igdb: 37151
+  year: 2017
+  platforms: [3ds]
+
+mario-and-sonic-at-the-london-2012-olympic-games:
+  name: "Mario & Sonic at the London 2012 Olympic Games"
+  igdb: 2708
+  year: 2011
+  platforms: [wii]
 
 mario-kart-64:
   name: Mario Kart 64
@@ -3726,6 +4494,12 @@ mario-party-6:
   igdb: 2333
   year: 2004
   platforms: [gamecube]
+
+mario-rabbids-kingdom-battle:
+  name: "Mario + Rabbids Kingdom Battle"
+  igdb: 28414
+  year: 2017
+  platforms: [switch]
 
 mario-strikers-charged:
   name: Mario Strikers Charged
@@ -3990,6 +4764,12 @@ metal-slug:
   year: 1996
   platforms: [neogeo]
 
+metal-slug-3d:
+  name: Metal Slug 3D
+  igdb: 44687
+  year: 2006
+  platforms: [ps2]
+
 metal-slug-x:
   name: Metal Slug X
   igdb: 191478
@@ -4180,6 +4960,10 @@ mobile-suit-gundam-wing-endless-duel:
   year: 1996
   platforms: [snes]
 
+mojie-zhi-quan-waizhuan:
+  name: "魔界之泉 外传 ～动乱的魔都～"
+  platforms: [dos]
+
 mojo:
   name: "MOJO!"
   igdb: 5931
@@ -4238,7 +5022,7 @@ mortal-kombat-4:
   name: Mortal Kombat 4
   igdb: 1622
   year: 1997
-  platforms: [ps1]
+  platforms: [ps1, pc]
 
 mortal-kombat-armageddon:
   name: "Mortal Kombat: Armageddon"
@@ -4258,11 +5042,23 @@ mortal-kombat-deception:
   year: 2004
   platforms: [xbox]
 
+mortal-kombat-gold:
+  name: Mortal Kombat Gold
+  igdb: 45155
+  year: 1999
+  platforms: [dreamcast]
+
 mortal-kombat-shaolin-monks:
   name: "Mortal Kombat: Shaolin Monks"
   igdb: 1614
   year: 2005
   platforms: [xbox]
+
+mortal-kombat-special-forces:
+  name: "Mortal Kombat: Special Forces"
+  igdb: 1623
+  year: 2000
+  platforms: [ps1]
 
 mortal-kombat-trilogy:
   name: Mortal Kombat Trilogy
@@ -4282,6 +5078,12 @@ mother-3:
   year: 2006
   platforms: [gba]
 
+motogp-08:
+  name: MotoGP 08
+  igdb: 5022
+  year: 2008
+  platforms: [ps2]
+
 mr-boom:
   name: Mr.Boom
   year: 1997
@@ -4298,6 +5100,18 @@ mutant-rampage-bodyslam:
   igdb: 45912
   year: 1994
   platforms: [other]
+
+mx-superfly:
+  name: MX Superfly
+  igdb: 4024
+  year: 2002
+  platforms: [xbox]
+
+mx-unleashed:
+  name: MX Unleashed
+  igdb: 5939
+  year: 2004
+  platforms: [xbox]
 
 mystical-ninja-starring-goemon:
   name: Mystical Ninja Starring Goemon
@@ -4317,11 +5131,27 @@ nam:
   year: 1998
   platforms: [dos]
 
+namco-x-capcom:
+  name: Namco x Capcom
+  igdb: 11595
+  year: 2005
+  platforms: [ps2]
+
+nana-eiyuu-monogatari-ii:
+  name: "七英雄物語 II"
+  platforms: [dos]
+
 nanacacrash:
   name: "NANACA†CRASH!!"
   igdb: 139012
   year: 2005
   platforms: [other]
+
+nano-assault-neo-x:
+  name: "Nano Assault Neo-X"
+  igdb: 52606
+  year: 2014
+  platforms: [ps4]
 
 nanosaur:
   name: Nanosaur
@@ -4395,6 +5225,12 @@ naughty-bear-panic-in-paradise:
   year: 2012
   platforms: [x360]
 
+nba-2k20:
+  name: NBA 2K20
+  igdb: 114285
+  year: 2019
+  platforms: [mobile]
+
 nba-hangtime:
   name: NBA Hangtime
   igdb: 3550
@@ -4424,6 +5260,12 @@ nba-unrivaled:
   igdb: 47428
   year: 2009
   platforms: [x360]
+
+ncaa-football-2004:
+  name: NCAA Football 2004
+  igdb: 5956
+  year: 2003
+  platforms: [xbox]
 
 need-for-speed-carbon:
   name: "Need for Speed: Carbon"
@@ -4491,6 +5333,12 @@ neo-drift-out-new-technology:
   year: 1996
   platforms: [neogeo]
 
+network-q-rac-rally-championship:
+  name: Network Q RAC Rally Championship
+  igdb: 50310
+  year: 1996
+  platforms: [dos]
+
 neverwinter-nights:
   name: Neverwinter Nights
   igdb: 216
@@ -4533,6 +5381,12 @@ new-super-mario-bros-u:
   year: 2012
   platforms: [wiiu]
 
+new-super-mario-bros-u-deluxe:
+  name: New Super Mario Bros. U Deluxe
+  igdb: 109457
+  year: 2019
+  platforms: [switch]
+
 new-super-mario-bros-wii:
   name: New Super Mario Bros. Wii
   igdb: 2178
@@ -4549,6 +5403,12 @@ nfl-head-coach-09:
   name: NFL Head Coach 09
   igdb: 7117
   year: 2008
+  platforms: [x360]
+
+nhl-2k10:
+  name: NHL 2K10
+  igdb: 5069
+  year: 2009
   platforms: [x360]
 
 nhl-2k8:
@@ -4575,6 +5435,12 @@ night-warriors-darkstalkers-revenge:
   year: 1995
   platforms: [arcade]
 
+ninja-baseball-bat-man:
+  name: Ninja Baseball Bat Man
+  igdb: 11124
+  year: 1993
+  platforms: [arcade]
+
 ninja-gaiden-black:
   name: Ninja Gaiden Black
   igdb: 18735
@@ -4587,17 +5453,35 @@ ninja-gaiden-ii:
   year: 2008
   platforms: [x360]
 
+ninja-spirit:
+  name: Ninja Spirit
+  igdb: 6819
+  year: 1988
+  platforms: [arcade]
+
 nintendo-puzzle-collection:
   name: Nintendo Puzzle Collection
   igdb: 4049
   year: 2003
   platforms: [gamecube]
 
+nintendogs-best-friends:
+  name: "Nintendogs: Best Friends"
+  igdb: 47727
+  year: 2005
+  platforms: [nds]
+
 no-one-can-stop-mr-domino:
   name: No One Can Stop Mr. Domino
   igdb: 4107
   year: 1998
   platforms: [ps1]
+
+nobunagas-ambition-tenshouki:
+  name: "Nobunaga's Ambition: Tenshouki"
+  igdb: 44402
+  year: 1994
+  platforms: [dos]
 
 nox:
   name: Nox
@@ -4641,11 +5525,35 @@ ogre-battle-64-person-of-lordly-caliber:
   year: 1999
   platforms: [n64]
 
+okami-hd:
+  name: "Ōkami HD"
+  igdb: 20744
+  year: 2012
+  platforms: [pc]
+
 one-must-fall-2097:
   name: One Must Fall 2097
   igdb: 14429
   year: 1994
   platforms: [dos]
+
+one-piece-unlimited-cruise-1:
+  name: "One Piece: Unlimited Cruise 1 - The Treasure Beneath the Waves"
+  igdb: 21123
+  year: 2008
+  platforms: [wii]
+
+one-piece-unlimited-cruise-2:
+  name: "One Piece: Unlimited Cruise 2 - Awakening of a Hero"
+  igdb: 21117
+  year: 2009
+  platforms: [wii]
+
+onechanbara-z-kagura:
+  name: "Onechanbara Z: Kagura"
+  igdb: 65700
+  year: 2012
+  platforms: [x360]
 
 otto-matic:
   name: Otto Matic
@@ -4701,6 +5609,12 @@ pac-man-championship-edition:
   year: 2007
   platforms: [x360]
 
+pacific-rim:
+  name: Pacific Rim
+  igdb: 3763
+  year: 2013
+  platforms: [x360]
+
 pandoras-tower:
   name: "Pandora's Tower"
   igdb: 5090
@@ -4724,6 +5638,12 @@ paper-mario:
   igdb: 3340
   year: 2000
   platforms: [n64]
+
+paper-mario-color-splash:
+  name: "Paper Mario: Color Splash"
+  igdb: 18169
+  year: 2016
+  platforms: [wiiu]
 
 paper-mario-the-thousand-year-door:
   name: "Paper Mario: The Thousand-Year Door"
@@ -4754,6 +5674,12 @@ parasite-eve-ii:
   igdb: 7358
   year: 1999
   platforms: [ps1]
+
+peggle:
+  name: Peggle
+  igdb: 3751
+  year: 2007
+  platforms: [pc, psp]
 
 pepsiman:
   name: Pepsiman
@@ -4809,11 +5735,23 @@ pilotwings-64:
   year: 1996
   platforms: [n64]
 
+pink-sweets-ibara-sorekara:
+  name: "Pink Sweets: Ibara Sorekara"
+  igdb: 66444
+  year: 2006
+  platforms: [arcade]
+
 pirates-of-the-caribbean-at-worlds-end:
   name: "Pirates of the Caribbean: At World's End"
   igdb: 5100
   year: 2007
   platforms: [x360]
+
+pitfall-the-lost-expedition:
+  name: "Pitfall: The Lost Expedition"
+  igdb: 4070
+  year: 2004
+  platforms: [xbox]
 
 planescape-torment:
   name: "Planescape: Torment"
@@ -4868,6 +5806,12 @@ pokemon-brilliant-diamond:
   igdb: 144051
   year: 2021
   platforms: [switch]
+
+pokemon-channel:
+  name: "Pokémon Channel"
+  igdb: 2643
+  year: 2003
+  platforms: [gamecube]
 
 pokemon-colosseum:
   name: Pokémon Colosseum
@@ -5007,6 +5951,12 @@ pokemon-stadium:
   year: 1999
   platforms: [n64]
 
+pokemon-stadium-2:
+  name: "Pokémon Stadium 2"
+  igdb: 2290
+  year: 2000
+  platforms: [n64]
+
 pokemon-sword:
   name: Pokémon Sword
   igdb: 37382
@@ -5043,11 +5993,23 @@ pokepark-wii-pikachus-adventure:
   year: 2009
   platforms: [wii]
 
+porsche-challenge:
+  name: Porsche Challenge
+  igdb: 45023
+  year: 1997
+  platforms: [ps1]
+
 portal-2:
   name: Portal 2
   igdb: 72
   year: 2011
   platforms: [pc]
+
+power-rangers-dino-thunder:
+  name: "Power Rangers: Dino Thunder"
+  igdb: 3289
+  year: 2004
+  platforms: [gamecube]
 
 powerslave:
   name: PowerSlave
@@ -5066,6 +6028,12 @@ prince-of-persia-2008:
   igdb: 2438
   year: 2008
   platforms: [pc]
+
+prince-of-persia-classic:
+  name: Prince of Persia Classic
+  igdb: 21797
+  year: 2007
+  platforms: [x360]
 
 prince-of-persia-the-sands-of-time:
   name: "Prince of Persia: The Sands of Time"
@@ -5097,6 +6065,12 @@ project-gotham-racing-4:
   year: 2007
   platforms: [x360]
 
+project-justice:
+  name: Project Justice
+  igdb: 13096
+  year: 2000
+  platforms: [dreamcast]
+
 prop-cycle:
   name: Prop Cycle
   igdb: 40395
@@ -5125,7 +6099,7 @@ quake:
   name: Quake
   igdb: 333
   year: 1996
-  platforms: [dos, pc]
+  platforms: [dos, pc, saturn]
 
 quake-4:
   name: Quake 4
@@ -5163,6 +6137,12 @@ quake-mission-pack-no-2-dissolution-of-eternity:
   year: 1997
   platforms: [pc]
 
+quantum-redshift:
+  name: Quantum Redshift
+  igdb: 5996
+  year: 2002
+  platforms: [xbox]
+
 quest-64:
   name: Quest 64
   igdb: 3580
@@ -5175,11 +6155,35 @@ r-racing-evolution:
   year: 2003
   platforms: [ps2]
 
+r-type:
+  name: "R-Type"
+  igdb: 6840
+  year: 1987
+  platforms: [arcade]
+
+r-type-ii:
+  name: "R-Type II"
+  igdb: 6854
+  year: 1989
+  platforms: [arcade]
+
+r-type-leo:
+  name: "R-Type Leo"
+  igdb: 6855
+  year: 1992
+  platforms: [arcade]
+
 race-driver-grid:
   name: "Race Driver: GRID"
   igdb: 2159
   year: 2008
   platforms: [pc]
+
+radiant-historia:
+  name: Radiant Historia
+  igdb: 6516
+  year: 2010
+  platforms: [nds]
 
 radix-beyond-the-void:
   name: "Radix: Beyond the Void"
@@ -5313,6 +6317,12 @@ rekkr:
   year: 2018
   platforms: [pc]
 
+rengoku-ii:
+  name: "Rengoku II: The Stairway to H.E.A.V.E.N."
+  igdb: 24185
+  year: 2006
+  platforms: [psp]
+
 resident-evil:
   name: Resident Evil
   igdb: 380192
@@ -5323,7 +6333,7 @@ resident-evil-2:
   name: Resident Evil 2
   igdb: 880
   year: 1998
-  platforms: [pc]
+  platforms: [pc, ps1]
 
 resident-evil-3-nemesis:
   name: "Resident Evil 3: Nemesis"
@@ -5335,13 +6345,19 @@ resident-evil-4:
   name: Resident Evil 4
   igdb: 974
   year: 2005
-  platforms: [gamecube]
+  platforms: [gamecube, ps2]
 
 resident-evil-code-veronica-x:
   name: "Resident Evil Code: Veronica X"
   igdb: 24369
   year: 2001
   platforms: [ps2, ps3, x360]
+
+resident-evil-degeneration:
+  name: "Resident Evil: Degeneration"
+  igdb: 25817
+  year: 2008
+  platforms: [mobile]
 
 resident-evil-gaiden:
   name: Resident Evil Gaiden
@@ -5373,6 +6389,12 @@ resistance-2:
   year: 2008
   platforms: [ps3]
 
+resistance-burning-skies:
+  name: "Resistance: Burning Skies"
+  igdb: 19907
+  year: 2012
+  platforms: [vita]
+
 resistance-fall-of-man:
   name: "Resistance: Fall of Man"
   igdb: 1278
@@ -5397,6 +6419,12 @@ revelations-persona:
   year: 1996
   platforms: [ps1]
 
+revenant:
+  name: Revenant
+  igdb: 26630
+  year: 1999
+  platforms: [pc]
+
 rez-hd:
   name: Rez HD
   igdb: 84308
@@ -5414,6 +6442,18 @@ rhythm-heaven-fever:
   igdb: 5122
   year: 2011
   platforms: [wii]
+
+richman-2:
+  name: Richman 2
+  igdb: 125446
+  year: 1993
+  platforms: [dos]
+
+richman-3:
+  name: Richman 3
+  igdb: 125447
+  year: 1996
+  platforms: [dos]
 
 ridge-racer:
   name: Ridge Racer
@@ -5523,6 +6563,18 @@ rollercoaster-tycoon-2:
   year: 2002
   platforms: [pc]
 
+romance-of-the-three-kingdoms-iii:
+  name: "Romance of the Three Kingdoms III: Dragon of Destiny"
+  igdb: 5431
+  year: 1992
+  platforms: [dos]
+
+romance-of-the-three-kingdoms-iv-with-power-up-kit:
+  name: Romance of the Three Kingdoms IV with Power Up Kit
+  igdb: 91114
+  year: 1994
+  platforms: [dos]
+
 rugrats-adventure-game:
   name: Rugrats Adventure Game
   igdb: 8089
@@ -5540,6 +6592,12 @@ rumble-roses-xx:
   igdb: 7167
   year: 2006
   platforms: [x360]
+
+run-and-gun-2:
+  name: Run and Gun 2
+  igdb: 60698
+  year: 1996
+  platforms: [arcade]
 
 rush-2-extreme-racing-usa:
   name: "Rush 2: Extreme Racing USA"
@@ -5559,6 +6617,12 @@ sakura-wars:
   year: 2019
   platforms: [ps4]
 
+samurai-shodown-64-warriors-rage:
+  name: "Samurai Shodown 64: Warriors Rage"
+  igdb: 19991
+  year: 1998
+  platforms: [arcade]
+
 samurai-shodown-warriors-rage:
   name: "Samurai Shodown: Warriors Rage"
   igdb: 45053
@@ -5577,6 +6641,12 @@ san-francisco-rush-the-rock:
   year: 1997
   platforms: [arcade]
 
+sangokushi-eiketsuden:
+  name: Sangokushi Eiketsuden
+  igdb: 55809
+  year: 1995
+  platforms: [dos]
+
 saru-get-you-saru-saru-daisakusen:
   name: "Saru Get You: Saru Saru Daisakusen"
   igdb: 79069
@@ -5588,6 +6658,12 @@ saw-ii-flesh-and-blood:
   igdb: 7177
   year: 2010
   platforms: [x360]
+
+scooby-doo-classic-creep-capers:
+  name: "Scooby-Doo! Classic Creep Capers"
+  igdb: 2858
+  year: 2000
+  platforms: [n64]
 
 scooby-doo-night-of-100-frights:
   name: "Scooby-Doo! Night of 100 Frights"
@@ -5601,11 +6677,35 @@ scooby-doo-unmasked:
   year: 2005
   platforms: [gamecube]
 
+screamer:
+  name: Screamer
+  igdb: 7140
+  year: 1995
+  platforms: [dos]
+
+screamer-2:
+  name: Screamer 2
+  igdb: 7141
+  year: 1996
+  platforms: [dos]
+
 scud-race:
   name: Scud Race
   igdb: 39476
   year: 1997
   platforms: [arcade]
+
+seaman:
+  name: Seaman
+  igdb: 9130
+  year: 1999
+  platforms: [dreamcast]
+
+sega-bass-fishing:
+  name: Sega Bass Fishing
+  igdb: 5147
+  year: 1997
+  platforms: [dreamcast]
 
 sega-gt-online:
   name: Sega GT Online
@@ -5630,6 +6730,12 @@ sega-superstars-tennis:
   igdb: 47367
   year: 2008
   platforms: [x360]
+
+sega-touring-car-championship:
+  name: Sega Touring Car Championship
+  igdb: 39795
+  year: 1996
+  platforms: [saturn]
 
 segasonic-the-hedgehog:
   name: SegaSonic the Hedgehog
@@ -5678,6 +6784,18 @@ sexy-parodius:
   igdb: 39485
   year: 1996
   platforms: [ps1]
+
+shadow-of-memories:
+  name: Shadow of Memories
+  igdb: 208716
+  year: 2001
+  platforms: [xbox]
+
+shadow-of-rome:
+  name: Shadow of Rome
+  igdb: 14406
+  year: 2005
+  platforms: [ps2]
 
 shadow-of-the-colossus:
   name: Shadow of the Colossus
@@ -5757,6 +6875,12 @@ shovel-knight:
   year: 2014
   platforms: [vita]
 
+shrek-superslam:
+  name: Shrek SuperSlam
+  igdb: 10628
+  year: 2005
+  platforms: [ps2]
+
 shuusou-gyoku:
   name: Shuusou Gyoku
   igdb: 123608
@@ -5817,6 +6941,12 @@ silent-hill-downpour:
   year: 2012
   platforms: [x360]
 
+silent-hill-shattered-memories:
+  name: "Silent Hill: Shattered Memories"
+  igdb: 486
+  year: 2009
+  platforms: [ps2]
+
 simcity:
   name: SimCity
   igdb: 180001
@@ -5834,6 +6964,12 @@ simcity-2000-special-edition:
   igdb: 46631
   year: 1995
   platforms: [pc]
+
+simearth-the-living-planet:
+  name: "SimEarth: The Living Planet"
+  igdb: 5438
+  year: 1990
+  platforms: [dos]
 
 simfarm:
   name: SimFarm
@@ -5876,6 +7012,12 @@ skies-of-arcadia-legends:
   igdb: 4152
   year: 2002
   platforms: [gamecube]
+
+sky-odyssey:
+  name: Sky Odyssey
+  igdb: 43662
+  year: 2000
+  platforms: [ps2]
 
 skylanders-giants:
   name: "Skylanders: Giants"
@@ -5924,6 +7066,12 @@ skyroads:
   igdb: 19235
   year: 1993
   platforms: [dos]
+
+slave-zero:
+  name: Slave Zero
+  igdb: 8341
+  year: 1999
+  platforms: [pc, dreamcast]
 
 sly-2-band-of-thieves:
   name: "Sly 2: Band of Thieves"
@@ -6039,6 +7187,12 @@ sonic-blast:
   year: 1996
   platforms: [gamegear]
 
+sonic-boom-rise-of-lyric:
+  name: "Sonic Boom: Rise of Lyric"
+  igdb: 5322
+  year: 2014
+  platforms: [wiiu]
+
 sonic-cd:
   name: Sonic CD
   igdb: 5452
@@ -6074,6 +7228,12 @@ sonic-generations:
   igdb: 506
   year: 2011
   platforms: [pc]
+
+sonic-generations-3ds:
+  name: "Sonic Generations (3DS)"
+  igdb: 128798
+  year: 2011
+  platforms: [3ds]
 
 sonic-mania:
   name: Sonic Mania
@@ -6135,6 +7295,12 @@ sonic-unleashed:
   year: 2008
   platforms: [x360]
 
+sonic-unleashed-mobile:
+  name: "Sonic Unleashed (J2ME)"
+  igdb: 133943
+  year: 2009
+  platforms: [mobile]
+
 sopwith:
   name: Sopwith
   igdb: 24424
@@ -6152,6 +7318,12 @@ soul-sacrifice-delta:
   igdb: 6061
   year: 2014
   platforms: [vita]
+
+soulbringer:
+  name: Soulbringer
+  igdb: 9281
+  year: 2000
+  platforms: [pc]
 
 soulcalibur:
   name: Soulcalibur
@@ -6213,11 +7385,29 @@ space-station-silicon-valley:
   year: 1998
   platforms: [n64]
 
+spartan-total-warrior:
+  name: "Spartan: Total Warrior"
+  igdb: 439
+  year: 2005
+  platforms: [xbox]
+
+spawn-in-the-demons-hand:
+  name: "Spawn: In the Demon's Hand"
+  igdb: 4358
+  year: 2000
+  platforms: [dreamcast]
+
 spear-of-destiny:
   name: Spear of Destiny
   igdb: 6633
   year: 1992
   platforms: [dos]
+
+spectral-force-3:
+  name: Spectral Force 3
+  igdb: 21339
+  year: 2006
+  platforms: [x360]
 
 speed-haste:
   name: Speed Haste
@@ -6290,6 +7480,12 @@ spongebob-squarepants-battle-for-bikini-bottom:
   year: 2003
   platforms: [gamecube]
 
+spyhunter-nowhere-to-run:
+  name: "SpyHunter: Nowhere to Run"
+  igdb: 6155
+  year: 2006
+  platforms: [xbox]
+
 spyro-the-dragon:
   name: Spyro the Dragon
   igdb: 1576
@@ -6349,6 +7545,12 @@ star-ocean-integrity-and-faithlessness:
   igdb: 11213
   year: 2016
   platforms: [ps4]
+
+star-ocean-till-the-end-of-time:
+  name: "Star Ocean: Till the End of Time"
+  igdb: 11212
+  year: 2003
+  platforms: [ps2]
 
 star-trek-voyager-elite-force:
   name: "Star Trek: Voyager - Elite Force"
@@ -6428,6 +7630,12 @@ star-wars-knights-of-the-old-republic-ii-the-sith-lords:
   year: 2004
   platforms: [pc]
 
+star-wars-lethal-alliance:
+  name: "Star Wars: Lethal Alliance"
+  igdb: 23116
+  year: 2006
+  platforms: [psp]
+
 star-wars-masters-of-teras-kasi:
   name: "Star Wars: Masters of Teräs Käsi"
   igdb: 18044
@@ -6445,6 +7653,24 @@ star-wars-shadows-of-the-empire:
   igdb: 164
   year: 1996
   platforms: [n64, pc]
+
+star-wars-the-clone-wars-lightsaber-duels:
+  name: "Star Wars: The Clone Wars - Lightsaber Duels"
+  igdb: 5194
+  year: 2008
+  platforms: [wii]
+
+star-wars-the-force-unleashed-ii-wii:
+  name: "Star Wars: The Force Unleashed II (Wii)"
+  igdb: 324523
+  year: 2010
+  platforms: [wii]
+
+star-wars-the-force-unleashed-psp:
+  name: "Star Wars: The Force Unleashed (PSP)"
+  igdb: 399295
+  year: 2008
+  platforms: [psp]
 
 star-wars-tie-fighter:
   name: "Star Wars: TIE Fighter"
@@ -6494,10 +7720,21 @@ starcraft-64:
   year: 2000
   platforms: [n64]
 
+stardom:
+  name: "Stardom (明星志愿)"
+  igdb: 371625
+  platforms: [dos]
+
 starlancer:
   name: StarLancer
   igdb: 11230
   year: 2000
+  platforms: [pc]
+
+startopia:
+  name: StarTopia
+  igdb: 8471
+  year: 2001
   platforms: [pc]
 
 steel-battalion:
@@ -6650,6 +7887,14 @@ supaplex:
   year: 1991
   platforms: [dos]
 
+super-2-fuchou-moshen:
+  name: "Super 2 (超时空英雄传说 2 复仇魔神)"
+  platforms: [dos]
+
+super-2-sp-beifang-mishi:
+  name: "Super 2 SP (超时空英雄传说 2 外传 北方密使)"
+  platforms: [dos]
+
 super-3-d-noahs-ark:
   name: "Super 3-D Noah's Ark"
   igdb: 11168
@@ -6668,6 +7913,10 @@ super-bomberman-5:
   year: 1997
   platforms: [snes]
 
+super-chaoshikong-yingxiong-chuanshuo:
+  name: "Super (超时空英雄传说)"
+  platforms: [dos]
+
 super-gem-fighter-mini-mix:
   name: Super Gem Fighter Mini Mix
   igdb: 39314
@@ -6685,6 +7934,11 @@ super-kirby-clash:
   igdb: 122229
   year: 2019
   platforms: [switch]
+
+super-kof:
+  name: Super Kof
+  year: 1991
+  platforms: [dos]
 
 super-mario-3d-world-bowsers-fury:
   name: "Super Mario 3D World + Bowser's Fury"
@@ -6762,13 +8016,13 @@ super-mario-galaxy:
   name: Super Mario Galaxy
   igdb: 1077
   year: 2007
-  platforms: [wii]
+  platforms: [wii, switch]
 
 super-mario-galaxy-2:
   name: Super Mario Galaxy 2
   igdb: 1078
   year: 2010
-  platforms: [wii]
+  platforms: [wii, switch]
 
 super-mario-kart:
   name: Super Mario Kart
@@ -6792,6 +8046,12 @@ super-mario-odyssey:
   name: Super Mario Odyssey
   igdb: 26758
   year: 2017
+  platforms: [switch]
+
+super-mario-party-jamboree:
+  name: Super Mario Party Jamboree
+  igdb: 306148
+  year: 2024
   platforms: [switch]
 
 super-mario-rpg-legend-of-the-seven-stars:
@@ -6823,6 +8083,12 @@ super-metroid:
   igdb: 1103
   year: 1994
   platforms: [snes]
+
+super-naruto-clash-of-ninja-4:
+  name: "Super Naruto: Clash of Ninja 4"
+  igdb: 249292
+  year: 2020
+  platforms: [gamecube]
 
 super-paper-mario:
   name: Super Paper Mario
@@ -6914,6 +8180,18 @@ superman-64:
   year: 1999
   platforms: [n64]
 
+sword-of-the-berserk-guts-rage:
+  name: "Sword of the Berserk: Guts' Rage"
+  igdb: 28840
+  year: 1999
+  platforms: [dreamcast]
+
+syberia-remastered:
+  name: "Syberia: Remastered"
+  igdb: 344050
+  year: 2025
+  platforms: [pc]
+
 syndicate-wars:
   name: Syndicate Wars
   igdb: 51
@@ -6937,6 +8215,42 @@ system-shock:
   igdb: 23
   year: 1994
   platforms: [dos]
+
+taikou-risshiden:
+  name: Taikou Risshiden
+  igdb: 37798
+  year: 1992
+  platforms: [dos]
+
+tales-of-phantasia:
+  name: Tales of Phantasia
+  igdb: 1200
+  year: 1995
+  platforms: [snes, ps1, gba, psp]
+
+tales-of-symphonia:
+  name: Tales of Symphonia
+  igdb: 1204
+  year: 2003
+  platforms: [gamecube]
+
+tales-of-the-abyss:
+  name: Tales of the Abyss
+  igdb: 1207
+  year: 2005
+  platforms: [ps2]
+
+tales-of-xillia-2:
+  name: Tales of Xillia 2
+  igdb: 1213
+  year: 2012
+  platforms: [ps3]
+
+tarzan:
+  name: "Disney's Tarzan"
+  igdb: 10662
+  year: 1999
+  platforms: [ps1]
 
 team-fortress-classic:
   name: Team Fortress Classic
@@ -6962,6 +8276,12 @@ tekken-3:
   year: 1998
   platforms: [ps1]
 
+tekken-5:
+  name: Tekken 5
+  igdb: 1246
+  year: 2005
+  platforms: [ps2]
+
 tekken-5-dark-resurrection:
   name: "Tekken 5: Dark Resurrection"
   igdb: 1234
@@ -6986,6 +8306,12 @@ tekwar:
   year: 1995
   platforms: [dos]
 
+tenchu-shadow-assassins:
+  name: "Tenchu: Shadow Assassins"
+  igdb: 5216
+  year: 2008
+  platforms: [psp]
+
 tenchu-stealth-assassins:
   name: "Tenchu: Stealth Assassins"
   igdb: 4113
@@ -6997,6 +8323,12 @@ tenchu-z:
   igdb: 7213
   year: 2006
   platforms: [x360]
+
+terranigma:
+  name: Terranigma
+  igdb: 9633
+  year: 1995
+  platforms: [snes]
 
 terraria:
   name: Terraria
@@ -7033,6 +8365,12 @@ tetris:
   igdb: 86490
   year: 1989
   platforms: [gb]
+
+tetris-the-grand-master-ace:
+  name: Tetris The Grand Master Ace
+  igdb: 25025
+  year: 2005
+  platforms: [x360]
 
 tetrisphere:
   name: Tetrisphere
@@ -7154,11 +8492,29 @@ the-legend-of-dragoon:
   year: 1999
   platforms: [ps1]
 
+the-legend-of-heroes-iii-shiroki-majo:
+  name: "The Legend of Heroes III: Shiroki Majo"
+  igdb: 105413
+  year: 1994
+  platforms: [dos]
+
+the-legend-of-heroes-iv-akai-shizuku:
+  name: "The Legend of Heroes IV: Akai Shizuku"
+  igdb: 240542
+  year: 1996
+  platforms: [dos]
+
 the-legend-of-zelda:
   name: The Legend of Zelda
   igdb: 1022
   year: 1986
   platforms: [nes]
+
+the-legend-of-zelda-a-link-between-worlds:
+  name: "The Legend of Zelda: A Link Between Worlds"
+  igdb: 2909
+  year: 2013
+  platforms: [3ds]
 
 the-legend-of-zelda-a-link-to-the-past:
   name: "The Legend of Zelda: A Link to the Past"
@@ -7316,6 +8672,10 @@ the-lost-world-jurassic-park:
   year: 1997
   platforms: [arcade]
 
+the-millionaire-of-3-kingdoms-ii:
+  name: "The Millionaire of 3 Kingdoms II (富甲天下2)"
+  platforms: [dos]
+
 the-need-for-speed:
   name: The Need for Speed
   igdb: 90
@@ -7333,6 +8693,16 @@ the-punisher-1993:
   igdb: 19768
   year: 1993
   platforms: [arcade]
+
+the-punisher-2005:
+  name: "The Punisher (2005)"
+  igdb: 18294
+  year: 2005
+  platforms: [xbox]
+
+the-sarac-project:
+  name: The SARAC Project
+  platforms: [pc]
 
 the-settlers:
   name: The Settlers
@@ -7357,6 +8727,12 @@ the-settlers-iv:
   igdb: 3697
   year: 2001
   platforms: [pc]
+
+the-seven-deadly-sins-knights-of-britannia:
+  name: "The Seven Deadly Sins: Knights of Britannia"
+  igdb: 41058
+  year: 2018
+  platforms: [ps4]
 
 the-simpsons-arcade-game:
   name: The Simpsons Arcade Game
@@ -7417,6 +8793,10 @@ the-spongebob-squarepants-movie:
   igdb: 2767
   year: 2004
   platforms: [gamecube]
+
+the-supreme-corporation:
+  name: "The Supreme Corporation (世纪末商业革命)"
+  platforms: [dos]
 
 the-temple-of-elemental-evil:
   name: The Temple of Elemental Evil
@@ -7489,6 +8869,16 @@ thrill-drive-2:
   igdb: 65914
   year: 2001
   platforms: [arcade]
+
+thunder-force-v:
+  name: Thunder Force V
+  igdb: 22021
+  year: 1997
+  platforms: [saturn]
+
+tianqing-zhuan:
+  name: "天晴傳"
+  platforms: [dos]
 
 tim-burtons-the-nightmare-before-christmas-oogies-revenge:
   name: "Tim Burton's The Nightmare Before Christmas: Oogie's Revenge"
@@ -7602,6 +8992,18 @@ tom-clancys-ghost-recon-2-summit-strike:
   name: "Tom Clancy's Ghost Recon 2: Summit Strike"
   igdb: 1299
   year: 2005
+  platforms: [xbox]
+
+tom-clancys-rainbow-six-3:
+  name: "Tom Clancy's Rainbow Six 3"
+  igdb: 9891
+  year: 2003
+  platforms: [xbox]
+
+tom-clancys-rainbow-six-3-black-arrow:
+  name: "Tom Clancy's Rainbow Six 3: Black Arrow"
+  igdb: 47321
+  year: 2004
   platforms: [xbox]
 
 tom-clancys-splinter-cell-double-agent:
@@ -7772,17 +9174,35 @@ touhou-yousei-gensoukyou-lotus-land-story:
   year: 1998
   platforms: [pc98]
 
+tourist-trophy:
+  name: Tourist Trophy
+  igdb: 8213
+  year: 2006
+  platforms: [ps2]
+
 toy-story-2-buzz-lightyear-to-the-rescue:
   name: "Toy Story 2: Buzz Lightyear to the Rescue"
   igdb: 3619
   year: 1999
   platforms: [n64]
 
+trag-mission-of-mercy:
+  name: "T.R.A.G.: Mission of Mercy"
+  igdb: 76599
+  year: 1998
+  platforms: [ps1]
+
 transformers-2004:
   name: Transformers
   igdb: 18361
   year: 2004
   platforms: [ps2]
+
+transformers-dark-of-the-moon:
+  name: "Transformers: Dark of the Moon"
+  igdb: 5243
+  year: 2011
+  platforms: [x360]
 
 transport-tycoon-deluxe:
   name: Transport Tycoon Deluxe
@@ -7802,11 +9222,27 @@ tribal-trouble:
   year: 2004
   platforms: [pc]
 
+true-love:
+  name: True Love
+  igdb: 76455
+  year: 1995
+  platforms: [pc]
+
 tsumu-light:
   name: Tsumu Light
   igdb: 122545
   year: 1999
   platforms: [ps1]
+
+tun-town:
+  name: Tun Town
+  igdb: 68866
+  year: 1998
+  platforms: [dos]
+
+tunshi-tiandi-2:
+  name: "吞食天地2"
+  platforms: [dos]
 
 turok-2-seeds-of-evil:
   name: "Turok 2: Seeds of Evil"
@@ -7837,6 +9273,12 @@ twisted-metal-2:
   igdb: 4696
   year: 1996
   platforms: [ps1]
+
+twisted-metal-2012:
+  name: "Twisted Metal (2012)"
+  igdb: 5416
+  year: 2012
+  platforms: [ps3]
 
 twisted-metal-4:
   name: Twisted Metal 4
@@ -7933,6 +9375,12 @@ uncharted-the-nathan-drake-collection:
   year: 2015
   platforms: [ps4]
 
+uncharted-waters-new-horizons:
+  name: "Uncharted Waters: New Horizons"
+  igdb: 38412
+  year: 1993
+  platforms: [dos]
+
 unicorn-overlord:
   name: Unicorn Overlord
   igdb: 68353
@@ -7951,6 +9399,12 @@ unit-13:
   year: 2012
   platforms: [vita]
 
+universal-warrior:
+  name: Universal Warrior
+  igdb: 70115
+  year: 1993
+  platforms: [other]
+
 uno:
   name: UNO
   igdb: 20524
@@ -7962,6 +9416,12 @@ unreal:
   igdb: 273
   year: 1998
   platforms: [pc]
+
+unreal-championship-2-the-liandri-conflict:
+  name: "Unreal Championship 2: The Liandri Conflict"
+  igdb: 6221
+  year: 2005
+  platforms: [xbox]
 
 unreal-tournament:
   name: Unreal Tournament
@@ -7999,6 +9459,12 @@ urban-strike:
   year: 1994
   platforms: [megadrive]
 
+v-rally-3-gba:
+  name: "V-Rally 3 (GBA)"
+  igdb: 243024
+  year: 2002
+  platforms: [gba]
+
 vagrant-story:
   name: Vagrant Story
   igdb: 2216
@@ -8035,6 +9501,12 @@ vampire-savior-the-lord-of-vampire:
   year: 1997
   platforms: [arcade]
 
+vancouver-2010:
+  name: Vancouver 2010
+  igdb: 2709
+  year: 2010
+  platforms: [pc, ps3, x360]
+
 vandal-hearts:
   name: Vandal Hearts
   igdb: 5561
@@ -8046,6 +9518,12 @@ vangers:
   igdb: 8830
   year: 1998
   platforms: [pc]
+
+vexx:
+  name: Vexx
+  igdb: 4079
+  year: 2003
+  platforms: [xbox]
 
 vigilante-8-arcade:
   name: Vigilante 8 Arcade
@@ -8299,6 +9777,10 @@ witchaven-ii-blood-vengeance:
   year: 1996
   platforms: [dos]
 
+wo-long-zhuan:
+  name: "Wo Long Zhuan (臥龍傳)"
+  platforms: [dos]
+
 wolfenstein-3d:
   name: Wolfenstein 3D
   igdb: 262516
@@ -8341,6 +9823,12 @@ wrc-rally-evolved:
   year: 2005
   platforms: [ps2]
 
+wtf-work-time-fun:
+  name: "WTF: Work Time Fun"
+  igdb: 42853
+  year: 2005
+  platforms: [psp]
+
 ww2-gi:
   name: WW2 GI
   igdb: 2533
@@ -8376,6 +9864,18 @@ wwe-all-stars:
   igdb: 5296
   year: 2011
   platforms: [x360]
+
+wwe-raw-2:
+  name: WWE Raw 2
+  igdb: 6249
+  year: 2003
+  platforms: [xbox]
+
+wwe-smackdown-here-comes-the-pain:
+  name: "WWE SmackDown! Here Comes the Pain"
+  igdb: 6442
+  year: 2003
+  platforms: [ps2]
 
 wwe-smackdown-vs-raw-2007:
   name: WWE SmackDown vs. Raw 2007
@@ -8479,6 +9979,36 @@ xenogears:
   year: 1998
   platforms: [ps1]
 
+xenon-2-megablast:
+  name: "Xenon 2: Megablast"
+  igdb: 12236
+  year: 1989
+  platforms: [other]
+
+xiake-yingxiong-zhuan-3:
+  name: "侠客英雄传3"
+  platforms: [dos]
+
+xixiao-chunqiu:
+  name: "嬉笑春秋"
+  platforms: [dos]
+
+xuan-yuan-sword-2:
+  name: "Xuan-Yuan Sword 2"
+  igdb: 100097
+  year: 1994
+  platforms: [dos]
+
+xuan-yuan-sword-dance-of-the-maple-leaves:
+  name: "Xuan-Yuan Sword: Dance of the Maple Leaves"
+  igdb: 78056
+  year: 1995
+  platforms: [dos]
+
+xuanyuan-shengzhan-lu:
+  name: "轩辕圣战录"
+  platforms: [dos]
+
 yakuza-dead-souls:
   name: "Yakuza: Dead Souls"
   igdb: 7489
@@ -8545,6 +10075,18 @@ yu-gi-oh-forbidden-memories:
   year: 1999
   platforms: [ps1]
 
+yu-yu-hakusho:
+  name: Yu Yu Hakusho
+  igdb: 138085
+  year: 1993
+  platforms: [snes]
+
+zangeki-no-reginleiv:
+  name: Zangeki no Reginleiv
+  igdb: 22965
+  year: 2010
+  platforms: [wii]
+
 zelda-ii-the-adventure-of-link:
   name: "Zelda II: The Adventure of Link"
   igdb: 1025
@@ -8580,3 +10122,9 @@ zone-of-the-enders:
   igdb: 1472
   year: 2001
   platforms: [ps2]
+
+zool-2:
+  name: Zool 2
+  igdb: 12238
+  year: 1993
+  platforms: [other, dos]

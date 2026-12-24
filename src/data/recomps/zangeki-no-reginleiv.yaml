@@ -1,0 +1,20 @@
+name: "Zangeki no Reginleiv (ReSlashed)"
+games: [zangeki-no-reginleiv]
+console: wii
+status: playable
+repo: LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed
+author: "LUCKYnWILD"
+originalDeveloper: "Sandlot"
+year: 2010
+toolchain: wii-recomp
+desc:
+  es: "Zangeki no Reginleiv: ReSlashed es una recompilación estática para Windows del juego de Wii de Sandlot (conocido en inglés por la traducción de fans Blades of Reginleiv), hecha sobre wii-recomp: el programa PowerPC se traduce de antemano a C desde tu disco y corre sobre un modelo nativo de la consola con gráficos en Vulkan; lo que la traducción no encontró pasa por un intérprete y se anota para compilarlo en la siguiente construcción. Se juegan las misiones con mando, con teclado y ratón y con un Wiimote de verdad a través de una Mayflash DolphinBar (con MotionPlus, Nunchuk, puntero, vibración y altavoz), y las grandes batallas, como la misión 33, mantienen 60 FPS con pequeñas caídas. Añade resolución de 480p a 4K con filtro anisotrópico y suavizado de bordes, un cursor y unos tajos de espada pensados para el stick y el ratón, salto con A o con la barra espaciadora, apuntado por giroscopio con mandos de PlayStation y Switch, un menú de ajustes dentro del juego, trucos Gecko y Ocarina integrados (apagados al empezar) y la importación de tus partidas de una Wii o de Dolphin. Falta el modo en línea. El juego se construye en tu equipo: el compilador (clang de MSYS2, unos 1,5 GB) se baja solo, y el resultado es una carpeta que puedes mover a cualquier sitio. La 0.5.0 es del 24 de diciembre."
+  en: "Zangeki no Reginleiv: ReSlashed is a static recompilation for Windows of Sandlot’s Wii game (known in English through the Blades of Reginleiv fan translation), built on wii-recomp: the PowerPC program is translated to C ahead of time from your disc and runs on a native model of the console with Vulkan graphics; code the translation didn’t find goes through an interpreter and is noted so the next build compiles it. The missions play with a gamepad, with keyboard and mouse, and with a real Wii Remote through a Mayflash DolphinBar (with MotionPlus, Nunchuk, pointer, rumble, and speaker), and the big battles, such as mission 33, hold 60 FPS with small dips. It adds 480p to 4K resolution with anisotropic filtering and edge smoothing, a cursor and sword slashes worked out for a stick and the mouse, a jump on A or the space bar, gyro aiming with PlayStation and Switch controllers, an in-game settings menu, built-in Gecko and Ocarina cheats (off to start with), and importing your saves from a Wii or Dolphin. Online mode is missing. The game is built on your PC: the compiler (MSYS2’s clang, about 1.5 GB) downloads by itself, and the result is a folder you can move anywhere. Version 0.5.0 is from December 24."
+requirements:
+  es: "Tu propia imagen del disco japonés de Zangeki no Reginleiv (RZNJ01) en .iso, .rvz o .wbfs; también sirve con la traducción de fans al inglés. Windows 10 u 11 de 64 bits, un procesador con AVX2, una gráfica con Vulkan 1.1, Python 3 (el script lo instala si falta) y unos 25 GB libres durante la construcción. Para el Wiimote, una Mayflash DolphinBar (W010)."
+  en: "Your own image of the Japanese Zangeki no Reginleiv disc (RZNJ01) as .iso, .rvz, or .wbfs; the English fan translation works too. 64-bit Windows 10 or 11, an AVX2 processor, a Vulkan 1.1 GPU, Python 3 (the script installs it if missing), and about 25 GB free while building. For the Wii Remote, a Mayflash DolphinBar (W010)."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - vulkan

@@ -1,0 +1,23 @@
+name: "The Punisher"
+games: [the-punisher-2005]
+console: xbox
+status: playable
+repo: erikomis/punisher-recomp
+author: "erikomis"
+originalDeveloper: "Volition"
+year: 2005
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo de The Punisher (Xbox original, versión estadounidense) por recompilación estática con xboxrecomp: el código x86 del juego se traduce a C y se compila en tu equipo a partir de tu disco, sin emulador. Hay versiones para macOS con Apple Silicon (Metal), Windows x64 y Android ARM64 (Vulkan), que comparten la misma capa del chip gráfico NV2A. Se juega la primera misión: arranque, películas de introducción, menús y perfiles, escenas con el motor del juego y el primer nivel, con movimiento, cámara, disparos, HUD, sonido y controles; los niveles siguientes todavía no se han jugado. Va a 60 fps en 1080p en un M4 Pro y a 60 fps en el juego en una tableta Android, con resolución interna de 480p a 4K, MSAA, SMAA opcional, filtrado anisótropo 16x y pantalla panorámica experimental. Trae una traducción al portugués de Brasil (menús, tablas de texto y subtítulos) que se genera a partir de tu disco, mods como carpetas superpuestas a los archivos del disco y un instalador gráfico para macOS y Windows; en Windows, la primera instalación baja un MSYS2 propio de unos 1,5 GB. Los mandos funcionan por SDL2, pero no se han probado con mandos reales. La v0.3.1 es del 24 de diciembre. Licencia MIT."
+  en: "A native port of The Punisher (original Xbox, US release) by static recompilation with xboxrecomp: the game’s x86 code is translated to C and compiled on your computer from your disc, with no emulator. There are builds for Apple silicon macOS (Metal), Windows x64, and Android ARM64 (Vulkan), sharing the same NV2A graphics front end. The first mission is playable: boot, intro movies, menus and profiles, in-engine cutscenes, and the first level, with movement, camera, shooting, HUD, audio, and input; later levels haven’t been played yet. It runs at 60 fps at 1080p on an M4 Pro and at 60 fps in gameplay on an Android tablet, with 480p to 4K internal resolution, MSAA, optional SMAA, 16x anisotropic filtering, and experimental widescreen. It includes a Brazilian Portuguese translation (menus, text tables, and subtitles) built from your disc, mods as folders laid over the disc’s files, and a graphical installer for macOS and Windows; on Windows, the first setup downloads its own MSYS2 of about 1.5 GB. Controllers work through SDL2 but haven’t been tested on real hardware. v0.3.1 is from December 24. MIT license."
+requirements:
+  es: "Tu propio The Punisher estadounidense para la Xbox original (ID de título 54510018), como imagen de disco (XISO o volcado completo) o carpeta con sus archivos. Un Mac con Apple Silicon (Command Line Tools y Homebrew), Windows x64 con Vulkan (unos 7 GB en total) o Android 12 o posterior (arm64)."
+  en: "Your own US The Punisher for the original Xbox (title ID 54510018), as a disc image (XISO or full dump) or a folder with its files. An Apple silicon Mac (Command Line Tools and Homebrew), Windows x64 with Vulkan (about 7 GB in total), or Android 12 or later (arm64)."
+tags:
+  - x86
+  - action
+  - 60fps+
+  - metal
+  - vulkan
+  - mods
+  - build-android

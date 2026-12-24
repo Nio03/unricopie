@@ -1,0 +1,21 @@
+name: "Syberia: Remastered"
+games: [syberia-remastered]
+console: pc
+status: playable
+repo: VictorMarcinschi/syberia-remastered-native-macos
+author: "VictorMarcinschi"
+originalDeveloper: "Microids Studio Paris"
+year: 2025
+desc:
+  es: "Port nativo para Mac con Apple silicon de Syberia: Remastered, con gráficos Metal y sin Wine, CrossOver, Whisky, Parallels ni Rosetta. Parte de la versión de Windows del juego en GOG (Unity 2022.3 con IL2CPP y HDRP): recompila de antemano el código x86-64 del juego a C y lo compila para arm64, lo ejecuta sobre el reproductor de Unity para macOS arm64, traduce todos los shaders de Direct3D 11 a Metal (teselación incluida) y cambia los complementos exclusivos de Windows por sus versiones de Mac (FMOD) o por sustitutos. La aplicación, Syberia Native, construye el juego la primera vez que la abres, en unos 40 a 60 minutos, y desde entonces lo arranca; la descarga no lleva nada del juego. Según el README el juego se puede jugar: funcionan los gráficos, el sonido, los vídeos y las partidas guardadas, y abre en pantalla completa nativa de macOS. Algunas zonas con profundidad de campo pueden emborronar una franja pequeña de la imagen, y las funciones de GOG Galaxy (logros, partidas en la nube y la capa) no están disponibles. La v0.3.0 es del 23 de diciembre. Licencia MIT. Sus 15 commits llevan a Claude como coautor."
+  en: "A native Apple silicon Mac port of Syberia: Remastered, with Metal graphics and without Wine, CrossOver, Whisky, Parallels, or Rosetta. It starts from the game’s Windows release on GOG (Unity 2022.3 with IL2CPP and HDRP): it recompiles the game’s x86-64 code ahead of time to C and builds it for arm64, runs it on Unity’s own macOS arm64 player, translates every Direct3D 11 shader to Metal (tessellation included), and swaps the Windows-only plugins for their Mac builds (FMOD) or for shims. The app, Syberia Native, builds the game the first time you open it, in about 40 to 60 minutes, and starts it from then on; the download contains nothing from the game. According to the README, the game is playable: graphics, sound, video, and saves work, and it opens in native macOS fullscreen. A few depth-of-field areas can blur a small strip of the picture, and GOG Galaxy features (achievements, cloud saves, and the overlay) aren’t available. v0.3.0 is from December 23. MIT license. All 15 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu copia de Windows de Syberia: Remastered de GOG (el instalador sin conexión o el juego instalado). Un Mac con Apple silicon y macOS 14 Sonoma o posterior, las herramientas de línea de comandos de Xcode, Unity 2022.3.62f2 con Mac Build Support (IL2CPP), que la aplicación puede descargar, FMOD Engine 2.02.21 para Mac (gratis, con registro en fmod.com) y unos 40 GB libres durante la instalación (19 GB al terminar)."
+  en: "Your Windows copy of Syberia: Remastered from GOG (the offline installer or the installed game). An Apple silicon Mac with macOS 14 Sonoma or later, the Xcode command line tools, Unity 2022.3.62f2 with Mac Build Support (IL2CPP), which the app can download, FMOD Engine 2.02.21 for Mac (free, with sign-in at fmod.com), and about 40 GB free during setup (19 GB when done)."
+tags:
+  - x86
+  - static-recomp
+  - metal
+  - unity
+  - adventure
+  - ai-assisted

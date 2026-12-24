@@ -1,0 +1,19 @@
+name: "Castle Crashers"
+games: [castle-crashers]
+console: x360
+status: playable
+repo: nvd123-YT/CastleCrashersXBLA-Recomp
+author: "nvd123-YT"
+originalDeveloper: "The Behemoth"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "Recompilación nativa no oficial de Castle Crashers de Xbox Live Arcade (título 584108B7) para Windows, macOS y Linux, hecha con el SDK de ReXGlue: el código PowerPC se recompila de antemano a C++ y corre nativo, sin emulador ni intérprete. El repositorio incluye el código C++ que genera ReXGlue a partir del default.xex del juego, sin recursos, para que la integración continua pueda compilar las tres plataformas sin los archivos del juego. Las descargas traen todas las librerías necesarias (ReXGlue, SDL3, Vulkan y MoltenVK) y monta directamente el paquete LIVE original o una carpeta extraída. Escala el dibujo de 1x a 8x (2x por defecto), con modos de vídeo hasta 4K, FXAA y filtrado anisótropo 8x, juega con teclado y mando a la vez, tiene un menú de pausa con editor de teclas y caché de shaders, y presenta tu paquete con todas las licencias, así que no se aplican las restricciones de la versión de prueba. Los estados guardados y el multijugador en línea entre recompilaciones están en sus planes. La v1.1.0 es del 16 de diciembre. El repositorio no tiene licencia."
+  en: "An unofficial native recompilation of the Xbox Live Arcade Castle Crashers (title 584108B7) for Windows, macOS, and Linux, made with the ReXGlue SDK: the PowerPC code is recompiled ahead of time to C++ and runs natively, with no emulator or interpreter. The repository includes the C++ code that ReXGlue generates from the game’s default.xex, without assets, so continuous integration can build all three platforms without the game files. The downloads bundle every library needed (ReXGlue, SDL3, Vulkan, and MoltenVK), and it mounts the original LIVE package directly or an extracted folder. It scales rendering from 1x to 8x (2x by default), with video modes up to 4K, FXAA, and 8x anisotropic filtering, plays with keyboard and controller at the same time, has a pause menu with a key editor and a shader cache, and reports your package with every license bit, so the trial restrictions don’t apply. Save states and online multiplayer between recompilations are planned. Version 1.1.0 is from December 16. The repository has no license."
+requirements:
+  es: "Tu propio Castle Crashers de Xbox 360 (título 584108B7): el paquete LIVE original, el archivo sin extensión de Content/584108B7/000D0000/ (se verificó el mundial de 146.616.320 bytes, SHA-256 ed7b65a8de5a70fabd311df4e542cf21adad9a75ac568b5f0a8c404c31d41e74), o una carpeta extraída con el default.xex. Windows x86-64, macOS con Apple Silicon o Linux x86-64 o ARM64."
+  en: "Your own Xbox 360 Castle Crashers (title 584108B7): the original LIVE package, the extensionless file from Content/584108B7/000D0000/ (the 146,616,320-byte World package, SHA-256 ed7b65a8de5a70fabd311df4e542cf21adad9a75ac568b5f0a8c404c31d41e74, was verified), or an extracted folder with default.xex. x86-64 Windows, Apple silicon macOS, or x86-64 or ARM64 Linux."
+tags:
+  - powerpc
+  - action
+  - multiplayer

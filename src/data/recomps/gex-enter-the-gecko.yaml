@@ -1,0 +1,19 @@
+name: "Gex 64: Enter the Gecko / Gex 3: Deep Cover Gecko (Gex: The Media Dimension Collection)"
+games: [gex-enter-the-gecko, gex-3-deep-cover-gecko]
+console: n64
+status: experimental
+repo: Vorlain/Gex-Media-Dimension-PC-Recomp
+author: "Vorlain"
+year: 1998
+toolchain: N64AutoRecomp
+desc:
+  es: "Recompilaciones estáticas para Windows de las versiones de N64 de Gex 64: Enter the Gecko (NX2E) y Gex 3: Deep Cover Gecko (NX3E), hechas con N64AutoRecomp, un recompilador propio incluido en el repositorio que analiza la ROM, traduce el código VR4300 a C++ y lo enlaza con un entorno propio. Trae un renderizador por hardware en Direct3D 11 (el repositorio incluye también el plugin gráfico GLideN64), el filtrado de tres puntos de la N64, resolución interna de 1x a 3x, panorámico sin estirar o 4:3, guardado en Controller Pak con cuatro bancos, vibración en mandos XInput y teclas para cambiar todo durante la partida; los mandos de PlayStation y Nintendo están implementados pero no probados con hardware real. Un lanzador común deja elegir resolución, escala, suavizado y formato. Desde la v1.0.6, del 18 de diciembre, la release trae ya compilados NX2E_Recomp.exe y NX3E_Recomp.exe, que piden tu ROM al ejecutarse; si compilas desde el código, el lanzador recompila tu ROM a C++ y la compila. El README no dice hasta dónde se puede jugar. El repositorio no tiene licencia."
+  en: "Static recompilations for Windows of the N64 versions of Gex 64: Enter the Gecko (NX2E) and Gex 3: Deep Cover Gecko (NX3E), made with N64AutoRecomp, a recompiler of its own included in the repository that analyzes the ROM, translates the VR4300 code into C++, and links it with its own runtime. It has a Direct3D 11 hardware renderer (the repository also ships the GLideN64 graphics plugin), N64 three-point texture filtering, 1x to 3x internal resolution, unstretched widescreen or 4:3, Controller Pak saves with four banks, XInput rumble, and hotkeys to change all of it while playing; PlayStation and Nintendo controllers are implemented but not tested on real hardware. A shared launcher lets you pick the resolution, scale, smoothing, and aspect ratio. Since v1.0.6, from December 18, the release ships prebuilt NX2E_Recomp.exe and NX3E_Recomp.exe, which ask for your ROM when they run; if you build from source, the launcher recompiles your ROM into C++ and compiles it. The README doesn’t say how far the games can be played. The repository has no license."
+requirements:
+  es: "Tus propias ROM de Gex 64: Enter the Gecko (NX2E) y/o Gex 3: Deep Cover Gecko (NX3E) en .z64, .n64 o .v64. Windows 10 u 11; para compilar, Visual Studio 2022 con las herramientas de C++ y CMake."
+  en: "Your own ROMs of Gex 64: Enter the Gecko (NX2E) and/or Gex 3: Deep Cover Gecko (NX3E), as .z64, .n64, or .v64. Windows 10 or 11; to build, Visual Studio 2022 with the C++ tools and CMake."
+tags:
+  - mips
+  - static-recomp
+  - platformer
+  - widescreen

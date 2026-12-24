@@ -1,0 +1,24 @@
+name: "Hi-Octane"
+games: [hi-octane]
+category: native-layer
+console: dos
+status: playable
+repo: framerateuk/hioctane-recomp
+author: "framerateuk"
+forkOf:
+  label: "Rick-Barber/ScreamerRally-Recomp"
+  url: https://github.com/Rick-Barber/ScreamerRally-Recomp
+originalDeveloper: "Bullfrog Productions"
+year: 1995
+desc:
+  es: "Hi-Octane (Bullfrog Productions, 1995) corriendo de forma nativa en Windows 10 y 11 y en la Steam Deck, sin DOSBox ni emulador. A pesar del nombre no es una recompilación: el programa original de DOS de 32 bits se carga sin cambios y corre en tu procesador, mientras que DOS, DOS/4GW y los temporizadores del PC están reimplementados en Rust. Es una bifurcación de ScreamerRally-Recomp con un perfil propio, porque el motor de Hi-Octane no tiene nada en común con el de Screamer. La primera vez instala el juego por ti a partir de la imagen de tu CD y del parche oficial de Bullfrog. Un renderizador moderno de Direct3D 11 dibuja en alta resolución la pista, las naves (con los modelos del propio juego), los sprites y las sombras, con pantalla panorámica Hor+, el HUD repartido por los bordes, hasta el triple de distancia de dibujado y 60 fps con fotogramas intermedios; como el original no tenía reloj y corría tan rápido como el PC, aquí va a 22 pasos por segundo (ajustable de 15 a 30). Conserva la música FM de Sound Blaster, los efectos y la película de introducción, admite mandos XInput y teclado, y ofrece sombreadores CRT y el dibujo por software original a 640×480. Los menús son las imágenes de 640×480 del juego, con bandas negras en pantallas anchas, y el juego en red del original no funciona. En la Steam Deck funciona con Proton 11. La 0.2.0 es del 22 de diciembre. El README dice que se hizo con Claude Code."
+  en: "Hi-Octane (Bullfrog Productions, 1995) running natively on Windows 10 and 11 and the Steam Deck, with no DOSBox or emulator. Despite the name, it isn’t a recompilation: the original 32-bit DOS program is loaded unchanged and runs on your processor, while DOS, DOS/4GW, and the PC’s timers are reimplemented in Rust. It is a fork of ScreamerRally-Recomp with its own profile, because Hi-Octane’s engine has nothing in common with Screamer’s. On first run it installs the game for you from your CD image and Bullfrog’s official patch. A modern Direct3D 11 renderer draws the track, the craft (with the game’s own models), sprites, and shadows in high resolution, with Hor+ widescreen, the HUD spread to the edges, up to three times the draw distance, and 60 fps with in-between frames; since the original had no clock and ran as fast as the PC could, here it runs at 22 steps a second (adjustable from 15 to 30). It keeps the Sound Blaster FM music, the sound effects, and the intro film, supports XInput controllers and the keyboard, and offers CRT shaders and the original 640×480 software drawing. The menus are the game’s 640×480 pictures, with black bars on wide screens, and the original’s network game isn’t supported. On the Steam Deck it runs with Proton 11. Version 0.2.0 is from December 22. The README says it was developed with Claude Code."
+requirements:
+  es: "Una imagen de tu propio CD de Hi-Octane (.cue y .bin, o .iso) y el parche Revised Edition de Bullfrog (hioctanepatch.zip, de octubre de 1995), sin descomprimir; también sirve una carpeta HIOCTANE con los archivos del CD. Windows 10 u 11, o una Steam Deck con Proton 11."
+  en: "An image of your own Hi-Octane CD (.cue and .bin, or .iso) and Bullfrog’s Revised Edition patch (hioctanepatch.zip, October 1995), still zipped; a HIOCTANE folder with the CD’s files also works. Windows 10 or 11, or a Steam Deck with Proton 11."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

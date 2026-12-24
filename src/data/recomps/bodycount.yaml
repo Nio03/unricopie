@@ -1,0 +1,21 @@
+name: "Bodycount"
+games: [bodycount]
+console: x360
+status: fully
+repo: nikolaygorb/BodycountRecomp
+author: "nikolaygorb"
+originalDeveloper: "Codemasters Guildford"
+year: 2011
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática de Bodycount (Codemasters Guildford, 2011, Xbox 360) a x86-64 nativo para Windows y Linux, hecha con el SDK de ReXGlue: el default.xex se recompila durante la compilación. Según el README, el proyecto está terminado: menús, vídeos y partidas funcionan y se puede jugar de principio a fin. Añade un tope de 30 a 240 fps a la velocidad original (lo que el juego contaba en fotogramas, como las partículas o el balanceo del arma, pasa a seguir el tiempo), una distancia de dibujado hasta 8 veces mayor, soporte de pantallas de 21:9 y 32:9, un control del campo de visión con F6, mirar con el ratón y usarlo en los menús, una página de ajustes de PC en el juego y una opción para salir. Incluye un lanzador del SDK para elegir los ajustes principales; dibuja con Vulkan, directamente o emulando la EDRAM. La release 1.0, del 24 de diciembre, trae versiones para Windows 11 y Ubuntu 26.04. Licencia MIT."
+  en: "A static recompilation of Bodycount (Codemasters Guildford, 2011, Xbox 360) to native x86-64 for Windows and Linux, built with the ReXGlue SDK: default.xex is recompiled during the build. According to the README, the project is finished: menus, videos, and gameplay work, and it’s playable from start to finish. It adds a 30 to 240 fps cap at the original speed (what the game counted in frames, such as particles or weapon bob, follows time instead), up to 8 times the draw distance, 21:9 and 32:9 support, a field of view slider on F6, mouse look and mouse control in menus, an in-game PC settings page, and an option to quit. It includes an SDK launcher to pick the main settings; it renders with Vulkan, either directly or emulating the EDRAM. Release 1.0, from December 24, has builds for Windows 11 and Ubuntu 26.04. MIT license."
+requirements:
+  es: "Tu propio disco de Xbox 360 de Bodycount, esta edición exacta (ID de título 434D0839, ID de medio 41DAC51E), comprobado con ABGX360 y extraído con extract-xiso en la carpeta assets/. Windows o Linux de 64 bits con Vulkan."
+  en: "Your own Xbox 360 disc of Bodycount, this exact release (title ID 434D0839, media ID 41DAC51E), verified with ABGX360 and extracted with extract-xiso into the assets/ folder. 64-bit Windows or Linux with Vulkan."
+tags:
+  - powerpc
+  - fps
+  - "60fps+"
+  - widescreen
+  - vulkan

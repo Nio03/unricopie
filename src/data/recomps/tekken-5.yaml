@@ -1,0 +1,21 @@
+name: "Tekken 5 (Isaaki87)"
+games: [tekken-5]
+console: ps2
+status: playable
+repo: Isaaki87/Tekken5NativeRecomp
+author: "Isaaki87"
+originalDeveloper: "Namco"
+year: 2005
+toolchain: "ps2-web-recomp"
+desc:
+  es: "Tekken 5 Native Recomp es una recompilación estática de la versión PAL de Tekken 5 (PS2) a código nativo x86-64 para Windows: el programa del juego se traduce de antemano (con variantes SSE2, SSE4.1 y AVX2 que se eligen solas) y corre sobre el runtime de PS2 de ps2-web-recomp, con parches propios, y el renderizador IronGS Core, con el EE, la VU1 y el GS en hilos separados. Está en fase de vista previa técnica, probada en un PC con Windows 11 y una ROG Ally X. Desde la 0.0.2 la release trae el programa del juego ya traducido y compilado (tekken5.exe), que según el proyecto no tiene licencia libre; los modelos, texturas, sonidos, vídeos y escenarios se leen de tu imagen de disco mientras juegas. Ofrece los cinco idiomas del juego, sus tres modos de vídeo (PAL a 50 Hz, PAL a 60 Hz y 525p progresivo), 16:9 con la proyección panorámica del propio juego, Vulkan, Direct3D 12 o Direct3D 11, resolución interna de 1x a 8x, escalado FSR 1, nitidez RCAS, FXAA, teclado y mandos para dos jugadores con vibración, tarjeta de memoria en un archivo, menú de ajustes dentro del juego, trucos desactivados por defecto que no tocan tu tarjeta y un actualizador con paquetes firmados. Devil Within y Arcade History, que en el disco son programas aparte, todavía no funcionan. La 0.1.0 es del 23 de diciembre. 32 de sus 33 commits llevan a Claude como coautor."
+  en: "Tekken 5 Native Recomp is a static recompilation of the PAL release of Tekken 5 (PS2) to native x86-64 code for Windows: the game program is translated ahead of time (with SSE2, SSE4.1, and AVX2 variants picked automatically) and runs on ps2-web-recomp’s PS2 runtime, with the project’s own patches, and the IronGS Core renderer, with the EE, VU1, and GS on separate threads. It’s a technical preview, tested on a Windows 11 PC and a ROG Ally X. Since 0.0.2 the release ships the game program already translated and built (tekken5.exe), which the project says has no free license; the models, textures, sounds, movies, and stages are read from your disc image as you play. It offers the game’s five languages, its three video modes (PAL 50 Hz, PAL 60 Hz, and 525p progressive), 16:9 with the game’s own widescreen projection, Vulkan, Direct3D 12, or Direct3D 11, 1x to 8x internal resolution, FSR 1 scaling, RCAS sharpening, FXAA, keyboard and controllers for two players with rumble, a memory card in a file, an in-game settings menu, cheats that are off by default and don’t touch your memory card, and an updater with signed packages. Devil Within and Arcade History, which are separate programs on the disc, don’t work yet. Version 0.1.0 is from December 23. 32 of its 33 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen ISO 1:1 de tu propio Tekken 5 PAL (SCES-53202, SHA-256 aeb8f1cf7cd2670538dfefb5947d2dbaffd68f70ec2a5122b2f5d6ff9f8d2cce); rechaza las demás regiones y versiones. Windows 10 (1903 o posterior) u 11 de 64 bits con .NET Framework 4.8, un procesador x86-64 con SSE2, una GPU con Vulkan 1.2, Direct3D 12 o Direct3D 11 y unos 350 MB libres."
+  en: "A 1:1 ISO image of your own Tekken 5 PAL disc (SCES-53202, SHA-256 aeb8f1cf7cd2670538dfefb5947d2dbaffd68f70ec2a5122b2f5d6ff9f8d2cce); other regions and versions are refused. 64-bit Windows 10 (1903 or later) or 11 with .NET Framework 4.8, an x86-64 CPU with SSE2, a GPU with Vulkan 1.2, Direct3D 12, or Direct3D 11, and about 350 MB free."
+tags:
+  - emotion-engine
+  - fighting
+  - widescreen
+  - vulkan
+  - ai-assisted

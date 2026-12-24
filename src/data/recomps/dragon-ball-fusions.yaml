@@ -1,0 +1,22 @@
+name: "Dragon Ball Fusions Recompiled"
+games: [dragon-ball-fusions]
+console: 3ds
+status: experimental
+repo: SloppyTheClown/DBFusions-Recomp
+author: "SloppyTheClown"
+originalDeveloper: "Ganbarion"
+year: 2016
+toolchain: 3dsrecomp
+desc:
+  es: "Recompilación estática de Dragon Ball Fusions (3DS) como programa de Windows: el código del juego se tradujo a C con 3dsrecomp y se compiló para PC, y las funciones de la decompilación exacta del mismo autor sustituyen a las traducidas donde ya existen; el papel de la 3DS lo hace Zakuro, con cambios propios. Ojo: a diferencia de otros proyectos con 3dsrecomp, la descarga ya lleva compilado el código traducido del juego, aunque ningún archivo del juego, y no arranca sin tu volcado; el repositorio no tiene código ni datos del juego. Sirve para las versiones estadounidense, europea y japonesa, con y sin la actualización 2.2.0, en un solo programa. Trae un cargador de mods con conversor de mods existentes, un editor de partidas y copias automáticas, saltar escenas y avisos, un buscador en la lista de personajes, colores libres, más tipos de cuerpo y poses, trucos desactivados de entrada, mandos, un botón para añadirlo a Steam y la opción de quitar la censura: espadas metálicas y, con los archivos de la versión japonesa, los carteles y sonidos originales. Es una alfa probada sobre todo en un PC con Windows 10 y NVIDIA, y en Steam Deck con Proton; nadie lo ha jugado de principio a fin. La 0.1.0-alpha es del 22 de diciembre. Licencia MIT. Sus 4 commits llevan a Claude como coautor."
+  en: "A static recompilation of Dragon Ball Fusions (3DS) as a Windows program: the game’s code was translated to C with 3dsrecomp and compiled for PC, and functions from the same author’s matching decompilation replace the translated ones where they exist; Zakuro, with changes of its own, plays the part of the 3DS. Heads-up: unlike other 3dsrecomp projects, the download already carries the game’s translated code in compiled form, though none of the game’s files, and it won’t start without your dump; the repository has no game code or data. It covers the US, European, and Japanese versions, with or without the 2.2.0 update, in one program. It has a mod loader with a converter for existing mods, a save editor with automatic backups, cutscene and notification skipping, a search box for the character list, custom colours, more body types and poses, cheats that start off, controller support, an Add to Steam button, and an option to remove the censorship: metal swords and, with the Japanese version’s files, the original signs and sounds. It’s an alpha tested mostly on one PC with Windows 10 and NVIDIA, and on Steam Deck through Proton; nobody has played it from start to end. Version 0.1.0-alpha is from December 22. MIT license. All 4 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Dragon Ball Fusions estadounidense, europeo o japonés, descifrado, como archivo .3ds, .cci o .cxi, y opcionalmente su actualización 2.2.0 de la misma región como .cia descifrado; para quitar del todo la censura de la versión estadounidense o europea, también la japonesa con su actualización. Windows 10 u 11 de 64 bits; en Linux y Steam Deck, con Proton."
+  en: "Your own decrypted US, European, or Japanese Dragon Ball Fusions as a .3ds, .cci, or .cxi file, and optionally its 2.2.0 update for the same region as a decrypted .cia; to fully uncensor the US or European version, the Japanese one with its update too. 64-bit Windows 10 or 11; on Linux and Steam Deck, through Proton."
+tags:
+  - arm11
+  - static-recomp
+  - rpg
+  - mods
+  - dragon-ball
+  - ai-assisted

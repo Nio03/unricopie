@@ -1,0 +1,24 @@
+name: "Gauntlet Legends Recompiled"
+games: [gauntlet-legends]
+console: n64
+status: playable
+repo: biosim500/GauntletLegendsRecomp
+author: "biosim500"
+originalDeveloper: "Midway Games West"
+year: 1999
+toolchain: N64Recomp
+desc:
+  es: "Port nativo para Windows de Gauntlet Legends (N64, versión estadounidense) por recompilación estática con N64Recomp, a partir de la decompilación de Drahsid, con N64ModernRuntime y el renderizador RT64; el microcódigo de sonido propio del juego se recompila con RSPRecomp. Un lanzador propio, en portugués e inglés, te deja elegir la ROM y ajustar gráficos, sonido y controles, y hay un menú dentro del juego que se abre con Esc o Back. Ofrece más resolución, pantalla panorámica de verdad (la vista 3D se ensancha y los cuatro paneles de jugador van a los bordes), antialiasing, más fotogramas por segundo, hasta cuatro mandos o teclado para el primer jugador con botones reasignables, partidas en el Controller Pak, mods .nrm con un kit para crearlos y una opción para añadirlo a Steam con arte para la biblioteca. Un pack opcional de fuentes en alta resolución se genera en tu equipo a partir de las texturas del juego. La pantalla de título y los menús siguen en 4:3, y falta el DualSense. La 0.1.0 es del 21 de diciembre. Licencia GPL-3.0. Sus 10 commits llevan a Claude como coautor."
+  en: "A native Windows port of Gauntlet Legends (N64, US version) by static recompilation with N64Recomp, built on Drahsid’s decompilation, with N64ModernRuntime and the RT64 renderer; the game’s own audio microcode is recompiled with RSPRecomp. Its own launcher, in Portuguese and English, lets you pick the ROM and adjust graphics, sound, and controls, and an in-game menu opens with Esc or Back. It offers higher resolutions, true widescreen (the 3D view gets wider and the four player panels move to the edges), anti-aliasing, higher frame rates, up to four controllers or keyboard for player one with rebindable buttons, Controller Pak saves, .nrm mods with a kit to make them, and an option to add it to Steam with library art. An optional high-resolution font pack is generated on your machine from the game’s textures. The title screen and menus stay 4:3, and DualSense support is missing. Version 0.1.0 is from December 21. GPL-3.0 license. All 10 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM estadounidense de Gauntlet Legends para N64 (Gauntlet Legends (USA).z64). Windows 10 u 11 de 64 bits."
+  en: "Your own US Gauntlet Legends ROM for N64 (Gauntlet Legends (USA).z64). 64-bit Windows 10 or 11."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - 60fps+
+  - multiplayer
+  - mods
+  - ai-assisted

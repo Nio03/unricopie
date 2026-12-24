@@ -1,0 +1,18 @@
+name: "Kirby's Extra Epic Yarn"
+games: [kirbys-extra-epic-yarn]
+console: 3ds
+status: experimental
+repo: celeron633/KEY-3DS-Recomp
+author: "celeron633"
+originalDeveloper: "Good-Feel"
+year: 2019
+desc:
+  es: "Port para Windows de la versión estadounidense de Kirby's Extra Epic Yarn (3DS, 2019) por recompilación estática: las herramientas de compilación convierten el código de tu volcado del cartucho en un módulo nativo del juego, y un entorno de ejecución en C++ se encarga de las dos pantallas, los controles, el sonido y las partidas, y lee los recursos del juego de tu volcado cada vez que juegas. Si falta alguna función en el módulo nativo, recurre a un intérprete de ARM11. El instalador, en inglés y en chino simplificado, baja la primera vez el compilador y las bibliotecas y compila el juego a partir de tu volcado. Dibuja con Vulkan a una resolución interna escalable (2x por defecto), permite cambiar la disposición de las dos pantallas, admite teclado y mando, usa el clic del ratón en la pantalla inferior como pantalla táctil y tiene un menú de ajustes dentro del juego (Esc). Es una primera versión de prueba: en Windows x64, una partida nueva llegó hasta Patch Castle en el modo normal con el personaje moviéndose, pero no se ha comprobado una partida completa, ni cargar partidas tras reiniciar, ni el sonido por altavoces, ni Linux. Deriva de Clockwork, el recomp de los Yo-kai Watch de 3DS. El instalador usa como imagen un arte conceptual oficial de Kirby's Epic Yarn que trae el repositorio. La v0.1 es del 24 de diciembre. Licencia GPL-3.0."
+  en: "A Windows port of the US release of Kirby’s Extra Epic Yarn (3DS, 2019) by static recompilation: the build tools turn the code from your cartridge dump into a native game module, and a C++ runtime handles both screens, input, audio, and saves, reading the game’s assets from your dump every time you play. If a function is missing from the native module, it falls back to an ARM11 interpreter. The installer, in English and Simplified Chinese, downloads the compiler and libraries the first time and builds the game from your dump. It renders with Vulkan at a scalable internal resolution (2x by default), lets you change the layout of the two screens, supports keyboard and controller, uses mouse clicks on the bottom screen as the touch screen, and has an in-game settings menu (Esc). It is a first preview: on Windows x64, a new game reached Patch Castle in Normal Mode with the character moving, but a full playthrough, loading saves after restarting, audio through speakers, and Linux are all unverified. It is derived from Clockwork, the recomp of the 3DS Yo-kai Watch games. The installer uses as its image a piece of official Kirby’s Epic Yarn concept art included in the repository. Version 0.1 is from December 24. GPL-3.0 license."
+requirements:
+  es: "Un volcado descifrado de tu propio cartucho estadounidense de Kirby's Extra Epic Yarn (CTR-P-BE4E, id de título 00040000001D1E00), sin actualizaciones, como .cci o .3ds; su documentación da el CCI de 1.527.824.384 bytes con SHA-256 7004a27b33247b18ddba2c99bbd754c5ad7bdc9d22130dccb1606a01f152084a. Windows x64 con una tarjeta gráfica Vulkan y conexión a internet en la primera instalación."
+  en: "A decrypted dump of your own US Kirby’s Extra Epic Yarn cartridge (CTR-P-BE4E, title ID 00040000001D1E00), without updates, as .cci or .3ds; its documentation gives the 1,527,824,384-byte CCI with SHA-256 7004a27b33247b18ddba2c99bbd754c5ad7bdc9d22130dccb1606a01f152084a. Windows x64 with a Vulkan graphics card and an internet connection for the first install."
+tags:
+  - arm11
+  - platformer
+  - vulkan

@@ -1,0 +1,19 @@
+name: "Burnout Paradise"
+games: [burnout-paradise]
+console: x360
+status: experimental
+repo: GaetanVigner/BurnoutParadiseRewrite
+author: "GaetanVigner"
+originalDeveloper: "Criterion Games"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática de Burnout Paradise: The Ultimate Box (Xbox 360) a código nativo de PC: el ejecutable PowerPC del juego se traduce a C++ con ReXGlue en tu equipo, a partir de DEFAULT.XEX y BURNOUTUPDATE.XEX de tu disco, y después se va pasando paso a paso a Any360, el entorno del mismo autor, con la meta de no dejar nada emulado. Según el README, 292 de las 294 llamadas al sistema ya corren en las versiones nativas de Any360 y su renderizador Vulkan cubre las 285 funciones de la GPU de la Xbox 360 que usa el juego; todavía no se ha reescrito a mano ninguna de sus 46.070 funciones. Está en fase alfa: arranca hasta los menús y se conduce por Paradise City en Windows (una partida de 10 minutos a 30 fps sin cuelgues), y en Linux solo se ha probado en WSL. La foto del Photo Booth falla, y la imagen va fija a 60 como en la consola. Se juega con su lanzador propio (Any360 Launcher), que ajusta la escala de resolución, el antialiasing y los controles, o con el ejecutable directamente; hay Flatpak para Steam Deck. La v0.1.1025.1, la primera, es del 22 de diciembre. Licencia AGPL-3.0."
+  en: "A static recompilation of Burnout Paradise: The Ultimate Box (Xbox 360) into native PC code: the game’s PowerPC executable is translated to C++ with ReXGlue on your machine, from your disc’s DEFAULT.XEX and BURNOUTUPDATE.XEX, and is then moved step by step onto Any360, the author’s own runtime, aiming to leave no emulation at all. According to the README, 292 of the 294 system calls already run on Any360’s native versions and its Vulkan renderer handles all 285 Xbox 360 GPU features the game uses; none of its 46,070 functions has been rewritten by hand yet. It is in alpha: it boots to the menus and drives in Paradise City on Windows (a 10-minute run at 30 fps with no crash), and on Linux it has only been tested under WSL. The Photo Booth picture is broken, and the frame rate is fixed at 60, as on the console. It runs through its own launcher (Any360 Launcher), which sets the resolution scale, anti-aliasing, and controls, or straight from the executable; there is a Flatpak for the Steam Deck. v0.1.1025.1, the first release, is from December 22. AGPL-3.0 license."
+requirements:
+  es: "Tu propia copia de Burnout Paradise: The Ultimate Box para Xbox 360, el disco de Japón y Europa (título 45410806), extraída. Windows o Linux de 64 bits con una GPU con Vulkan."
+  en: "Your own extracted copy of Burnout Paradise: The Ultimate Box for Xbox 360, the Japan/Europe disc (title 45410806). 64-bit Windows or Linux with a Vulkan GPU."
+tags:
+  - powerpc
+  - racing
+  - vulkan

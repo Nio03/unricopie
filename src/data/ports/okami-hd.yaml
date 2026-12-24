@@ -1,0 +1,21 @@
+name: "Okami HD (OpenKami)"
+games: [okami-hd]
+category: decomp-port
+console: pc
+status: playable
+repo: hruayala/openkami
+author: "hruayala"
+originalDeveloper: "Clover Studio"
+year: 2012
+desc:
+  es: "OpenKami es una reimplementación libre del motor y la lógica de Okami HD para PC que corre en Windows y Linux de x86-64 con los archivos de tu copia instalada. Su código sale de decompilar main.dll, flower_kernel.dll y okami.exe y reescribirlo en C++, comprobado función a función contra el original; buena parte de src/main sigue siendo código generado a máquina (traducido o decompilado, con nombres por dirección), y la capa del motor se sustituyó por una portable sobre SDL3, que dibuja con Direct3D 12 o Vulkan. Lo que aún necesita del main.dll original (tablas, texto, la biblioteca de audio y vídeo de CRI, unas 30 funciones del runtime de Microsoft y unas 250 funciones pequeñas sin reescribir) no viene incluido y se completa desde tu copia; según el README, las descargas de la 1.0.0 y la 1.0.1 todavía traen una traducción compilada de las bibliotecas de CRI y de Microsoft. Según el README, el juego arranca y se juega desde el título, con partidas, mandos, teclado y ratón, aunque no se ha jugado entero en todas las plataformas y ajustes; la lógica va a 60 Hz de serie (sin interpolar fotogramas) o a los 30 Hz originales, y añade una página de opciones propia y trofeos locales. La 1.0.1 es del 22 de diciembre. Licencia GPL-3.0. El README dice que se usaron mucho herramientas de IA para producir, comprobar y ordenar el código."
+  en: "OpenKami is a free reimplementation of the engine and game logic of Okami HD for PC that runs on x86-64 Windows and Linux with the files of your installed copy. Its code comes from decompiling main.dll, flower_kernel.dll, and okami.exe and rewriting the result in C++, checked function by function against the original; much of src/main is still machine-generated (lifted or decompiled, with address-based names), and the engine layer was replaced by a portable one on SDL3, rendering with Direct3D 12 or Vulkan. What it still needs from the original main.dll (tables, text, CRI’s audio and video library, about 30 Microsoft runtime functions, and about 250 small functions not yet rewritten) isn’t included and is filled in from your copy; according to the README, the 1.0.0 and 1.0.1 downloads still contain a compiled translation of the CRI and Microsoft libraries. According to the README, the game starts and plays from the title screen, with saves, controllers, and keyboard and mouse, although it hasn’t been played through on every platform and setting; the game logic runs at 60 Hz by default (frames aren’t interpolated) or at the original 30 Hz, and it adds its own options page and local trophies. 1.0.1 is from December 22. GPL-3.0 license. The README says AI tools were used heavily to produce, check, and organize the code."
+requirements:
+  es: "Tu propia copia instalada de Okami HD para PC (en Linux, la versión de Windows instalada con la capa de compatibilidad de tu lanzador); OpenKami comprueba que sea la versión que espera. Windows 10 u 11 de 64 bits, o Linux x86-64 con glibc 2.34 o posterior y Vulkan."
+  en: "Your own installed copy of Okami HD for PC (on Linux, the Windows version installed through your launcher’s compatibility layer); OpenKami checks that it is the version it expects. 64-bit Windows 10 or 11, or x86-64 Linux with glibc 2.34 or newer and Vulkan."
+tags:
+  - x86
+  - decomp
+  - action
+  - "60fps+"
+  - ai-assisted

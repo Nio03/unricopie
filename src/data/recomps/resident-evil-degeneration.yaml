@@ -1,0 +1,20 @@
+name: "Resident Evil: Degeneration"
+games: [resident-evil-degeneration]
+console: mobile
+status: fully
+repo: albertoha94/Rust.Recomp.RED
+author: "albertoha94"
+originalDeveloper: "Capcom"
+year: 2008
+desc:
+  es: "Port nativo no oficial para PC de Resident Evil: Degeneration para iOS (versión 1.03.00), escrito en Rust: la instalación recompila a C en tu equipo el código ARM del juego (17.088 funciones) a partir de tu propio .ipa, sin emulador. Parte de la misma base que los recomps de Resident Evil: Mercenaries VS. y Resident Evil 4 del autor, aunque este juego usa otro motor, el Airplay SDK. Hay versiones para Windows, macOS con Apple Silicon y Steam Deck (la AppImage no se ha probado en otros Linux), y en Windows y Linux la descarga trae su propio compilador. Todos los capítulos cargan y se juegan, con sus escenas y los combates contra el Tyrant, y un jugador ha terminado la historia en Normal. Añade sonido sin cortes, pantalla completa, varias veces la resolución del iPhone (480 x 320) según tu pantalla, menús, textos e interfaz ampliados 4x en tu equipo con Real-ESRGAN (incluido en la descarga), controles de shooter en tercera persona con ratón y teclado o mando, iconos de botones para mandos de Xbox, PS5, Switch y Steam Deck, un contador de los 17 tesoros, ajustes propios dentro del juego y los 36 logros que el juego de iOS nunca muestra. Algunas funciones solo se han probado con entradas simuladas. La 1.3.3 es del 24 de diciembre. Sus 43 commits llevan a Claude como coautor."
+  en: "An unofficial native PC port of Resident Evil: Degeneration for iOS (version 1.03.00), written in Rust: setup recompiles the game’s ARM code (17,088 functions) to C on your computer from your own .ipa, with no emulator. It shares its base with the author’s Resident Evil: Mercenaries VS. and Resident Evil 4 recomps, though this game uses another engine, the Airplay SDK. There are builds for Windows, Apple silicon macOS, and the Steam Deck (the AppImage hasn’t been tested on other Linux systems), and on Windows and Linux the download brings its own compiler. Every chapter loads and plays, with its cutscenes and Tyrant fights, and a player has finished the story on Normal. It adds gapless audio, fullscreen, several times the iPhone’s 480 x 320 resolution depending on your screen, menus, text, and HUD upscaled 4x on your PC with Real-ESRGAN (included in the download), third-person shooter controls with mouse and keyboard or a controller, button prompts for Xbox, PS5, Switch, and Steam Deck controllers, a counter for the 17 treasures, its own in-game settings, and the 36 achievements the iOS game never shows. Some features have only been tested with simulated input. Version 1.3.3 is from December 24. All 43 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio .ipa de Resident Evil: Degeneration 1.03.00 sin modificar (Resident_Evil__Degeneration_1.03.00_ios_2.2.1.ipa), de tu compra; solo funciona esa versión. Windows x64, macOS con Apple Silicon (con las Command Line Tools de Xcode) o Steam Deck / Linux x86_64."
+  en: "Your own unedited Resident Evil: Degeneration 1.03.00 .ipa (Resident_Evil__Degeneration_1.03.00_ios_2.2.1.ipa), from your own purchase; only that version works. Windows x64, Apple silicon macOS (with Xcode’s Command Line Tools), or Steam Deck / Linux x86_64."
+tags:
+  - arm
+  - static-recomp
+  - horror
+  - rust
+  - ai-assisted

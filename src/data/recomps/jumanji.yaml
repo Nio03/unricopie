@@ -1,0 +1,18 @@
+name: "Jumanji"
+games: [jumanji]
+console: ps2
+status: playable
+repo: fenomp12/jumanji-ps2-recomp
+author: "fenomp12"
+year: 2006
+toolchain: ps2-native-recomp
+desc:
+  es: "Port nativo para Windows de Jumanji (PS2, versión europea SLES-54382), por recompilación estática: el código del juego se traduce a C++ y se compila para tu PC, sin emulador ni BIOS, sobre ps2-native-recomp con cambios para este juego. La descarga trae el lanzador, el recompilador, un compilador y el motor; del juego solo lleva una suma de comprobación y una lista de posiciones y tamaños de las partes del programa, y el lanzador prepara el juego desde tu imagen de disco en unos minutos. Las notas de versión dicen que el tablero y los 12 minijuegos se mueven a la misma velocidad a 50, 100 y 200 fps. Ofrece modos de escalado y más resolución interna, FSR 1, FXAA, nitidez y filtros de pantalla, 60 fps o hasta 240 (los fotogramas añadidos son solo de imagen: el juego mantiene su velocidad), un menú dentro del juego (F1), hasta cuatro jugadores en el mismo PC con mandos o teclado, guardado rápido, volcado y carga de texturas HD propias y un actualizador. Solo se ha probado a fondo en un portátil con gráficos integrados de Radeon. La v1.0.1 es del 20 de diciembre."
+  en: "A native Windows port of Jumanji (PS2, European release SLES-54382), by static recompilation: the game’s code is translated to C++ and compiled for your PC, with no emulator or BIOS, on top of ps2-native-recomp with changes for this game. The download holds the launcher, the recompiler, a compiler, and the engine; all it carries about the game is a checksum and a list of positions and sizes of the program’s parts, and the launcher prepares the game from your disc image in a few minutes. The release notes say the board and the 12 minigames run at the same speed at 50, 100, and 200 fps. It offers upscaling modes and higher internal resolutions, FSR 1, FXAA, sharpening, and screen filters, 60 fps or up to 240 (the added frames are for the picture only: the game keeps its original speed), an in-game menu (F1), up to four players on one PC with controllers or the keyboard, quick saves, dumping and loading your own HD textures, and an updater. It has only been tested thoroughly on a laptop with integrated Radeon graphics. Version 1.0.1 is from December 20."
+requirements:
+  es: "Una imagen de tu propio disco de Jumanji, versión europea (SLES-54382), en .iso, .bin con .cue o un .zip con una de ellas; las demás versiones no funcionan. Windows 10 u 11 de 64 bits, un procesador con AVX2, una GPU con Vulkan o Direct3D 12 y 1 GB libre."
+  en: "An image of your own Jumanji disc, European release (SLES-54382), as .iso, .bin with .cue, or a .zip with one of them; other versions don’t work. 64-bit Windows 10 or 11, a CPU with AVX2, a Vulkan or Direct3D 12 GPU, and 1 GB free."
+tags:
+  - emotion-engine
+  - multiplayer
+  - 60fps+

@@ -1,0 +1,25 @@
+name: "LEGO Harry Potter: Years 1-4 (Spooky Cerberus)"
+games: [lego-harry-potter-years-1-4]
+console: psp
+status: experimental
+repo: nikita-crt/SpookyCerberus
+forkOf:
+  label: "nikita-crt/CyborgKitty"
+  url: https://github.com/nikita-crt/CyborgKitty
+author: "nikita-crt"
+originalDeveloper: "TT Fusion"
+year: 2010
+toolchain: PSPRecomp
+desc:
+  es: "Spooky Cerberus es una recompilación estática de la versión de PSP de LEGO Harry Potter: Years 1-4 (ULUS-10500), que quedó fuera de la remasterización: el código MIPS del juego se traduce a C++ por adelantado y se compila para tu procesador, sin emulador ni JIT, y un entorno de emulación de alto nivel responde a las llamadas al sistema de la PSP y dibuja con Vulkan. Es un fork de Cyborg Kitty (Rengoku II), que a su vez lo es de Ocean Crab (SpongeBob’s Truth or Square), y reutiliza su traductor PSPRecomp, su renderizador, la ventana, el menú F1 y los controles SDL, el audio y la tarjeta de memoria. Según el README pasa la selección de idioma, el aviso de autoguardado y la pantalla legal, reproduce el vídeo de introducción y se juega el primer nivel, Privet Drive, donde Harry camina y recoge piezas; solo se han probado los primeros minutos. El lanzador toma tu imagen de disco y el EBOOT descifrado, compila el juego, pone la música del juego y trae un «museo» con la historia, todos los modelos 3D (para girarlos y exportarlos a Blender) y las 50 escenas de vídeo con su sonido. La v0.2.0 es del 20 de diciembre. 96 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Spooky Cerberus is a static recompilation of the PSP version of LEGO Harry Potter: Years 1-4 (ULUS-10500), which the remaster left out: the game’s MIPS code is translated to C++ ahead of time and compiled for your CPU, with no emulator or JIT, and a high-level emulation runtime answers the PSP’s system calls and draws with Vulkan. It’s a fork of Cyborg Kitty (Rengoku II), itself a fork of Ocean Crab (SpongeBob’s Truth or Square), and reuses their PSPRecomp translator, renderer, SDL window, F1 menu, and controls, audio, and memory stick. According to the README it gets through the language select, the autosave notice, and the legal screen, plays the intro movie, and the first level, Privet Drive, can be played, with Harry walking and collecting studs; only the first minutes have been tried. The launcher takes your disc image and decrypted EBOOT, builds the game, plays the game’s music, and has a “museum” with the history, every 3D model (to turn around and export for Blender), and the 50 cutscenes with their sound. Version 0.2.0 is from December 20. 96 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de LEGO Harry Potter: Years 1-4 para PSP, versión estadounidense (ULUS-10500), y su EBOOT descifrado, que se saca con PPSSPP (Ajustes > Herramientas > Herramientas de desarrollo > volcar el EBOOT.BIN descifrado al arrancar). Linux x86-64 o Windows, con Vulkan."
+  en: "Your own copy of LEGO Harry Potter: Years 1-4 for PSP, US release (ULUS-10500), and its decrypted EBOOT, which you get with PPSSPP (Settings > Tools > Developer tools > Dump decrypted EBOOT.BIN on game boot). x86-64 Linux or Windows, with Vulkan."
+tags:
+  - mips
+  - psp
+  - vulkan
+  - static-recomp
+  - action
+  - ai-assisted

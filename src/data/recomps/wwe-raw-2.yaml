@@ -1,0 +1,21 @@
+name: "WWE Raw 2"
+games: [wwe-raw-2]
+console: xbox
+status: playable
+repo: KaikoClanworth1/wwe-raw2-pc
+author: "KaikoClanworth"
+originalDeveloper: "Anchor Inc."
+year: 2003
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo no oficial para Windows de WWE Raw 2 (Xbox, 2003), por recompilación estática con una copia de xboxrecomp con cambios propios: el launcher instala el juego desde tu imagen de disco y lo compila en tu equipo en unos minutos. Según el README se juegan los menús, las entradas y los combates, la exhibición, King of the Ring, los torneos, el Royal Rumble y la temporada. Dibuja con Direct3D 11 hasta 4K, con antialiasing, escala de renderizado y filtrado de texturas que se cambian mientras juegas, pantalla panorámica en entradas y combates (los menús y vídeos siguen en 4:3) y 60 fps. Tiene música, público, efectos y voces (aún faltan el eco y la reverberación de la consola), hasta cuatro jugadores con mando o teclado, botones reasignables con sus iconos, opciones de PC dentro del propio menú del juego, carga de partidas de una Xbox o de xemu y, desde la 0.1.5 (23 de diciembre), tus propias canciones en lugar de los 61 temas de entrada y la música de los menús. Casi todo se ha comprobado en pruebas automáticas; faltan mandos reales, una temporada entera y tarjetas AMD o Intel. Licencia MIT. El README dice que Claude Code escribió la mayor parte del código, y sus 13 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of WWE Raw 2 (Xbox, 2003), by static recompilation with a copy of xboxrecomp carrying the project’s own changes: the launcher installs the game from your disc image and builds it on your computer in a few minutes. According to the README the menus, entrances, and matches, exhibition, King of the Ring, tournaments, the Royal Rumble, and season mode all play. It renders with Direct3D 11 at up to 4K, with anti-aliasing, render scale, and texture filtering you can change while you play, widescreen in entrances and matches (menus and movies stay 4:3), and 60 fps. It has music, crowd, effects, and speech (the console’s echo and reverb are still missing), up to four players on controller or keyboard, rebindable buttons with matching prompts, PC options inside the game’s own menu, loading of saves from an Xbox or xemu, and, since 0.1.5 (December 23), your own songs in place of the 61 entrance themes and the menu music. Almost everything was checked in automated test runs; real controllers, a full season, and AMD or Intel graphics cards are still untested. MIT license. The README says Claude Code wrote most of the code, and all 13 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de disco (.iso completa o xiso) de tu propio WWE Raw 2 para la Xbox original, edición estadounidense (NTSC) o europea (PAL); la japonesa no se admite. Windows 10 (1903 o posterior) u 11 de 64 bits, una tarjeta gráfica con Direct3D 11 y 2,1 GB libres."
+  en: "A disc image (a full .iso or xiso) of your own WWE Raw 2 for the original Xbox, US (NTSC) or European (PAL) release; the Japanese one isn’t supported. 64-bit Windows 10 (1903 or later) or 11, a Direct3D 11 graphics card, and 2.1 GB of free space."
+tags:
+  - x86
+  - fighting
+  - widescreen
+  - multiplayer
+  - ai-assisted

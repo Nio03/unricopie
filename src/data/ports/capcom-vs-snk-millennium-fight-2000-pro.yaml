@@ -1,0 +1,26 @@
+name: "Capcom vs. SNK Pro"
+games: [capcom-vs-snk-millennium-fight-2000-pro]
+category: decomp-port
+console: dreamcast
+status: playable
+repo: gibletto/cvs-naomi-dc
+author: "gibletto"
+originalDeveloper: "Capcom"
+year: 2001
+decomp: gibletto/cvs-naomi-dc
+desc:
+  es: "Decompilación de Capcom vs. SNK: Millennium Fight 2000 Pro que reconstruye en C, byte a byte, dos versiones: la recreativa de NAOMI (GD-ROM GDL-0004, el cvsgd de MAME) y el disco japonés de Dreamcast (T-1247M, V1.001), con sus modos de casa, sus partidas en la tarjeta de memoria y su juego en red por módem. Sigue a las decompilaciones de Marvel vs. Capcom 2 y Capcom vs. SNK 2, y toma nombres de Capcom vs. SNK 2 y Capcom Fighting Evolution donde comparten código. Con ese mismo código, los ports juegan las dos versiones en Windows, Linux (un AppImage que sirve en Steam Deck) y MiSTer, donde corre en el procesador del MiSTer y el núcleo Pinedra GPU dibuja a 480 líneas para HDMI o CRT. En PC dibuja con Vulkan o Direct3D 12 a múltiplos enteros de 640 por 480, con OpenGL y modo por software de reserva, a la velocidad de la Dreamcast o de la recreativa, cambia de versión en plena partida con F9 y abre el menú de test de la recreativa. Suma juego en red con rollback o retardo entre PC, Linux y MiSTer, con sala pública, salas privadas y servidor intermedio, paletas propias para los luchadores que se comparten en línea, salida OSC para marcadores y actualizaciones firmadas. La red original de la Dreamcast ya no tiene servidor, y faltan el enlace con Neo Geo Pocket y el navegador del disco. El repositorio trae su propio arte para el port (logotipo, icono y fondo) sin decir de dónde sale. La 1.0.0, la primera, es del 24 de diciembre. Licencia AGPL-3.0. El README declara que se hizo con Claude."
+  en: "A decompilation of Capcom vs. SNK: Millennium Fight 2000 Pro that rebuilds two versions in C, byte for byte: the NAOMI arcade game (GD-ROM GDL-0004, MAME’s cvsgd) and the Japanese Dreamcast disc (T-1247M, V1.001), with its home modes, memory card saves, and modem online play. It follows the Marvel vs. Capcom 2 and Capcom vs. SNK 2 decomps, and borrows names from Capcom vs. SNK 2 and Capcom Fighting Evolution where they share code. From that same code, the ports play both versions on Windows, Linux (an AppImage that works on Steam Deck), and MiSTer, where it runs on the MiSTer’s own CPU and the Pinedra GPU core draws at 480 lines for HDMI or CRT. On PC it renders with Vulkan or Direct3D 12 at whole multiples of 640 by 480, with OpenGL and software fallbacks, at Dreamcast or arcade speed, switches versions mid-game with F9, and opens the arcade’s test menu. It adds rollback or delay-based netplay between PC, Linux, and MiSTer, with a public lobby, private lobbies, and a relay, custom fighter palettes that are shared online, OSC output for scoreboards, and signed updates. The Dreamcast’s own network service no longer has a server, and the Neo Geo Pocket link and the disc’s web browser are missing. The repository includes its own art for the port (logo, icon, and background) without saying where it comes from. Version 1.0.0, the first, is from December 24. AGPL-3.0 license. The README states that it was made with Claude."
+requirements:
+  es: "La recreativa: el juego cvsgd de MAME (gdl-0004.chd y cvsgd.zip con el chip PIC) o un SNKGD_SL.BIN ya descifrado. La Dreamcast: tu propio disco japonés (T-1247M) en CHD, GDI, CUE y BIN, ISO o con los archivos extraídos. Windows, Linux con las bibliotecas de 32 bits de Steam, o MiSTer con el núcleo Pinedra GPU instalado."
+  en: "The arcade game: MAME’s cvsgd set (gdl-0004.chd and cvsgd.zip with the PIC chip) or an already decrypted SNKGD_SL.BIN. The Dreamcast version: your own Japanese disc (T-1247M) as CHD, GDI, CUE and BIN, ISO, or extracted files. Windows, Linux with Steam’s 32-bit libraries, or MiSTer with the Pinedra GPU core installed."
+tags:
+  - sh-4
+  - naomi
+  - arcade
+  - matching
+  - fighting
+  - multiplayer
+  - netplay
+  - online
+  - ai-assisted

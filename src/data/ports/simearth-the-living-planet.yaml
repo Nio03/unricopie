@@ -1,0 +1,21 @@
+name: "SimEarth Touch"
+games: [simearth-the-living-planet]
+category: decomp-port
+console: pc
+status: playable
+repo: olivergrosche/simearth-port
+author: "olivergrosche"
+originalDeveloper: "Maxis"
+year: 1990
+desc:
+  es: "Reimplementación no oficial de SimEarth: The Living Planet para Windows y tabletas Android, rehecha en C y JavaScript a partir del programa de Windows 3.x, analizado por ingeniería inversa. La simulación en C se comparó paso a paso con el programa original corriendo en un emulador: mismo planeta, mismos números aleatorios y el mismo resultado, byte a byte. Lo nuevo es la interfaz, pensada para el tacto y que también va con ratón y teclado: un solo mapa que arrastras y acercas desde el globo hasta una sola casilla, a la resolución de tu pantalla, herramientas con lupa, y los modelos y los informes en paneles, con los gráficos, los textos y la música originales. Abre las partidas guardadas del original (.PLA) y está en inglés y en alemán. Si además tienes la versión de DOS, la música suena con sus instrumentos AdLib y la ayuda en alemán sale de la edición alemana; si no, usa instrumentos propios sencillos. La 0.3.0, del 18 de diciembre, es la primera publicada. Licencia MIT. El README declara que la ingeniería inversa, el código y la documentación los escribió en gran parte Claude, con el autor dirigiendo y probando el juego."
+  en: "An unofficial reimplementation of SimEarth: The Living Planet for Windows and Android tablets, rebuilt in C and JavaScript from the Windows 3.x program through reverse engineering. The C simulation was checked step by step against the original program running in an emulator: same planet, same random numbers, and the same result, byte for byte. What’s new is the interface, made for touch and just as usable with mouse and keyboard: one map you drag and zoom from the globe down to a single tile, at your screen’s resolution, tools with a magnifier, and the models and reports as panels, with the original graphics, texts, and music. It opens the original’s saved games (.PLA) and comes in English and German. If you also have the DOS version, the music plays with its AdLib instruments and the German help comes from the German edition; otherwise it uses simple instruments of its own. Version 0.3.0, from December 18, is the first release. MIT license. The README states that the reverse engineering, the code, and the documentation were written largely by Claude, with the author directing and play-testing."
+requirements:
+  es: "Tu propia copia de SimEarth para Windows 3.x (la carpeta con WGAIA.EXE, HCEGAIA.DAT, HCEGAIA.NDX, SHARED.DAT y SHARED.NDX), en carpeta o en ZIP; la versión de DOS es opcional. Windows 11, o Windows 10 con WebView2, o Android 8 o posterior."
+  en: "Your own copy of SimEarth for Windows 3.x (the folder with WGAIA.EXE, HCEGAIA.DAT, HCEGAIA.NDX, SHARED.DAT, and SHARED.NDX), as a folder or a ZIP; the DOS version is optional. Windows 11, or Windows 10 with WebView2, or Android 8 or later."
+tags:
+  - x86
+  - simulation
+  - reverse-engineering
+  - build-android
+  - ai-assisted

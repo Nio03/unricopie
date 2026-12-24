@@ -1,0 +1,19 @@
+name: "Crash Bandicoot: Auto Spin"
+games: [crash-bandicoot]
+kind: mod
+console: ps1
+game:
+  es: "Crash Bandicoot (PS1)"
+  en: "Crash Bandicoot (PS1)"
+base: "tools/crash-bandicoot-launcher"
+repo: Matteo842/CrashBandicoot-Mods
+status: usable
+desc:
+  es: "Repositorio de mods de Crash Bandicoot: Recompiled, la recompilación de Crash Bandicoot que prepara el Crash Bandicoot Launcher del mismo autor. Por ahora trae uno, Auto Spin: en los niveles, al mantener pulsado el salto (Cruz) también se pulsa el giro (Cuadrado); los menús y el mapa no cambian. Los zips de las releases solo traen código propio, sin archivos del juego. La 1.3.0 es del 24 de diciembre. Licencia MIT. Sus 2 commits llevan a Claude como coautor."
+  en: "A mod repository for Crash Bandicoot: Recompiled, the Crash Bandicoot recompilation that the same author’s Crash Bandicoot Launcher sets up. For now it has one, Auto Spin: in levels, holding jump (Cross) also presses spin (Square); menus and the map are unaffected. The release zips contain only original code, with no game files. 1.3.0 is from December 24. MIT license. Both of its commits list Claude as a co-author."
+requirements:
+  es: "Crash Bandicoot: Recompiled, instalado con el Crash Bandicoot Launcher; el zip se descomprime en mods/matteo842.auto-spin/ junto al juego y se activa en la página Mods del lanzador."
+  en: "Crash Bandicoot: Recompiled, installed with the Crash Bandicoot Launcher; unzip it into mods/matteo842.auto-spin/ next to the game and enable it on the launcher’s Mods page."
+tags:
+  - mods
+  - ai-assisted

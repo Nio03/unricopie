@@ -1,0 +1,19 @@
+name: "R-Type Collection Recompiled"
+games: [r-type, r-type-ii, r-type-leo]
+console: arcade
+status: fully
+repo: jnoundu89/rtype-collection-recomp
+author: "jnoundu89"
+originalDeveloper: "Irem"
+year: 1987
+desc:
+  es: "Versiones nativas para Windows, Linux y Steam Deck de las tres recreativas de R-Type de Irem, R-Type (1987), R-Type II (1989) y R-Type Leo (1992), en un solo programa: el programa original de cada placa se traduce de antemano a C a partir de tus ROM y se compila, con la lógica de la recreativa tal cual, ralentizaciones incluidas. El traductor se basa en arcade-decomp, de cheviman, y en partes de MAME; si el juego llega a código no traducido, lo ejecuta un pequeño intérprete comprobado contra MAME instrucción a instrucción. Cada juego se compara fotograma a fotograma con MAME 0.289 (memoria, imagen y sonido) en partidas grabadas, entre ellas una completa de R-Type hasta la segunda vuelta y dos completas de R-Type Leo, y todas coinciden. Se eligen en una fila de muebles de recreativa (generados con PixelLab) y ofrecen 9 ranuras de guardado, 30 segundos de rebobinado, un modo de entrenamiento, modo arcade con créditos fijos, desafíos con medallas y modo jefes en R-Type, segunda vuelta, una máquina de discos, una galería de enemigos, una barra de depuración con cajas de colisión, logros, la opción de quitar las ralentizaciones, la frecuencia de cada placa (55 o 60 Hz), dos jugadores y menús en inglés y en francés. La 1.1.1 es del 22 de diciembre; licencia BSD-3-Clause. El README declara que la mayor parte del código y la documentación se escribieron con IA (Claude) bajo la dirección del autor."
+  en: "Native Windows, Linux, and Steam Deck versions of Irem’s three R-Type arcade games, R-Type (1987), R-Type II (1989), and R-Type Leo (1992), in one program: each board’s original program is translated to C ahead of time from your ROMs and compiled, with the arcade game logic as it was, slowdown included. The translator is built on cheviman’s arcade-decomp and on parts of MAME; if a game reaches untranslated code, a small interpreter checked against MAME instruction by instruction runs it. Each game is compared frame by frame with MAME 0.289 (memory, picture, and sound) on recorded sessions, among them a full playthrough of R-Type into the second loop and two full playthroughs of R-Type Leo, and all of them match. The games are picked from a row of arcade cabinets (generated with PixelLab) and offer 9 save slots, 30 seconds of rewind, a training mode, an arcade mode with set credits, challenges with medals and a boss rush in R-Type, second loops, a jukebox, an enemy gallery, a debug bar with hitboxes, achievements, an option to remove slowdown, each board’s refresh rate (55 or 60 Hz), two players, and English and French menus. Version 1.1.1 is from December 22; BSD-3-Clause license. The README states that most of the code and documentation was written with AI (Claude) under the maintainer’s direction."
+requirements:
+  es: "Tus propios archivos de MAME, al menos uno: rtype.zip (R-Type, versión mundial), rtype2.zip (R-Type II) o rtypeleo.zip (R-Type Leo, versión mundial); las versiones de Estados Unidos o Japón por sí solas no sirven. Windows 10 u 11 de 64 bits, o Linux de 64 bits y Steam Deck con SDL2 y glibc 2.35 o posterior."
+  en: "Your own MAME files, at least one: rtype.zip (R-Type, World), rtype2.zip (R-Type II), or rtypeleo.zip (R-Type Leo, World); the US or Japanese versions on their own won’t work. 64-bit Windows 10 or 11, or 64-bit Linux and the Steam Deck with SDL2 and glibc 2.35 or newer."
+tags:
+  - static-recomp
+  - shmup
+  - multiplayer
+  - ai-assisted

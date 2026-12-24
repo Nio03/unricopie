@@ -1,0 +1,21 @@
+name: "V-Rally 3 (GBA)"
+games: [v-rally-3-gba]
+console: gba
+status: playable
+repo: Ivanprestef2/VRallyR3comp
+author: "Ivanprestef2"
+originalDeveloper: "Velez & Dubail"
+year: 2002
+toolchain: GBARecomp
+desc:
+  es: "VRally3Recomp: port nativo para Windows, Linux y Android de la versión europea de V-Rally 3 para Game Boy Advance, por recompilación estática con GBARecomp y el lanzador recomp-ui, ambos de mstan, sobre SDL2. Según el README se puede recorrer el juego completo: idiomas, partidas, opciones, el modo V-Rally, Time Trial y V-Rally Cross, el garaje y las clasificaciones entre tramos; en las rutas comprobadas todo el código corre nativo. Añade panorámica de 16:9 durante las carreras, un z-buffer de 1x a 8x que dibuja el 3D a más resolución, supersampling de 1x a 8x, filtro nítido, suavizado opcional de texturas y, en Android, un editor de los controles táctiles. La panorámica y el z-buffer son experimentales, y no se han terminado conduciendo Time Trial, V-Rally Cross ni el multijugador por cable link. No hace falta BIOS. La v1.0.4 es del 22 de diciembre. El repositorio no tiene licencia propia; GBARecomp se reparte con una licencia no comercial (PolyForm Noncommercial 1.0.0). El README declara que gran parte del código, el parche y la documentación se hicieron con Muse, el asistente de IA de Meta."
+  en: "VRally3Recomp: a native Windows, Linux, and Android port of the European version of V-Rally 3 for the Game Boy Advance, by static recompilation with mstan’s GBARecomp and recomp-ui launcher, on SDL2. According to the README the whole game can be played through: languages, saves, options, V-Rally mode, Time Trial and V-Rally Cross, the garage, and the standings between stages; on the verified paths all the code runs natively. It adds 16:9 widescreen during races, a 1x to 8x z-buffer that draws the 3D at a higher resolution, 1x to 8x supersampling, a sharp filter, optional texture smoothing, and, on Android, a touch-control editor. Widescreen and the z-buffer are experimental, and Time Trial, V-Rally Cross, and link-cable multiplayer haven’t been driven to the end. No BIOS is needed. Version 1.0.4 is from December 22. The repository has no license of its own; GBARecomp is distributed under a noncommercial license (PolyForm Noncommercial 1.0.0). The README states that much of the code, the patch, and the documentation were made with Muse, Meta’s AI assistant."
+requirements:
+  es: "Tu propia copia europea de V-Rally 3 para GBA (AVRP, 4 MiB, SHA-1 edc0dce8388b92e89bbe34cdeefc1320f4c392a1); otras regiones no están verificadas. Windows, Linux o Android 9 o posterior en arm64-v8a."
+  en: "Your own European copy of V-Rally 3 for the GBA (AVRP, 4 MiB, SHA-1 edc0dce8388b92e89bbe34cdeefc1320f4c392a1); other regions aren’t verified. Windows, Linux, or Android 9 or later on arm64-v8a."
+tags:
+  - arm7
+  - racing
+  - widescreen
+  - build-android
+  - ai-assisted

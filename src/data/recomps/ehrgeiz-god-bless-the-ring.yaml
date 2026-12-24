@@ -1,0 +1,23 @@
+name: "Ehrgeiz: God Bless the Ring (OpenEhrgeiz)"
+games: [ehrgeiz-god-bless-the-ring]
+console: ps1
+status: playable
+repo: CodaLilitari/OpenEhrgeiz
+author: "CodaLilitari"
+originalDeveloper: "DreamFactory"
+year: 1999
+toolchain: psyq-recomp
+desc:
+  es: "OpenEhrgeiz es un port nativo en desarrollo de Ehrgeiz: God Bless the Ring (DreamFactory y Square, 1999) para PlayStation, hecho con psyq-recomp, del mismo autor: el código MIPS del juego se traduce de antemano a C desde tu disco y las bibliotecas PSY-Q de Sony se sustituyen por código nativo. Los seis ejecutables del disco corren en nativo y el lanzador sigue el arranque original, con el menú de título, el juego de lucha, la mazmorra (Brand New Quest) y los dos minijuegos. Once recorridos con guion, con todos los modelos de dispositivos de la PlayStation apagados, comprueban el vídeo, los menús, los combates de Arcade, Practice y VS, guardar partida, la mazmorra y los minijuegos. Tiene dos jugadores en el mismo PC, con teclado o mandos, y combates en línea para dos por UDP directo o a través de un servidor intermedio, con buscador de salas; Windows y Linux pueden jugar juntos. Su lanzador verifica tu disco, lo copia y construye el juego sin conexión, con Python, el compilador y SDL3 incluidos. La 0.3.1, del 22 de diciembre, añade la versión para Linux y corrige el modo Practice, los disparos que detenían el juego en algunas arenas, el guardado, las reglas de los combates en línea y el tono de los efectos de sonido. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenEhrgeiz is a native port in the making of Ehrgeiz: God Bless the Ring (DreamFactory and Square, 1999) for the PlayStation, built with psyq-recomp, by the same author: the game’s MIPS code is translated ahead of time to C from your disc and Sony’s PSY-Q libraries are replaced with native code. All six executables on the disc run natively, and the launcher follows the original boot sequence, with the title menu, the fighting game, the dungeon (Brand New Quest), and both minigames. Eleven scripted runs, with every PlayStation device model switched off, check the movie, the menus, Arcade, Practice, and VS fights, saving, the dungeon, and the minigames. It has two players on one PC, with keyboard or gamepads, and two-player online matches over direct UDP or a relay, with a lobby browser; Windows and Linux players can meet online. Its launcher verifies your disc, copies it, and builds the game offline, with Python, the compiler, and SDL3 included. Version 0.3.1, from December 22, adds the Linux release and fixes Practice mode, shots that stopped the game in some arenas, saving, the rules of online matches, and the pitch of sound effects. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propia imagen del disco estadounidense de Ehrgeiz (SLUS-00809), en CUE o BIN en bruto (MODE2/2352); una ISO de 2048 bytes por sector pierde la música XA. Windows 10 u 11 de 64 bits con .NET Framework 4.8, o Linux x64 con glibc 2.35 o posterior."
+  en: "Your own image of the US Ehrgeiz disc (SLUS-00809), as a CUE or raw BIN (MODE2/2352); a 2,048-byte-sector ISO loses the XA music. 64-bit Windows 10 or 11 with .NET Framework 4.8, or x64 Linux with glibc 2.35 or later."
+tags:
+  - mips
+  - static-recomp
+  - fighting
+  - multiplayer
+  - online
+  - netplay
+  - ai-assisted

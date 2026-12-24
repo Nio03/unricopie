@@ -1,0 +1,23 @@
+name: "Vexx (Barry2040)"
+games: [vexx]
+console: xbox
+status: playable
+repo: Barry2040/vexx-recompiled
+author: "Barry2040"
+originalDeveloper: "Acclaim Studios Austin"
+year: 2003
+toolchain: xboxrecomp
+desc:
+  es: "VEXX Recompiled convierte Vexx de la Xbox original en un programa nativo de Windows a partir de tu disco: su lanzador extrae la ISO, comprueba default.xbe, traduce a C el código x86 con xboxrecomp (con parches propios, como programas de vértices más rápidos) y lo compila con llvm-mingw junto con un renderizador de Direct3D 11. Dibuja de 480p a 4K, con pantalla panorámica de 16:9 opcional que muestra más mundo, texturas hasta 16 veces más nítidas, FXAA y sincronía vertical, a 60 fps según sus mediciones. Añade un menú F1 con partidas, imagen, sonido, controles y mods (invulnerable, vidas infinitas, fuerza al máximo y velocidad del 50 al 200 %), guardado rápido y cinco ranuras con miniatura, teclado y ratón configurables, el lanzador en seis idiomas y una opción para añadirlo a Steam. Según el README, se probaron el título, los menús, el tutorial hasta el final, el Rift Hub y parte de Timberdale; los mundos siguientes, el mando real y los PC más lentos están sin probar, y con el disco estadounidense solo el comienzo. El README está en alemán, con una traducción al inglés. La 0.10.5 es del 24 de diciembre. Licencia MIT. El README avisa de que se hizo con «vibe coding» con Claude, sin revisiones de código clásicas."
+  en: "VEXX Recompiled turns the original Xbox’s Vexx into a native Windows program from your disc: its launcher extracts the ISO, checks default.xbe, translates the x86 code to C with xboxrecomp (with its own patches, such as faster vertex programs), and compiles it with llvm-mingw alongside a Direct3D 11 renderer. It renders from 480p to 4K, with optional 16:9 widescreen that shows more of the world, up to 16x sharper textures, FXAA, and VSync, at 60 fps by its own measurements. It adds an F1 menu with saves, picture, sound, controls, and mods (invulnerability, infinite lives, full power, and 50 to 200% game speed), quick saves and five slots with thumbnails, remappable keyboard and mouse, a launcher in six languages, and an option to add it to Steam. According to the README, the title screen, menus, the tutorial to its end, the Rift Hub, and part of Timberdale have been tested; the later worlds, a real controller, and slower PCs are untested, and with the US disc only the start. The README is in German, with an English translation. 0.10.5 is from December 24. MIT license. The README warns that it was “vibe coded” with Claude, without classic code reviews."
+requirements:
+  es: "Una ISO de tu propio Vexx de Xbox, europeo (inglés, francés, alemán, español, italiano y portugués) o estadounidense (solo inglés); rechaza otras versiones. Windows 10 u 11 de 64 bits con Direct3D 11, unos 4 GB libres y conexión a internet la primera vez (unos 240 MB de herramientas)."
+  en: "An ISO of your own Xbox Vexx, European (English, French, German, Spanish, Italian, and Portuguese) or US (English only); other versions are refused. 64-bit Windows 10 or 11 with Direct3D 11, about 4 GB free, and an internet connection the first time (about 240 MB of tools)."
+tags:
+  - x86
+  - static-recomp
+  - platformer
+  - widescreen
+  - "60fps+"
+  - mods
+  - ai-assisted

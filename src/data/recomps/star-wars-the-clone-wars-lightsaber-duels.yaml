@@ -1,0 +1,21 @@
+name: "Star Wars: The Clone Wars - Lightsaber Duels"
+games: [star-wars-the-clone-wars-lightsaber-duels]
+console: wii
+status: playable
+repo: philippberk3l-ops/lightsaber-duels-pc-port
+author: "philippberk3l-ops"
+originalDeveloper: "Krome Studios"
+year: 2008
+toolchain: dol2c
+desc:
+  es: "Port nativo no oficial para Windows de Star Wars: The Clone Wars - Lightsaber Duels (Wii), hecho por recompilación estática con dol2c.py, el mismo traductor del port de The Force Unleashed II del autor: el código PowerPC del main.dol de tu disco extraído pasa a C y el compilador Zig, que va dentro del ejecutable, lo compila en tu equipo; la primera compilación tarda unos 10 minutos o más, y el código que el juego encuentra sin traducir se incorpora después. No hacen falta controles de movimiento: se juega con teclado y ratón o con mandos de Xbox, PlayStation y Switch, con los botones donde los pone el port de TFU2, reasignables en el lanzador, y las indicaciones del juego muestran tus botones; con un mando de PlayStation también puedes golpear moviéndolo. Añade colores de sable de luz (F5), una casilla para desbloquearlo todo, pantalla completa, 4:3 o 16:9 y paquetes de texturas HD hechos con hdpack.py desde tu copia. Según el README no se han recorrido todas sus partes, y las últimas versiones solo se probaron en los menús y las pantallas de carga, no en un duelo completo. La 0.1.4 es del 23 de diciembre. El repositorio no declara licencia. Sus 7 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of Star Wars: The Clone Wars - Lightsaber Duels (Wii), made by static recompilation with dol2c.py, the same translator as the author’s The Force Unleashed II port: the PowerPC code of the main.dol from your extracted disc is turned into C and the Zig compiler, carried inside the exe, builds it on your PC; the first build takes about 10 minutes or more, and code the game reaches untranslated is built in afterward. No motion controls are needed: it plays with keyboard and mouse or Xbox, PlayStation, and Switch controllers, with the buttons where the TFU2 port has them, remappable in the launcher, and the game’s prompts show your buttons; with a PlayStation controller you can also strike by swinging it. It adds lightsaber colors (F5), an unlock-everything tick, full screen, 4:3 or 16:9, and HD texture packs made with hdpack.py from your copy. According to the README not every part has been played through, and the latest versions were tested only in the menus and loading screens, not in a full duel. 0.1.4 is from December 23. The repository declares no license. All 7 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Star Wars: The Clone Wars - Lightsaber Duels para Wii, la versión europea (RLFP64), extraído entero con Dolphin. Windows de 64 bits, un procesador con AVX2 (Intel Core de cuarta generación o posterior, AMD desde 2015) y unos GB libres."
+  en: "Your own Star Wars: The Clone Wars - Lightsaber Duels disc for Wii, the European release (RLFP64), fully extracted with Dolphin. 64-bit Windows, a processor with AVX2 (4th-generation Intel Core or newer, AMD from 2015 on), and a few GB free."
+tags:
+  - powerpc
+  - static-recomp
+  - fighting
+  - widescreen
+  - ai-assisted

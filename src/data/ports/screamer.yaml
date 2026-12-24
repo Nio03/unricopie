@@ -1,0 +1,24 @@
+name: "Screamer"
+games: [screamer]
+category: native-layer
+console: dos
+status: playable
+repo: framerateuk/screamer-recomp
+author: "framerateuk"
+forkOf:
+  label: "Rick-Barber/ScreamerRally-Recomp"
+  url: https://github.com/Rick-Barber/ScreamerRally-Recomp
+originalDeveloper: "Graffiti"
+year: 1995
+desc:
+  es: "El primer Screamer (Graffiti y Virgin Interactive, 1995) corriendo de forma nativa en Windows 10 y 11 y en la Steam Deck, sin DOSBox ni emulador; su autor lo presenta como trabajo en curso. A pesar del nombre no es una recompilación: el programa original de DOS de 32 bits (STARTH.EXE, el de 640×480) se carga sin cambios y corre en tu procesador, mientras que DOS, DOS/4GW, los temporizadores, la biblioteca de sonido HMI y MSCDEX están reimplementados en Rust. Es una bifurcación de ScreamerRally-Recomp, con un perfil propio porque el motor de Screamer es más antiguo y casi no se parece al de Screamer Rally. Un renderizador moderno de Direct3D 11 dibuja en alta resolución el mundo, los coches y sus sombras a partir de los modelos y texturas del propio juego, con pantalla panorámica Hor+ y el HUD en los bordes, más del doble de distancia de dibujado, 60 fps con fotogramas intermedios, mandos XInput, sombreadores CRT y la música del CD; el dibujo por software original a 640×480 sigue disponible. Como en el original, el juego no dibuja los coches muy lejanos, y los títulos de la introducción quedan en 4:3. En la Steam Deck funciona con Proton 11. La 0.1.2 es del 22 de diciembre. El README dice que se hizo con Claude Code."
+  en: "The first Screamer (Graffiti and Virgin Interactive, 1995) running natively on Windows 10 and 11 and the Steam Deck, with no DOSBox or emulator; its author calls it a work in progress. Despite the name, it isn’t a recompilation: the original 32-bit DOS program (STARTH.EXE, the 640×480 one) is loaded unchanged and runs on your processor, while DOS, DOS/4GW, the timers, the HMI sound library, and MSCDEX are reimplemented in Rust. It is a fork of ScreamerRally-Recomp, with its own profile because Screamer’s engine is older and differs from Screamer Rally’s almost everywhere. A modern Direct3D 11 renderer draws the world, the cars, and their shadows in high resolution from the game’s own models and textures, with Hor+ widescreen and the HUD at the edges, more than twice the draw distance, 60 fps with in-between frames, XInput controllers, CRT shaders, and the CD music; the original 640×480 software drawing is still available. Some things remain as in the original: the game still leaves out very distant cars, and the intro titles stay 4:3. On the Steam Deck it runs with Proton 11. Version 0.1.2 is from December 22. The README says it was developed with Claude Code."
+requirements:
+  es: "Tu propio CD de Screamer: el juego instalado como en 1995 (por ejemplo en DOSBox), la carpeta SCREAMER con SCREAMER.CFG, STARTH.EXE y CONFIG, y una imagen de tu CD (.cue y .bin para tener la música, .iso o .mds) en una carpeta disc. Windows 10 u 11, o una Steam Deck con Proton 11."
+  en: "Your own Screamer CD: the game installed as in 1995 (for example in DOSBox), the SCREAMER folder with SCREAMER.CFG, STARTH.EXE, and CONFIG, and an image of your CD (.cue and .bin for the music, .iso, or .mds) in a disc folder. Windows 10 or 11, or a Steam Deck with Proton 11."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

@@ -1,0 +1,19 @@
+name: "Castlevania: Portrait of Ruin"
+games: [castlevania-portrait-of-ruin]
+console: nds
+status: experimental
+repo: Neguchads/cpor-nds-recomp
+author: "Neguchads"
+originalDeveloper: "Konami"
+year: 2006
+toolchain: ndsrecomp
+desc:
+  es: "Recompilación estática de Castlevania: Portrait of Ruin (Nintendo DS) para Windows x64, hecha con ndsrecomp. El paquete de la release es un arranque de unos 60 KB: al prepararlo, baja las herramientas fijadas, genera el código del juego a partir de tu ROM y compila el ejecutable en tu equipo; no trae ROM, partidas ni código del juego ya compilado. Según el README, se han comprobado el juego básico y guardar y cargar partida en una compilación local, y una escena llegó a 59,8 fps durante 76 segundos; la campaña hasta los créditos y el rendimiento en el resto de zonas todavía se están evaluando. El menú se abre con F1. Solo hay versiones preliminares: la 0.1.0-alpha.2, del 20 de diciembre, cambia la documentación y el empaquetado, no el juego. El repositorio no declara ninguna licencia."
+  en: "A static recompilation of Castlevania: Portrait of Ruin (Nintendo DS) for Windows x64, made with ndsrecomp. The release package is a bootstrap of about 60 KB: during setup it downloads the pinned tools, generates the game’s code from your ROM, and compiles the executable on your PC; it includes no ROM, saves, or precompiled game code. According to the README, basic gameplay and saving and reloading have been verified in a local build, and one scene held 59.8 fps for 76 seconds; the campaign through the credits and performance in other areas are still being evaluated. F1 opens the menu. There are only prereleases so far: 0.1.0-alpha.2, from December 20, changes the documentation and packaging, not the game. The repository doesn’t state a license."
+requirements:
+  es: "Tu propia ROM estadounidense de Castlevania: Portrait of Ruin (ACBE, revisión 0). Windows x64 con RecompLauncher, en el que se añade la carpeta del paquete como compilación local, y para la primera preparación Git, Python 3.11 o posterior, LLVM con clang y clang++, Visual Studio 2022 Build Tools con el SDK de Windows, CMake y conexión a internet."
+  en: "Your own US ROM of Castlevania: Portrait of Ruin (ACBE, revision 0). x64 Windows with RecompLauncher, where you add the package folder as a local build, and for the first setup Git, Python 3.11 or later, LLVM with clang and clang++, Visual Studio 2022 Build Tools with the Windows SDK, CMake, and an internet connection."
+tags:
+  - arm9
+  - static-recomp
+  - action

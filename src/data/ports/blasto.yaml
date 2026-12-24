@@ -1,0 +1,25 @@
+name: "Blasto (Blasto PC)"
+games: [blasto]
+category: decomp-port
+console: ps1
+status: playable
+repo: keklick1337/blasto-port
+author: "keklick1337"
+originalDeveloper: "Sony Interactive Studios America"
+year: 1998
+desc:
+  es: "Blasto PC es un port no oficial de Blasto (PlayStation, 1998) a un motor nuevo, sin emulador, basado en blasto-decomp, la decompilación del juego de fmil95: las reglas, los números, los formatos y los scripts se aprendieron de ella y se escribieron de nuevo en C++ legible, comparando cada parte con el código máquina del original; el motor viene del Silent Hill PC del mismo autor. Los modelos, texturas, sonido, voces y vídeos se leen de tu imagen de disco, y los scripts de los niveles están en el repositorio traducidos a Lua. Según el README están todos los niveles, vídeos y menús, desde el primer arranque hasta los créditos, y una prueba juega con botones desde una partida nueva hasta los dos finales, con ayuda en los trayectos entre ellos; ninguna persona lo ha hecho todavía. Ofrece OpenGL 3.3 o Vulkan, cualquier resolución y tasa de fotogramas con interpolación, panorámico, antialiasing, filtrado de texturas, más distancia de dibujado o la imagen de la consola con filtros como el CRT; teclado, ratón y mandos con controles modernos u originales y vibración; autoguardado y diez ranuras; menús en 14 idiomas, editor de niveles, menú de depuración y mods de imágenes, sonidos, textos y scripts en Lua. No hay modo en línea ni subtítulos, y solo admite la versión norteamericana. La 1.0.0-rc.1 es del 24 de diciembre, para Windows, Linux, macOS y Android; licencia GPL 3.0."
+  en: "Blasto PC is an unofficial port of Blasto (PlayStation, 1998) to a new engine, with no emulator, based on blasto-decomp, fmil95’s decompilation of the game: the rules, numbers, formats, and scripts were learned from it and written anew in readable C++, with each part compared against the original’s machine code; the engine comes from the same author’s Silent Hill PC. Models, textures, sound, speech, and movies are read from your disc image, and the level scripts are in the repository, translated into Lua. According to the README every level, movie, and menu is there, from the first start to the credits, and a test plays it by buttons from a new game to both endings, helped over the ways between them; no person has done so yet. It offers OpenGL 3.3 or Vulkan, any resolution and frame rate with interpolation, widescreen, anti-aliasing, texture filtering, a longer view distance, or the console’s picture with filters such as CRT; keyboard, mouse, and controllers with modern or original controls and rumble; autosave and ten save slots; menus in 14 languages, a level editor, a debug menu, and mods for pictures, sounds, texts, and Lua scripts. There’s no online mode and no subtitles, and only the North American release is supported. Version 1.0.0-rc.1 is from December 24, for Windows, Linux, macOS, and Android; GPL 3.0 license."
+requirements:
+  es: "Una imagen de tu propio disco de Blasto, versión norteamericana (SCUS-94412), como .cue con su .bin o un .zip con ellos; se lee una vez en el primer arranque. Windows 10 o posterior de 64 bits, Linux x86-64 o ARM con glibc 2.35 o posterior, macOS 13.3 o posterior (sin probar en un Mac real) o Android 10 o posterior."
+  en: "An image of your own Blasto disc, North American release (SCUS-94412), as a .cue with its .bin or a .zip of them; it’s read once on the first start. 64-bit Windows 10 or later, x86-64 or ARM Linux with glibc 2.35 or newer, macOS 13.3 or later (not tried on a real Mac yet), or Android 10 or later."
+tags:
+  - mips
+  - decomp
+  - action
+  - vulkan
+  - opengl
+  - widescreen
+  - 60fps+
+  - mods
+  - build-android

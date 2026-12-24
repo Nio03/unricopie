@@ -1,0 +1,19 @@
+name: "Armored Core for Answer (Xbox 360, fromsoftserve)"
+games: [armored-core-for-answer]
+console: x360
+status: playable
+repo: fromsoftserve/ACFA-Recomp
+author: "fromsoftserve"
+originalDeveloper: "FromSoftware"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "Port nativo no oficial para Windows de 64 bits de la versión de Xbox 360, por recompilación estática con el SDK de ReXGlue 0.15.0 y un parche propio, sin cambios en la jugabilidad. No tiene relación con AC ReAnswered: se empezó de cero. Corre a 60 fps con Direct3D 12 (o Vulkan 1.2) y trae un launcher que arranca el juego directamente desde tu imagen .iso o .xiso, o desde la carpeta extraída, con actualizaciones automáticas y las partidas guardadas en una carpeta aparte. Todas las mejoras son opcionales y se cambian en marcha desde un menú con F6: resolución interna hasta 4K, DLSS y DLAA, FSR 4 (con FSR 3.1 de reserva), XeSS y un escalador propio, SMAA y supermuestreo, NVIDIA Reflex, AMD Anti-Lag 2 e Intel XeLL, oclusión ambiental, iluminación global, sombras y reflejos en el agua de más resolución, niebla volumétrica experimental, filtrado anisotrópico x16, la opción de quitar los cambios bruscos de nivel de detalle y la de desactivar el desenfoque de movimiento, la profundidad de campo y el grano. La 0.1.10, del 24 de diciembre, corrige cierres al cargar algunas misiones. Licencia BSD de 3 cláusulas. El README declara que el código lo escribe en su mayor parte el modelo Gemini Neon de Google, con la dirección, las pruebas y la depuración a cargo de su autor."
+  en: "An unofficial native 64-bit Windows port of the Xbox 360 version, by static recompilation with ReXGlue SDK 0.15.0 and the project’s own patch, with no gameplay changes. It isn’t related to AC ReAnswered: it was started from scratch. It runs at 60 fps with Direct3D 12 (or Vulkan 1.2) and comes with a launcher that boots the game straight from your .iso or .xiso image, or from the extracted folder, with automatic updates and saves kept in a separate folder. Every enhancement is optional and can be changed on the fly from an F6 menu: internal resolution up to 4K, DLSS and DLAA, FSR 4 (with FSR 3.1 as a fallback), XeSS and the project’s own upscaler, SMAA and supersampling, NVIDIA Reflex, AMD Anti-Lag 2, and Intel XeLL, ambient occlusion, global illumination, higher-resolution shadows and water reflections, experimental volumetric fog, 16x anisotropic filtering, an option to remove the abrupt level-of-detail swaps, and toggles for motion blur, depth of field, and film grain. Version 0.1.10, from December 24, fixes crashes when loading some missions. BSD 3-Clause license. The README states that most of the code is written by Google’s Gemini Neon model, with direction, testing, and debugging done by the author."
+requirements:
+  es: "Tu propia copia de Armored Core for Answer para Xbox 360, como imagen .iso o .xiso (Redump XGD2 o XGD3) o como carpeta extraída con el default.xex. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 12 (recomendada) o Vulkan 1.2 y el paquete redistribuible de Visual C++ 2015–2022 (x64)."
+  en: "Your own copy of Armored Core for Answer for Xbox 360, as an .iso or .xiso image (Redump XGD2 or XGD3) or as an extracted folder with default.xex. 64-bit Windows 10 or 11, a Direct3D 12 (recommended) or Vulkan 1.2 graphics card, and the Visual C++ 2015–2022 (x64) redistributable."
+tags:
+  - powerpc
+  - 60fps+
+  - ai-assisted

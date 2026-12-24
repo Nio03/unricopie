@@ -1,0 +1,13 @@
+name: "Brain Age (brainage-decomp)"
+games: [brain-age]
+console: nds
+repo: rustygraham/brainage-decomp
+author: "rustygraham"
+decomp: rustygraham/brainage-decomp
+desc:
+  es: "Decompilación de Brain Age: Train Your Brain in Minutes a Day! para Nintendo DS (edición estadounidense, revisión 1) que abarca los dos procesadores, ARM9 y ARM7: las 3834 funciones se compilan desde el código fuente, sin trozos binarios retenidos, y la compilación rehace la ROM idéntica a la original, bit a bit. También es desplazable (se pueden mover el código y los datos y sigue saliendo una ROM jugable), pasa una revisión de portabilidad a 64 bits sin errores y extrae y comprueba los 572 archivos del juego desde tu ROM con códecs propios en Python, sin guardar ninguno en el repositorio. La 2.0, del 24 de diciembre, ordenó el código en subsistemas del juego. El autor tiene aparte una versión para el navegador en WebAssembly y otra con batallas de cálculo en línea. El repositorio no indica licencia."
+  en: "A decompilation of Brain Age: Train Your Brain in Minutes a Day! for the Nintendo DS (US release, revision 1) covering both processors, ARM9 and ARM7: all 3,834 functions compile from source, with no retained binary slices, and the build recreates the original ROM bit for bit. It’s also shiftable (code and data can move and it still produces a playable ROM), passes a 64-bit portability audit with no errors, and extracts and checks the game’s 572 files from your ROM with its own Python codecs, keeping none of them in the repository. Version 2.0, from December 24, organized the code into game subsystems. The author also has a separate WebAssembly browser version and one with online Calculation Battles. The repository states no license."
+tags:
+  - arm9
+  - arm7
+  - matching

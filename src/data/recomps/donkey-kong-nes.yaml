@@ -1,0 +1,20 @@
+name: "Donkey Kong (NES)"
+games: [donkey-kong-nes]
+console: nes
+status: playable
+repo: edremix/Donkey-Kong-NES-PC-Port-by-edremix
+author: "edremix"
+originalDeveloper: "Nintendo"
+year: 1983
+toolchain: nesrecomp
+desc:
+  es: "Recompilación estática de Donkey Kong para NES (Nintendo, 1983) a un programa nativo de Windows, hecha con NESRecomp y la interfaz recomp-ui. Un mismo lanzador juega dos versiones, que reconoce por la ROM: la World Rev 1 y la Original Edition, que añade la fase de 50 m (sin el parche que guarda los récords, porque cambia el mapper y estropeaba los gráficos). Trae teclado y mando reasignables, rebobinado manteniendo una tecla, ranuras de estados guardados, la imagen con la forma de píxel de la NES, en 4:3 corregido o estirada a 16:9, pantallas de 4:3, 16:9, 21:9 y 32:9 con un marco al estilo del cartucho alrededor, tres filtros de escalado, tres efectos opcionales (líneas de CRT, fósforo RGB y compuesto suave) y los logros originales de RetroAchievements en modo casual. No trae pack de texturas HD ni redibuja los gráficos. El instalador de Windows comprueba tu ROM y la copia a la carpeta del juego; hay también una versión portátil en zip y un APK de prueba para Android ARM64, firmado con una clave de depuración. El marco, en el repositorio y en las descargas, lleva el logotipo de Nintendo y el rótulo original del Donkey Kong de recreativa. La v1.1.0 es del 22 de diciembre. El repositorio no tiene licencia."
+  en: "A static recompilation of the NES Donkey Kong (Nintendo, 1983) into a native Windows program, made with NESRecomp and the recomp-ui front end. One launcher plays two versions, recognized from the ROM: World Rev 1 and the Original Edition, which adds the 50 m stage (without the high-score save patch, since it changes the mapper and garbled the graphics). It has remappable keyboard and controller input, hold-to-rewind, save-state slots, the picture in the NES pixel shape, corrected 4:3, or stretched to 16:9, 4:3, 16:9, 21:9, and 32:9 screen layouts with a cartridge-style bezel around the picture, three scaling filters, three optional effects (CRT Scanlines, Phosphor RGB, and Composite Soft), and the original RetroAchievements set in casual mode. It has no HD texture pack and doesn’t redraw the graphics. The Windows installer checks your ROM and copies it into the game folder; there is also a portable ZIP and a test APK for ARM64 Android, signed with a debug key. The bezel, in the repository and in the downloads, carries the Nintendo logo and the original arcade Donkey Kong wordmark. Version 1.1.0 is from December 22. The repository has no license."
+requirements:
+  es: "Tu propia ROM de Donkey Kong para NES, como archivo .nes: la World Rev 1 o la Original Edition sin parchear; las ROM modificadas o con otro nombre pueden ser rechazadas. Windows de 64 bits, o Android ARM64 para la versión de prueba."
+  en: "Your own Donkey Kong NES ROM, as a .nes file: World Rev 1 or the unpatched Original Edition; modified or renamed images may be rejected. 64-bit Windows, or ARM64 Android for the test build."
+tags:
+  - "6502"
+  - static-recomp
+  - platformer
+  - build-android

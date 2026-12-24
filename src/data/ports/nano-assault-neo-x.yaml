@@ -1,0 +1,20 @@
+name: "Nano Assault Neo-X"
+games: [nano-assault-neo-x]
+category: native-layer
+console: ps4
+status: experimental
+repo: Everton30/nano-assault-neo-x-pc-port
+author: "Everton30"
+originalDeveloper: "Shin’en Multimedia"
+year: 2014
+desc:
+  es: "Port nativo no oficial para Windows de la versión de PS4 de Nano Assault NEO-X (CUSA00514), de Everton1989, construido sobre ps4_core, el núcleo común de los ports de PS4 de HayatoG: el ejecutable de tu volcado corre directamente en el procesador y una capa de GPU derivada de shadPS4 traduce los gráficos a Vulkan. Ofrece resolución de 480p a 4K, AMD FSR 1, mandos de Xbox, DualShock y DualSense además de teclado y ratón, un lanzador y un menú de ajustes dentro del juego, la carga previa de sombreadores y copias de seguridad automáticas de las partidas. Según sus notas de desarrollo, se ha probado en Linux con Vulkan por software y sin tarjeta gráfica: entra en la primera fase (EPSILON 1) con la nave, los enemigos y el HUD, pero todavía no se ha jugado una fase entera ni se ha probado en una gráfica de verdad, y el segundo jugador está sin probar. La 2.1 es del 24 de diciembre; licencia GPL-2.0. 43 de sus 73 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the PS4 version of Nano Assault NEO-X (CUSA00514), by Everton1989, built on ps4_core, the shared core of HayatoG’s PS4 ports: the executable from your dump runs directly on the CPU, and a GPU layer derived from shadPS4 translates the graphics to Vulkan. It offers 480p to 4K resolution, AMD FSR 1, Xbox, DualShock, and DualSense controllers plus keyboard and mouse, a launcher and an in-game settings menu, shader pre-loading, and automatic save backups. According to its development notes, it has been tested on Linux with software Vulkan and no graphics card: it gets into the first stage (EPSILON 1) with the ship, enemies, and HUD, but a whole stage hasn’t been played yet nor has it been tried on a real GPU, and the second player is untested. Version 2.1 is from December 24; GPL-2.0 license. 43 of its 73 commits list Claude as a co-author."
+requirements:
+  es: "Un volcado de tu propia copia de Nano Assault NEO-X para PS4: la carpeta CUSA00514, versión 01.00, con eboot.bin. Windows de 64 bits y una gráfica con Vulkan."
+  en: "A dump of your own copy of Nano Assault NEO-X for PS4: the CUSA00514 folder, version 01.00, with eboot.bin. 64-bit Windows and a Vulkan GPU."
+tags:
+  - x86
+  - shmup
+  - vulkan
+  - ai-assisted

@@ -1,0 +1,23 @@
+name: "Alien Nations (Open Nations)"
+games: [alien-nations]
+category: fan-remake
+console: pc
+status: playable
+repo: Yeti47/open-nations
+author: "Yeti47"
+originalDeveloper: "Neo Software Produktions"
+year: 1999
+engine: "Go + Ebitengine"
+desc:
+  es: "Open Nations es una reimplementación no oficial en Go del juego de estrategia en tiempo real Alien Nations (Die Völker, 1999): lee los mapas, el arte, los sonidos, los textos, las misiones y las partidas guardadas de tu instalación y los ejecuta en su propio motor, escrito a partir del análisis de los formatos de archivo y del comportamiento del original, con la misma economía, combate, IA y reglas de las misiones; tus partidas guardadas del original cargan y los trucos funcionan. Admite las versiones inglesa y alemana de GOG. Añade multijugador para dos o tres jugadores (con jugadores de la IA) a través de un pequeño servidor intermedio, mejoras opcionales apagadas por defecto (vista ancha para pantallas panorámicas, texturas del mapa suavizadas, pantalla completa nativa, desplazamiento con el botón central y volumen general) y mods: paquetes de contenido en YAML con arte PNG y sonidos WAV propios para reequilibrar o añadir unidades, edificios, armas e investigaciones, y scripts en Starlark; el proyecto publica cinco paquetes de ejemplo. Funciona en Windows, Linux y macOS. La v0.1.6 es del 20 de diciembre. Licencia MIT. 8 de sus 13 commits llevan a Claude como coautor."
+  en: "Open Nations is an unofficial Go reimplementation of the real-time strategy game Alien Nations (Die Völker, 1999): it reads the maps, art, sounds, text, missions, and savegames from your install and runs them on its own engine, written from its own analysis of the original’s file formats and behavior, with the same economy, combat, AI, and mission rules; your original savegames load and the cheat codes work. It supports the English and German GOG releases. It adds multiplayer for two or three players (with AI players) through a small relay server, optional enhancements that are off by default (a wide view for widescreen displays, smoothed map art, native fullscreen, middle-drag panning, and a master volume), and mods: YAML content packs with your own PNG art and WAV sounds to rebalance or add units, buildings, weapons, and research, and Starlark scripts; the project publishes five sample packs. It runs on Windows, Linux, and macOS. v0.1.6 is from December 20. MIT license. 8 of its 13 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Alien Nations de GOG, en inglés o en alemán (el programa comprueba Bin/AN.exe y rechaza otras versiones). Windows, Linux o macOS, en x86-64 o ARM64."
+  en: "Your own GOG copy of Alien Nations, in English or German (the program checks Bin/AN.exe and refuses other builds). Windows, Linux, or macOS, on x86-64 or ARM64."
+tags:
+  - rts
+  - multiplayer
+  - online
+  - widescreen
+  - mods
+  - ai-assisted

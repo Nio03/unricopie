@@ -1,0 +1,18 @@
+name: "EarthBound Beginnings Remake"
+games: [earthbound-beginnings-remake]
+console: snes
+status: experimental
+repo: rages4calm/EarthBoundBeginningsSNESRecomp
+author: "rages4calm"
+toolchain: snesrecomp
+desc:
+  es: "Port nativo no oficial para Windows de EarthBound Beginnings Remake (EBBR), el hack de ROM de fans que rehace Mother 1 dentro del motor de EarthBound de SNES, hecho por recompilación estática con snesrecomp: el código del juego se traduce para correr como programa de PC, sin emulador. El juego es obra del equipo de EBBR, que no hizo ni respalda este port. Desde la 0.2.0 tiene dos ediciones, que se eligen en el lanzador y guardan sus partidas por separado: EBBR 1.2 y Redux, de ShadowOne333. Con los extras apagados se juega exactamente como la ROM; son opcionales la pantalla panorámica (16:9, 21:9, 32:9 o tan ancha como la ventana, con el mapa, la gente y los enemigos reales a los lados), el rebobinado, el avance rápido y los filtros de pantalla, y hay estados guardados, mandos, teclas reasignables y un menú de ajustes dentro del juego (Esc). La descarga trae el programa del juego compilado a partir del código de EBBR y del de EarthBound de Nintendo, pero no la ROM, el parche ni gráficos, textos, música o mapas. Según el README, el 97,6 % del trabajo del procesador corre compilado (el resto, interpretado), y las dos ediciones solo se han comprobado contra el original hasta el final del primer combate, más 153 de los 174 grupos de enemigos de EBBR 1.2; el resto de la historia no se ha comprobado. La 0.2.0 es del 24 de diciembre. Licencia PolyForm Noncommercial 1.0.0. El README dice que se hizo con ayuda de IA, y 9 de sus 24 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of EarthBound Beginnings Remake (EBBR), the fan ROM hack that remakes Mother 1 inside the SNES EarthBound engine, made by static recompilation with snesrecomp: the game’s code is translated to run as a PC program, with no emulator. The game is the EBBR team’s work, and the team didn’t make or endorse this port. Since 0.2.0 it has two editions, picked in the launcher with separate saves: EBBR 1.2 and ShadowOne333’s Redux. With the extras off it plays exactly like the ROM; optional are widescreen (16:9, 21:9, 32:9, or as wide as the window, with the real map, people, and enemies at the sides), rewind, fast-forward, and screen shaders, and there are save states, controllers, rebindable keys, and an in-game settings menu (Esc). The download carries the game program compiled from EBBR’s code and Nintendo’s EarthBound code, but no ROM, patch, graphics, text, music, or maps. According to the README, 97.6% of the main processor’s work runs as compiled code (the rest is interpreted), and both editions have only been checked against the original up to the end of the first battle, plus 153 of EBBR 1.2’s 174 enemy groups; the rest of the story hasn’t been checked. 0.2.0 is from December 24. PolyForm Noncommercial 1.0.0 license. The README says it was made with AI assistance, and 9 of its 24 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM de EarthBound (USA) con el parche de la edición que quieras: EBBR 1.2, de la web de EBBR, o Redux, del servidor de Discord de ShadowOne333; ninguno viene incluido. Windows de 64 bits con el .NET 8 Desktop Runtime para el lanzador."
+  en: "Your own EarthBound (USA) ROM with the patch for the edition you want: EBBR 1.2, from EBBR’s site, or Redux, from ShadowOne333’s Discord server; neither is included. 64-bit Windows with the .NET 8 Desktop Runtime for the launcher."
+tags:
+  - "65816"
+  - rpg
+  - widescreen
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Scooby-Doo! Classic Creep Capers (Caper64)"
+games: [scooby-doo-classic-creep-capers]
+category: decomp-port
+console: n64
+status: playable
+repo: TK22-26/Caper64
+author: "TK22-26"
+originalDeveloper: "Terraglyph Interactive Studios"
+year: 2000
+desc:
+  es: "Caper64 es un port nativo para Windows y Linux del Scooby-Doo! Classic Creep Capers de Nintendo 64, junto con una decompilación que coincide con el original: las 931 funciones de la CPU (868 compiladas desde C y 63 escritas en ensamblador MIPS) son idénticas byte a byte en las revisiones estadounidenses 1.0 y 1.1. El port ejecuta ese código recuperado y dibuja con RT64. Incluye un lanzador, mando o teclado con perfiles por familia de mando, un menú de ajustes durante la partida y diez idiomas para el lanzador y los textos del juego (las voces siguen en inglés). Todas las mejoras empiezan desactivadas: pantalla panorámica 16:9, 16:10, 21:9 o 32:9 (que rompe la geometría en algunas escenas), interpolación de movimiento hasta 240 fps con la lógica y el sonido a su ritmo original, reescalado FSR 1, resolución interna fija o automática, generación de fotogramas DLSS experimental en Windows, vibración y copias de seguridad de las partidas. La 1.0, del 15 de diciembre, no trae la ROM ni recursos del juego. El README dice que se usó IA para escribir y probar código, preparar traducciones y redactar la documentación."
+  en: "Caper64 is a native Windows and Linux port of the Nintendo 64 Scooby-Doo! Classic Creep Capers, together with a matching decompilation: all 931 CPU functions (868 compiled from C and 63 written in MIPS assembly) match the original byte for byte in the US 1.0 and 1.1 revisions. The port runs that recovered code and draws with RT64. It includes a launcher, controller or keyboard with profiles per controller family, an in-game settings menu, and ten languages for the launcher and the game’s text (voices stay in English). Every enhancement starts off: 16:9, 16:10, 21:9, or 32:9 widescreen (which breaks geometry in some scenes), motion interpolation up to 240 fps with logic and sound at their original pace, FSR 1 upscaling, fixed or automatic internal resolution, experimental DLSS Frame Generation on Windows, vibration, and save backups. Version 1.0, from December 15, includes no ROM or game assets. The README says AI was used to help write and test code, draft translations, and prepare documentation."
+requirements:
+  es: "Un volcado sin modificar de tu propio cartucho estadounidense de Nintendo 64 (revisión 1.0 o 1.1, 16 MiB, en .z64, .n64 o .v64). Windows de 64 bits o Linux x86-64 con una GPU con Vulkan."
+  en: "An unmodified dump of your own US Nintendo 64 cartridge (revision 1.0 or 1.1, 16 MiB, as .z64, .n64, or .v64). 64-bit Windows or x86-64 Linux with a Vulkan-capable GPU."
+tags:
+  - mips
+  - matching
+  - widescreen
+  - "60fps+"
+  - ai-assisted

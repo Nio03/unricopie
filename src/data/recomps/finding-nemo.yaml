@@ -1,0 +1,23 @@
+name: "Finding Nemo"
+games: [finding-nemo]
+console: gamecube
+status: playable
+repo: thebabyhippo303/Finding-Nemo-Recomp
+homepage: https://nimbusrecomp.org
+author: "thebabyhippo303"
+originalDeveloper: "Traveller’s Tales"
+year: 2003
+toolchain: Nimbus Lifter
+desc:
+  es: "Recompilación estática de Finding Nemo (Disney-Pixar, GameCube, 2003), versión estadounidense Rev 1, a un programa nativo para Linux, Windows y Android, hecha con el método TNRP del proyecto Nimbus: el código PowerPC del juego se traduce de antemano a C, un anfitrión propio con licencia GPL-3.0 pone la memoria, los registros del hardware, los mandos, la tarjeta de memoria, el disco y el sonido, y Eye of Providence dibuja con Vulkan, sin emulador. Cada versión es un único lanzador que lee el disco en ISO, GCM, NKit, RVZ, WIA, CISO o GCZ, o dentro de un ZIP, 7Z o RAR, y ofrece de 1x a 6x la resolución interna, estados guardados (F5 y F7), paquetes de texturas HD que añades tú, los vídeos HVQM4 y una tabla de 58 sombreadores que se preparan antes de jugar. Según el proyecto es «casi del todo jugable», aunque nadie lo ha terminado; en Linux se ha terminado el primer nivel, Going To School, a 60 FPS (las escenas van a los 30 del juego), y su partida carga tras reiniciar, pero los niveles siguientes, el mando y las versiones de Windows y Android no se han comprobado. 5 de sus 30 commits llevan a Claude como coautor."
+  en: "A static recompilation of Finding Nemo (Disney-Pixar, GameCube, 2003), US Rev 1 release, into a native program for Linux, Windows, and Android, made with the Nimbus project’s TNRP method: the game’s PowerPC code is translated to C ahead of time, a GPL-3.0 host of its own provides the memory, hardware registers, controllers, memory card, disc, and audio, and Eye of Providence renders with Vulkan, with no emulator. Each build is a single launcher that reads the disc as ISO, GCM, NKit, RVZ, WIA, CISO, or GCZ, or inside a ZIP, 7Z, or RAR, and offers 1x to 6x internal resolution, save states (F5 and F7), HD texture packs you add yourself, the HVQM4 movies, and a table of 58 shaders prepared before play. According to the project it is “mostly playable,” though nobody has finished it; on Linux the first level, Going To School, has been completed at 60 FPS (cutscenes run at the game’s own 30), and its save loads after a restart, but the later levels, a controller, and the Windows and Android builds haven’t been checked. 5 of its 30 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Finding Nemo para GameCube, versión estadounidense Rev 1 (GNEE78): el lanzador comprueba el ID del juego y el SHA-256 de main.dol. Windows x64 o Linux x86-64 con una gráfica Vulkan, o Android arm64."
+  en: "Your own Finding Nemo disc for GameCube, US Rev 1 release (GNEE78): the launcher checks the game ID and the SHA-256 of main.dol. Windows x64 or Linux x86-64 with a Vulkan GPU, or Android arm64."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - vulkan
+  - build-android
+  - ai-assisted

@@ -1,0 +1,24 @@
+name: "Armored Core / Project Phantasma / Master of Arena (AC1Recomp)"
+games: [armored-core, armored-core-project-phantasma, armored-core-master-of-arena]
+console: ps1
+status: playable
+repo: NeonLightning/AC1Recomp
+author: "NeonLightning"
+originalDeveloper: "FromSoftware"
+year: 1997
+toolchain: psxrecomp
+desc:
+  es: "AC1Recomp recompila para Windows y Linux x64 la trilogía original de Armored Core para PlayStation (Armored Core, Project Phantasma y Master of Arena) a partir de tus propias imágenes de disco estadounidenses, con psxrecomp: el código MIPS de cada juego se traduce a C y se compila en tu equipo durante la instalación, y usa OpenBIOS, una BIOS libre, en lugar de la de la consola. El zip de Windows y la AppImage de Linux traen las herramientas de compilación; el tar.gz de Linux las pide instaladas. Ofrece panorámico 16:9 y 21:9 con el HUD de combate en sus proporciones, resolución interna de 1x a 12x, OpenGL, software o Vulkan (experimental), filtro CRT, líneas de barrido y marcos decorativos, emulación de mipmaps, filtrado anisotrópico y bloqueo a 30 fps; un menú en el juego (Esc o Guide) con estados de guardado, rebobinado y avance rápido, y controles reasignables con dos sticks y, en pruebas, sticks proporcionales y distancia de cámara ajustable. Sus mods permiten una banda sonora propia (MP3, FLAC, Ogg Vorbis o WAV), vídeos de sustitución en MP4 o WebM y paquetes de texturas HD que pones tú, las voces japonesas con los parches UNDUB de swosho, que importas tú sin modificar tu imagen de disco, trucos para un jugador (incluida una ayuda para fijar el blanco) y logros de RetroAchievements en modo casual. En Armored Core (versiones 1.0 y 1.1) el modo VS por cable se juega en red, por TCP y desde el propio juego, o con dos ventanas en un mismo PC. El repositorio trae un icono y tres marcos decorativos sin decir de dónde salen. La 0.2.18, del 20 de diciembre, es la última de 18 versiones. Aparte está NeonLightning/AC1Recomp-Unity, una variante de prueba que une AC1Recomp con el reproductor AC1Unity y que solo publica versiones preliminares (la 0.3.6 es del 24 de diciembre). El repositorio no indica licencia."
+  en: "AC1Recomp recompiles the original PlayStation Armored Core trilogy (Armored Core, Project Phantasma, and Master of Arena) for x64 Windows and Linux from your own US disc images, with psxrecomp: each game’s MIPS code is translated to C and compiled on your PC during setup, and it uses OpenBIOS, a free BIOS, instead of the console’s. The Windows zip and the Linux AppImage include the build tools; the Linux tar.gz needs them installed. It offers 16:9 and 21:9 widescreen with the combat HUD kept in proportion, 1x to 12x internal resolution, OpenGL, software, or Vulkan (experimental) rendering, a CRT filter, scanlines, and bezel artwork, mipmap emulation, anisotropic filtering, and a 30 fps lock; an in-game menu (Esc or Guide) with save states, rewind, and fast-forward; and remappable controls with twin sticks and, experimentally, proportional sticks and an adjustable camera distance. Its mods allow a custom soundtrack (MP3, FLAC, Ogg Vorbis, or WAV), replacement movies in MP4 or WebM, and HD texture packs you supply, Japanese voices from swosho’s UNDUB patches, which you import without modifying your disc image, single-player cheats (including Target Assist), and RetroAchievements in casual mode. In Armored Core (versions 1.0 and 1.1), link-cable VS mode plays over the network, via TCP from the game itself, or with two windows on one PC. The repository includes an icon and three bezel images without saying where they come from. Version 0.2.18, from December 20, is the latest of 18 releases. Separately, there’s NeonLightning/AC1Recomp-Unity, a preview variant that combines AC1Recomp with the AC1Unity player and only publishes prereleases (0.3.6 is from December 24). The repository states no license."
+requirements:
+  es: "Tus propias imágenes de los discos estadounidenses, en CHD, CUE con sus BIN o ISO completa de 2352 bytes por sector: Armored Core 1.0 (SCUS-94182) o 1.1 (SLUS-01323), Project Phantasma (SLUS-00670) y los dos discos de Master of Arena (SLUS-01030 y SLUS-01081). Windows o Linux x64 (también Bazzite y SteamOS). Opcional: los parches UNDUB de swosho para las voces japonesas y FFmpeg para los vídeos de sustitución."
+  en: "Your own US disc images, as CHD, CUE with its BINs, or a raw ISO with 2,352 bytes per sector: Armored Core 1.0 (SCUS-94182) or 1.1 (SLUS-01323), Project Phantasma (SLUS-00670), and both Master of Arena discs (SLUS-01030 and SLUS-01081). x64 Windows or Linux (including Bazzite and SteamOS). Optional: swosho’s UNDUB patches for Japanese voices and FFmpeg for replacement movies."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - multiplayer
+  - netplay
+  - vulkan
+  - mods

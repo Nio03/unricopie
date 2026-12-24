@@ -1,0 +1,24 @@
+name: "God Hand (Level Die)"
+games: [god-hand]
+console: ps2
+status: playable
+repo: JosephJoestar518/level-die
+author: "JosephJoestar518"
+originalDeveloper: "Clover Studio"
+year: 2006
+toolchain: PS2Recomp
+desc:
+  es: "Level Die es una versión nativa para Windows de God Hand (PS2, EE. UU., SLUS-21503) que parte del port de LasVola con PS2Recomp; el README no nombra el juego y lo identifica por su número de serie. Recompila el programa principal (más de 10.000 fragmentos de código) y 81 salas, menús y eventos, sustituye el hardware de la PS2 por versiones de PC y compila de antemano los programas de la unidad 3D. Trae un renderizador propio para este juego, con hasta 120 fps a partir de las 60 actualizaciones del juego, pantalla panorámica 16:9 y 21:9, cámara más alejada, efectos, MSAA, presets, packs de texturas HD en el formato de PCSX2 y un segundo renderizador basado en PCSX2 por compatibilidad. Añade un Boss Rush de 25 combates, un segundo jugador en el mismo PC con un duelo final, juego en línea experimental, jugar como Azel, Shannon, el Gran Sensei o Elvis, ocho trajes, trucos, guardados rápidos, perfiles, controles reasignables y mods con parches, texturas y scripts de Lua. Se ha probado en un solo PC; el cooperativo con personas y el juego en línea entre dos PC están poco probados. La 1.0, del 22 de diciembre, construye el juego desde tu disco en tu PC (unos 10 minutos) y no trae nada del juego. Sus 10 commits llevan a Claude como coautor."
+  en: "Level Die is a native Windows version of God Hand (PS2, US, SLUS-21503) that starts from LasVola’s PS2Recomp port; the README doesn’t name the game and identifies it by its serial. It recompiles the main program (over 10,000 pieces of code) and 81 rooms, menus, and events, replaces the PS2’s hardware with PC versions, and compiles the 3D unit’s programs ahead of time. It has a renderer written for this game, with up to 120 fps from the game’s 60 updates, 16:9 and 21:9 widescreen, a farther camera, effects, MSAA, presets, HD texture packs in PCSX2’s format, and a second PCSX2-based renderer for compatibility. It adds a 25-fight Boss Rush, a second player on one PC with a final showdown, experimental online play, playing as Azel, Shannon, the Great Sensei, or Elvis, eight costumes, cheats, quick saves, profiles, rebindable controls, and mods with patches, textures, and Lua scripts. It has been tested on one PC; co-op with real people and online play between two PCs are barely tested. Version 1.0, from December 22, builds the game from your disc on your PC (about 10 minutes) and contains nothing of the game. All 10 of its commits list Claude as a co-author."
+requirements:
+  es: "La imagen .iso de tu propio disco estadounidense (SLUS-21503; el ELF de arranque SLUS_215.03 con SHA-256 1742F95BEF65BDB2AA57B7A77DF4AC7619A092E9646E1EA325BC32EC8A64F3CD). Windows 10 u 11 de 64 bits, un procesador con AVX2 y 6 GB libres durante la instalación."
+  en: "The .iso image of your own US disc (SLUS-21503; the boot ELF SLUS_215.03 with SHA-256 1742F95BEF65BDB2AA57B7A77DF4AC7619A092E9646E1EA325BC32EC8A64F3CD). 64-bit Windows 10 or 11, a processor with AVX2, and 6 GB free during setup."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - netplay
+  - mods
+  - ai-assisted

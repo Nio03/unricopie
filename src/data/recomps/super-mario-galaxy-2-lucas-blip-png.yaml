@@ -1,0 +1,20 @@
+name: "Super Mario Galaxy 2 (Galaxy Recomp)"
+games: [super-mario-galaxy-2]
+console: switch
+status: experimental
+repo: Lucas-blip-png/smg2-pc-recomp
+author: "Lucas-blip-png"
+originalDeveloper: "Nintendo EAD Tokyo"
+year: 2010
+desc:
+  es: "Galaxy Recomp es una recompilación estática de la versión de Switch de Super Mario Galaxy 2 a una aplicación nativa de PC, sin emulador: el código ARM64 del juego se traduce a C de antemano y se compila en un solo ejecutable, y sus propias llamadas a Vulkan van directas al controlador de tu tarjeta gráfica. Se apoya en DKB Recomp, del mismo autor, que a su vez salió de TotK Recomp; ambos están en el catálogo. Según el README, se juega hasta la primera galaxia: la pantalla de título, los menús de partida nueva y el prólogo del libro de cuentos, en 2D y 3D, hasta Sky Station Galaxy, a una media de 60 fps en un Ryzen 7 5700X con una RTX 5060 Ti; el resto del juego no se ha probado. Funcionan el sonido, las partidas guardadas, el teclado y el mando, el puntero de Wii (manteniendo R, o con el ratón si el mando no tiene giroscopio), un menú propio (F1) y un indicador de rendimiento. El instalador construye el juego a partir de tus carpetas ExeFS y RomFS en unos dos minutos; hay paquetes para Windows, Linux y macOS con Apple Silicon. Una comprobación automática impide que entre en el repositorio nada sacado del juego. La v0.1.4 es del 23 de diciembre. El README dice que el plan Claude Pro se usa para revisiones, pruebas y buena parte del código."
+  en: "Galaxy Recomp is a static recompilation of the Switch version of Super Mario Galaxy 2 into a native PC application, with no emulator: the game’s ARM64 code is translated to C ahead of time and compiled into a single executable, and the game’s own Vulkan calls go straight to your graphics driver. It builds on the same author’s DKB Recomp, which in turn grew out of TotK Recomp; both are in the catalog. According to the README, it plays into the first galaxy: the title screen, the new-file menus, and the storybook prologue, in 2D and 3D, through Sky Station Galaxy, at a 60 fps mean on a Ryzen 7 5700X with an RTX 5060 Ti; the rest of the game is untested. Sound, saves, keyboard and controller, the Wii pointer (hold R, or use the mouse when the controller has no gyro), its own menu (F1), and a performance overlay work. The installer builds the game from your ExeFS and RomFS folders in about two minutes; there are packages for Windows, Linux, and Apple silicon macOS. An automated check keeps anything taken from the game out of the repository. Version 0.1.4 is from December 23. The README says the Claude Pro plan is used for reviews, tests, and much of the code."
+requirements:
+  es: "Tu propio volcado de la versión de Switch (título 0100FD8022DAA000) con la actualización 1.3.1: el ExeFS de la actualización y el RomFS del juego base combinado con ella; las demás versiones se rechazan por sus hashes. Windows de 64 bits con una GPU con Vulkan (también hay paquetes para Linux x86-64 y macOS con Apple Silicon)."
+  en: "Your own dump of the Switch version (title 0100FD8022DAA000) with update 1.3.1: the update’s ExeFS and the base game’s RomFS merged with it; other versions are refused by their hashes. 64-bit Windows with a Vulkan GPU (there are also packages for x86-64 Linux and Apple silicon macOS)."
+tags:
+  - arm64
+  - vulkan
+  - platformer
+  - mario
+  - ai-assisted

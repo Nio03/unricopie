@@ -1,0 +1,23 @@
+name: "Silent Hill: Shattered Memories (SHSMRe)"
+games: [silent-hill-shattered-memories]
+console: ps2
+status: playable
+repo: Trejomonster/SHSMRe
+author: "Trejomonster"
+originalDeveloper: "Climax Studios"
+year: 2009
+toolchain: PS2Recomp
+desc:
+  es: "SHSMRe es una recompilación estática de la versión de PS2 de Silent Hill: Shattered Memories, la estadounidense, a un programa nativo de Windows de 64 bits: PS2Recomp traduce de antemano el ejecutable del juego (10.595 funciones) a C++20, que se compila en tu equipo junto a un entorno propio con un renderizador del GS por hardware en Vulkan. El lanzador (Win32 y WebView2, en seis idiomas) comprueba tu disco por SHA-256, lo extrae y compila el juego; si no tienes Visual Studio ni el SDK de Vulkan, baja solo un compilador portátil. Ofrece resoluciones hasta 4K, relaciones de aspecto de 4:3 a 32:9, nitidez AMD CAS, FXAA, filtro anisotrópico, sombras suaves, ajuste del grano y del campo de visión, hasta 240 FPS con las animaciones y la linterna corregidas para esas velocidades, teclado y ratón con 19 acciones reasignables e iconos de botones en alta resolución, el altavoz y la barra de luz del DualSense para las llamadas y los mensajes del teléfono, un menú de opciones dentro del juego (F4), 10 ranuras de estados guardados y un contador de rendimiento. En las salas más cargadas baja a unos 100-116 FPS, y puede haber pequeñas diferencias gráficas con la consola en sombras, transiciones de vídeo y algunas mezclas. La 0.1.0 es del 21 de diciembre. El README declara que se usaron mucho asistentes de IA para escribir el código del entorno, los sombreadores, el lanzador y la documentación."
+  en: "SHSMRe is a static recompilation of the PS2 version of Silent Hill: Shattered Memories, the US release, into a native 64-bit Windows program: PS2Recomp translates the game’s executable (10,595 functions) to C++20 ahead of time, which is compiled on your PC along with a runtime of its own that has a hardware GS renderer in Vulkan. The launcher (Win32 and WebView2, in six languages) checks your disc by SHA-256, extracts it, and builds the game; if you don’t have Visual Studio or the Vulkan SDK, it downloads a portable compiler by itself. It offers resolutions up to 4K, aspect ratios from 4:3 to 32:9, AMD CAS sharpening, FXAA, anisotropic filtering, soft shadows, grain and field-of-view settings, up to 240 FPS with the animations and flashlight fixed for those speeds, keyboard and mouse with 19 rebindable actions and high-resolution button prompts, the DualSense speaker and lightbar for the phone’s calls and messages, an in-game options menu (F4), 10 save state slots, and a performance counter. The busiest rooms drop to about 100–116 FPS, and there may be small graphical differences from the console in shadows, video transitions, and some blend modes. Version 0.1.0 is from December 21. The README states that AI coding assistants were used extensively to write the runtime code, shaders, launcher, and documentation."
+requirements:
+  es: "Tu propio disco de Silent Hill: Shattered Memories para PS2, versión estadounidense (el archivo SLUS_218.99 de 4.812.944 bytes, SHA-256 1F2A60A386E4A4550E5A3E30D0BF2C2F88B4BD81D29213914855C5CA8F9AC5A2), como imagen ISO o BIN o como carpeta extraída; solo funciona esa versión. Windows x64 con un procesador con AVX2 y una gráfica con Vulkan 1.2 o 1.3."
+  en: "Your own Silent Hill: Shattered Memories disc for PS2, US release (the 4,812,944-byte SLUS_218.99 file, SHA-256 1F2A60A386E4A4550E5A3E30D0BF2C2F88B4BD81D29213914855C5CA8F9AC5A2), as an ISO or BIN image or an extracted folder; only that release works. Windows x64 with an AVX2 processor and a Vulkan 1.2 or 1.3 GPU."
+tags:
+  - emotion-engine
+  - static-recomp
+  - horror
+  - vulkan
+  - widescreen
+  - "60fps+"
+  - ai-assisted

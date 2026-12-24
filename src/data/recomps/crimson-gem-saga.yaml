@@ -1,0 +1,18 @@
+name: "Crimson Gem Saga"
+games: [crimson-gem-saga]
+console: psp
+status: experimental
+repo: NeonLightning/crimsongem
+author: "NeonLightning"
+originalDeveloper: "Sonnori"
+year: 2008
+toolchain: PSPrism
+desc:
+  es: "Recompilación nativa no oficial para PC de la versión de PSP de Crimson Gem Saga, hecha con PSPrism: los kits para Linux y Windows construyen el juego en tu equipo a partir de tu imagen de disco, sin conexión, y traen el recompilador, el compilador, las bibliotecas y el launcher. El launcher se maneja con teclado o mando y tiene filtros con vista previa, escalado, un zum de los mapas que amplía hasta un 50 % el área visible, saltar los logotipos y los vídeos, y trucos de dinero, puntos de habilidad y experiencia, desactivados de inicio. Según el README, las primeras pruebas cubren el arranque, los vídeos, la nueva partida, el diálogo de la posada, moverse por la aldea, los menús y recargar una partida rápida; faltan las escenas posteriores, los combates, los créditos y los mandos físicos, y la compatibilidad con el juego entero está sin confirmar. La 0.1.4, del 17 de diciembre, acepta imágenes CSO v1. Ni el repositorio ni las descargas traen código, ejecutables, imágenes ni datos del juego. Licencia GPL-3.0."
+  en: "An unofficial native PC recompilation of the PSP version of Crimson Gem Saga, made with PSPrism: the Linux and Windows kits build the game on your computer from your disc image, offline, and include the recompiler, compiler, libraries, and launcher. The launcher works with keyboard or controller and has filters with a preview, scaling, a map zoom that widens the visible area by up to 50%, skipping the logos and movies, and cheats for money, skill points, and experience, all off by default. According to the README, early testing covers startup, movies, New Game, the inn dialogue, walking around the village, menus, and reloading a snapshot; later scenes, combat, the credits, and physical controllers still need testing, and full-game compatibility is unconfirmed. Version 0.1.4, from December 17, accepts CSO v1 images. Neither the repository nor the downloads include game code, executables, disc images, or game assets. GPL-3.0 license."
+requirements:
+  es: "Tu propia copia estadounidense de Crimson Gem Saga para PSP (ULUS10400, versión 1.00), como ISO o CSO v1. Windows 10 u 11 de 64 bits, o Linux x86-64-v3 con X11 o XWayland, un controlador de OpenGL que funcione y al menos 5 GB libres."
+  en: "Your own US copy of Crimson Gem Saga for PSP (ULUS10400, version 1.00), as an ISO or CSO v1. 64-bit Windows 10 or 11, or x86-64-v3 Linux with X11 or XWayland, a working OpenGL driver, and at least 5 GB free."
+tags:
+  - mips
+  - rpg

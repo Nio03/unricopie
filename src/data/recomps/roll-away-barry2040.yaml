@@ -1,0 +1,21 @@
+name: "Roll Away (Barry2040)"
+games: [roll-away]
+console: ps1
+status: playable
+repo: Barry2040/kula-world-recompiled
+author: "Barry2040"
+originalDeveloper: "Game Design Sweden AB"
+year: 1998
+toolchain: psxrecomp
+desc:
+  es: "Kula World Recompiled convierte la versión europea de Kula World (Roll Away en América; PS1, SCES-01000) en un ejecutable nativo de Windows a partir de tu disco: su lanzador baja una vez unos 200 MB de herramientas y una versión fija de psxrecomp, traduce a C el código MIPS del disco y lo compila, sin emulador ni la BIOS de Sony (compila OpenBIOS, que es libre). Ajusta de serie la imagen sin el temblor de los polígonos (PGXP), a 1080p, y una zona muerta del 40 % en el stick, y añade mods propios: empezar el modo Arcade en cualquier mundo y nivel, pantalla panorámica de 16:9 experimental (los menús siguen en 4:3 y el cielo puede tener huecos en los bordes), cargas de 2 a 16 veces más rápidas y más distancia de detalle. El repositorio también prepara una decompilación con matching (de momento, 4 funciones en C). El README está en alemán. La v0.1.0 es del 15 de diciembre. El repositorio no indica licencia. Sus 11 commits llevan a Claude como coautor."
+  en: "Kula World Recompiled turns the European Kula World (Roll Away in North America; PS1, SCES-01000) into a native Windows executable from your disc: its launcher downloads about 200 MB of tools and a pinned psxrecomp once, translates the disc’s MIPS code to C, and compiles it, with no emulator and no Sony BIOS (it builds the free OpenBIOS). By default it removes polygon wobble (PGXP), renders at 1080p, and sets a 40% stick dead zone, and it adds its own mods: start Arcade mode in any world and level, experimental 16:9 widescreen (menus stay 4:3 and the sky can show gaps at the edges), loading 2 to 16 times faster, and longer detail distance. The repository also sets up a matching decompilation (four functions in C so far). The README is in German. v0.1.0 is from December 15. The repository doesn’t state a license. All 11 of its commits list Claude as a co-author."
+requirements:
+  es: "La imagen .cue/.bin de tu propio Kula World europeo (SCES-01000; SCES_010.00 con SHA-1 1f3aebfc8f5f6da368915eaa02f1b3ff1249d299); rechaza otras versiones. Windows 10 u 11 de 64 bits, Git y conexión a internet al compilar."
+  en: "The .cue/.bin image of your own European Kula World (SCES-01000; SCES_010.00 with SHA-1 1f3aebfc8f5f6da368915eaa02f1b3ff1249d299); other versions are refused. 64-bit Windows 10 or 11, Git, and an internet connection for the build."
+tags:
+  - mips
+  - puzzle
+  - widescreen
+  - mods
+  - ai-assisted

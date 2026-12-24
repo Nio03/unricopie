@@ -1,0 +1,20 @@
+name: "Fairytale Fights"
+games: [fairytale-fights]
+console: x360
+status: experimental
+repo: DraftmanCorp/Fairytale-Fights-Recomp.
+author: "DraftmanCorp"
+originalDeveloper: "Playlogic Entertainment"
+year: 2009
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática no oficial de la versión de Xbox 360 de Fairytale Fights para Windows de 64 bits, hecha con el SDK de ReXGlue 0.15.0. Según el README está en sus primeras fases de desarrollo; las notas de versión cuentan que se desbloqueó un logro real en el capítulo 1. Un lanzador propio comprueba la carpeta o la ISO del juego, instala lo que falta, compila el juego en tu equipo y lo arranca. Ofrece ventana o pantalla completa, resolución a elegir, escala de renderizado de 2x a 4x, FXAA, MSAA 2x, filtrado anisotrópico, Direct3D 12 o Vulkan, límite de 30 o 60 fps (con sincronía vertical va a 60) mientras la lógica del juego sigue a 30 Hz, compilación de shaders en segundo plano con caché, contador de fps, carpeta de partidas a elegir y los 49 logros del juego, que se leen de tu default.xex. Ojo: la release trae el código del juego ya traducido a C++ (unos 200 MB de archivos generados), además de Clang, CMake, Ninja y el SDK. La 0.2.1 es del 21 de diciembre."
+  en: "An unofficial static recompilation of the Xbox 360 version of Fairytale Fights for 64-bit Windows, made with the ReXGlue SDK 0.15.0. According to the README it’s in its early development stage; the release notes say a real achievement was unlocked in Chapter 1. Its own launcher checks the game folder or ISO, installs what’s missing, builds the game on your PC, and starts it. It offers windowed or fullscreen, a choice of resolution, 2x to 4x render scale, FXAA, MSAA 2x, anisotropic filtering, Direct3D 12 or Vulkan, a 30 or 60 fps limit (with VSync it runs at 60) while the game logic stays at 30 Hz, background shader compilation with a cache, an FPS counter, a choice of save folder, and the game’s 49 achievements, read from your default.xex. Note: the release includes the game’s code already translated to C++ (about 200 MB of generated files), along with Clang, CMake, Ninja, and the SDK. Version 0.2.1 is from December 21."
+requirements:
+  es: "Tu propia copia de Fairytale Fights para Xbox 360, como ISO o como carpeta con default.xex y la carpeta FFGame. Windows de 64 bits con las Build Tools de Visual Studio 2022 (desarrollo de escritorio con C++ y el SDK de Windows; el lanzador intenta instalarlas) y .NET Framework 4."
+  en: "Your own copy of Fairytale Fights for Xbox 360, as an ISO or a folder with default.xex and the FFGame folder. 64-bit Windows with the Visual Studio 2022 Build Tools (desktop development with C++ and the Windows SDK; the launcher tries to install them) and .NET Framework 4."
+tags:
+  - powerpc
+  - action
+  - 60fps+
+  - vulkan

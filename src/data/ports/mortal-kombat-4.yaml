@@ -1,0 +1,23 @@
+name: "Mortal Kombat 4 (OpenMK4)"
+games: [mortal-kombat-4]
+category: fan-remake
+console: pc
+status: playable
+repo: CodaLilitari/OpenMK4
+author: "CodaLilitari"
+originalDeveloper: "Eurocom"
+year: 1998
+desc:
+  es: "OpenMK4 es una reimplementación de sala limpia de Mortal Kombat 4 para PC (Eurocom y Midway, 1998), al estilo de OpenJKDF2: un motor propio de 64 bits en C11 para Windows, Linux y macOS con chip de Apple que lee los archivos de tu copia, con un importador de imágenes .cue, .iso y .bin. El combate del motor todavía es una aproximación propia; en paralelo, el proyecto reescribe en C++ el código de combate de MK4.EXE rutina a rutina (3442 hasta ahora, tres cuartas partes de lo que venía de la recreativa, con los movimientos especiales, las armas, la inteligencia del rival y todos los fatalities), comparado llamada a llamada con el original, pero eso aún no se usa al jugar. También trae una DLL opcional que sustituye 66 funciones dentro del MK4.EXE original sin modificarlo. El motor ofrece modo clásico en 4:3 y uno mejorado en 16:9 hasta 4K con supermuestreo, MSAA, FXAA, filtrado anisótropo, bloom HDR y nitidez CAS, los 18 luchadores con sus animaciones capturadas, packs de texturas HD, controles reasignables para teclado, ratón y mando, el sonido y la música del CD, y juego en red con rollback, directo o por servidor intermedio. La 1.1.3 es del 16 de diciembre. No trae archivos del juego. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenMK4 is a clean-room reimplementation of Mortal Kombat 4 for PC (Eurocom and Midway, 1998), in the spirit of OpenJKDF2: its own 64-bit C11 engine for Windows, Linux, and Apple silicon macOS that reads the files of your copy, with an importer for .cue, .iso, and .bin images. The engine’s fight is still its own approximation; alongside it, the project is rewriting MK4.EXE’s fight code in C++ routine by routine (3,442 so far, three quarters of what came from the arcade game, with special moves, weapons, the computer’s play, and all the fatalities), checked call by call against the original, but nothing you can play uses it yet. It also ships an optional DLL that replaces 66 functions inside the unmodified original MK4.EXE. The engine offers a classic 4:3 mode and an enhanced 16:9 mode up to 4K with supersampling, MSAA, FXAA, anisotropic filtering, HDR bloom, and CAS sharpening, all 18 fighters with their motion-captured animations, HD texture packs, rebindable keyboard, mouse, and gamepad controls, the CD’s sound and music, and rollback netplay, direct or through a relay. Version 1.1.3 is from December 16. It includes no game files. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propio Mortal Kombat 4 para PC: la instalación del CD de 1998, la de GOG o la imagen del CD (.cue, .iso o .bin), con DATA/FILESYS.DAT. Windows x64, Linux x64 o macOS con chip de Apple, y gráficos con OpenGL 3.3."
+  en: "Your own Mortal Kombat 4 for PC: the 1998 CD install, the GOG install, or the CD image (.cue, .iso, or .bin), with DATA/FILESYS.DAT. x64 Windows, x64 Linux, or Apple silicon macOS, and OpenGL 3.3 graphics."
+tags:
+  - x86
+  - fighting
+  - widescreen
+  - multiplayer
+  - netplay
+  - clean-room
+  - ai-assisted

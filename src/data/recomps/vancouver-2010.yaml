@@ -1,0 +1,21 @@
+name: "Vancouver 2010 (MacRecomp)"
+games: [vancouver-2010]
+console: pc
+status: playable
+repo: ProfDrLuigi/MacRecomp_Vencouver_2010
+author: "ProfDrLuigi"
+originalDeveloper: "Eurocom"
+year: 2010
+toolchain: pcrecomp
+desc:
+  es: "App nativa para Mac con Apple silicon de Vancouver 2010, el juego oficial de los Juegos Olímpicos de Invierno: traduce estáticamente la versión de Windows (la 1.0.0.1, de 32 bits) y tres de sus DLL a código ARM64, con una versión fijada de pcrecomp; el Direct3D 9 del juego pasa por DXVK y MoltenVK y su XAudio2 por FAudio. Importa los archivos del juego desde la ISO del DVD, la carpeta del instalador o una instalación de Windows. Según el README están las 14 pruebas, con entrenamiento, desafíos y Juegos Olímpicos en local, y las notas de desarrollo dicen que se llegó a todas las disciplinas en un M4 Max. Añade partidas por LAN con chat de voz (eligiendo micrófono y altavoces), teclado y mandos configurables con vibración, ventana o pantalla completa, VSync y límites de fotogramas de hasta 120 fps, saltar la introducción, la iluminación de la nieve, las sombras del descenso y los focos del bobsleigh corregidos, y menús en cinco idiomas; quita la comprobación del DVD y usa un perfil local de Games for Windows LIVE. El repositorio solo trae la parte de este juego (perfil, adaptaciones, plataforma macOS, voz, importador y lanzador): el traductor y el entorno compartidos son de PCNative, que no está publicado. La 1.0.0, del 16 de diciembre, es la app ya compilada, sin datos del juego."
+  en: "A native Apple silicon Mac app of Vancouver 2010, the official Winter Olympics game: it statically translates the 32-bit Windows release (1.0.0.1) and three of its DLLs into ARM64 code, with a pinned version of pcrecomp; the game’s Direct3D 9 goes through DXVK and MoltenVK and its XAudio2 through FAudio. It imports the game files from the DVD ISO, the installer folder, or a Windows install. According to the README all 14 events are there, with Training, Challenges, and local Olympic Games, and the development notes say every discipline was reached on an M4 Max. It adds LAN play with voice chat (with separate microphone and playback device), configurable keyboard and controllers with vibration, windowed or fullscreen play, VSync and frame-rate limits up to 120 fps, intro skipping, fixed snow lighting, downhill shadows, and bobsleigh floodlights, and menus in five languages; it drops the DVD check and uses a local Games for Windows LIVE profile. The repository only holds this game’s part (profile, adaptations, macOS platform, voice, importer, and launcher): the shared translator and runtime belong to PCNative, which isn’t published. Version 1.0.0, from December 16, is the prebuilt app, with no game data."
+requirements:
+  es: "Tu propia copia de Vancouver 2010 para PC: la ISO del DVD multilingüe, la carpeta del instalador o una instalación de Windows. Un Mac con Apple silicon y macOS 26.6 o posterior."
+  en: "Your own copy of Vancouver 2010 for PC: the multilingual DVD ISO, the installer folder, or a Windows install. An Apple silicon Mac with macOS 26.6 or later."
+tags:
+  - x86
+  - static-recomp
+  - sports
+  - multiplayer
+  - closed-source

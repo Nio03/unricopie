@@ -1,0 +1,20 @@
+name: "The Legend of Zelda: A Link Between Worlds (ALBW co-op)"
+games: [the-legend-of-zelda-a-link-between-worlds]
+console: 3ds
+status: experimental
+repo: Benjifilly/ALBW
+author: "Benjifilly"
+originalDeveloper: "Nintendo EAD"
+year: 2013
+toolchain: 3dsrecomp
+desc:
+  es: "ALBW es un cliente experimental de cooperativo para Windows de la versión europea de A Link Between Worlds (3DS): recompila tu copia en tu PC con 3dsrecomp y la ejecuta sobre Zakuro, ambos de fearkov, y cada jugador corre su propia copia; al entrar en la misma zona ves a tus compañeros, su equipo y sus movimientos. Admite hasta tres jugadores, por red local o en dos ventanas del mismo PC, con un modo espectador tras caer, reanimación con las veletas y nombres y flechas para localizar a los compañeros fuera de la pantalla. Añade tres trajes y ocho tintes para distinguir a cada jugador, packs de texturas, estados de guardado, cambio de disposición de las pantallas, pantalla completa y la interfaz en 12 idiomas; tras la primera compilación, actualiza solo los ganchos del cooperativo. Según el README, la sincronización de las salas, del progreso y de los enemigos es experimental: una escena, un cambio de zona o cargar un estado pueden desincronizar a los jugadores, así que recomienda probar en una partida aparte. La v0.2.5 es del 22 de diciembre. Licencia MIT."
+  en: "ALBW is an experimental Windows co-op client for the European release of A Link Between Worlds (3DS): it recompiles your copy on your PC with 3dsrecomp and runs it on Zakuro, both by fearkov, and each player runs their own copy; when you enter the same area you see your companions, their equipment, and their movements. It supports up to three players, over LAN or in two windows on one PC, with a spectator mode after falling, revival at weathervanes, and names and arrows to find companions off screen. It adds three outfits and eight dyes to tell players apart, texture packs, save states, switchable screen layouts, fullscreen, and an interface in 12 languages; after the first compilation it updates the co-op hooks by itself. According to the README, room state, progression, and enemy synchronization are experimental: a cutscene, an area transition, or a state load can leave players out of sync, so it recommends testing on a separate save. v0.2.5 is from December 22. MIT license."
+requirements:
+  es: "Tu propia copia descifrada de la versión europea de A Link Between Worlds (ID de título 00040000000EC400); todos los jugadores, la misma revisión de ALBW. Windows de 64 bits y MinGW-w64 GCC o el compilador Zig que ofrece bajar."
+  en: "Your own decrypted copy of the European A Link Between Worlds (title ID 00040000000EC400); every player on the same ALBW revision. 64-bit Windows and MinGW-w64 GCC or the Zig compiler it offers to download."
+tags:
+  - arm11
+  - zelda
+  - multiplayer
+  - mods

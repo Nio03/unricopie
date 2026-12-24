@@ -1,0 +1,22 @@
+name: "Paper Mario: Color Splash (Project Lumen Etherion)"
+games: [paper-mario-color-splash]
+console: wiiu
+status: playable
+repo: Kaito-Shirakumo/Project-Lumen-Etherion
+author: "Kaito-Shirakumo"
+originalDeveloper: "Intelligent Systems"
+year: 2016
+toolchain: ZeldaWWHDRecomp
+desc:
+  es: "Recompilación estática de Paper Mario: Color Splash (Wii U) a un programa nativo de Windows de 64 bits, hecha sobre ZeldaWWHDRecomp, la recompilación de The Wind Waker HD: de ella salen el recompilador de PowerPC a C, los servicios de Wii U, la traducción de GX2 a Vulkan, el sonido, la interpolación de fotogramas y el launcher. Corre en una sola ventana panorámica con la vista del GamePad y se juega entero con mando, sin pantalla táctil: los controles de botones en los combates desde el primero, las tijeras con el stick derecho, el menú de campo con Start y la tienda de Puerto Prisma con el mando; el teclado y el ratón se bloquean cuando hay un mando. La lógica sigue a los 30 fps del juego, con interpolación de fotogramas hasta 240 Hz y hasta 4K, colores y sombreado corregidos y partidas guardadas. La 1.0.0 es del 21 de diciembre. El repositorio guarda los archivos objeto del entorno de ZeldaWWHDRecomp, unas veinte versiones del juego ya recompilado (ejecutables de unos 70 MB) y los shaders del juego ya traducidos a SPIR-V con su caché de pipelines, y la release los trae también. Licencia MPL-2.0. El README declara que se adaptó, depuró y pulió con ayuda de ChatGPT Codex."
+  en: "A static recompilation of Paper Mario: Color Splash (Wii U) into a native 64-bit Windows program, built on ZeldaWWHDRecomp, the recompilation of The Wind Waker HD: the PowerPC-to-C recompiler, the Wii U services, the GX2-to-Vulkan translation, audio, frame interpolation, and the launcher all come from it. It runs in a single widescreen window with the GamePad view and plays entirely on a controller, with no touch screen: button controls in battles from the very first one, the scissors on the right stick, the field menu on Start, and the Port Prisma shop on the controller; keyboard and mouse are locked out when a controller is connected. The logic stays at the game’s 30 fps, with frame interpolation up to 240 Hz and up to 4K, fixed colors and shading, and saves. Version 1.0.0 is from December 21. The repository holds the ZeldaWWHDRecomp runtime’s object files, about twenty builds of the game already recompiled (executables of about 70 MB), and the game’s shaders already translated to SPIR-V with their pipeline cache, and the release ships them too. MPL-2.0 license. The README states that it was adapted, debugged, and polished with the help of ChatGPT Codex."
+requirements:
+  es: "Tu propia copia de Paper Mario: Color Splash para Wii U, volcada y extraída en formato Loadiine (carpetas code con main.rpx, content y meta). Windows de 64 bits con Vulkan."
+  en: "Your own copy of Paper Mario: Color Splash for Wii U, dumped and extracted in Loadiine format (code folder with main.rpx, content, and meta). 64-bit Windows with Vulkan."
+tags:
+  - powerpc
+  - rpg
+  - mario
+  - widescreen
+  - vulkan
+  - ai-assisted

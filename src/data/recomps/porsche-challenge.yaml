@@ -1,0 +1,22 @@
+name: "Porsche Challenge"
+games: [porsche-challenge]
+console: ps1
+status: playable
+repo: thypirate/porsche-challenge-recomp
+author: "thypirate"
+originalDeveloper: "Team Soho"
+year: 1997
+toolchain: psxrecomp
+desc:
+  es: "Recompilación estática de Porsche Challenge (PS1, versión estadounidense) con psxrecomp, usando una bifurcación propia con los arreglos de este juego: el código empaquetado del juego (CAR.EXE, MENU.BIN y GAME.BIN) se desempaqueta de tu disco al compilar y se recompila, así que casi todo corre como código nativo. Las versiones son kits de compilación: un launcher baja las herramientas (unos 200 MB) y construye el juego en tu PC a partir de tu disco en unos minutos. Según el README se juega en Windows, en carreras de uno y dos jugadores, y se han probado las 12 pistas de práctica, una carrera de campeonato, la contrarreloj, el modo de dos jugadores y la demo. Todo es opcional: 60 fps a partir de la geometría del propio juego (también en pantalla partida), hasta 4K, panorámica 16:9 o hasta 21:9 en carrera, el doble de distancia de dibujado, la carretera sin huecos, los coches con el modelo completo a cualquier distancia, geometría estable (PGXP), ajustes de imagen, gatillos y stick analógicos y botones reasignables. Los kits de Linux y macOS existen, pero no se han probado con este juego. La v0.4.0 es del 23 de diciembre. El código propio es MIT, pero psxrecomp y los kits tienen la licencia PolyForm Noncommercial 1.0.0. 53 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A static recompilation of Porsche Challenge (PS1, US version) with psxrecomp, using the author’s own fork with this game’s fixes: the game’s packed code (CAR.EXE, MENU.BIN, and GAME.BIN) is unpacked from your disc at build time and recompiled, so almost all of it runs as native code. The releases are build kits: a launcher downloads the build tools (about 200 MB) and builds the game on your PC from your disc in a few minutes. According to the README, it is playable on Windows, in one- and two-player races, and all 12 practice tracks, a championship race, time trial, two-player mode, and the attract demo have been tested. Everything is optional: 60 fps built from the game’s own geometry (split screen included), up to 4K, 16:9 or up to 21:9 widescreen in races, twice the draw distance, no road gaps, cars at full detail at any distance, steady geometry (PGXP), picture settings, analog triggers and stick, and button remapping. Linux and macOS kits exist but are untested with this game. v0.4.0 is from December 23. The port’s own code is MIT, but psxrecomp and the kits are under the PolyForm Noncommercial License 1.0.0. 53 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Porsche Challenge estadounidense (SCUS-94187), volcado como BIN y CUE; el kit comprueba el volcado y rechaza otras versiones. Se recomienda una BIOS SCPH-1001 de tu consola; sin ella usa OpenBIOS. Windows 10 o posterior de 64 bits y unos 3 GB libres."
+  en: "Your own US Porsche Challenge (SCUS-94187), dumped as BIN and CUE; the kit checks the dump and refuses other versions. An SCPH-1001 BIOS from your own console is recommended; without one it uses OpenBIOS. 64-bit Windows 10 or later and about 3 GB free."
+tags:
+  - mips
+  - racing
+  - widescreen
+  - 60fps+
+  - multiplayer
+  - ai-assisted

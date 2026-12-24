@@ -1,0 +1,21 @@
+name: "Grand Theft Auto (PS1)"
+games: [grand-theft-auto]
+console: ps1
+status: playable
+repo: BenGlut/GrandTheftAutoRecomp
+author: "BenGlut"
+originalDeveloper: "DMA Design"
+year: 1997
+toolchain: psxrecomp
+desc:
+  es: "Grand Theft Auto Recompiled convierte la versión europea de PlayStation del primer Grand Theft Auto (1997) en un programa nativo para macOS con Apple Silicon, Windows y Linux, hecho con psxrecomp y la interfaz recomp-ui: la descarga es un kit sin código del juego que, en el primer arranque, genera el C del juego a partir de tu disco y lo compila en tu equipo (en Windows ofrece bajar un compilador portátil), con la BIOS libre OpenBIOS incluida. En macOS se han probado el arranque, el vídeo de introducción, los menús, el guardado en la tarjeta de memoria, la radio y los efectos, la primera misión de Liberty City y el primer nivel de Vice City y San Andreas, a la velocidad completa de 50 Hz y sin fugas de memoria en 30 minutos de juego; las misiones siguientes, las escenas y los créditos no, y las versiones de Windows y Linux se compilan y comprueban de forma automática, pero nadie las ha jugado. Trae cuatro mods opcionales: pantalla panorámica sin estirar, cámara más alejada, stick analógico que dirige hacia donde apunta y carga rápida (los niveles cargan en unos 5 segundos en vez de 17). La 0.3.0 es del 24 de diciembre; su licencia es la PolyForm Noncommercial 1.0.0, la misma de psxrecomp, que prohíbe el uso comercial."
+  en: "Grand Theft Auto Recompiled turns the European PlayStation version of the first Grand Theft Auto (1997) into a native program for Apple silicon macOS, Windows, and Linux, made with psxrecomp and the recomp-ui front end: the download is a kit with no game code that, on first start, generates the game’s C from your disc and compiles it on your computer (on Windows it offers to download a portable toolchain), with the free OpenBIOS included. On macOS the boot, intro movie, menus, memory card saves, radio and sound effects, Liberty City’s first mission, and the first level of Vice City and San Andreas have been tested, at the full 50 Hz and with stable memory over 30 minutes of play; later missions, cutscenes, and credits haven’t, and the Windows and Linux builds are compiled and checked automatically but nobody has played them. It comes with four optional mods: widescreen with nothing stretched, a higher camera, an analog stick that steers where it points, and fast loading (levels load in about 5 seconds instead of 17). Version 0.3.0 is from December 24; it is licensed under the PolyForm Noncommercial 1.0.0, the same as psxrecomp, which forbids commercial use."
+requirements:
+  es: "Tu propia imagen del disco europeo (PAL) de Grand Theft Auto para PlayStation, SLES-00032, en CUE y BIN con sus once pistas; las demás ediciones todavía no sirven. macOS 13 o posterior en Apple Silicon (con las Command Line Tools de Xcode, cmake, ninja y python de Homebrew), Windows 10 u 11 de 64 bits o Linux x64 (con cmake, ninja, Python 3.11 y gcc o clang), y hasta unos 5 GB de memoria durante la compilación."
+  en: "Your own image of the European (PAL) Grand Theft Auto disc for PlayStation, SLES-00032, as CUE and BIN with its eleven tracks; other releases don’t work yet. macOS 13 or later on Apple silicon (with Xcode’s Command Line Tools and Homebrew’s cmake, ninja, and python), 64-bit Windows 10 or 11, or Linux x64 (with cmake, ninja, Python 3.11, and gcc or clang), and up to about 5 GB of memory while building."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - mods

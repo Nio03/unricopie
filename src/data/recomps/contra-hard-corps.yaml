@@ -1,0 +1,21 @@
+name: "Contra: Hard Corps (Contra Hard Comp)"
+games: [contra-hard-corps]
+console: megadrive
+status: playable
+repo: nefrittv/Contra-Hard-Comp
+author: "nefrittv"
+originalDeveloper: "Konami"
+year: 1994
+desc:
+  es: "Cliente nativo para Windows x64 de Contra: Hard Corps (Mega Drive), también Probotector y Contra: The Hard Corps, hecho en C: un recompilador propio traduce a C el código 68000 de la ROM (27.760 instrucciones en 8.784 bloques) y un intérprete de 68000 cubre lo que corre desde la RAM y otras regiones o parches; el C generado está en el repositorio, y el runtime emula el VDP, el YM2612, el SN76489 y el Z80. Dibuja con Direct3D 11 hasta 4K, con shaders nítido, de píxel o de líneas CRT, 4:3 o estirado a 16:9 y a 60 fps, sin límite de sprites opcional, y añade un canal de sonido propio para que los disparos no se corten, un lanzador para meter y sacar cartuchos, 10 ranuras de guardado, reasignación de teclas para dos jugadores y mandos XInput y DirectInput. Ofrece cooperativo en línea con códigos de sala, sin VPN, y en red local, y en cualquier región, la barra de vida de tres golpes y los continues infinitos de la versión japonesa. La v1.1.0 es del 24 de diciembre. El repositorio no indica licencia."
+  en: "A native Windows x64 client for Contra: Hard Corps (Mega Drive / Genesis), also Probotector and Contra: The Hard Corps, written in C: its own recompiler translates the ROM’s 68000 code to C (27,760 instructions in 8,784 blocks) and a 68000 interpreter covers what runs from RAM and other regions or patches; the generated C is in the repository, and the runtime emulates the VDP, YM2612, SN76489, and Z80. It renders with Direct3D 11 up to 4K, with sharp, pixel, or CRT scanline shaders, 4:3 or stretched 16:9 at 60 fps, and an optional no-sprite-limit mode, and it adds a dedicated sound channel so gunfire doesn’t cut out, a launcher to insert and eject cartridges, 10 save state slots, key rebinding for two players, and XInput and DirectInput gamepads. It offers online co-op with room codes and no VPN, plus LAN play, and in any region, the Japanese version’s three-hit life bar and unlimited continues. v1.1.0 is from December 24. The repository doesn’t state a license."
+requirements:
+  es: "Un volcado de tu propio cartucho de Contra: Hard Corps (EE. UU. o Japón, también traducciones) o Probotector (Europa), con cualquier nombre de archivo; rechaza otras ROM. Windows de 64 bits; para jugar en línea, los dos jugadores con el mismo volcado."
+  en: "A dump of your own Contra: Hard Corps (US or Japan, translations too) or Probotector (Europe) cartridge, under any file name; other ROMs are refused. 64-bit Windows; for online play, both players need the same dump."
+tags:
+  - "68000"
+  - static-recomp
+  - action
+  - multiplayer
+  - online
+  - netplay

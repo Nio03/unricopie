@@ -1,0 +1,23 @@
+name: "Pitfall: The Lost Expedition (The Found Expedition)"
+games: [pitfall-the-lost-expedition]
+console: xbox
+status: playable
+repo: fthomys/the-found-expedition
+author: "fthomys"
+originalDeveloper: "Edge of Reality"
+year: 2004
+toolchain: xboxrecomp
+desc:
+  es: "The Found Expedition es una recompilación estática de Pitfall: The Lost Expedition (Xbox original, 2004) para Windows, Linux y Mac con Apple silicon, hecha con xboxrecomp: el código del juego se traduce a C y corre sin emulador. Su lanzador, con aspecto de cuaderno y dibujado por el propio proyecto, reconoce tu imagen de disco (alemana, francesa, europea o estadounidense), la traduce y compila en tu equipo una sola vez, en cerca de un minuto, y trae las versiones nuevas. El juego se dibuja con Vulkan, Direct3D 12 o Metal hasta ocho veces la resolución de la Xbox, en panorámico y con bordes suavizados, y el modo «Original» devuelve la imagen de la consola. La v1.2.0 añadió teclado y ratón, con las teclas de la versión de PC de 2004; hay mandos de Xbox, PlayStation y Switch con botones reasignables, ajustes en páginas propias del cuaderno de Harry dentro del juego, cuatro partidas compartidas por todas las versiones del disco con copias de seguridad e importación de partidas de Xbox y de PS2. Si lo pides, el lanzador baja Real-ESRGAN y modelos de terceros para remasterizar las texturas a partir de tu disco. Según su hoja de ruta, todos los niveles cargan y corren en todas las versiones, pero todavía no se ha jugado el juego entero; los paquetes de Linux en ARM solo se han probado en la integración continua. La v1.2.0 es del 24 de diciembre. El README declara que la mayor parte del proyecto la escribió Claude, en Claude Code."
+  en: "The Found Expedition is a static recompilation of Pitfall: The Lost Expedition (original Xbox, 2004) for Windows, Linux, and Apple silicon Macs, made with xboxrecomp: the game’s code is translated to C and runs with no emulator. Its notebook-style launcher, drawn by the project itself, recognizes your disc image (German, French, European, or US), translates and compiles it on your computer once, in about a minute, and fetches new versions. The game renders with Vulkan, Direct3D 12, or Metal at up to eight times the Xbox resolution, in widescreen and with smoothed edges, and an “Original” mode brings back the console’s picture. v1.2.0 added keyboard and mouse, including the keys of the 2004 PC version; there are Xbox, PlayStation, and Switch controllers with remappable buttons, settings on pages of Harry’s own notebook inside the game, four saves shared by every version of the disc with backups, and importing saves from the Xbox and PS2. If you ask for it, the launcher downloads Real-ESRGAN and third-party models to remaster the textures from your disc. According to its roadmap, every level loads and runs on every version, but the whole game hasn’t been played through yet; the Linux ARM packages have only been tested in CI. v1.2.0 is from December 24. The README states that most of the project was written by Claude, in Claude Code."
+requirements:
+  es: "Una imagen .iso de tu propio disco de Pitfall: The Lost Expedition para la Xbox original, versión alemana, francesa, europea o estadounidense, y 1,5 GB libres por disco. Windows 10 u 11, Linux x86-64 o arm64, o macOS en un Mac con Apple silicon."
+  en: "An .iso image of your own Pitfall: The Lost Expedition disc for the original Xbox, the German, French, European, or US version, and 1.5 GB free per disc. Windows 10 or 11, x86-64 or arm64 Linux, or macOS on an Apple silicon Mac."
+tags:
+  - x86
+  - static-recomp
+  - platformer
+  - widescreen
+  - vulkan
+  - metal
+  - ai-assisted

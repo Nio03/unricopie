@@ -1,0 +1,21 @@
+name: "GunValkyrie (Heromachine)"
+games: [gunvalkyrie]
+console: xbox
+status: experimental
+repo: Heromachine/GunValkyrie-Recompilation
+author: "Heromachine"
+originalDeveloper: "Smilebit"
+year: 2002
+toolchain: xboxrecomp
+desc:
+  es: "Gun Valkyrie Recompilation es un lanzador que convierte tu copia de GunValkyrie (Xbox original, 2002) en un programa nativo de Windows: con una bifurcación de xboxrecomp recompila el código del juego a C de antemano, en lugar de emularlo instrucción a instrucción. La primera vez pide tu imagen de disco y compila el juego en tu equipo en unos minutos; la descarga trae todo lo necesario para eso (un compilador de C, Python, CMake, el recompilador y las fuentes del proyecto) y no baja nada. Desde el título, un menú de mods ofrece estilos de movimiento, cámara libre, inversión de la vista, intercambio de los botones superiores, 60 o 30 fps, 16:9, campo de visión, tamaño del HUD y resolución de hasta 4K. Es una versión temprana e incompleta: se juegan la apertura de Nueva partida y la primera fase (Valley 1), y funcionan el título, los menús, la selección de fase y la demo, pero las fases siguientes no se han jugado; hay tirones de hasta un segundo (sobre todo con disco duro), un cuelgue raro en la pantalla de carga de una fase, algún cierre al arrancar y la mira puede quedar un poco desviada. La 0.1.1 es del 22 de diciembre. El repositorio no declara licencia."
+  en: "Gun Valkyrie Recompilation is a launcher that turns your copy of GunValkyrie (original Xbox, 2002) into a native Windows program: with a fork of xboxrecomp it recompiles the game’s code to C ahead of time, instead of emulating it one instruction at a time. The first time, it asks for your disc image and builds the game on your PC in a few minutes; the download carries everything it needs for that (a C compiler, Python, CMake, the recompiler, and the project’s sources) and downloads nothing. From the title screen, a mods menu offers movement styles, free camera, look inversion, bumper flips, 60 or 30 fps, 16:9, field of view, HUD size, and resolution up to 4K. It’s an early, incomplete release: the New Game opening and the first stage (Valley 1) play, and the title, menus, stage select, and demo work, but later stages haven’t been played; there’s hitching of up to a second (mostly on a hard disk), a rare freeze at a stage loading screen, an occasional close at startup, and the aim reticle can sit a little off target. 0.1.1 is from December 22. The repository declares no license."
+requirements:
+  es: "Una imagen de disco (.iso) de tu propio GunValkyrie de Xbox, la versión estadounidense. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 11 y unos 2 GB libres para la compilación (el juego terminado ocupa 1 GB); se recomienda un mando de tipo Xbox."
+  en: "A disc image (.iso) of your own GunValkyrie for Xbox, the US release. 64-bit Windows 10 or 11, a graphics card with Direct3D 11, and about 2 GB free for the build (the finished game takes 1 GB); an Xbox-style controller is recommended."
+tags:
+  - x86
+  - static-recomp
+  - action
+  - widescreen
+  - mods

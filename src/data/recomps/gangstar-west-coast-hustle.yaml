@@ -1,0 +1,19 @@
+name: "Gangstar: West Coast Hustle"
+games: [gangstar-west-coast-hustle]
+console: mobile
+status: playable
+repo: BossKnew/Gangstar-WCH-PC-Port
+author: "BossKnew"
+originalDeveloper: "Gameloft"
+year: 2009
+desc:
+  es: "Port no oficial para PC de Gangstar: West Coast Hustle HD, la versión 3.1.2 de Android, que corre de forma nativa en Windows de 64 bits por recompilación estática, sin emulador de Android; tomó como referencia AndroidRecomp. Llega hasta 4K y 60 fps con Direct3D 12, SMAA, filtrado anisotrópico, distancia de dibujado y densidad de tráfico y peatones ajustables, y DLSS, FSR 3 o XeSS para el escalado y la generación de fotogramas. Se juega con teclado y ratón: apuntado con el botón derecho y asistencia, bloqueo de enemigos al atacar a pie, rueda para cambiar de arma o acercar la mira y el minimapa y la radio con Alt y clic. Además de los siete idiomas originales, la descarga añade chino simplificado y tradicional, coreano, ruso y turco. La descarga trae el juego ya recompilado. La 1.1.2 es del 23 de diciembre. Licencia MIT."
+  en: "An unofficial PC port of Gangstar: West Coast Hustle HD, Android version 3.1.2, running natively on 64-bit Windows through static recompilation, with no Android emulator; it used AndroidRecomp as a reference. It goes up to 4K and 60 fps with Direct3D 12, SMAA, anisotropic filtering, adjustable draw distance and traffic and pedestrian density, and DLSS, FSR 3, or XeSS for upscaling and frame generation. It plays on mouse and keyboard: aiming on the right button with aim assist, enemy lock-on when attacking on foot, the wheel to switch weapons or zoom the scope, and the minimap and radio with Alt and a click. On top of the seven original languages, the download adds Simplified and Traditional Chinese, Korean, Russian, and Turkish. The download ships the game already recompiled. Version 1.1.2 is from December 23. MIT license."
+requirements:
+  es: "Tu propia copia sin modificar de Gangstar: West Coast Hustle HD 3.1.2 para Android: el APK y su paquete de datos extraído. Windows 10 u 11 de 64 bits y una tarjeta gráfica con Direct3D 12."
+  en: "Your own unmodified copy of Gangstar: West Coast Hustle HD 3.1.2 for Android: the APK and its extracted data pack. 64-bit Windows 10 or 11 and a graphics card with Direct3D 12."
+tags:
+  - arm
+  - action
+  - 60fps+
+  - dlss

@@ -1,0 +1,23 @@
+name: "WWE SmackDown! Here Comes the Pain"
+games: [wwe-smackdown-here-comes-the-pain]
+console: ps2
+status: playable
+repo: PotatoRecomp/HCTP-PS2Recomp
+author: "PotatoRecomp"
+originalDeveloper: "Yuke’s"
+year: 2003
+toolchain: PS2-ELFRecomp
+desc:
+  es: "Port nativo no oficial de WWE SmackDown! Here Comes the Pain (PS2, versión estadounidense) para Windows x64 y Android ARM64, hecho por recompilación estática con PS2-ELFRecomp, el SDK propio de PotatoRecomp. En Windows, la primera vez que lo abres compila HCTP.dll en tu PC. Según el README funcionan el juego, los menús, las películas, el sonido y el guardado, aunque todavía puede haber fallos gráficos menores y casos raros del GS y del SPU2. Dibuja con Direct3D 12, Direct3D 11 o Vulkan (Vulkan en Android), con pantalla panorámica Hor+ y la interfaz anclada a los bordes, de 1x a 6x la resolución interna, FXAA, SMAA, MSAA, FSR 1 y paquetes de sombreadores. Las opciones del juego, dentro de su propio menú OPTIONS, cambian el campo de visión de la cámara, quitan el público o los flashes y activan trucos. Admite paquetes de mods en .zip (texturas HD, cambios de luchador y modelos 3D en .glb, .gltf o .vrm), sustitución y volcado de texturas, archivos sueltos que reemplazan los del disco, hasta 8 jugadores con mandos, teclado y controles táctiles, e importación y exportación de tarjetas de memoria .ps2. La v0.2.5 es del 24 de diciembre. El repositorio no tiene licencia."
+  en: "An unofficial native port of WWE SmackDown! Here Comes the Pain (PS2, US version) for Windows x64 and Android ARM64, made by static recompilation with PS2-ELFRecomp, PotatoRecomp’s own SDK. On Windows, the first launch compiles HCTP.dll on your PC. According to the README, gameplay, menus, movies, audio, and saves work, though minor graphical glitches and GS and SPU2 edge cases may still occur. It renders with Direct3D 12, Direct3D 11, or Vulkan (Vulkan on Android), with Hor+ widescreen and the UI anchored to the edges, 1x to 6x internal resolution, FXAA, SMAA, MSAA, FSR 1, and shader packs. The game options, inside its own OPTIONS menu, change the camera’s field of view, turn off the crowd or the camera flashes, and enable cheats. It supports .zip mod packs (HD textures, wrestler swaps, and 3D models in .glb, .gltf, or .vrm), texture replacement and dumping, loose files that override the disc’s, up to 8 players with controllers, keyboard, and touch controls, and .ps2 memory card import and export. v0.2.5 is from December 24. The repository has no license."
+requirements:
+  es: "Tu propio WWE SmackDown! Here Comes the Pain estadounidense para PS2 (SLUS_207.87), como imagen .iso o .chd o el archivo SLUS_207.87. Windows 10 u 11 de 64 bits con una GPU con Direct3D 12, Direct3D 11 o Vulkan 1.1, 4 GB de memoria y 5 GB libres, o Android 10 o posterior (ARM64) con Vulkan 1.1 y 5 GB libres."
+  en: "Your own US WWE SmackDown! Here Comes the Pain for PS2 (SLUS_207.87), as an .iso or .chd image or the SLUS_207.87 file. 64-bit Windows 10 or 11 with a Direct3D 12, Direct3D 11, or Vulkan 1.1 GPU, 4 GB of memory, and 5 GB free, or Android 10 or later (ARM64) with Vulkan 1.1 and 5 GB free."
+tags:
+  - emotion-engine
+  - fighting
+  - widescreen
+  - multiplayer
+  - mods
+  - vulkan
+  - build-android

@@ -1,0 +1,20 @@
+name: "Madden NFL '94"
+games: [madden-nfl-94]
+console: megadrive
+status: playable
+repo: dirtyjobs/madden94-recomp
+author: "dirtyjobs"
+originalDeveloper: "High Score Productions"
+year: 1993
+toolchain: segagenesisrecomp
+desc:
+  es: "Port nativo para Linux de Madden NFL ’94 (Mega Drive, 1993), versión de Estados Unidos y Europa, hecho con segagenesisrecomp por el autor del port de Joe Montana II: el código 68000 del juego se traduce a C y se compila, sin emulador, y el procesador de sonido Z80 también se recompila de forma estática. En los recorridos probados, el 100 % de las instrucciones del 68000 corre como código nativo y el 99,99 % de las del Z80. Se han probado el arranque y los créditos, la elección de equipos, los menús del estudio (informe de ojeo, enfrentamientos, audibles), el sorteo, el saque inicial, la elección de jugadas, el snap, el primer down, las pérdidas de balón, el despeje, el intento de gol de campo, el cambio de cuarto y los partidos de exhibición para uno y dos jugadores. Sin pantalla panorámica (va a 320x224 en una ventana de 640x448); trae estados guardados, pantalla completa y detección de mandos. El repositorio trae la carátula del juego (boxart.tga) y arte para el lanzador. La release 0.1.0, del 18 de diciembre, es una AppImage para Linux. Su código tiene licencia MIT, y segagenesisrecomp, la PolyForm Noncommercial."
+  en: "A native Linux port of Madden NFL ’94 (Mega Drive/Genesis, 1993), USA/Europe release, made with segagenesisrecomp by the author of the Joe Montana II port: the game’s 68000 code is translated to C and compiled, with no emulator, and the Z80 sound CPU is statically recompiled too. On the tested routes, 100% of the 68000’s instructions run as native code, and 99.99% of the Z80’s. Boot and credits, team select, the studio menus (scouting report, team matchups, audibles), the coin toss, kickoff, play calling, snapped plays, first downs, turnovers, punts, a field goal attempt, the quarter change, and one-player and two-player exhibition games have been tested. There’s no widescreen (it runs at 320x224 in a 640x448 window); it has save states, full screen, and controller detection. The repository includes the game’s box art (boxart.tga) and launcher art. Release 0.1.0, from December 18, is a Linux AppImage. Its code is MIT-licensed, and segagenesisrecomp is under the PolyForm Noncommercial."
+requirements:
+  es: "Tu propio volcado del cartucho de Madden NFL ’94 de Estados Unidos y Europa (GM T-50676 -00, 2 MB, CRC32 D14B811B). Linux x86_64 con glibc 2.35 o posterior (Ubuntu 22.04, Debian 12, Fedora 36, Mint 21 o más recientes)."
+  en: "Your own dump of the USA/Europe Madden NFL ’94 cartridge (GM T-50676 -00, 2 MB, CRC32 D14B811B). Linux x86_64 with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36, Mint 21, or later)."
+tags:
+  - "68000"
+  - static-recomp
+  - sports
+  - multiplayer

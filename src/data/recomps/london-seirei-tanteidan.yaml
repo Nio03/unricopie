@@ -1,0 +1,21 @@
+name: "London Seirei Tanteidan"
+games: [london-seirei-tanteidan]
+console: ps1
+status: playable
+repo: akaboshi2234/London-Seirei-Tanteidan-Recompiled
+author: "akaboshi2234"
+originalDeveloper: "UNiT"
+year: 1999
+desc:
+  es: "Port nativo hecho por fans de London Seirei Tanteidan, un juego de rol que salió solo en Japón para PlayStation, por recompilación estática: el launcher prepara el juego a partir de tu disco y compila en tu equipo el código generado, en menos de un minuto en un PC normal. Funciona en Windows y Linux y, desde la 0.6.0 (23 de diciembre), también en Android. El juego se puede jugar en japonés, en inglés (el launcher baja durante la instalación el parche 1.2.2 de la traducción de Cabal Translations, con su permiso según el README) o en portugués de Brasil, una traducción experimental del propio proyecto que cubre casi todo el texto. Añade guardado automático al cambiar de zona y tras cada combate, seis ranuras propias además de la tarjeta de memoria, botón para continuar, repetición de los capítulos terminados, rebobinado y avance rápido, combates más rápidos y automáticos, preajustes con más experiencia y menos combates aleatorios, pantalla panorámica en los mapas que la admiten, 60 fps opcionales con fotogramas intermedios, controles para teclado y mandos de PlayStation, Xbox y Nintendo, y un reproductor con la música sacada de tu disco. El launcher está en diez idiomas. El README declara que la traducción al portugués se hizo con IA."
+  en: "A fan-made native port of London Seirei Tanteidan, a Japan-only PlayStation RPG, by static recompilation: the launcher prepares the game from your disc and compiles the generated code on your computer, in under a minute on a typical PC. It runs on Windows and Linux and, since 0.6.0 (December 23), on Android too. The game can be played in Japanese, in English (during setup the launcher downloads patch 1.2.2 of Cabal Translations’ translation, with their permission according to the README), or in Brazilian Portuguese, an experimental translation by the project itself that covers almost all of the text. It adds autosaves when you change areas and after every battle, six slots of its own alongside the memory card, a resume button, replay of finished chapters, rewind and fast-forward, faster and automatic battles, presets with more experience and fewer random encounters, widescreen on maps that support it, optional 60 fps with in-between frames, controls for keyboard and PlayStation, Xbox, and Nintendo controllers, and a player for the music taken from your disc. The launcher is in ten languages. The README states that the Portuguese translation was made with AI."
+requirements:
+  es: "Tu propio disco japonés de London Seirei Tanteidan (SLPS-01787), como .bin o .chd. Windows de 64 bits (el ZIP trae el compilador Zig), Linux x86-64 con glibc 2.35 y un compilador de C++ (g++ o clang++), o Android (importando el LondonData.zip que se genera); conexión a internet para bajar el parche en inglés y alrededor de 1 GB libre durante la instalación."
+  en: "Your own Japanese London Seirei Tanteidan disc (SLPS-01787), as .bin or .chd. 64-bit Windows (the ZIP includes the Zig compiler), x86-64 Linux with glibc 2.35 and a C++ compiler (g++ or clang++), or Android (by importing the generated LondonData.zip); an internet connection to download the English patch and about 1 GB free during setup."
+tags:
+  - mips
+  - rpg
+  - widescreen
+  - 60fps+
+  - build-android
+  - ai-assisted

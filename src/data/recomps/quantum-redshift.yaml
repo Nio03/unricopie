@@ -1,0 +1,20 @@
+name: "Quantum Redshift (Quantum RedCompShift)"
+games: [quantum-redshift]
+console: xbox
+status: experimental
+repo: DraftmanCorp/Quantum-Redshift
+author: "DraftmanCorp"
+originalDeveloper: "Curly Monsters"
+year: 2002
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Quantum RedCompShift es una recompilación estática no oficial del ejecutable de Quantum Redshift (Xbox original, 2002) para Windows, hecha con Xbox XBE Recomp, con Direct3D 12 y XAudio2. Según el README es un proyecto en sus primeras fases: el código del juego ya se recompila y el programa supera las cargas iniciales y llega a correr una carrera, pero no todo está comprobado ni implementado. Un lanzador propio se encarga de los archivos del juego, la compilación (la release trae el compilador y el recompilador, y el código se genera en tu equipo), el arranque y los ajustes: resolución, ventana o pantalla completa, sincronía vertical, HDR, límite de fps, resolución interna, filtrado anisotrópico y renderizador; además hay un menú dentro del juego, contador de fps, teclado, carpeta de partidas a elegir, interfaz en inglés, italiano, francés, alemán y español, y aviso de actualizaciones. Ojo: la release trae un pack de texturas en alta definición del propio proyecto, todavía a medias, que sustituye los retratos de los pilotos, las naves y parte de las superficies, y se activa o desactiva en plena partida con F4. La 0.2.0 es del 24 de diciembre."
+  en: "Quantum RedCompShift is an unofficial static recompilation of the Quantum Redshift executable (original Xbox, 2002) for Windows, made with Xbox XBE Recomp, with Direct3D 12 and XAudio2. According to the README it’s an early-stage project: the game’s code already recompiles and the program gets past the initial loading and runs an actual race, but not everything has been verified or implemented. Its own launcher handles the game files, the build (the release ships the compiler and the recompiler, and the code is generated on your PC), launching, and settings: resolution, windowed or fullscreen, VSync, HDR, FPS limit, internal resolution, anisotropic filtering, and renderer; there’s also an in-game menu, an FPS counter, keyboard support, a choice of save folder, an interface in English, Italian, French, German, and Spanish, and an update check. Note: the release includes the project’s own HD texture pack, still a work in progress, which replaces the pilot portraits, the ships, and some of the surfaces, and can be toggled mid-game with F4. Version 0.2.0 is from December 24."
+requirements:
+  es: "Tu propia copia de Quantum Redshift para la Xbox original, con su default.xbe y los archivos del juego. Windows."
+  en: "Your own copy of Quantum Redshift for the original Xbox, with its default.xbe and the game files. Windows."
+tags:
+  - x86
+  - static-recomp
+  - racing
+  - hd-assets

@@ -1,0 +1,22 @@
+name: "Wii Play (PlayRecomp)"
+games: [wii-play]
+console: wii
+status: playable
+repo: Hottuck71/PlayRecomp
+author: "Hottuck71"
+originalDeveloper: "Nintendo"
+year: 2006
+toolchain: DolRecomp
+desc:
+  es: "Recompilación estática de Wii Play como programa nativo de Windows, hecha con el mismo lanzador y entorno de ejecución que SportsRecomp, ResortRecomp, PartyRecomp y Party9Recomp, del mismo autor. El lanzador extrae tu disco con el DolphinTool de Dolphin, traduce el código PowerPC a C con DolRecomp y lo compila en tu PC con el GCC que trae, en unos 5 minutos; un sistema propio sustituye al de la Wii, los gráficos van con aurora y Dawn. Arranca y se juega el título, los menús, la elección de Mii y los nueve juegos (Tiro al blanco, Busca al Mii, Tenis de mesa, Posa con tu Mii, Hockey láser, Billar, Pesca, Carrera de vacas y Tanques), con sonido y partidas guardadas. Admite Wii Remotes por Bluetooth (el Wii Remote Plus apunta con su giroscopio, sin barra de sensores), Joy-Cons de Switch, mandos, teclado y ratón con gestos para cada juego, hasta cuatro jugadores, juego en línea a través de un servidor intermedio que puede montar cualquiera, importación de partidas y Miis de una Wii o de Dolphin, y mods hechos para Dolphin: packs de texturas, Riivolution y códigos que cambian los datos. Todavía no se han probado Wii Remotes ni Joy-Cons reales en este juego, ni se han jugado todos los juegos hasta el final. La 0.1.0 es del 19 de diciembre. Licencia GPL-3.0. Su único commit lleva a Claude como coautor."
+  en: "A static recompilation of Wii Play as a native Windows program, made with the same launcher and runtime as SportsRecomp, ResortRecomp, PartyRecomp, and Party9Recomp, by the same author. The launcher extracts your disc with Dolphin’s DolphinTool, translates the PowerPC code to C with DolRecomp, and compiles it on your PC with the bundled GCC, in about 5 minutes; a runtime of its own replaces the Wii’s system, with graphics through aurora and Dawn. The title, menus, Mii select, and all nine games (Shooting Range, Find Mii, Table Tennis, Pose Mii, Laser Hockey, Billiards, Fishing, Charge!, and Tanks!) boot and play, with sound and saving. It supports Wii Remotes over Bluetooth (a Wii Remote Plus points with its gyro, no sensor bar needed), Switch Joy-Cons, gamepads, and keyboard and mouse with motions for each game, up to four players, online play through a relay server anyone can run, importing saves and Miis from a Wii or Dolphin, and mods made for Dolphin: texture packs, Riivolution, and codes that change the game’s data. Real Wii Remotes and Joy-Cons haven’t been tested in this game yet, and not every game has been played through to the end. Version 0.1.0 is from December 19. GPL-3.0 license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Tu propia imagen del disco estadounidense de Wii Play (RHAE01, revisión 1) en .iso, .rvz, .wbfs o .nkit.iso, y Dolphin instalado (solo se usa su DolphinTool.exe). Windows 10 u 11 y unos 2 GB libres."
+  en: "Your own image of the US Wii Play disc (RHAE01, revision 1) as .iso, .rvz, .wbfs, or .nkit.iso, and Dolphin installed (only its DolphinTool.exe is used). Windows 10 or 11 and about 2 GB free."
+tags:
+  - powerpc
+  - static-recomp
+  - multiplayer
+  - online
+  - mods
+  - ai-assisted

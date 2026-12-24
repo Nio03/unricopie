@@ -1,0 +1,21 @@
+name: "Ape Escape 3"
+games: [ape-escape-3]
+category: decomp-port
+console: ps2
+status: fully
+repo: Open-Ape/ae3-port
+author: "Open-Ape"
+originalDeveloper: "SCE Japan Studio"
+year: 2005
+desc:
+  es: "Port nativo para Windows de Ape Escape 3 (PS2, 2005), del proyecto Open-Ape: compila para PC de 64 bits el código C y C++ que recupera ae3-decomp, la decompilación exacta del mismo grupo, con un renderizador propio (Direct3D 11, o por software), sin imitar el procesador de la consola ni necesitar BIOS. Se instala y se arranca con el lanzador Open-Ape, que comprueba tu imagen de disco y baja el port; el archivo de la release también funciona sin él. Se ve a más resolución que en la consola, en 16:9 si eliges «Widescreen» en las opciones del juego, y se juega con mando o teclado. Es una versión de prueba temprana, en la etapa 4 de las 6 de su plan: un jugador terminó la historia como Yumi, de una partida nueva a los dos finales y con todos los monos, en algo más de seis horas sin que el juego se detuviera, y otro jugó como Kei 19 de las 21 fases. La mayoría de los minijuegos solo los ha recorrido un script; no se han probado dos jugadores en un PC, la vibración, mandos que no sean DualSense ni tarjetas AMD, y quedan detalles gráficos menores. Solo se juega la versión estadounidense; la europea y la japonesa vendrán después. La 0.1.1 (preliminar) es del 23 de diciembre. Sus 31 commits llevan a Claude como coautor."
+  en: "A native Windows port of Ape Escape 3 (PS2, 2005), from the Open-Ape project: it compiles for 64-bit PCs the C and C++ code recovered by ae3-decomp, the same group’s matching decompilation, with a renderer of its own (Direct3D 11, or software), without imitating the console’s processor or needing a BIOS. It is installed and started with the Open-Ape launcher, which checks your disc image and fetches the port; the release archive also runs without it. It renders above the console’s resolution, in 16:9 if you pick “Widescreen” in the game’s options, and plays with a controller or the keyboard. It is an early test version, at stage 4 of the 6 in its plan: one player finished the story as Yumi, from a new game through both endings and with every monkey, in a little over six hours without the game ever stopping, and another played 19 of the 21 stages as Kei. Most of the mini-games have only been run through by a script; two players on one PC, rumble, controllers other than the DualSense, and AMD cards haven’t been tried, and minor graphics glitches remain. Only the US version plays; the European and Japanese ones will come later. 0.1.1 (pre-release) is from December 23. All 31 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio disco de Ape Escape 3, la versión estadounidense (SCUS-97501). Windows 11, o Windows 10 desde la versión 1909, de 64 bits, y una tarjeta gráfica con Direct3D 11."
+  en: "An .iso image of your own Ape Escape 3 disc, the US version (SCUS-97501). 64-bit Windows 11, or Windows 10 version 1909 or later, and a Direct3D 11 graphics card."
+tags:
+  - emotion-engine
+  - decomp
+  - platformer
+  - widescreen
+  - ai-assisted

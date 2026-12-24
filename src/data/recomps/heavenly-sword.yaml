@@ -1,0 +1,21 @@
+name: "Heavenly Sword (rrutter)"
+games: [heavenly-sword]
+console: ps3
+status: playable
+repo: rrutter/heavenly-sword-recomp
+author: "rrutter"
+originalDeveloper: "Ninja Theory"
+year: 2007
+toolchain: ps3recomp
+desc:
+  es: "Port nativo de Heavenly Sword (PS3, versión 1.00 del disco) para Windows, Linux y una PS5 con jailbreak, por recompilación estática: el código PPU y los 16 programas SPU del juego se traducen a C antes de compilar, y las bibliotecas de sistema de la PS3, el sistema de trabajos de las SPU y el chip gráfico RSX los recrea una bifurcación de ps3recomp con un renderizador Vulkan. Busca el juego original sin cambios, solo más fluido: cada mejora de velocidad se compara bit a bit con el código original antes de activarse. Según el README, se terminó de principio a fin en la PS5 el 13 de diciembre; la versión de Windows usa el mismo código y se prueba nivel a nivel, pero nadie la ha jugado todavía hasta el final. En PC llega a 60 fps (el original se limita a 30) y admite el DualSense, el DualSense Edge y el DualShock 4 con apuntado por movimiento, mandos XInput y teclado; no hay vibración, porque la versión 1.00 no la tiene. También corrige un cuelgue de la física Havok del propio juego. Un constructor comprueba tu copia, descifra el programa del juego, traduce el código, lo compila e instala el juego en unos 10 a 15 minutos; su módulo de descifrado usa las claves públicas de PS3 del almacén de claves de RPCS3. La versión de Linux solo se ha probado en WSL con gráficos por software. La 0.1.12 es del 23 de diciembre. Sus 48 commits llevan a Claude como coautor."
+  en: "A native port of Heavenly Sword (PS3, disc version 1.00) to Windows, Linux, and a jailbroken PS5, by static recompilation: the game’s PPU code and its 16 SPU programs are translated to C ahead of time, and the PS3 system libraries, the SPU job system, and the RSX graphics chip are re-created by a fork of ps3recomp with a Vulkan renderer. It aims for the original game unchanged, only smoother: every speed change is checked bit for bit against the original code before it’s switched on. According to the README, it was finished start to finish on the PS5 on December 13; the Windows version runs the same code and is tested level by level, but nobody has played it through to the end yet. On PC it reaches 60 fps (the original caps itself at 30) and supports the DualSense, DualSense Edge, and DualShock 4 with motion aiming, XInput controllers, and the keyboard; there’s no rumble, because version 1.00 doesn’t have it. It also fixes a freeze in the game’s own Havok physics. A builder checks your copy, decrypts the game’s program, translates the code, compiles it, and installs the game in about 10 to 15 minutes; its decryption module uses the public PS3 keys from RPCS3’s key vault. The Linux version has only been tested in WSL with software graphics. Version 0.1.12 is from December 23. All 48 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Heavenly Sword en la versión 1.00: el estadounidense (BCUS98132), el europeo (BCES00078), el asiático (BCAS20016) o el japonés (BCJS30016), como carpeta con PS3_GAME, ISO descifrada o ISO cifrada con su archivo .dkey; no sirve una copia con la actualización 1.10. Windows 10 u 11 de 64 bits o Linux x86-64, unos 30 GB libres, 8 GB de memoria y una tarjeta gráfica con Vulkan y 2 GB de memoria."
+  en: "Your own Heavenly Sword disc at version 1.00: the US (BCUS98132), European (BCES00078), Asian (BCAS20016), or Japanese (BCJS30016) release, as a folder with PS3_GAME, a decrypted ISO, or an encrypted ISO with its .dkey file; a copy with the 1.10 update won’t work. 64-bit Windows 10 or 11 or x86-64 Linux, about 30 GB free, 8 GB of memory, and a Vulkan graphics card with 2 GB of memory."
+tags:
+  - powerpc
+  - action
+  - 60fps+
+  - vulkan
+  - ai-assisted

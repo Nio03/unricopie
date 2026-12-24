@@ -1,0 +1,20 @@
+name: "Ben 10: Protector of Earth"
+games: [ben-10-protector-of-earth]
+console: wii
+status: experimental
+repo: brandonrubio/ben-10-protector-of-earth-pc-port
+author: "brandonrubio"
+originalDeveloper: "High Voltage Software"
+year: 2007
+desc:
+  es: "Recompilación estática de la versión estadounidense de Wii de Ben 10: Protector of Earth a código nativo de PC, para Windows y para Linux a través de Proton, con un recompilador propio (lector de DOL, decodificador de PowerPC y Gekko, buscador de funciones y emisor de C) y un entorno propio. Su objetivo es el cooperativo en línea a través de un servidor alojado por los jugadores. En la primera versión el juego va desde el arranque hasta la partida a velocidad completa, dibujado en la GPU con Vulkan, con sonido y música, teclado y ratón o mandos (Xbox, PlayStation, Switch, Steam y la mayoría de los demás) con vibración, y guardado; faltan el juego en línea, la niebla, los mipmaps y el altavoz del Wiimote. Los paquetes de la 0.0.1, del 24 de diciembre, no traen nada del juego: comprueban tu main.dol y construyen el ejecutable en tu PC en un minuto y sin conexión, con Python y el compilador incluidos en el de Windows. Sus 15 commits llevan a Claude como coautor."
+  en: "A static recompilation of the US Wii version of Ben 10: Protector of Earth to native PC code, for Windows and for Linux through Proton, with its own recompiler (DOL reader, PowerPC and Gekko decoder, function finder, and C emitter) and its own runtime. Its goal is online co-op through a server the players host themselves. In the first release the game runs from boot to gameplay at full speed, drawn on the GPU with Vulkan, with sound and music, keyboard and mouse or controllers (Xbox, PlayStation, Switch, Steam, and most others) with rumble, and saves; online play, fog, mipmaps, and the Wii Remote speaker are still missing. The 0.0.1 packages, from December 24, contain nothing of the game: they check your main.dol and build the executable on your PC in about a minute and offline, with Python and the compiler included in the Windows one. All 15 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco estadounidense de Wii (ID RBNEG9) volcado como ISO, RVZ o WBFS y extraído con Dolphin en la carpeta del port. Windows 10 u 11 de 64 bits, o Linux con Steam y Proton y Python 3.11 o posterior."
+  en: "Your own US Wii disc (ID RBNEG9) dumped to an ISO, RVZ, or WBFS file and extracted with Dolphin into the port’s folder. 64-bit Windows 10 or 11, or Linux with Steam and Proton and Python 3.11 or newer."
+tags:
+  - powerpc
+  - action
+  - static-recomp
+  - vulkan
+  - ai-assisted

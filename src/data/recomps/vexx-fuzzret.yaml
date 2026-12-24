@@ -1,0 +1,21 @@
+name: "Vexx (Fuzzret)"
+games: [vexx]
+console: xbox
+status: playable
+repo: Fuzzret/Vexx-Recompiled
+author: "Fuzzret"
+originalDeveloper: "Acclaim Studios Austin"
+year: 2003
+toolchain: xboxrecomp
+desc:
+  es: "Vexx Recompiled es una recompilación estática de Vexx (Xbox original, 2003) a un programa nativo de Windows, hecha con xboxrecomp (con cambios propios del proyecto) y con renderizadores del chip gráfico NV2A para Direct3D 11 y, en Linux, OpenGL ES 3.0. En Windows, un instalador toma tu imagen de disco y construye el juego en tu PC, sin otras herramientas ni permisos de administrador; la versión de Linux se compila a mano y la de la consola portátil R36S (con PortMaster) todavía no se ha probado en un dispositivo real. Las notas de versión corrigen cuelgues al cambiar de nivel, y sus notas de estado listan fallos que faltan por confirmar jugando. Ofrece un menú de ajustes (F10, o los dos sticks a la vez) con antialiasing, 16:9 que amplía la vista o imagen estirada, límite de fotogramas, volumen, sonido estéreo o envolvente 5.1, controles de teclado y mando reasignables, vibración, ratón para la cámara, selector de nivel de los seis mundos y un informe de fallos en un clic. La v0.1.0-beta.4 es del 23 de diciembre. 70 de sus 78 commits llevan a Claude como coautor."
+  en: "Vexx Recompiled is a static recompilation of Vexx (original Xbox, 2003) into a native Windows program, made with xboxrecomp (with the project’s own changes) and with NV2A graphics renderers for Direct3D 11 and, on Linux, OpenGL ES 3.0. On Windows, an installer takes your disc image and builds the game on your PC, with no other tools or administrator rights; the Linux version is built by hand, and the one for the R36S handheld (through PortMaster) hasn’t been tried on a real device yet. The release notes fix crashes when changing levels, and its status notes list bugs still to be confirmed by play. It offers a settings menu (F10, or both sticks clicked together) with anti-aliasing, Hor+ 16:9 or stretched widescreen, a frame rate cap, volume, stereo or 5.1 surround sound, remappable keyboard and controller controls, rumble, mouse camera, a level select for all six worlds, and a one-click bug report. Version 0.1.0-beta.4 is from December 23. 70 of its 78 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen de disco de Vexx para la Xbox original (.iso); por ahora solo admite una versión del juego, y el instalador te avisa si la tuya es otra. Windows 10 (1903) u 11 de 64 bits, con 3 GB libres al instalar (1,7 GB después); en Linux, SDL2, libepoxy, OpenGL ES y OpenSSL para compilarlo."
+  en: "Your own Vexx disc image for the original Xbox (.iso); only one release of the game is supported so far, and the installer tells you if yours is a different one. 64-bit Windows 10 (1903) or 11, with 3 GB free while installing (1.7 GB afterwards); on Linux, SDL2, libepoxy, OpenGL ES, and OpenSSL to build it."
+tags:
+  - x86
+  - static-recomp
+  - platformer
+  - widescreen
+  - ai-assisted

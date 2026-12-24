@@ -1,0 +1,21 @@
+name: "Sega Bass Fishing (SBF-PC)"
+games: [sega-bass-fishing]
+console: dreamcast
+status: fully
+repo: zaabiman-jpg/sbf-pc
+author: "zaabiman-jpg"
+originalDeveloper: "Sega AM1"
+year: 1999
+toolchain: dcrecomp
+desc:
+  es: "SBF-PC convierte Sega Bass Fishing de Dreamcast (versión estadounidense 1.000) en un juego nativo de Windows x64 hecho en tu equipo a partir de tu disco: el instalador comprueba cada archivo de la imagen, traduce a C con el recompilador estático de dcrecomp el código SH-4 del juego (1ST_READ.BIN y BUPPGM.BIN) y lo compila con Zig y Python, que vienen en el zip, sin internet ni Visual Studio. Alrededor del código del juego, un entorno propio hace de PowerVR2 (con OpenGL), del chip de sonido AICA (cuyo ARM7 ejecuta el controlador de sonido original), del lector de GD-ROM, del bus Maple y de los temporizadores. Trae el juego entero: modo arcade, modo original con torneo y partidas en una tarjeta de memoria virtual, práctica en las seis zonas con cualquier tiempo y hora del día, opciones, clasificaciones y la demo; va fijo a 60 FPS, se dibuja hasta a 4x (2560x1920) según la ventana, ofrece 16:9 para la escena 3D y mandos tipo Xbox con conexión en caliente, y se ha comparado con el juego en Flycast imagen a imagen. El juego sigue leyendo del disco los lagos, los peces y la música mientras juegas. La 1.0.0 es del 19 de diciembre; licencia GPL-2.0. Su único commit lleva a Claude como coautor."
+  en: "SBF-PC turns the Dreamcast Sega Bass Fishing (US release 1.000) into a native Windows x64 game built on your PC from your disc: the setup checks every file in the image, translates the game’s SH-4 code (1ST_READ.BIN and BUPPGM.BIN) to C with dcrecomp’s static recompiler, and compiles it with Zig and Python, which come in the zip, with no internet or Visual Studio. Around the game code, a runtime of its own does the jobs of the PowerVR2 (with OpenGL), the AICA sound chip (whose ARM7 runs the game’s own sound driver), the GD-ROM drive, the Maple bus, and the timers. It has the whole game: Arcade, Original with the tournament and saves on a virtual memory card, Practice at all six areas in any weather and time of day, Options, rankings, and the attract demo; it holds a locked 60 FPS, renders at up to 4x (2560x1920) to suit the window, offers 16:9 for the 3D scene, and supports Xbox-style controllers with hot-plugging, and it has been compared frame by frame with the game running in Flycast. The game keeps streaming the lakes, fish, and music from the disc image while you play. Version 1.0.0 is from December 19; GPL-2.0 license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Tu propia imagen sin modificar de Sega Bass Fishing para Dreamcast, versión estadounidense (MK-51006, 1.000), en .cue y .bin o en .gdi con sus pistas (una .chd hay que convertirla antes), que debe quedarse donde la encontró el instalador. Windows 10 u 11 de 64 bits con una gráfica OpenGL 3.3 y 1 GB libre durante la instalación."
+  en: "Your own unmodified image of Sega Bass Fishing for Dreamcast, US release (MK-51006, 1.000), as .cue and .bin or .gdi with its tracks (a .chd must be converted first), which has to stay where the setup found it. 64-bit Windows 10 or 11 with an OpenGL 3.3 GPU and 1 GB free during setup."
+tags:
+  - sh-4
+  - static-recomp
+  - sports
+  - widescreen
+  - ai-assisted

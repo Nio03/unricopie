@@ -1,0 +1,14 @@
+name: "Open-Ape"
+games: [ape-escape-3]
+kind: launcher
+consoles: [ps2]
+repo: Open-Ape/open-ape
+author: "Open-Ape"
+status: experimental
+desc:
+  es: "Lanzador para Windows de los ports nativos de los juegos de Ape Escape; por ahora solo de Ape Escape 3 (ae3-port), y para los demás no se ha empezado nada. Reconoce tu imagen de disco (la versión estadounidense, la europea o la japonesa, aunque por ahora solo se juega la estadounidense) y comprueba que esté completa, baja el port de sus releases y verifica cada archivo antes de usarlo, avisa de las versiones nuevas y vuelve a la anterior si una nueva falla al arrancar, y cambia los ajustes del juego: ventana o pantalla completa, tamaño, calidad de imagen, volumen, teclas y carpeta de partidas. Sin red, instala el mismo archivo desde un disco. No envía nada: solo pregunta a GitHub por versiones nuevas, y eso se puede apagar. El autor de un port lo añade con una entrada en su games.json. Funcionó en dos PC con Windows 11; Windows 10 y los procesadores ARM no se han probado. La 0.1.0 (preliminar) es del 23 de diciembre. Sus 12 commits llevan a Claude como coautor."
+  en: "A Windows launcher for the native ports of the Ape Escape games; for now only for Ape Escape 3 (ae3-port), and nothing has been started for the others. It recognizes your disc image (the US, European, or Japanese version, though only the US one plays for now) and checks that it’s complete, fetches the port from its releases and checks every file before using it, flags new versions and rolls back if a new one fails on its first start, and changes the game’s settings: window or full screen, size, picture quality, volume, keys, and the saves folder. Without a network, it installs the same archive from a disk. It sends nothing anywhere: it only asks GitHub for new versions, and that can be switched off. A port’s author adds it with an entry in its games.json. It has worked on two Windows 11 PCs; Windows 10 and ARM processors haven’t been tried. 0.1.0 (pre-release) is from December 23. All 12 of its commits list Claude as a co-author."
+tags:
+  - launcher
+  - auto-update
+  - ai-assisted

@@ -1,0 +1,23 @@
+name: "Tekken 5: Devil Within (GuilhermeLobr)"
+games: [tekken-5]
+console: ps2
+status: playable
+repo: GuilhermeLobr/DevilWithin-PC-Port
+author: "GuilhermeLobr"
+originalDeveloper: "Namco"
+year: 2005
+toolchain: ps2-native-recomp
+desc:
+  es: "Port nativo para Windows de Devil Within, el modo extra de Tekken 5 (PS2), sin emulador ni BIOS, basado en ps2-native-recomp. Eliges tu ISO en el lanzador y la primera vez prepara el juego en tu equipo, en unos 2 a 10 minutos. Se juega solo, con un aliado controlado por la IA, a dos en el mismo PC o con un amigo por red local o Radmin VPN, con cualquier luchador de Tekken 5 y sus propios golpes. Ofrece 4:3 o 16:9, más resolución y texturas en alta definición, y el lanzador avisa de las versiones nuevas y baja solo lo que cambió. Las notas de versión añaden cambios propios al juego, como Devil Jin como aspecto, golpes nuevos para algunos luchadores y varios accesorios a la vez. Ojo: el repositorio solo tiene el README, sin el código, y la descarga de 533 MB trae unas 3000 texturas en PNG (405 MB) y las imágenes de la personalización ya generadas. La versión más reciente es del 24 de diciembre."
+  en: "A native Windows port of Devil Within, the bonus mode of Tekken 5 (PS2), with no emulator or BIOS, based on ps2-native-recomp. You pick your ISO in the launcher and the first time it sets the game up on your PC, in about 2 to 10 minutes. You can play alone, with an AI ally, two players on one PC, or with a friend over LAN or Radmin VPN, with any Tekken 5 fighter and their own moves. It offers 4:3 or 16:9, higher resolutions, and HD textures, and the launcher tells you about new versions and downloads only what changed. The release notes add the project’s own changes to the game, such as Devil Jin as a skin, new moves for some fighters, and several accessories at once. Note: the repository only holds the README, with no code, and the 533 MB download includes about 3,000 PNG textures (405 MB) and the customization pictures already rendered. The latest version is from December 24."
+requirements:
+  es: "Una ISO de tu propio Tekken 5 estadounidense (SLUS-21059). Windows 10 u 11 de 64 bits, una tarjeta gráfica con Vulkan y 2 GB libres."
+  en: "An ISO of your own US Tekken 5 disc (SLUS-21059). 64-bit Windows 10 or 11, a Vulkan graphics card, and 2 GB free."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - multiplayer
+  - online
+  - hd-assets
+  - closed-source

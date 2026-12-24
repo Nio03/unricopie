@@ -1,0 +1,23 @@
+name: "Star Wars: Masters of Teräs Käsi (OpenTerasKasi)"
+games: [star-wars-masters-of-teras-kasi]
+console: ps1
+status: playable
+repo: CodaLilitari/OpenTerasKasi
+author: "CodaLilitari"
+originalDeveloper: "LucasArts"
+year: 1997
+toolchain: psyq-recomp
+desc:
+  es: "OpenTerasKasi es un port nativo en desarrollo de Star Wars: Masters of Teräs Käsi (LucasArts, 1997) para PlayStation, hecho con psyq-recomp, del mismo autor: el código MIPS del juego se traduce de antemano a C desde tu disco y las bibliotecas PSY-Q de Sony se sustituyen por código nativo. Corre los vídeos de la introducción, Arcade y el Versus para dos jugadores, con los 18 luchadores, los efectos de sonido y la música en pistas de audio del disco. Ocho recorridos con guion, con todos los modelos de dispositivos de la PlayStation apagados, comprueban los vídeos, el título, la selección de personaje, un combate de Arcade, la patada voladora con carrerilla y una partida guardada. Tiene dos jugadores en el mismo PC, con teclado o mandos, y combates en línea para dos por UDP directo o a través de un servidor intermedio, con buscador de salas; Windows y Linux pueden jugar juntos. Su lanzador verifica tu disco, lo copia y construye el juego sin conexión, con Python, el compilador y SDL3 incluidos. La 0.3.1, del 22 de diciembre, añade la versión para Linux y corrige la patada voladora de Han Solo y Arden Lyn, que detenía el juego, los avisos de las pantallas de guardar, cargar y formatear, y los vídeos que se encadenaban unos con otros. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenTerasKasi is a native port in the making of Star Wars: Masters of Teräs Käsi (LucasArts, 1997) for the PlayStation, built with psyq-recomp, by the same author: the game’s MIPS code is translated ahead of time to C from your disc and Sony’s PSY-Q libraries are replaced with native code. It runs the intro movies, Arcade, and two-player Versus, with all 18 fighters, the sound effects, and the music from the disc’s audio tracks. Eight scripted runs, with every PlayStation device model switched off, check the movies, the title, character select, an Arcade fight, the running drop kick, and a save. It has two players on one PC, with keyboard or gamepads, and two-player online matches over direct UDP or a relay, with a lobby browser; Windows and Linux players can meet online. Its launcher verifies your disc, copies it, and builds the game offline, with Python, the compiler, and SDL3 included. Version 0.3.1, from December 22, adds the Linux release and fixes Han Solo’s and Arden Lyn’s running drop kick, which stopped the game, the prompts on the save, load, and format screens, and movies that ran on into the next ones. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propia imagen del disco estadounidense de Star Wars: Masters of Teräs Käsi (SLUS-00562), como CUE con sus 17 pistas, incluidas las 16 de música; una ISO solo con los datos no sirve. Windows 10 u 11 de 64 bits con .NET Framework 4.8, o Linux x64 con glibc 2.35 o posterior."
+  en: "Your own image of the US Star Wars: Masters of Teräs Käsi disc (SLUS-00562), as a CUE with all 17 tracks, the 16 music tracks included; a data-only ISO won’t work. 64-bit Windows 10 or 11 with .NET Framework 4.8, or x64 Linux with glibc 2.35 or later."
+tags:
+  - mips
+  - static-recomp
+  - fighting
+  - multiplayer
+  - online
+  - netplay
+  - ai-assisted

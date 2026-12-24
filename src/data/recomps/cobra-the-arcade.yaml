@@ -1,0 +1,23 @@
+name: "Cobra The Arcade"
+games: [cobra-the-arcade]
+console: ps2
+status: playable
+repo: davidptrssvea/Cobra-The-Arcade-Recomp
+author: "davidptrssvea"
+originalDeveloper: "Nex"
+year: 2005
+toolchain: PS2Recomp
+desc:
+  es: "Recompilación no oficial para Windows de 64 bits de Cobra The Arcade, la recreativa de pistola de Namco para la placa System 256 (con el hardware de la PS2), en su versión CBR2 World Ver. B. El instalador comprueba tu tarjeta de programa, tu disco duro y tu BIOS, traduce el código del juego en tu equipo sin conexión con las herramientas que trae y crea una instalación privada; no incluye arte del juego, módulos ya generados, BIOS, imagen de disco ni partidas. Ofrece hasta 4K, 60, 90, 120 o 144 fps en solitario (los fotogramas por encima de 60 son generados y la simulación sigue a 60 Hz) o sin límite en modo experimental, 16:9, un modo experimental de 21:9, el 4:3 original con seis filtros de CRT y un HUD en alta definición hecho a partir de las texturas de tu copia. Se juega con ratón, mando, giroscopio (experimental) o pistolas de luz Sinden, Gun4IR, AimTrak, Retro Shooter y OpenFIRE, con calibración y retroceso por jugador, y dos jugadores pueden compartir pantalla, usar un monitor cada uno o jugar por red local (en beta). Guarda el progreso en tarjetas Psycho-Gun virtuales con copias automáticas, tiene un modo de práctica con las cinco historias abiertas, un modo de mueble recreativo, instalación portátil y, en modo experimental, las voces japonesas de tu disco con subtítulos en inglés. Trae sin modificar el chdman.exe de MAME 0.272 para convertir el disco. La v0.2.0-rc8 es del 23 de diciembre."
+  en: "An unofficial 64-bit Windows recompilation of Cobra The Arcade, Namco’s light-gun arcade game for the System 256 board (built on PS2 hardware), in its CBR2 World Ver. B release. The installer checks your program card, hard disk, and BIOS, translates the game’s code offline on your PC with the tools it ships, and creates a private installation; it includes no game artwork, prebuilt modules, BIOS, disk image, or saves. It offers up to 4K, 60, 90, 120, or 144 fps in solo play (frames above 60 are generated and the simulation stays at 60 Hz) or an experimental unlimited mode, 16:9, an experimental 21:9 mode, the original 4:3 with six CRT filters, and an HD HUD built from your copy’s textures. It plays with a mouse, a gamepad, gyro aiming (experimental), or Sinden, Gun4IR, AimTrak, Retro Shooter, and OpenFIRE light guns, with per-player calibration and recoil, and two players can share a screen, use a monitor each, or play over a local network (in beta). It saves progress to virtual Psycho-Gun Cards with automatic backups and has a practice mode with all five stories open, a cabinet mode, a portable install, and, experimentally, the Japanese voices from your disk with English subtitles. It ships the unmodified chdman.exe from MAME 0.272 to convert the disk. Version 0.2.0-rc8 is from December 23."
+requirements:
+  es: "Tus propios volcados de la recreativa: la tarjeta de programa CBR2 World Ver. B (NM00021, de 8.650.752 bytes con ECC, sin comprimir o en .gz), la BIOS de System 256 r27v1602f.8g (2 MiB) y el disco duro CBR1-HA (.img.gz o CHD compatible). Windows 10 u 11 de 64 bits con .NET Framework 4.8, una GPU con Direct3D 11 y 5 GB libres con un CHD (50 GB si partes del disco sin convertir)."
+  en: "Your own arcade dumps: the CBR2 World Ver. B program card (NM00021, 8,650,752 bytes with ECC, raw or .gz), the System 256 BIOS r27v1602f.8g (2 MiB), and the CBR1-HA hard disk (.img.gz or a compatible CHD). 64-bit Windows 10 or 11 with .NET Framework 4.8, a Direct3D 11 GPU, and 5 GB free with a CHD (50 GB if you start from the unconverted disk)."
+tags:
+  - emotion-engine
+  - arcade
+  - lightgun
+  - shooter
+  - widescreen
+  - 60fps+
+  - multiplayer

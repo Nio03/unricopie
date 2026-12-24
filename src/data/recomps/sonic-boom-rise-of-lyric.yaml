@@ -1,0 +1,21 @@
+name: "Sonic Boom: Rise of Lyric (Project Boom Boom Boom)"
+games: [sonic-boom-rise-of-lyric]
+console: wiiu
+status: playable
+repo: Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled
+author: "Kaito-Shirakumo"
+originalDeveloper: "Big Red Button"
+year: 2014
+toolchain: ZeldaWWHDRecomp
+desc:
+  es: "Prototipo jugable de recompilación estática de Sonic Boom: Rise of Lyric (Wii U) a un programa nativo de Windows de 64 bits, hecho sobre ZeldaWWHDRecomp, la recompilación de The Wind Waker HD: de ella salen el recompilador de PowerPC a C, los servicios de Wii U, la traducción de GX2 a Vulkan, el sonido, la interpolación de fotogramas y el launcher. Corre en una sola ventana con la vista del GamePad, sin pantalla táctil: el radar pasa a Select y el menú a Start, las secciones de carrera cambian de carril con ZL y ZR, y el teclado y el ratón se bloquean cuando hay un mando. Las cargas tardan de 2 a 4 segundos, las escenas de vídeo y las voces funcionan, la resolución interna va de 1x a 3x (probado a 1440p y 30 fps) y guarda partidas. La 0.1.0, del 22 de diciembre, es la única versión; aún hay sombras que aparecen tarde y pequeños fallos gráficos. El repositorio guarda los archivos objeto ya compilados del entorno de ZeldaWWHDRecomp, y la release trae el juego ya recompilado. Licencia MPL-2.0. El README declara que se adaptó y depuró con ayuda de ChatGPT Codex."
+  en: "A playable prototype static recompilation of Sonic Boom: Rise of Lyric (Wii U) into a native 64-bit Windows program, built on ZeldaWWHDRecomp, the recompilation of The Wind Waker HD: the PowerPC-to-C recompiler, the Wii U services, the GX2-to-Vulkan translation, audio, frame interpolation, and the launcher all come from it. It runs in a single window with the GamePad view and no touch screen: the scanner moves to Select and the menu to Start, running sections switch lanes with ZL and ZR, and keyboard and mouse are locked out when a controller is connected. Loads take 2 to 4 seconds, cutscenes and voices work, the internal resolution goes from 1x to 3x (tested at 1440p and 30 fps), and it saves. Version 0.1.0, from December 22, is the only release; shadows still pop in and there are minor graphics bugs. The repository holds the ZeldaWWHDRecomp runtime’s already compiled object files, and the release ships the game already recompiled. MPL-2.0 license. The README states that it was adapted and debugged with the help of ChatGPT Codex."
+requirements:
+  es: "Tu propia copia de Sonic Boom: Rise of Lyric para Wii U, volcada y extraída en formato Loadiine (carpetas code, content y meta) con la actualización oficial 1.1.0 (title_version 16) integrada. Windows de 64 bits con Vulkan."
+  en: "Your own copy of Sonic Boom: Rise of Lyric for Wii U, dumped and extracted in Loadiine format (code, content, and meta folders) with the official 1.1.0 update (title_version 16) merged in. 64-bit Windows with Vulkan."
+tags:
+  - powerpc
+  - platformer
+  - sonic
+  - vulkan
+  - ai-assisted

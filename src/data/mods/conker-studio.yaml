@@ -1,0 +1,18 @@
+name: "Conker Studio"
+games: [conkers-bad-fur-day]
+kind: editor
+console: n64
+game:
+  es: "Conker's Bad Fur Day (N64, 2001)"
+  en: "Conker's Bad Fur Day (N64, 2001)"
+repo: DevOldSchool/conkers-bfd-tools
+author: "DevOldSchool"
+status: beta
+desc:
+  es: "Conker Studio es un editor sin conexión para Conker's Bad Fur Day que lee tu ROM sin modificarla: deja recorrer los modelos, las animaciones, el audio, las escenas y los scripts del juego, comparar los recursos originales con los de reemplazo, exportar a GLB, PNG y WAV y montar paquetes de texturas para RT64 que se cargan en la recompilación del autor, conkers-bfd-recomp. El inspector de escenas muestra cada nivel con sus objetos, colisiones y activadores, que desde la 0.2.0 se dibujan con la forma y el tamaño con que los comprueba el juego. Incluye también un servidor MCP local opcional que usa el mismo decodificador. Por separado, el autor publica un paquete de texturas HD que se puede abrir en el editor. No trae nada del juego. Es una beta: la 0.2.0, del 23 de diciembre, simplifica la interfaz y evita varias formas de perder trabajo; las versiones de Windows y Linux son experimentales. Licencia MIT. 17 de sus 40 commits llevan a Claude como coautor."
+  en: "Conker Studio is an offline editor for Conker’s Bad Fur Day that reads your ROM without changing it: it lets you browse the game’s models, animations, audio, scenes, and scripts, compare original and replacement assets, export to GLB, PNG, and WAV, and build RT64 texture packs that load in the author’s recompilation, conkers-bfd-recomp. The scene inspector shows each level with its objects, collision, and triggers, which since 0.2.0 are drawn with the shape and size the game tests. It also includes an optional local MCP server that uses the same decoder. Separately, the author publishes an HD texture pack that the editor can open. It ships nothing from the game. It’s a beta: 0.2.0, from December 23, simplifies the layout and stops several ways of losing work; the Windows and Linux builds are experimental. MIT license. 17 of its 40 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM estadounidense de Conker's Bad Fur Day sin modificar, en .z64, .v64 o .n64 (SHA-1 del .z64: 4cbadd3c4e0729dec46af64ad018050eada4f47a). Windows (x64 o ARM), macOS (Apple silicon o Intel) o Ubuntu 24.04 o posterior."
+  en: "Your own unmodified US Conker’s Bad Fur Day ROM, as .z64, .v64, or .n64 (.z64 SHA-1: 4cbadd3c4e0729dec46af64ad018050eada4f47a). Windows (x64 or ARM), macOS (Apple silicon or Intel), or Ubuntu 24.04 or newer."
+tags:
+  - ai-assisted

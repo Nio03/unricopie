@@ -1,0 +1,21 @@
+name: "Fight Night Round 3 (Xbox)"
+games: [fight-night-round-3]
+console: xbox
+status: playable
+repo: digitalpigskin/punch-evening-part-3
+author: "digitalpigskin"
+originalDeveloper: "EA Chicago"
+year: 2006
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Recompilación estática nativa de la versión de la Xbox original de Fight Night Round 3 (edición estadounidense) para Linux y Windows, sobre el entorno de XboxXBERecomp: el código x86 del juego se traduce a C++ y se compila en tu equipo la primera vez que eliges jugar, con el clang y el lld que trae el paquete (un minuto en un ordenador de seis núcleos, dos en una Steam Deck, unos siete en un procesador de cuatro núcleos con 8 GB). Según el README se juegan combates completos en Play Now, ESPN Classic, Hard Hits y el modo Carrera, a uno y dos jugadores y a 60 fps, con Vulkan en Linux y Windows o Direct3D 12 en Windows, la mezcla de sonido completa de seis canales y mandos por SDL3. Tiene un menú de inicio para los ajustes y para elegir el disco, que se adapta a la Steam Deck y al modo Big Picture, y un menú dentro del juego (F1). Las dos versiones publicadas son de prueba; la última, la 0.2.0 del 21 de diciembre. No comparte código con los ports anteriores del juego. Licencia GPL-3.0."
+  en: "A native static recompilation of the original Xbox version of Fight Night Round 3 (US release) for Linux and Windows, on the XboxXBERecomp runtime: the game’s x86 code is translated to C++ and compiled on your computer the first time you choose Play, with the clang and lld the package carries (one minute on a six-core desktop, two on a Steam Deck, about seven on a four-core APU with 8 GB). According to the README, full fights play in Play Now, ESPN Classic, Hard Hits, and Career, for one and two players and at 60 fps, with Vulkan on Linux and Windows or Direct3D 12 on Windows, the game’s full six-channel audio mix, and gamepads through SDL3. It has a startup menu for settings and choosing the disc, which adapts to the Steam Deck and Big Picture mode, and an in-game menu (F1). Both published releases are test builds; the latest is 0.2.0, from December 21. It shares no code with earlier ports of the game. GPL-3.0 license."
+requirements:
+  es: "Una imagen de disco (.iso o .xiso) de tu propio Fight Night Round 3 para la Xbox original, edición estadounidense (ID de título 45410086, default.xbe con SHA-1 347d3fbfbedcc4ecc25608c82add05b48037b0ef); no se admiten otras regiones ni revisiones. Linux de 64 bits con glibc 2.35 y la libstdc++ de GCC 12 o posterior, o Windows 10 u 11 de 64 bits; una tarjeta gráfica con Vulkan (o Direct3D 12 en Windows)."
+  en: "A disc image (.iso or .xiso) of your own Fight Night Round 3 for the original Xbox, US release (title ID 45410086, default.xbe with SHA-1 347d3fbfbedcc4ecc25608c82add05b48037b0ef); other regions and revisions aren’t supported. 64-bit Linux with glibc 2.35 and GCC 12’s libstdc++ or newer, or 64-bit Windows 10 or 11; a Vulkan graphics card (or Direct3D 12 on Windows)."
+tags:
+  - x86
+  - fighting
+  - sports
+  - 60fps+
+  - multiplayer

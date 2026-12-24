@@ -1,0 +1,21 @@
+name: "Sonic Generations (3DS)"
+games: [sonic-generations-3ds]
+console: 3ds
+status: playable
+repo: meandmydawgcoco-collab/sonic-generations-pc
+author: "meandmydawgcoco-collab"
+originalDeveloper: "Dimps"
+year: 2011
+toolchain: 3dsrecomp
+desc:
+  es: "La versión de 3DS de Sonic Generations, de Dimps, como programa nativo para Windows por recompilación estática: 3dsrecomp, de fearkov, traduce el código del juego a código de PC en tu equipo (la primera vez tarda unos 15 minutos) y lo ejecuta una versión con un pequeño parche de Zakuro, el runtime de 3DS del mismo autor; en las pruebas, menos del 0,1 % de las instrucciones se seguía interpretando. Se hizo y se probó con la versión europea. En las fases muestra solo la pantalla superior, con las vidas y la barra de progreso de la táctil dibujadas encima, y dibuja las fases en 16:9 (o 21:9) mostrando más nivel por los lados; los menús de la pantalla táctil traen de vuelta las dos pantallas. Escala la imagen a 3 veces la resolución de la 3DS (hasta 8), se salta los logotipos de inicio, reinicia la fase con R, tiene un cronómetro para speedruns y copia de seguridad de la partida en cada arranque, y lee directamente los mandos DualSense, DualShock 4 y Pro Controller. Según su registro de pruebas, se terminó el acto 1 de Green Hill y se jugó la mitad del acto 2, sin cuelgues; el resto de las fases, los jefes y las fases especiales todavía no se han jugado. La v0.1.9 es del 19 de diciembre. El README dice que Claude escribió el lanzador, el parche y las notas e hizo las pruebas de juego, y sus 22 commits lo llevan como coautor."
+  en: "The 3DS version of Sonic Generations, by Dimps, as a native Windows program by static recompilation: fearkov’s 3dsrecomp turns the game’s code into PC code on your machine (about 15 minutes the first time), and a lightly patched build of Zakuro, the same author’s 3DS runtime, runs it; in testing, under 0.1% of the instructions were still interpreted. It was made and tested with the European version. In stages it shows only the top screen, with the lives and the progress bar from the touch screen drawn over it, and it draws stages at 16:9 (or 21:9), showing more of the level at the sides; the touch-screen menus bring both screens back. It upscales to 3x the 3DS resolution (up to 8x), skips the intro logos, restarts a stage with R, has a speedrun timer and a save backup on every start, and reads DualSense, DualShock 4, and Pro Controller pads directly. According to its playtest log, Green Hill Act 1 was cleared and half of Act 2 was played, with no crashes; the other stages, the bosses, and the Special Stages haven’t been played yet. Version 0.1.9 is from December 19. The README says Claude wrote the launcher, the patch, and the notes and did the playtesting, and all 22 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia descifrada de Sonic Generations de 3DS (.cia, .3ds, .cci o .cxi), volcada de tu consola con GodMode9; se probó con la europea (título 0004000000062200). Windows de 64 bits; si no tienes compilador de C, el lanzador baja Zig (unos 50 MB) la primera vez."
+  en: "Your own decrypted copy of the 3DS Sonic Generations (.cia, .3ds, .cci, or .cxi), dumped from your console with GodMode9; it was tested with the European one (title 0004000000062200). 64-bit Windows; if you have no C compiler, the launcher downloads Zig (about 50 MB) the first time."
+tags:
+  - arm11
+  - platformer
+  - sonic
+  - widescreen
+  - ai-assisted

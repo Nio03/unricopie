@@ -1,0 +1,19 @@
+name: "Freelancer (re-freelancer)"
+games: [freelancer]
+category: fan-remake
+console: pc
+status: playable
+repo: maluramichael/re-freelancer
+author: "maluramichael"
+originalDeveloper: "Digital Anvil"
+year: 2003
+desc:
+  es: "re-freelancer es un motor propio para Freelancer (Digital Anvil y Microsoft, 2003), escrito en C++ para Windows XP y posteriores; lee los archivos de datos de tu copia y no contiene código de los ejecutables originales ni datos del juego. Según el README, un piloto automático de prueba que solo da las órdenes que daría un jugador completa la campaña entera, misiones 1 a 13, en una sola partida, sin trucos ni partes saltadas. Están el vuelo y el combate con ratón y teclado, cámara de persecución o de cabina, armas, rayos, misiles, minas y contramedidas, pilotos controlados por el ordenador, botín y rayo tractor y la reputación con las facciones; todos los sistemas con sus planetas y estaciones, atraque, rutas comerciales, portales y agujeros de salto, campos de asteroides y nebulosas; y las bases con sus salas, rumores en el bar, misiones aleatorias del tablón, comercio y tiendas de equipo y naves. También trae vídeos de introducción, menús, música, guardado, un lanzador y un instalador, y dibuja con Direct3D 9, Metal o por software. El propio README avisa de que no es un juego terminado: las escenas no tienen sus cambios de luz, las plataformas de armas no disparan, faltan efectos de partículas y no hay joystick. La versión de macOS (Apple silicon) hay que compilarla. El conocimiento de los formatos viene de la comunidad, sobre todo de Librelancer. La 0.6.0 es del 23 de diciembre; licencia Apache 2.0."
+  en: "re-freelancer is an engine of its own for Freelancer (Digital Anvil and Microsoft, 2003), written in C++ for Windows XP and later; it reads the data files of your copy and holds no code from the original executables and no game data. According to the README, a test autopilot that only gives the orders a player has finishes the whole campaign, missions 1 to 13, in one run, with no cheats and no skipped parts. It has flight and combat with mouse and keyboard, chase or cockpit camera, guns, beams, missiles, mines, and countermeasures, computer pilots, loot and a tractor beam, and faction standing; every star system with its planets and stations, docking, trade lanes, jump gates and jump holes, asteroid fields, and nebulae; and bases with their rooms, bar rumors, random missions from the job board, trading, and equipment and ship dealers. It also brings intro films, menus, music, saving, a launcher, and a setup, and draws with Direct3D 9, Metal, or in software. The README itself warns it isn’t a finished game: cutscenes lack their light changes, weapon platforms don’t shoot, particle effects are missing, and there’s no joystick. The macOS version (Apple silicon) has to be built yourself. Its format knowledge comes from the community, above all from Librelancer. Version 0.6.0 is from December 23; Apache 2.0 license."
+requirements:
+  es: "Tu propia instalación de Freelancer. Windows XP SP3 o posterior (el ejecutable se ha comprobado para XP, pero no en un XP real); en macOS con Apple silicon hay que compilarlo con CMake, SDL2 y FFmpeg."
+  en: "Your own install of Freelancer. Windows XP SP3 or later (the executable is checked for XP, but hasn’t run on a real XP machine); on Apple silicon macOS you build it yourself with CMake, SDL2, and FFmpeg."
+tags:
+  - x86
+  - flight
+  - metal

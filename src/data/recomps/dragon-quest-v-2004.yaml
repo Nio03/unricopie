@@ -1,0 +1,21 @@
+name: "Dragon Quest V (Bianca)"
+games: [dragon-quest-v-2004]
+console: ps2
+status: fully
+repo: K1ngst0m/Bianca
+author: "K1ngst0m"
+originalDeveloper: "ArtePiazza"
+year: 2004
+toolchain: ps2-native-recomp
+desc:
+  es: "Bianca es un port nativo para Windows y Linux de x64 del remake de Dragon Quest V para PS2 (2004), hecho con una versión parcheada de ps2-native-recomp: tu disco se prepara una vez y el juego se ejecuta como programa propio, con gráficos por wgpu y Vulkan. Juega en japonés con el disco original y en inglés, chino o árabe con los discos parcheados por la comunidad, cada idioma con sus partidas. Añade guardado rápido en cinco ranuras y tres autoguardados, historial de diálogos, velocidad de texto aparte, 60 fps o los 30 originales, modos 2x HD, 240p o 240i con cinco filtros CRT, pantalla panorámica o 4:3 con el HUD ajustable, menús y diálogos en HD, botón de confirmar a elegir, multiplicadores de 1x a 8x de experiencia, oro y velocidad, ajustes de encuentros, objetos y reclutamiento de monstruos, combates rápidos y un modelo alternativo de Bianca adulta. Según el README, llegaron al final japonés con los multiplicadores. Todas sus versiones son previas: la v0.1.5-preview es del 23 de diciembre. El repositorio no indica licencia."
+  en: "Bianca is a native x64 Windows and Linux port of the PS2 remake of Dragon Quest V (2004), made with a patched ps2-native-recomp: your disc is prepared once and the game runs as its own program, with graphics through wgpu and Vulkan. It plays in Japanese with the original disc and in English, Chinese, or Arabic with community-patched discs, each language with its own saves. It adds quick saves in five slots and three autosaves, a dialogue log, a separate text speed, 60 fps or the original 30, 2x HD, 240p, or 240i modes with five CRT filters, widescreen or 4:3 with an adjustable HUD, HD menus and dialogue, a choice of confirm button, 1x to 8x EXP, gold, and speed multipliers, settings for encounters, item drops, and monster recruitment, faster battles, and an alternative model for adult Bianca. According to the README, they reached the Japanese ending with the boosts. All its releases are previews: v0.1.5-preview is from December 23. The repository doesn’t state a license."
+requirements:
+  es: "Una imagen ISO o CHD de tu propio disco japonés de Dragon Quest V para PS2; para inglés, chino o árabe, el disco con el parche de traducción correspondiente. Windows o Linux de 64 bits con una GPU con Vulkan y 5 GB por idioma."
+  en: "An ISO or CHD image of your own Japanese Dragon Quest V disc for PS2; for English, Chinese, or Arabic, the disc with the matching translation patch. 64-bit Windows or Linux with a Vulkan GPU and 5 GB per language."
+tags:
+  - emotion-engine
+  - rpg
+  - widescreen
+  - 60fps+
+  - vulkan

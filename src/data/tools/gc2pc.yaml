@@ -1,0 +1,14 @@
+name: "GC2PC"
+kind: recompiler
+consoles: [gamecube, wii]
+repo: GC-Guy-Recomp/GC2PC
+author: "GC-Guy-Recomp"
+status: beta
+desc:
+  es: "Recompilador estático que convierte tus propios juegos de GameCube (ediciones estadounidenses) en programas nativos de Windows: el código PowerPC de cada juego se traduce a C y se compila en un .exe propio, con sus ajustes y sus partidas, sin emulador mientras juegas; los gráficos van con Aurora. Su lista de compatibilidad, de las pruebas de su autor, da más de 50 juegos que se juegan de principio a fin (entre ellos Animal Crossing, Luigi’s Mansion, Mario Kart: Double Dash!!, Metroid Prime, Pikmin, Paper Mario: La Puerta Milenaria y The Wind Waker) y otros que funcionan en parte. Añade pantalla panorámica hasta 48:9 con la interfaz en el centro, cualquier resolución y frecuencia, generación de fotogramas, paquetes de texturas HD, mods, teclado o mando con gatillos adaptativos del DualSense, RetroAchievements, partidas en red de 2 a 4 jugadores, DLSS opcional y un menú dentro del juego (F1). Con tu BIOS convierte también el menú de inicio de la GameCube en un launcher, y los juegos de Game Boy, Game Boy Color y Game Boy Advance se juegan dentro del Game Boy Player convertido. Los juegos de Wii y el menú de Wii están en una primera fase de prueba: la mayoría arrancan, pero ninguno se ha terminado. La 3.1.3 es del 23 de diciembre. El repositorio no indica licencia. Su autor cuenta en el README que lleva meses haciéndolo con Claude."
+  en: "A static recompiler that turns your own GameCube games (US releases) into native Windows programs: each game’s PowerPC code is translated to C and compiled into its own .exe, with its own settings and saves, and no emulator runs while you play; graphics go through Aurora. Its compatibility list, from the author’s own testing, has over 50 games playable from start to finish (among them Animal Crossing, Luigi’s Mansion, Mario Kart: Double Dash!!, Metroid Prime, Pikmin, Paper Mario: The Thousand-Year Door, and The Wind Waker) and others that partly work. It adds widescreen up to 48:9 with the HUD kept in the middle, any resolution and refresh rate, frame generation, HD texture packs, mods, keyboard or controller with DualSense adaptive triggers, RetroAchievements, 2–4 player netplay, optional DLSS, and an in-game menu (F1). With your BIOS it also turns the GameCube’s start-up menu into a launcher, and Game Boy, Game Boy Color, and Game Boy Advance games play inside the converted Game Boy Player. Wii games and the Wii Menu are in an early test: most start, but none has been played through. Version 3.1.3 is from December 23. The repository states no license. In the README, the author says they have been building it with Claude for months."
+tags:
+  - powerpc
+  - widescreen
+  - netplay
+  - ai-assisted

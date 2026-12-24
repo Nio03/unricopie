@@ -1,0 +1,20 @@
+name: "Star Ocean: Till the End of Time"
+games: [star-ocean-till-the-end-of-time]
+console: ps2
+status: experimental
+repo: goodshepherd23/StarOcean3-Recomp
+author: "goodshepherd23"
+originalDeveloper: "tri-Ace"
+year: 2003
+toolchain: ps2-native-recomp
+desc:
+  es: "Versión no oficial para Windows de Star Ocean: Till the End of Time (PS2, versión estadounidense de dos discos), por recompilación estática con ps2-native-recomp, que traduce el código MIPS del juego a C++ y dibuja con el código gráfico de PCSX2; los overlays, los programas vectoriales y el código del IOP se traducen mientras juegas y se guardan para la vez siguiente, así que un sitio nuevo puede dar un tirón breve. El port añade como parches los dos discos a la vez (cuando el juego pide el otro, se cambia solo), una gran mejora de velocidad en las escenas 3D y más paciencia al guardar el estado si el antivirus aún retiene el anterior. La instalación comprueba tus dos imágenes, baja su propio compilador y sus herramientas y compila el juego en tu PC en unos diez minutos; la versión solo trae los scripts y los parches. Según las notas de la v0.1.0, del 24 de diciembre, se comprobaron en ejecuciones guionizadas la película de introducción, el título, la partida nueva, el primer diálogo, el menú del campamento, el primer hotel, guardar y cargar en la tarjeta de memoria, el cambio de disco, un combate entero en el simulador y la resolución a 1x y 3x; la historia completa no se ha jugado. F1 abre los controles, la resolución, la panorámica y el sonido. El README declara que el port se escribió sobre todo con un asistente de IA (Claude), y sus 3 commits llevan a Claude como coautor."
+  en: "An unofficial Windows build of Star Ocean: Till the End of Time (PS2, US two-disc release), by static recompilation with ps2-native-recomp, which translates the game’s MIPS code to C++ and draws with PCSX2’s graphics code; overlays, vector programs, and IOP code are translated while you play and kept for next time, so a place you visit for the first time can stutter briefly. The port adds, as patches, both discs at once (when the game asks for the other disc, it is swapped in for you), a large speed-up in 3D scenes, and more patience when saving a state while a virus scanner still holds the last one. Setup checks your two disc images, downloads its own compiler and tools, and builds the game on your PC in about ten minutes; the release contains only the scripts and patches. According to the v0.1.0 notes, from December 24, scripted runs checked the intro movie, title, New Game, first dialogue, camp menu, the first hotel, saving to and loading from the memory card, the disc change, a whole battle in the simulator, and 1x and 3x resolution; the whole story hasn’t been played through. F1 opens controls, resolution, widescreen, and sound. The README states that the port was mostly written with an AI assistant (Claude), and all 3 of its commits list Claude as a co-author."
+requirements:
+  es: "Tus dos discos de la versión estadounidense de Star Ocean: Till the End of Time como .iso (SLUS-20488 y SLUS-20891); las imágenes con el audio cambiado (undub) valen si el programa del juego es el original. Windows 10 u 11 x64, unos 5 GB libres y conexión a internet para la instalación."
+  en: "Both discs of the US Star Ocean: Till the End of Time as .iso files (SLUS-20488 and SLUS-20891); images with changed audio (undub) work as long as the game’s program is the original one. Windows 10 or 11 x64, about 5 GB free, and an internet connection for setup."
+tags:
+  - emotion-engine
+  - rpg
+  - widescreen
+  - ai-assisted

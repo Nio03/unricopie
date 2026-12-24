@@ -1,0 +1,25 @@
+name: "Xenon 2 Megablast (Enhanced Recomp)"
+games: [xenon-2-megablast]
+console: other
+status: playable
+repo: voodatari/Xenon2-Enhanced-Recomp
+forkOf:
+  label: "xenon2-recomp"
+  url: https://github.com/RetroRejuvenation/xenon2-recomp
+author: "voodatari"
+originalDeveloper: "The Bitmap Brothers"
+year: 1989
+desc:
+  es: "Xenon 2 Megablast: Enhanced Recomp es una versión nativa para Windows del matamarcianos de The Bitmap Brothers para Amiga, hecha por recompilación estática a partir de xenon2-recomp, de RetroRejuvenation: el código del juego se traduce y se compila en tu equipo, sin intérprete, y corre sobre su modelo de un Amiga 500 PAL. Hay versiones para Linux y macOS que todavía no se han probado. Lo principal es que dos jugadores vuelan a la vez (en el Amiga se turnan), con unos 37-40 ms entre la tecla y la nave en pantalla, frente a los 127-138 de xenon2-recomp 0.3.0. Interpola el movimiento (el juego dibuja unas 17 imágenes por segundo) para que todo avance a 60 Hz, llena los lados en 16:9 con el decorado y con los enemigos enteros, y añade un menú nuevo, perfiles «Amiga Enhanced» y «Amiga Original», letras con degradado continuo, textos y niveles con fundido, el nivel visible detrás del panel de estado y ocho filtros de salida. Corrige tres fallos del código de 1989, entre ellos uno al vender un arma que podía romper el juego. Si tienes el MP3 de «Megablast» de Bomb the Bass, lo reconoce, lo alinea con la intro y lo repite en los niveles; trae además música nueva para el menú y los niveles 2 a 5, hecha con Suno. La 1.0.3 es del 24 de diciembre. Sus últimos 100 commits llevan a Claude como coautor."
+  en: "Xenon 2 Megablast: Enhanced Recomp is a native Windows version of The Bitmap Brothers’ Amiga shoot ’em up, made by static recompilation starting from RetroRejuvenation’s xenon2-recomp: the game’s code is translated and compiled on your PC, with no interpreter, and runs on its model of a PAL Amiga 500. There are Linux and macOS versions that haven’t been tested yet. The main addition is two players flying at once (on the Amiga they take turns), with about 37–40 ms from key press to ship on screen, against 127–138 in xenon2-recomp 0.3.0. It interpolates motion (the game draws about 17 pictures a second) so everything moves at 60 Hz, fills the sides in 16:9 with scenery and whole enemies, and adds a new menu, “Amiga Enhanced” and “Amiga Original” profiles, smooth font gradients, fading texts and levels, the level visible behind the status panel, and eight output shaders. It fixes three bugs in the 1989 code, including one when selling a weapon that could break the game. If you own the Bomb the Bass “Megablast” MP3, it recognizes it, lines it up with the intro, and loops it in the levels; it also ships new music for the menu and levels 2 to 5, made with Suno. Version 1.0.3 is from December 24. Its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tus propios discos de Amiga de Xenon 2 Megablast, la edición original PAL de dos discos. Windows con una gráfica Vulkan 1.1 (Linux x86_64 y macOS ARM64, sin probar). Opcional: tu MP3 de «Megablast» de Bomb the Bass."
+  en: "Your own Xenon 2 Megablast Amiga disks, the original two-disk PAL release. Windows with a Vulkan 1.1 GPU (Linux x86_64 and macOS ARM64, untested). Optional: your own Bomb the Bass “Megablast” MP3."
+tags:
+  - "68000"
+  - static-recomp
+  - shmup
+  - multiplayer
+  - widescreen
+  - vulkan
+  - ai-assisted

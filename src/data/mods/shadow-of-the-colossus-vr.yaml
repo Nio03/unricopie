@@ -1,0 +1,19 @@
+name: "Shadow of the Colossus VR"
+games: [shadow-of-the-colossus-2005]
+kind: mod
+console: ps2
+game:
+  es: "ShadowOfTheColossusPC 1.2.38, el port de Shadow of the Colossus (PS2) de GenissonEmilio"
+  en: "ShadowOfTheColossusPC 1.2.38, GenissonEmilio’s Shadow of the Colossus (PS2) port"
+repo: Vocyn/sotc-vr
+author: "Vocyn"
+status: experimental
+desc:
+  es: "Mod de realidad virtual en primera persona y con controles de movimiento para ShadowOfTheColossusPC, el port de Shadow of the Colossus (PS2) hecho con PS2Recomp: ves por los ojos de Wander y sus brazos siguen tus mandos, así que desenvainas la espada desde detrás del hombro y la blandes, tensas tú mismo la cuerda del arco, llamas a Agro llevándote la mano a la boca y escalas a los colosos con tus propias manos. Se puede pasar a tercera persona pulsando las dos palancas, y casi todo se apaga desde un menú de VR. El mod es solo código fuente: install.cmd encuentra el port y compila el juego en VR en tu equipo, en un minuto, con las herramientas del propio port y a partir de lo que el port generó desde tu disco. Es una alfa temprana: solo una persona la ha jugado, en unas Meta Quest 3 con Virtual Desktop y hasta el primer coloso; los menús del juego se ven en una pantalla plana delante de ti, y la espada todavía no impacta justo donde golpea la hoja. Parte de la capa estereoscópica de sotc-vr de astromaddie. La v0.1.3-alpha es del 21 de diciembre. Licencia GPL-3.0. Sus 9 commits llevan a Claude como coautor."
+  en: "A first-person, motion-controlled virtual reality mod for ShadowOfTheColossusPC, the PS2Recomp-built port of Shadow of the Colossus (PS2): you see through Wander’s eyes and his arms follow your controllers, so you draw the sword from behind your shoulder and swing it, pull the bow string back yourself, call Agro by raising your hand to your mouth, and climb the colossi with your own hands. Pressing both sticks switches to third person, and almost everything can be turned off in a VR menu. The mod is source code only: install.cmd finds the port and builds the VR game on your PC, in about a minute, with the port’s own tools and from what the port generated from your disc. It’s an early alpha: one person has played it, on a Meta Quest 3 through Virtual Desktop and up to the first colossus; the game’s menus appear on a flat screen in front of you, and the sword doesn’t yet land exactly where the blade hits. It builds on astromaddie’s sotc-vr stereo layer. v0.1.3-alpha is from December 21. GPL-3.0 license. All 9 of its commits list Claude as a co-author."
+requirements:
+  es: "La versión 1.2.38 exacta de ShadowOfTheColossusPC (las posteriores todavía no funcionan), con tu propio disco estadounidense de Shadow of the Colossus (SCUS-97472) ya importado y jugado una vez en plano. Windows 10 u 11 y un visor de PC VR con un entorno OpenXR (SteamVR, Virtual Desktop o Meta Quest Link)."
+  en: "ShadowOfTheColossusPC version 1.2.38 exactly (later ones don’t work yet), with your own US Shadow of the Colossus disc (SCUS-97472) already imported and played once flat. Windows 10 or 11 and a PC VR headset with an OpenXR runtime (SteamVR, Virtual Desktop, or Meta Quest Link)."
+tags:
+  - vr
+  - ai-assisted

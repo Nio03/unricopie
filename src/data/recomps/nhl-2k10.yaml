@@ -1,0 +1,19 @@
+name: "NHL 2K10"
+games: [nhl-2k10]
+console: x360
+status: playable
+repo: Tatarflava/NHL2K10-Recompiled
+author: "Tatarflava"
+originalDeveloper: "Visual Concepts"
+year: 2009
+toolchain: ReXGlue
+desc:
+  es: "NHL 2K10 Recompiled: la versión de Xbox 360 de NHL 2K10 como programa nativo de Windows, hecho en tu equipo y a partir de tu copia: el SDK de ReXGlue (v0.15.0) traduce el código PowerPC del juego a C++, que después se compila. El instalador comprueba las herramientas, instala con winget las que faltan (Git, LLVM y Visual Studio 2022), baja el SDK y construye el juego en unos 10 a 30 minutos; el código generado y lo que sale del juego no entran nunca en el repositorio. ReXGlue traduce el juego entero sin una sola corrección a mano de funciones. Se juegan el partido rápido con repeticiones y los menús, con sonido, música y comentarios, y el modo franquicia aguantó seis temporadas simuladas seguidas con playoffs, draft, contratos y agentes libres en una sola sesión. Trae teclado o mando de Xbox, escala de resolución hasta 4K y un modo opcional que imita la gamma de la versión de PS3, con negros puros. Solo se ha probado en dos PC con procesador y gráfica de AMD, y los modos en línea, los logros y las descargas de 2K Share están sin probar. La v0.1.1, del 23 de diciembre, es una versión preliminar que arregla el instalador. El README dice que el código, los parches y las herramientas se escribieron con Claude Code a partir de las ideas y pruebas del autor, y sus 23 commits llevan a Claude como coautor."
+  en: "NHL 2K10 Recompiled: the Xbox 360 version of NHL 2K10 as a native Windows program, built on your PC from your own copy: the ReXGlue SDK (v0.15.0) translates the game’s PowerPC code to C++, which is then compiled. The installer checks for the tools, installs any missing ones with winget (Git, LLVM, and Visual Studio 2022), downloads the SDK, and builds the game in about 10 to 30 minutes; the generated code and anything from the game never go into the repository. ReXGlue translates the whole game without a single hand-written function fix. Quick Game with replays and the menus play, with sound, music, and commentary, and Franchise mode ran six simulated seasons in a row with playoffs, draft, contracts, and free agency in one session. It supports keyboard or an Xbox controller, render scale up to 4K, and an optional mode that mimics the PS3 version’s gamma, with true blacks. It has only been tested on two PCs with AMD processors and graphics cards, and online modes, achievements, and 2K Share downloads are untested. Version 0.1.1, from December 23, is a pre-release that fixes the installer. The README says the code, patches, and tools were written with Claude Code based on the author’s ideas and testing, and all 23 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio NHL 2K10 de Xbox 360 (ID de título 54540853, versión 1) extraído a una carpeta, con un default.xex de 26.718.208 bytes y SHA-256 1931ED5A4CDD2BB5A1F106122621EB58D978117AEC291FE1B531FBC3FADFAF73; las demás versiones no funcionan. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Direct3D 12, unos 15 GB libres para compilar (el juego terminado ocupa unos 3 GB), conexión a internet en la instalación, Visual Studio 2022 con C++ y CMake, LLVM 22 o posterior y Git."
+  en: "Your own Xbox 360 NHL 2K10 (title ID 54540853, version 1) extracted to a folder, with a default.xex of 26,718,208 bytes and SHA-256 1931ED5A4CDD2BB5A1F106122621EB58D978117AEC291FE1B531FBC3FADFAF73; other releases don’t work. 64-bit Windows 10 or 11 with a Direct3D 12 graphics card, about 15 GB free to build (the finished game takes about 3 GB), an internet connection during setup, Visual Studio 2022 with C++ and CMake, LLVM 22 or newer, and Git."
+tags:
+  - powerpc
+  - sports
+  - ai-assisted

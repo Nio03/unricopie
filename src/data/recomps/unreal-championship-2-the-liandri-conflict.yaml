@@ -1,0 +1,21 @@
+name: "Unreal Championship 2: The Liandri Conflict (Swords to a Gunfight 2)"
+games: [unreal-championship-2-the-liandri-conflict]
+console: xbox
+status: playable
+repo: AsukaNeo/swordstoagunfight2
+author: "AsukaNeo"
+originalDeveloper: "Epic Games"
+year: 2005
+toolchain: xboxrecomp
+desc:
+  es: "Swords to a Gunfight 2 es una recompilación estática de Unreal Championship 2: The Liandri Conflict (Xbox original, 2005) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. Es una beta: las partidas contra bots se juegan de los menús al marcador, con armas, efectos, música y voces, a unos 45 a 60 fps. Admite hasta 16 luchadores por partida en todos los escenarios (la consola permite de 2 a 6), hasta 5120×3840 en lugar de 640×480, filtrado anisótropo, nitidez, SMAA o FXAA, AMD FSR 1, HUD escalado, ventana o pantalla completa, mandos de Xbox y PlayStation y teclado. Las sombras parpadean a veces, el sonido se oye algo distorsionado en momentos, los menús pueden ralentizarse antes de una partida y el juego en línea y la pantalla partida no se han probado; Direct3D 11 es el renderizador por defecto y Vulkan está menos probado. Solo se ha probado con una NVIDIA GeForce RTX 5080. La v0.9.1-beta es del 23 de diciembre. El README declara que usó IA (Claude Opus 5.5) como ayuda en el desarrollo, y sus 45 commits llevan a Claude como coautor."
+  en: "Swords to a Gunfight 2 is a static recompilation of Unreal Championship 2: The Liandri Conflict (original Xbox, 2005) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. It is a beta: matches against bots play from the menus to the scoreboard, with weapons, effects, music, and speech, at about 45 to 60 fps. It supports up to 16 fighters per match in every arena (the console allows 2 to 6), up to 5120×3840 instead of 640×480, anisotropic filtering, sharpening, SMAA or FXAA, AMD FSR 1, HUD upscaling, windowed or fullscreen, Xbox and PlayStation pads, and the keyboard. Shadows flicker now and then, sound can be a little garbled at times, the menus can slow down before a match, and online play and split screen haven’t been tried; Direct3D 11 is the default renderer and Vulkan has had less testing. It has only been tested on an NVIDIA GeForce RTX 5080. v0.9.1-beta is from December 23. The README states that AI (Claude Opus 5.5) assisted the development, and all 45 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Unreal Championship 2: The Liandri Conflict para la Xbox original, el disco de Estados Unidos y Europa (ID de título 4D570021, versión 1, default.xbe con SHA-1 1f6e3417b6a912b5d3503593fd54d9b7a92c4bd0), como imagen .iso o con sus archivos; solo funciona esa versión. Windows 10 u 11 de 64 bits con Direct3D 11, y unos 3 GB libres si partes de la imagen de disco."
+  en: "Your own Unreal Championship 2: The Liandri Conflict for the original Xbox, the US and European disc (title ID 4D570021, version 1, default.xbe with SHA-1 1f6e3417b6a912b5d3503593fd54d9b7a92c4bd0), as an .iso image or its files; only that release works. 64-bit Windows 10 or 11 with Direct3D 11, and about 3 GB free if you start from the disc image."
+tags:
+  - x86
+  - static-recomp
+  - fps
+  - multiplayer
+  - ai-assisted

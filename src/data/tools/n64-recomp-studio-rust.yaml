@@ -1,0 +1,15 @@
+name: "N64 Recomp Studio (Rust)"
+kind: recompiler
+consoles:
+  - n64
+repo: RAZIELGOD777/N64-Recomp-Studio-Rust
+author: "RAZIELGOD777"
+status: beta
+desc:
+  es: "Aplicación de escritorio en Rust y egui que convierte en programas nativos de PC los juegos de N64 que tengas, sobre N64Recomp y RT64; es la reescritura en Rust de N64-Recomp-Studio, del mismo autor. Importas la ROM y recorres los pasos uno a uno o de un clic: análisis, recompilación con N64Recomp, microcódigo del RSP, compilación y juego. Recompila primero en una carpeta temporal para conservar el último resultado bueno, respeta tus parches de recomp.toml y solo anula la función que N64Recomp señala como fallida. Muestra el desensamblado, el C recompilado y el C decompilado con Ghidra o m2c lado a lado, puede traducir el C generado a C++17 o a un crate de Rust, y tiene una pestaña de mods que crea, compila, fusiona e instala mods .nrm en el juego compilado. Trae N64Recomp, RSPRecomp, las herramientas de mods y m2c; aparte necesitas un compilador de C y C++, CMake, Ninja, Python 3 y git. Hay AppImage para Linux y, desde la 1.2.1, un zip para Windows, probado solo con Wine y sin haber compilado todavía un juego en Windows. La 1.3.0 es del 20 de diciembre; licencia GPL-3.0. Sus 6 commits llevan a Claude como coautor."
+  en: "A Rust and egui desktop app that turns N64 games you own into native PC programs, built on N64Recomp and RT64; it is the Rust rewrite of N64-Recomp-Studio, by the same author. You import the ROM and run the steps one by one or with one click: analysis, recompiling with N64Recomp, RSP microcode, building, and playing. It recompiles in a temporary folder first so the last good output is kept, respects your own recomp.toml patches, and stubs only the function N64Recomp names as the one that failed. It shows the disassembly, the recompiled C, and C decompiled with Ghidra or m2c side by side, can translate the generated C to C++17 or to a Rust crate, and has a mods tab that creates, builds, merges, and installs .nrm mods into the built game. It bundles N64Recomp, RSPRecomp, the mod tools, and m2c; you also need a C and C++ toolchain, CMake, Ninja, Python 3, and git. There’s an AppImage for Linux and, since 1.2.1, a zip for Windows, tested only under Wine and without building a game on Windows yet. Version 1.3.0 is from December 20; GPL-3.0 license. All 6 of its commits list Claude as a co-author."
+tags:
+  - mips
+  - static-recomp
+  - mods
+  - ai-assisted

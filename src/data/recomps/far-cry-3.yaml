@@ -1,0 +1,21 @@
+name: "Far Cry 3 (macOS)"
+games: [far-cry-3]
+console: pc
+status: playable
+repo: macprotips/FarCry3-Recomp
+author: "macprotips"
+originalDeveloper: "Ubisoft Montreal"
+year: 2012
+toolchain: Recomp-Framework
+desc:
+  es: "Port nativo para Mac con Apple Silicon de Far Cry 3 (PC, 2012): el código x86 del juego se recompila de forma estática a ARM64 con Recomp-Framework, en un fork con los cambios de este port, y Direct3D 9 se dibuja con Metal, sin emulador ni capa de traducción al jugar. Su instalador busca la versión de Steam en tus bibliotecas (o te pide la carpeta), comprueba los archivos, construye la versión de Mac en unos 25 minutos sin conexión y deja FarCry3.app en Aplicaciones; el primer arranque compila los shaders. Según el README, la campaña de un jugador funciona; el multijugador y el cooperativo no. Va a 60 fps por defecto y se puede cambiar con una variable al lanzarlo desde Terminal. Fallos conocidos: un cuelgue poco frecuente al cargar y barras laterales finas a pantalla completa en los MacBook con muesca. La aplicación no está notarizada. La 0.1.0 beta, la primera versión, es del 16 de diciembre. El repositorio no indica licencia. Su único commit lleva a Claude como coautor."
+  en: "A native Apple Silicon Mac port of Far Cry 3 (PC, 2012): the game’s x86 code is statically recompiled to ARM64 with Recomp-Framework, in a fork with this port’s runtime changes, and Direct3D 9 runs on Metal, with no emulator or translation layer at run time. Its setup app finds the Steam version in your libraries (or asks for the folder), checks the files, builds the Mac version in about 25 minutes without an internet connection, and puts FarCry3.app in Applications; the first launch compiles the shaders. According to the README, the single-player campaign runs; multiplayer and co-op are not supported. It runs at 60 fps by default, which can be changed with a variable when launched from Terminal. Known issues: a rare crash while loading and thin side bars in fullscreen on notched MacBooks. The app isn’t notarized. 0.1.0 beta, the first release, is from December 16. The repository doesn’t state a license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Tu propio Far Cry 3 de Steam, la versión de PC (compilación 13146413). Un Mac con Apple Silicon y macOS 14 o posterior, y las Command Line Tools de Xcode (el instalador ofrece instalarlas)."
+  en: "Your own Far Cry 3 from Steam, the PC release (build 13146413). An Apple Silicon Mac with macOS 14 or later, and the Xcode Command Line Tools (the setup app offers to install them)."
+tags:
+  - x86
+  - static-recomp
+  - fps
+  - metal
+  - ai-assisted

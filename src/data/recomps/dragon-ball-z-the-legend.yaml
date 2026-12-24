@@ -1,0 +1,22 @@
+name: "Dragon Ball Z: The Legend"
+games: [dragon-ball-z-the-legend]
+console: ps1
+status: experimental
+repo: lovemakerz/DragonBall-Z-Legend-Recomp
+author: "LoVeMaKeRz"
+originalDeveloper: "BEC / Tose"
+year: 1996
+toolchain: RecompOne
+desc:
+  es: "Recompilación estática para Windows y Linux x64 de Dragon Ball Z: The Legend para PlayStation (que el proyecto llama Dragon Ball Z Legends), a partir del disco japonés SLPS-00355, hecha con RecompOne: el código MIPS del juego se traduce a C#. El repositorio incluye ese código C# generado, con correcciones propias para este juego que se perderían al regenerarlo, y una versión modificada del entorno de ejecución y la interfaz de RecompOne. El juego sigue en japonés. Los combates se juegan en 4:3 o en panorámico 16:9, con el filtro CRT Easymode de los shaders de libretro activado de entrada, y tiene un menú propio (Select + Start o Esc) y pantalla completa con F11. Trae además un pack de texturas propio, PowerBalance_PixelFix, con dos texturas del juego corregidas (dos PNG de unos 2,5 KB que, según su descripción, aportó un jugador), en el repositorio y en las versiones. La 1.1.72, del 18 de diciembre y su única versión, reduce las grietas entre las paredes de roca en los combates panorámicos, aunque algunas rocas lejanas todavía pueden verse sueltas; en ella se ha probado el arranque en Linux, y la de Windows, compilada desde Linux, falta probarla. Licencia MIT (RecompOne tiene la suya). El README declara que se hizo con ayuda de IA."
+  en: "A static recompilation for Windows and Linux x64 of Dragon Ball Z: The Legend for PlayStation (which the project calls Dragon Ball Z Legends), from the Japanese disc SLPS-00355, made with RecompOne: the game’s MIPS code is translated to C#. The repository includes that generated C# code, with fixes of its own for this game that regenerating it would lose, and a modified version of RecompOne’s runtime and interface. The game stays in Japanese. Battles play in 4:3 or 16:9 widescreen, with the CRT Easymode filter from the libretro shaders on by default, and it has its own menu (Select + Start or Esc) and fullscreen with F11. It also comes with a texture pack of its own, PowerBalance_PixelFix, with two of the game’s textures corrected (two PNGs of about 2.5 KB that, according to its description, a player supplied), in the repository and in the releases. Version 1.1.72, from December 18 and its only release, reduces the gaps between rock walls in widescreen battles, though some distant rocks may still look detached; its startup has been tested on Linux, and the Windows build, cross-compiled from Linux, is still untested. MIT license (RecompOne has its own). The README states that it was made with AI assistance."
+requirements:
+  es: "Tu propio disco japonés de Dragon Ball Z: The Legend (SLPS-00355): un .cue con todas sus pistas .bin en la carpeta game, con los nombres exactos del .cue, mayúsculas incluidas. Windows o Linux x64 con OpenGL (las descargas traen .NET); para compilarlo, el SDK de .NET 10 y Python 3.10."
+  en: "Your own Japanese Dragon Ball Z: The Legend disc (SLPS-00355): a .cue with all its .bin tracks in the game folder, with the exact names from the .cue, case included. Windows or Linux x64 with OpenGL (the downloads include .NET); building it takes the .NET 10 SDK and Python 3.10."
+tags:
+  - mips
+  - fighting
+  - widescreen
+  - hd-assets
+  - dragon-ball
+  - ai-assisted

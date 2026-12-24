@@ -1,0 +1,22 @@
+name: "Star Wars: The Force Unleashed II (Wii)"
+games: [star-wars-the-force-unleashed-ii-wii]
+console: wii
+status: playable
+repo: philippberk3l-ops/tfu2-wii-pc-port
+author: "philippberk3l-ops"
+originalDeveloper: "Red Fly Studio"
+year: 2010
+toolchain: dol2c
+desc:
+  es: "Port nativo no oficial para Windows de la versión de Wii de Star Wars: The Force Unleashed II, hecho por recompilación estática con dol2c.py, su propio traductor: lee el main.dol de tu disco extraído, pasa su código PowerPC a C y escribe el código que sustituye al hardware de la Wii (gráficos, sonido, Wii Remote y Nunchuk por un Bluetooth emulado, disco y memoria de guardado); el compilador Zig, que va dentro del ejecutable, lo convierte en un programa de Windows en tu equipo. La primera compilación tarda unos 10 minutos o más. Cuando el juego llega a código que no se tradujo, un pequeño intérprete lo ejecuta y el lanzador lo incorpora en la siguiente compilación (hasta la 0.1.3, el juego se cierra y vuelve a arrancar). Se juega con teclado y ratón o con mandos de Xbox, PlayStation y Switch, con un botón por cada poder de la Fuerza y la distribución de la versión de Xbox 360; el multijugador tiene hasta tres bots de duelo y los ocho personajes desbloqueados, y funcionan las partidas guardadas y los vídeos. Con hdpack.py puedes hacer un paquete de texturas HD a partir de tu propia copia. Las escenas en 3D las dibuja el procesador, así que las grandes pueden ir lentas. Según el README se puede jugar, pero no se han recorrido todas sus partes. La 0.1.3 es del 22 de diciembre. El repositorio no declara licencia. 31 de sus 61 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the Wii version of Star Wars: The Force Unleashed II, made by static recompilation with dol2c.py, its own translator: it reads the main.dol from your extracted disc, turns its PowerPC code into C, and writes the code that stands in for the Wii hardware (graphics, sound, the Wii Remote and Nunchuk over emulated Bluetooth, the disc, and save memory); the Zig compiler, carried inside the exe, turns it into a Windows program on your PC. The first build takes about 10 minutes or more. When the game reaches code that wasn’t translated, a small interpreter runs it and the launcher builds it in next time (up to 0.1.3, the game closes and restarts). It plays with keyboard and mouse or Xbox, PlayStation, and Switch controllers, with one button per Force power and the Xbox 360 version’s layout; multiplayer has up to three duel bots and all eight characters unlocked, and saves and movies work. With hdpack.py you can make an HD texture pack from your own copy. 3D scenes are drawn by the processor, so big ones can be slow. According to the README it’s playable, but not every part has been played through. 0.1.3 is from December 22. The repository declares no license. 31 of its 61 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Star Wars: The Force Unleashed II para Wii, la versión estadounidense (SFUE64), extraído entero con Dolphin. Windows de 64 bits, un procesador con AVX2 (Intel Core de cuarta generación o posterior, AMD desde 2015) y unos GB libres."
+  en: "Your own Star Wars: The Force Unleashed II disc for Wii, the US release (SFUE64), fully extracted with Dolphin. 64-bit Windows, a processor with AVX2 (4th-generation Intel Core or newer, AMD from 2015 on), and a few GB free."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - multiplayer
+  - software-rendering
+  - ai-assisted

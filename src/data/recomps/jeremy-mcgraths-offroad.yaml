@@ -1,0 +1,20 @@
+name: "Jeremy McGrath's Offroad"
+games: [jeremy-mcgraths-offroad]
+console: x360
+status: playable
+repo: Cyberbonzo/jeremy-mcgrath-offroad-ally
+author: "Cyberbonzo"
+originalDeveloper: "2XL Games"
+year: 2012
+toolchain: ReXGlue
+desc:
+  es: "Kit de código fuente no oficial para compilar la versión de Xbox Live Arcade de Jeremy McGrath's Offroad (Xbox 360) a partir de tu copia, pensado para la ROG Ally: ReXGlue traduce el código PowerPC a C++ en tu equipo y el resultado es un ejecutable de Windows x86-64 que en la Ally corre con Proton sobre Bazzite y dibuja con Vulkan; no hay versión nativa de Linux. Se juega en 16:9 a 1920 × 1080 (una escena lógica de 960 × 540 escalada al doble) a 60 fps sin generación de fotogramas, con filtrado anisótropo 16x y FXAA. Añade una línea de carrera en 3D hecha de 13.068 chevrones en los siete circuitos, que cambia de color según la velocidad, acceso local a Chino Valley en el modo Arcade, ajustes de cámara para los 15 vehículos, más distancia de dibujado, un nombre de piloto local, copias de seguridad automáticas de la partida y, desde la v0.2.0, vibración del mando calculada a partir de la suspensión y el derrape de cada coche. Se probó en tramos cortos de los siete circuitos del modo Arcade; la carrera completa y Xbox Live no se han comprobado. Las releases son solo el código fuente: hay que compilarlo con el SDK de ReXGlue 0.15.0. La v0.2.2 es del 18 de diciembre. El repositorio no declara licencia."
+  en: "An unofficial source kit for building the Xbox Live Arcade version of Jeremy McGrath’s Offroad (Xbox 360) from your own copy, made for the ROG Ally: ReXGlue translates the PowerPC code to C++ on your machine and the result is a Windows x86-64 executable that runs on the Ally through Proton on Bazzite and renders with Vulkan; there’s no native Linux build. It plays in 16:9 at 1920 × 1080 (a 960 × 540 logical scene scaled twice) at 60 fps without frame generation, with 16x anisotropic filtering and FXAA. It adds a 3D racing line made of 13,068 chevrons across the seven courses, colored by speed, local Arcade access to Chino Valley, camera adjustments for the 15 vehicles, longer draw distance, a local driver name, automatic save backups, and, since v0.2.0, controller vibration worked out from each car’s suspension and tire slip. It was tested in short samples on all seven Arcade courses; career completion and Xbox Live haven’t been checked. The releases are source code only: you build it with the ReXGlue SDK 0.15.0. v0.2.2 is from December 18. The repository declares no license."
+requirements:
+  es: "Tu propio paquete LIVE original de la versión mundial de Xbox Live Arcade (ID de título 584111DA; SHA-256 bf55698b97b84478440656cff03b33902fa4cc919a59c554c38051ac612e039a); otras revisiones no funcionan. Para compilar, Windows con Visual Studio (MSVC y el SDK de Windows), LLVM Clang, CMake, Ninja, Python 3.11 con NumPy y el SDK de ReXGlue 0.15.0. Para jugar, una ROG Ally con Bazzite y GE-Proton11-19."
+  en: "Your own original LIVE package of the World Xbox Live Arcade release (title ID 584111DA; SHA-256 bf55698b97b84478440656cff03b33902fa4cc919a59c554c38051ac612e039a); other revisions don’t work. To build, Windows with Visual Studio (MSVC and the Windows SDK), LLVM Clang, CMake, Ninja, Python 3.11 with NumPy, and the ReXGlue SDK 0.15.0. To play, a ROG Ally with Bazzite and GE-Proton11-19."
+tags:
+  - powerpc
+  - static-recomp
+  - racing
+  - widescreen

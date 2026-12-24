@@ -1,0 +1,21 @@
+name: "Resistance: Burning Skies"
+games: [resistance-burning-skies]
+console: vita
+status: playable
+repo: zackattackly/resistance-burning-skies-recomp
+author: "zackattackly"
+originalDeveloper: "Nihilistic Software"
+year: 2012
+desc:
+  es: "Port nativo no oficial para Windows de Resistance: Burning Skies de PS Vita, sin emulador: un traductor propio convierte a C el código ARM del juego y sus tres bibliotecas, y el instalador lo compila en tu equipo con LLVM en unos minutos; las funciones del sistema de Sony están reimplementadas para Windows. Se juega con teclado y ratón o con mandos de Xbox y PlayStation, con controles reasignables, y los gestos táctiles pasan a teclas o botones (granadas, el hacha, los avisos táctiles, la rueda de armas). Dibuja a mayor resolución, trae un modo New Game+ con todas las armas y misiones desde el principio y su propia partida, y un multijugador en línea de 2 a 8 jugadores con matchmaking por un pequeño servidor del autor y conexión directa entre equipos, de modo que los demás jugadores ven tu dirección de internet. Se actualiza desde el propio menú. La 0.2.5 es del 24 de diciembre. El repositorio no indica licencia. 26 de sus 43 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of Resistance: Burning Skies for PS Vita, with no emulator: a translator of its own turns the game’s ARM code and its three libraries into C, and the installer compiles it on your computer with LLVM in a few minutes; Sony’s system functions are reimplemented for Windows. It plays with keyboard and mouse or Xbox and PlayStation controllers, with remappable controls, and the touch gestures move to keys or buttons (grenades, the axe, touch prompts, the weapon wheel). It renders at a higher resolution, adds a New Game+ mode with every weapon and mission from the start and its own save, and online multiplayer for 2 to 8 players with matchmaking through a small server run by the author and direct connections between PCs, so other players can see your internet address. It updates itself from the menu. Version 0.2.5 is from December 24. The repository states no license. 26 of its 43 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia estadounidense de Resistance: Burning Skies para PS Vita (PCSA00008) con la actualización 1.02, sin la protección anticopia de la Vita, como VPK o carpeta descomprimida. Windows 10 u 11 de 64 bits, un procesador con AVX2, una tarjeta gráfica con OpenGL 4.6, 5 GB libres, el compilador LLVM (el instalador lo ofrece) e internet la primera vez."
+  en: "Your own US copy of Resistance: Burning Skies for PS Vita (PCSA00008) with update 1.02, without the Vita’s copy protection, as a VPK or an unpacked folder. 64-bit Windows 10 or 11, a CPU with AVX2, a graphics card with OpenGL 4.6, 5 GB free, the LLVM compiler (the installer offers it), and internet the first time."
+tags:
+  - arm
+  - fps
+  - multiplayer
+  - online
+  - auto-update
+  - ai-assisted

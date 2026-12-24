@@ -1,0 +1,25 @@
+name: "Mario & Sonic at the London 2012 Olympic Games"
+games: [mario-and-sonic-at-the-london-2012-olympic-games]
+console: wii
+status: playable
+repo: adriadam10/lo12-recomp
+author: "adriadam10"
+originalDeveloper: "Sega Sports R&D"
+year: 2011
+toolchain: FaceShip
+desc:
+  es: "lo12-recomp es una recompilación estática de Mario & Sonic at the London 2012 Olympic Games (Wii) para Windows y Linux: el código PowerPC del juego se traduce a Rust de antemano con el recompilador de FaceShip y se compila para tu procesador, sin intérprete ni JIT. Eliges tu copia en la ventana con la que arranca y el programa saca los archivos y compila el código del juego en tu equipo; usa tu compilador de Rust o descarga uno solo para eso (de 120 a 140 MB) y lo borra después, y en las pruebas tardó de 9 a 21 minutos. Las pruebas que en la Wii van a 30 fps corren a 60, con resolución de hasta 2160 líneas, suavizado de bordes, filtrado anisótropo y pantalla completa. El Wii Remote se maneja con teclado y ratón o con un mando (la palanca izquierda lo inclina y da dirección a las sacudidas), un segundo mando es el segundo jugador, los nombres se escriben con el teclado, carga mods de Riivolution que reemplazan archivos y se actualiza solo si aceptas. Según el README es una versión temprana: las 31 pruebas de Partida individual abren y se han probado un rato, en solitario, pero solo los 100 metros se han jugado hasta el final, con dos jugadores a pantalla partida; London Party y el modo Bonus no se han probado. La 1.0.0 es del 24 de diciembre. Licencia GPL-3.0. Su único commit lleva a Claude como coautor."
+  en: "lo12-recomp is a static recompilation of Mario & Sonic at the London 2012 Olympic Games (Wii) for Windows and Linux: the game’s PowerPC code is translated to Rust ahead of time with FaceShip’s recompiler and compiled for your processor, with no interpreter or JIT. You pick your copy in the window it opens with, and the program extracts the files and compiles the game’s code on your PC; it uses your Rust compiler or downloads one just for that (120 to 140 MB) and removes it afterward, and in testing it took 9 to 21 minutes. Events that run at 30 fps on the Wii run at 60, with resolution up to 2160 lines, edge smoothing, anisotropic filtering, and full screen. The Wii Remote is handled with keyboard and mouse or a gamepad (the left stick tilts it and gives shakes a direction), a second gamepad is player 2, names are typed on the keyboard, it loads Riivolution mods that replace files, and it updates itself if you accept. According to the README it’s an early release: all 31 Single Match events open and have been tried for a while, alone, but only the 100 m has been played to the end, with two players on a split screen; London Party and Bonus Mode haven’t been tried. 1.0.0 is from December 24. GPL-3.0 license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Mario & Sonic at the London 2012 Olympic Games para Wii, la versión europea (SIIP8P), volcada de tu consola, en .rvz, .wia, .wbfs, .iso o .ciso; las tres últimas van cifradas y necesitan la clave común de la Wii (common-key.bin), que no viene incluida. Windows 10 u 11 o Linux con glibc 2.35 o posterior, un procesador x86-64 con AVX2 (de 2013 en adelante) y una tarjeta gráfica con Vulkan 1.3."
+  en: "Your own copy of Mario & Sonic at the London 2012 Olympic Games for Wii, the European release (SIIP8P), dumped from your console, as .rvz, .wia, .wbfs, .iso, or .ciso; the last three are encrypted and need the Wii common key (common-key.bin), which isn’t included. Windows 10 or 11 or Linux with glibc 2.35 or newer, an x86-64 processor with AVX2 (2013 or newer), and a graphics card with Vulkan 1.3."
+tags:
+  - powerpc
+  - static-recomp
+  - sports
+  - multiplayer
+  - 60fps+
+  - vulkan
+  - mods
+  - auto-update
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Prince of Persia Classic"
+games: [prince-of-persia-classic]
+console: x360
+status: playable
+repo: retrogameworld/PoPClassic-Recomp
+author: "retrogameworld"
+originalDeveloper: "Gameloft"
+year: 2007
+toolchain: ReXGlue
+desc:
+  es: "Prince of Persia Classic (Gameloft, 2007), el remake de Xbox Live Arcade, como juego nativo de Windows de 64 bits por recompilación estática con el SDK de ReXGlue: el código PowerPC del juego corre como código x64 nativo y los comandos de la GPU Xenos se traducen a Direct3D 12. El repositorio solo trae el README, el registro de cambios y capturas: el código del port no se publica y se reparte ya compilado en la release. En el primer arranque comprueba que tu juego es la versión exacta, lo desempaqueta en un solo archivo, suaviza la animación del príncipe colgado de una cornisa y, si quieres, genera texturas HD con Real-ESRGAN en tu tarjeta gráfica (de 20 a 60 minutos). Dibuja 120 fotogramas reales por segundo sin tocar el ritmo del juego, que sigue a 60 pasos por segundo, a resoluciones reales de 720p a 4K nativo (o 4K con AMD FSR) y sin las franjas negras que el original ponía arriba y abajo. Añade iconos de PlayStation o de teclado según lo que uses, una vibración que se nota, controles reasignables, la parada en Triángulo o Y, el teclado, perfiles de guardado, logros, clasificaciones locales y fantasmas de contrarreloj. No incluye la versión en 4K del vídeo del logotipo de Gameloft. La v1.3.1 es del 20 de diciembre; el archivo de licencia es MIT. 5 de sus 6 commits llevan a Claude como coautor."
+  en: "Prince of Persia Classic (Gameloft, 2007), the Xbox Live Arcade remake, as a native 64-bit Windows game by static recompilation with the ReXGlue SDK: the game’s PowerPC code runs as native x64 code, and its Xenos GPU commands are translated to Direct3D 12. The repository only holds the README, the changelog, and screenshots: the port’s code isn’t published, and it ships already compiled in the release. On first start it checks that your game is the exact version, unpacks it into a single file, smooths the prince’s ledge-hang animation, and, if you want, builds HD textures with Real-ESRGAN on your graphics card (20 to 60 minutes). It draws 120 real frames per second without touching the game’s timing, which stays at 60 steps per second, at real resolutions from 720p to native 4K (or 4K with AMD FSR), and without the black borders the original drew at the top and bottom. It adds PlayStation or keyboard icons depending on what you use, rumble you can actually feel, remappable controls, parry on Triangle or Y, keyboard play, save profiles, achievements, local leaderboards, and Time Attack ghosts. The 4K version of the Gameloft logo video isn’t included. Version 1.3.1 is from December 20; the license file is MIT. 5 of its 6 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Prince of Persia Classic de Xbox 360 (ID de título 58410865): el paquete del disco duro de la consola o de la carpeta de contenido de un emulador (la carpeta 58410865 o el archivo de dentro), o la carpeta ya desempaquetada con default.xex y los data*.bar; solo vale la versión exacta con la que se hizo el port. Windows 10 u 11 de 64 bits con Direct3D 12 (y Vulkan para generar las texturas HD) y 1,5 GB libres durante el primer arranque."
+  en: "Your own Xbox 360 Prince of Persia Classic (title ID 58410865): the package from your console’s hard drive or an emulator’s content folder (the 58410865 folder or the file inside it), or an unpacked folder with default.xex and the data*.bar files; only the exact version the port was made from works. 64-bit Windows 10 or 11 with Direct3D 12 (and Vulkan to build the HD textures) and 1.5 GB free during the first start."
+tags:
+  - powerpc
+  - platformer
+  - 60fps+
+  - closed-source
+  - ai-assisted

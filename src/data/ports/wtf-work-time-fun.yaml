@@ -1,0 +1,22 @@
+name: "WTF: Work Time Fun (hell2k)"
+games: [wtf-work-time-fun]
+category: game-engine
+console: psp
+status: experimental
+repo: VFansss/hell2k
+author: "VFansss"
+originalDeveloper: "Sony Computer Entertainment"
+year: 2005
+desc:
+  es: "hell2k es un entorno de ejecución de PSP en C++20 hecho para un solo juego, WTF: Work Time Fun (ULUS-10172, versión estadounidense 1.01), con un renderizador del chip gráfico por hardware, las 235 llamadas al sistema de la PSP que usa el juego resueltas por emulación de alto nivel y su propio JIT, PSP-V-JIT, para WebAssembly y ARM64. Parte de psp-web-recomp. Las versiones publicadas no llevan código del juego traducido: la de Windows ejecuta el código MIPS con un intérprete por bloques básicos a 60 fps, y la de Android y la del navegador lo compilan al vuelo en tu dispositivo; además se puede hacer en local una recompilación estática con PSPRecomp del programa y los 50 módulos de minijuegos y herramientas. Su tabla de compatibilidad marca como correctos el arranque, los menús, los correos, las partidas guardadas y unos veinte de los 40 trabajos, otros siguen sin probar, los vídeos aún fallan fuera del navegador y el juego ad hoc solo devuelve errores. Guarda en el formato de la PSP, así que las partidas sirven entre plataformas. La 1.3.0, del 24 de diciembre, trae versión para Windows y para Android, y se puede jugar en el navegador con tu ISO, que no sale de tu equipo. Licencia AGPL 3.0 (MIT para PSP-V-JIT). 22 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "hell2k is a C++20 PSP runtime made for a single game, WTF: Work Time Fun (ULUS-10172, US version 1.01), with a hardware-accelerated renderer for the graphics chip, all 235 PSP system calls the game uses answered by high-level emulation, and its own JIT, PSP-V-JIT, for WebAssembly and ARM64. It started from psp-web-recomp. The published builds carry no translated game code: the Windows one runs the MIPS code on a basic-block interpreter at 60 fps, and the Android and browser ones compile it on the fly on your device; a local static recompilation of the program and its 50 minigame and tool modules with PSPRecomp is also possible. Its compatibility table marks the boot, menus, emails, saves, and about twenty of the 40 jobs as working, others are still untested, movies still fail outside the browser, and ad hoc play only returns errors. It saves in the PSP’s format, so saves work across platforms. Version 1.3.0, from December 24, ships Windows and Android builds, and it can be played in the browser with your ISO, which never leaves your device. AGPL 3.0 license (MIT for PSP-V-JIT). 22 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ISO de WTF: Work Time Fun para PSP, versión estadounidense 1.01 (ULUS-10172). Windows de 64 bits con OpenGL 3.3, Android ARM64 o un navegador con WebAssembly y WebGL 2; en macOS y Linux hay que compilarlo."
+  en: "Your own ISO of WTF: Work Time Fun for PSP, US version 1.01 (ULUS-10172). 64-bit Windows with OpenGL 3.3, ARM64 Android, or a browser with WebAssembly and WebGL 2; on macOS and Linux you build it yourself."
+tags:
+  - mips
+  - psp
+  - opengl
+  - build-android
+  - build-web
+  - ai-assisted

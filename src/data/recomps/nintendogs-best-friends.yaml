@@ -1,0 +1,19 @@
+name: "Nintendogs: Best Friends"
+games: [nintendogs-best-friends]
+console: nds
+status: experimental
+repo: timftw21/nintendogs-recompilation
+author: "timftw21"
+originalDeveloper: "Nintendo EAD"
+year: 2005
+desc:
+  es: "Versión nativa no oficial para Windows de Nintendogs: Best Friends (DS, cartucho estadounidense AD5E): el código de los dos procesadores de la DS, el programa ARM9 con sus 30 overlays y el ARM7, se traduce por adelantado a C++23 y se compila con Clang, sin emulador ni intérprete de CPU; el hardware, las llamadas a la BIOS y el enlace entre procesadores están implementados de forma nativa, y los motores 2D y 3D corren como shaders de cálculo de Vulkan. Kennel Setup, el instalador, trae el programa propio y un compilador sin código del juego, comprueba tu copia y traduce y compila el juego en tu PC en pocos minutos. Admite el lápiz con el ratón, la pantalla táctil o el mando, varias disposiciones de las dos pantallas con rotación y filtros, botones configurables, el micrófono con pulsar para hablar y una tecla de soplar, guardados .sav compatibles con flashcarts y emuladores, el reloj, Bark Mode sin nadie cerca y 3D a resolución interna de 1x a 4x. Según el README, está en una fase temprana: arranca, deja elegir el primer cachorro, se juega y guarda, pero solo se ha comprobado a fondo el comienzo; los paseos, las compras y los concursos apenas se han jugado, y Bark Mode aún no encuentra a otros jugadores. La 0.2.0 es del 22 de diciembre. Licencia GPL-3.0. El README declara que OpenAI Codex y Anthropic Claude ayudaron en el desarrollo y la investigación."
+  en: "An unofficial native Windows version of Nintendogs: Best Friends (DS, US cartridge AD5E): the code for both of the DS’s processors, the ARM9 program with its 30 overlays and the ARM7 one, is translated ahead of time to C++23 and compiled with Clang, with no CPU emulator or interpreter; the hardware, BIOS calls, and the link between the processors are implemented natively, and the 2D and 3D engines run as Vulkan compute shaders. Kennel Setup, the installer, holds the project’s own program and a compiler with no game code, checks your copy, and translates and compiles the game on your PC in a few minutes. It supports the stylus by mouse, touch screen, or controller, several layouts of the two screens with rotation and filters, rebindable buttons, the microphone with push-to-talk and a blow key, .sav saves compatible with flash carts and emulators, the clock, Bark Mode with nobody in range, and 1x to 4x internal resolution for 3D. According to the README, it’s in early development: it boots, lets you choose your first puppy, plays, and saves, but only the start has been checked in detail; walks, shopping, and contests have barely been played, and Bark Mode can’t meet other players yet. 0.2.0 is from December 22. GPL-3.0 license. The README states that OpenAI Codex and Anthropic Claude assisted with development and research."
+requirements:
+  es: "Tu propio volcado de Nintendogs: Best Friends estadounidense (código AD5E), completo o recortado; rechaza otros juegos y revisiones. Windows 10 u 11 x64 con una CPU con AVX2, una tarjeta gráfica con Vulkan 1.3 y enteros de 64 bits en shaders, y unos 1 GB libres."
+  en: "Your own dump of the US Nintendogs: Best Friends (game code AD5E), full or trimmed; other games and revisions are refused. Windows 10 or 11 x64 with an AVX2 CPU, a graphics card with Vulkan 1.3 and 64-bit shader integers, and about 1 GB free."
+tags:
+  - arm9
+  - static-recomp
+  - vulkan
+  - ai-assisted

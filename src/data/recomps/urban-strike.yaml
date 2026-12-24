@@ -1,0 +1,19 @@
+name: "Urban Strike (Buyukcaglar)"
+games: [urban-strike]
+console: megadrive
+status: playable
+repo: Buyukcaglar/urban-strike
+author: "Buyukcaglar"
+originalDeveloper: "Electronic Arts"
+year: 1994
+desc:
+  es: "Urban Strike 64bit convierte el Urban Strike de Mega Drive en un programa nativo de Windows de 64 bits por recompilación estática, a partir de tu copia del cartucho. El recompilador del proyecto sigue el código desde una lista de direcciones y escribe una función de C por bloque; lo que no está recompilado pasa por un intérprete propio, y un entorno propio reproduce el hardware de la Mega Drive (el VDP y el sonido). Para ver más allá de la pantalla, pide prestadas las rutinas del propio juego y dibuja más mapa alrededor sin que el juego lo note: así ofrece pantalla panorámica, zum y movimiento suave entre los ciclos del juego, además de filtro CRT, píxeles de televisión o cuadrados, escalado entero y teclado o mando con botones reasignables. El instalador no trae nada del juego: baja un compilador (unos 210 MB, que borra al acabar) y construye el juego en tu PC; también hay una versión portátil en zip. En la 1.0, del 23 de diciembre, todas las campañas arrancan y el final se alcanza en pruebas automáticas, pero nadie ha informado todavía de una partida completa a mano. Sus 4 commits llevan a Claude como coautor."
+  en: "Urban Strike 64bit turns the Genesis Urban Strike into a native 64-bit Windows program by static recompilation, from your copy of the cartridge. The project’s recompiler follows the code from a list of addresses and writes one C function per block; whatever isn’t recompiled goes through its own interpreter, and its own runtime reproduces the hardware of the Genesis (the VDP and sound). To see beyond the screen, it borrows the game’s own routines to draw more of the map around without the game noticing: that gives widescreen, zoom, and smooth motion between the game’s ticks, plus a CRT filter, TV or square pixels, integer scaling, and keyboard or controller with rebindable buttons. The installer contains nothing of the game: it downloads a compiler (about 210 MB, removed afterwards) and builds the game on your PC; there’s also a portable zip. In version 1.0, from December 23, every campaign starts and the ending is reached in scripted tests, but no complete playthrough by hand has been reported yet. Its 4 commits list Claude as a co-author."
+requirements:
+  es: "La imagen de tu propio cartucho de Urban Strike para Mega Drive/Genesis de Estados Unidos, Europa o Japón (.bin, .md o .gen; SHA-1 897a8f6a08d6d7d6e5316f8047532b3e4603e705). Windows 10 u 11 de 64 bits y 2,5 GB libres durante la instalación."
+  en: "The image of your own US, European, or Japanese Urban Strike cartridge for the Genesis (.bin, .md, or .gen; SHA-1 897a8f6a08d6d7d6e5316f8047532b3e4603e705). 64-bit Windows 10 or 11 and 2.5 GB free during setup."
+tags:
+  - "68000"
+  - action
+  - widescreen
+  - ai-assisted

@@ -1,0 +1,22 @@
+name: "Revenant"
+games: [revenant]
+category: game-engine
+console: pc
+status: playable
+repo: kolim4801/revenant-port
+homepage: https://goodoldgames.dev/en/page/revenant
+author: "kolim4801"
+originalDeveloper: "Cinematix Studios"
+year: 1999
+desc:
+  es: "revenantport: reimplementación nativa de 64 bits del motor de Revenant (Cinematix, 1999) para Linux x86_64 y ARM64, escrita en C11 con SDL2 y hecha con método de sala limpia, que lee los datos de tu copia de GOG; incluye revenant-editor, un editor de mapas para hacer mods. Según el README reproduce la historia y las misiones del Keep, la arena de Ogrok, la isla de las arañas y el santuario final, más de 32 hechizos y 12 combinaciones de talismanes con sus efectos, la iluminación de cada zona y el giro libre de 360°, y añade un cooperativo local de hasta cuatro héroes en la misma pantalla y un modo infinito opcional con dificultad ajustable. La v0.2.1, del 22 de diciembre, suaviza las animaciones y añade mapas de luz por píxel; las compilaciones para ARM64 son estáticas y apuntan a placas como la Khadas VIM1S y a consolas portátiles. Licencia GPL-3.0 o posterior."
+  en: "revenantport: a clean-room native 64-bit reimplementation of the Revenant engine (Cinematix, 1999) for Linux x86_64 and ARM64, written in C11 with SDL2, which reads the data from your GOG copy; it includes revenant-editor, a map editor for modders. According to the README it reproduces the story and quests across the Keep, Ogrok Arena, Spider Island, and the Final Sanctuary, over 32 spells and 12 talisman combos with their effects, each area’s lighting, and free 360° steering, and it adds four-hero local co-op on a shared screen and an optional Endless Mode with adjustable difficulty. Version 0.2.1, from December 22, smooths animations and adds per-pixel lightmaps; the ARM64 builds are static and target boards such as the Khadas VIM1S and handhelds. GPL-3.0-or-later license."
+requirements:
+  es: "Tu propia copia de Revenant de GOG, versión 1.22L, instalada. Linux x86_64 o ARM64; para compilarlo, un compilador de C11, CMake y SDL2."
+  en: "Your own installed GOG copy of Revenant, version 1.22L. x86_64 or ARM64 Linux; to build it, a C11 compiler, CMake, and SDL2."
+tags:
+  - x86
+  - rpg
+  - action
+  - multiplayer
+  - mods

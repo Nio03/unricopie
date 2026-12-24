@@ -1,0 +1,24 @@
+name: "Project Justice"
+games: [project-justice]
+console: dreamcast
+status: playable
+repo: Mcm190/ProjectJusticeRecomp
+author: "Mcm190"
+originalDeveloper: "Capcom"
+year: 2000
+toolchain: dreamcomp
+desc:
+  es: "Recompilación estática de Project Justice (Rival Schools 2, Capcom, 2000) para Dreamcast, como programa nativo de Windows y Linux: el código SH-4 del juego se traduce a C++ y se compila en tu PC a partir de tu disco, la primera vez que lo abres (unos 90 segundos con 16 hilos, más en equipos lentos y quizá mucho más en Windows). Los chips de gráficos y sonido de la consola se emulan alrededor del código nativo, con un renderizador Vulkan. Está hecha sobre dreamcomp y dream-recomp, que incluye partes de Flycast. Ofrece de 1x a 8x la resolución, pantalla panorámica y ultrapanorámica hasta 32:9 con el HUD en el centro o en los bordes (los menús y las pantallas 2D siguen en 4:3), los 60 fps del juego o 120 con fotogramas intermedios mezclados, cuatro jugadores con perfiles de mando, vibración y teclado, y las partidas en la tarjeta de memoria. La 1.1.0, del 24 de diciembre, añade una opción para elegir todos los personajes ocultos sin desbloquearlos, que no toca tu tarjeta de memoria. Hasta ahora se ha probado con jugadores automáticos en los ocho modos y con recorridos de la historia hasta los créditos, no a mano; la construcción del juego en un PC con Windows real todavía no se ha probado, y la instalación de la versión de Windows no funciona con Wine ni Proton. No trae código ni datos del juego. 8 de sus 11 commits llevan a Claude como coautor."
+  en: "A static recompilation of Project Justice (Rival Schools 2, Capcom, 2000) for the Dreamcast, as a native Windows and Linux program: the game’s SH-4 code is translated to C++ and compiled on your PC from your disc the first time you start it (about 90 seconds with 16 threads, longer on slower machines, and possibly much longer on Windows). The console’s graphics and sound chips are emulated around the native code, with a Vulkan renderer. It is built on dreamcomp and dream-recomp, which includes parts of Flycast. It offers 1x to 8x resolution, widescreen and ultrawide up to 32:9 with the HUD in the middle or at the edges (menus and 2D screens stay 4:3), the game’s own 60 fps or 120 with blended in-between frames, four players with controller profiles, rumble, and keyboard, and memory card saves. Version 1.1.0, from December 24, adds an option to pick every hidden character without unlocking them, which leaves your memory card untouched. So far it has been tested by scripted players in all eight modes and by automated story runs to the credits, not by hand; building the game on a real Windows PC hasn’t been tested yet, and the Windows version’s setup doesn’t work under Wine or Proton. It includes no game code or data. 8 of its 11 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado de Project Justice de EE. UU. (T-1219N, NTSC-U v1.001), en .cue, .gdi, .chd o .cdi. Windows de 64 bits o Linux x86-64 (AppImage), una tarjeta gráfica con Vulkan y 1,5 GB libres para construir el juego."
+  en: "Your own dump of the US release of Project Justice (T-1219N, NTSC-U v1.001), as .cue, .gdi, .chd, or .cdi. 64-bit Windows or x86-64 Linux (AppImage), a Vulkan graphics card, and 1.5 GB free to build the game."
+tags:
+  - sh-4
+  - static-recomp
+  - fighting
+  - widescreen
+  - 60fps+
+  - vulkan
+  - multiplayer
+  - ai-assisted

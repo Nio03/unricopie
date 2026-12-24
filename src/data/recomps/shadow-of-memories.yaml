@@ -1,0 +1,19 @@
+name: "Shadow of Memories"
+games: [shadow-of-memories]
+console: xbox
+status: experimental
+repo: goodshepherd23/ShadowOfMemories-Recomp
+author: "goodshepherd23"
+originalDeveloper: "KCE Tokyo"
+year: 2001
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo para Windows de Shadow of Memories (Shadow of Destiny en Norteamérica), en su versión europea para la Xbox original, por recompilación estática con xboxrecomp: el código x86 del juego se traduce a C y se compila para x64, sin emulador. Un script comprueba tu imagen de disco, descarga xboxrecomp v0.19.0, le aplica el parche del renderizador de Direct3D 11 del recomp de Enter the Matrix (que baja de ese proyecto) y el parche propio del port, desempaqueta el disco, traduce default.xbe a C y compila el juego en tu PC; las versiones solo traen ese código y los scripts. Se ha probado en Windows 11 la película de introducción, los menús de título y opciones, la pantalla de carga y el prólogo, desde el Café Sonne hasta el pueblo, a los 30 fps normales del juego (unos 20 a 25 en planos abiertos); todavía no se han comprobado el guardado ni los capítulos posteriores al prólogo. Funciona con mandos XInput y con teclado, en ventana o pantalla completa sin bordes. La v0.1.2 es del 23 de diciembre. El README declara que el port se hizo sobre todo con IA (Claude escribió el código, los parches y los scripts bajo la dirección y las pruebas del autor), y sus 5 commits llevan a Claude como coautor."
+  en: "A native Windows port of Shadow of Memories (Shadow of Destiny in North America), the European release for the original Xbox, by static recompilation with xboxrecomp: the game’s x86 code is translated to C and compiled for x64, with no emulator. A script checks your disc image, downloads xboxrecomp v0.19.0, applies the Direct3D 11 renderer patch from the Enter the Matrix recomp (fetched from that project) and the port’s own patch, unpacks the disc, translates default.xbe to C, and builds the game on your PC; the releases contain only that code and the scripts. The intro movie, the title and option menus, the load screen, and the prologue from Café Sonne into the town have been tested on Windows 11, at the game’s normal 30 fps (about 20 to 25 in busy wide shots); saving and the chapters after the prologue haven’t been verified yet. It works with XInput controllers and the keyboard, windowed or borderless fullscreen. v0.1.2 is from December 23. The README states that the port was made mostly with AI (Claude wrote the code, patches, and scripts under the owner’s direction and testing), and all 5 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen ISO completa de tu propio disco europeo de Shadow of Memories (En, Fr, De, Es, It) para la Xbox original (ID de título 4B4E000E, SHA-256 df3853ce7ee4b65ac21aa934985358d154fba122a916f2df1bdc882661220e50); otras regiones no se han probado. Windows con Git, Python 3.10 o posterior y Visual Studio 2022 o posterior con el paquete de desarrollo de escritorio con C++."
+  en: "A full ISO image of your own European Shadow of Memories disc (En, Fr, De, Es, It) for the original Xbox (title ID 4B4E000E, SHA-256 df3853ce7ee4b65ac21aa934985358d154fba122a916f2df1bdc882661220e50); other regions are untested. Windows with Git, Python 3.10 or later, and Visual Studio 2022 or later with the Desktop development with C++ workload."
+tags:
+  - x86
+  - adventure
+  - ai-assisted

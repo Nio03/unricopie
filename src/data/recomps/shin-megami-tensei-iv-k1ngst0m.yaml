@@ -1,0 +1,21 @@
+name: "Shin Megami Tensei IV (Masakado)"
+games: [shin-megami-tensei-iv]
+console: 3ds
+status: fully
+repo: K1ngst0m/Masakado
+author: "K1ngst0m"
+originalDeveloper: "Atlus"
+year: 2013
+toolchain: 3dsrecomp
+desc:
+  es: "Masakado es un port nativo de Shin Megami Tensei IV (3DS, versión estadounidense) para Windows, Linux y Steam Deck, construido sobre 3dsrecomp, Zakuro y Dagda, el port de Apocalypse del mismo autor, con el que comparte el motor Mido. Junta en una sola pantalla panorámica la exploración, los combates, la negociación y la fusión de demonios, con el grupo, los comandos y los costes de las habilidades a la vista, y un Mapper que se abre desde el minimapa. Ofrece de 1x a 4x de resolución interna, encuadres de 5:3, 16:10, 16:9 o 21:9, interpolación de movimiento, mando, teclado o ratón con controles configurables, la interfaz en inglés, japonés o chino simplificado, copias de seguridad de las partidas y un gestor de mods con traducciones, el doblaje japonés y packs de texturas HD de Citra o Azahar, que se bajan aparte. Según el README, la ruta Law se jugó desde una partida nueva hasta la batalla final, el final y los créditos, y se comprobaron los dos tipos de Nueva partida+; los otros finales y las misiones opcionales aún no se han revisado igual, y las zonas concurridas de Tokio pueden perder fotogramas. La 0.2.0, del 23 de diciembre, es la primera versión estable. Licencia MIT."
+  en: "Masakado is a native port of Shin Megami Tensei IV (3DS, US version) for Windows, Linux, and the Steam Deck, built on 3dsrecomp, Zakuro, and Dagda, the same author’s port of Apocalypse, with which it shares the Mido engine. It brings exploration, battles, negotiation, and demon fusion onto one widescreen display, with the party, commands, and skill costs in view, and a Mapper that opens from the minimap. It offers 1x to 4x internal resolution, 5:3, 16:10, 16:9, or 21:9 framing, motion interpolation, controller, keyboard, or mouse with remappable controls, an English, Japanese, or Simplified Chinese interface, save backups, and a mod manager for translations, the Japanese voices, and Citra or Azahar HD texture packs, downloaded separately. According to the README, the Law route has been played from a new game through the final battle, the ending, and the credits, and both New Game Plus restart types have been checked; the other endings and the optional quests haven’t had the same coverage yet, and busy areas of Tokyo can still drop frames. Version 0.2.0, from December 23, is the first stable release. MIT license."
+requirements:
+  es: "Tu propia copia descifrada de la versión estadounidense de Shin Megami Tensei IV (CTR-P-AMXE, ID de título 00040000000E5C00) en .3ds, .cci o .cia; la actualización y el DLC estadounidenses son opcionales. Windows o Linux de 64 bits, o Steam Deck, con una GPU con Vulkan."
+  en: "Your own decrypted copy of the US version of Shin Megami Tensei IV (CTR-P-AMXE, title ID 00040000000E5C00) as .3ds, .cci, or .cia; the US update and DLC are optional. 64-bit Windows or Linux, or the Steam Deck, with a Vulkan GPU."
+tags:
+  - arm11
+  - rpg
+  - widescreen
+  - mods
+  - vulkan

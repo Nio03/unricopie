@@ -1,0 +1,23 @@
+name: "Lionheart"
+games: [lionheart]
+console: other
+status: fully
+repo: SirL0LL0/Lionheart_Amiga_Recomp
+author: "SirL0LL0"
+originalDeveloper: "Thalion Software"
+year: 1993
+toolchain: m68k-recomp-core
+desc:
+  es: "Recompilación estática de Lionheart (Amiga 500, Thalion Software) a un programa nativo de Windows: el código 68000 se genera en C a partir de tus discos y los chips del Amiga se reimplementan en C. La imagen se dibuja línea a línea al paso de la CPU, así que los cambios de paleta, desplazamiento y sprites a mitad de pantalla funcionan como en un A500 real, y el README dice que el juego se ha terminado de principio a fin en este port. Añade un 16:9 de verdad (344 píxeles de ancho en vez de 280, con escenario y enemigos reales a los lados; el 4:3 original sigue por defecto), botón de salto, música y efectos a la vez (en el Amiga cada efecto silenciaba una voz de la música), cielos en color de 24 bits, estados guardados (F5 y F9), catapultas que se rearman al salir de pantalla para no quedarte atascado, trucos en el menú de pausa, nada de cambiar discos y un lanzador con controles reasignables y modelos de pantalla (Commodore 1084S, CRT, scanlines, xBR, FSR 1) en inglés e italiano. La v1.0 es del 23 de diciembre. El repositorio no tiene licencia. Sus 2 commits llevan a Claude como coautor."
+  en: "A static recompilation of Lionheart (Amiga 500, Thalion Software) into a native Windows program: the 68000 code is generated in C from your disks, and the Amiga’s custom chips are reimplemented in C. The picture is drawn line by line in step with the CPU, so mid-screen palette, scroll, and sprite changes work as on a real A500, and the README says the game has been played from start to finish on this port. It adds real 16:9 (344 pixels wide instead of 280, with real scenery and enemies at the sides; the original 4:3 is still the default), a jump button, music and sound effects together (on the Amiga every effect silenced a voice of the music), 24-bit skies, save states (F5 and F9), catapults that re-arm once off screen so you can’t get stuck, cheats in the pause menu, no disk swapping, and a launcher with remapping and screen models (Commodore 1084S, CRT, scanlines, xBR, FSR 1) in English and Italian. Version 1.0 is from December 23. The repository has no license. Both of its commits list Claude as a co-author."
+requirements:
+  es: "Tus cuatro discos originales de Lionheart para Amiga como imágenes IPF (SPS), que se reconocen por su CRC32 (1376CFEB, 0FAA47CB, C10BDC56 y 13C799A3); las imágenes ADF y las versiones crackeadas no sirven. Windows 10 (1903 o posterior) u 11 de 64 bits con OpenGL 3.3."
+  en: "Your four original Lionheart Amiga disks as IPF (SPS) images, recognized by their CRC32 (1376CFEB, 0FAA47CB, C10BDC56, and 13C799A3); ADF images and cracked versions don’t work. 64-bit Windows 10 (1903 or later) or 11 with OpenGL 3.3."
+tags:
+  - "68000"
+  - static-recomp
+  - action
+  - platformer
+  - widescreen
+  - cheats
+  - ai-assisted

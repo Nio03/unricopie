@@ -1,0 +1,23 @@
+name: "Tom Clancy's Rainbow Six 3 / Black Arrow"
+games: [tom-clancys-rainbow-six-3, tom-clancys-rainbow-six-3-black-arrow]
+console: xbox
+status: playable
+repo: PepperBelly01/RS3-XBERecomp
+author: "PepperBelly01"
+originalDeveloper: "Ubisoft Montreal"
+year: 2003
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de las versiones de la Xbox original de Tom Clancy's Rainbow Six 3 y Rainbow Six 3: Black Arrow, hecho por recompilación estática con Xbox XBE Recomp de TGP482: la primera vez que arrancas cada juego, su código se compila para tu equipo. Un solo lanzador abre los dos, que comparten los ajustes; se cambian desde el menú del propio juego (Options > Recomp Settings, donde estaba el botón de Xbox Live) o desde un panel con F10. Cambia los 640x480 originales por cualquier resolución del monitor, con resolución de renderizado aparte, relaciones de aspecto de 16:9 a 32:9 con la interfaz repartida y la mira de francotirador redonda, campo de visión, más de 30 fps y hasta sin límite, HDR10, MSAA, SMAA, filtrado anisótropo, oclusión ambiental y marcas de pisadas, balas y sangre que duran hasta 64 veces más. Ofrece ratón y teclado con teclas reasignables, inclinarse y mirar sin mover el arma, mandos de Xbox, PlayStation y Switch con la ayuda de puntería y las zonas muertas ajustables, sonido estéreo, 5.1 o mono, los cinco idiomas del disco, saltar las introducciones y cuerpos que no desaparecen. En la pantalla partida de Black Arrow, cada jugador elige su mando o el teclado y se ven las armas y miras en primera persona que el original quitaba. También sustituye y extrae texturas. Como problema conocido, hay un tirón la primera vez que se dibuja algo nuevo, mientras se preparan sus shaders para tu tarjeta. La v1.1 es del 22 de diciembre. Sus 3 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the original Xbox versions of Tom Clancy’s Rainbow Six 3 and Rainbow Six 3: Black Arrow, made by static recompilation with TGP482’s Xbox XBE Recomp: the first time you start each game, its code is compiled for your PC. A single launcher starts both, and they share their settings, which are changed from the game’s own menu (Options > Recomp Settings, where the Xbox Live button was) or from an F10 overlay. It replaces the original 640x480 with any resolution your monitor reports, with a separate render resolution, aspect ratios from 16:9 to 32:9 with the HUD spread out and a round sniper scope, field of view, more than 30 fps up to unlimited, HDR10, MSAA, SMAA, anisotropic filtering, ambient occlusion, and footprints, bullet holes, and blood that stay up to 64 times longer. It offers mouse and keyboard with rebindable keys, leaning, and free look, Xbox, PlayStation, and Switch controllers with adjustable aim help and deadzones, stereo, 5.1, or mono sound, the disc’s five languages, skippable intros, and persistent bodies. In Black Arrow’s split screen, each player picks a controller or the keyboard, and the first-person weapons and scopes the original left out are shown. It also replaces and dumps textures. As a known issue, there’s a brief hitch the first time something new is drawn, while its shaders are made for your graphics card. v1.1 is from December 22. All 3 of its commits list Claude as a co-author."
+requirements:
+  es: "Tus propias copias de la Xbox original, como imagen .iso o con sus archivos extraídos: Tom Clancy's Rainbow Six 3 (USA, Europe) (En,Fr,De,Es,It) y Tom Clancy's Rainbow Six 3 - Black Arrow (USA, Europe) (En,Fr,De,Es,It); puedes poner uno o los dos. Otras versiones, como la alemana, probablemente se cierran. Windows 10 de 64 bits y una tarjeta gráfica con Direct3D 12."
+  en: "Your own original Xbox copies, as an .iso image or extracted files: Tom Clancy's Rainbow Six 3 (USA, Europe) (En,Fr,De,Es,It) and Tom Clancy's Rainbow Six 3 - Black Arrow (USA, Europe) (En,Fr,De,Es,It); you can add one or both. Other releases, such as the German one, will most likely crash. 64-bit Windows 10 and a Direct3D 12 graphics card."
+tags:
+  - x86
+  - static-recomp
+  - fps
+  - widescreen
+  - 60fps+
+  - multiplayer
+  - ai-assisted

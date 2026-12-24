@@ -1,0 +1,24 @@
+name: "F-Zero GX (Project Zero)"
+games: [f-zero-gx]
+category: decomp-port
+console: gamecube
+status: playable
+repo: FZGX-Project/Project-Zero
+author: "FZGX-Project"
+originalDeveloper: "Amusement Vision"
+year: 2003
+decomp: FZGX-Project/Project-Zero
+desc:
+  es: "Project Zero es un port nativo para Windows, Linux y macOS de F-Zero GX (GameCube, versión estadounidense) a partir de una decompilación funcional: el programa del disco se pasó a C y se compila como un programa normal, sin emular la GameCube. Las imágenes, modelos, sonidos, música, vídeos, circuitos y los textos largos salen de tu disco; el programa lleva los textos de los menús y las tablas de números como código decompilado. Trae el juego entero: Grand Prix con todas las copas, clases, ceremonias y entrevistas, el modo historia con sus vídeos, contrarreloj con fantasmas, versus de 2 a 4 jugadores, práctica, el garaje, la tienda, el editor de emblemas, repeticiones, todos los desbloqueos y los códigos secretos conocidos, con las carreras, tiempos y fantasmas igual que en la consola. Dibuja con Vulkan u OpenGL hasta 8x de resolución interna, con MSAA, supermuestreo, FXAA, SMAA y nitidez, pantallas de 21:9 y 32:9 en carrera con el HUD centrado o en los bordes, fotogramas sin límite, controles reasignables con vibración, copias de las partidas e importación de partidas de GameCube y Dolphin (experimental). En pantallas anchas, las naves de los lados no tienen chispas ni sombra; los menús y vídeos siguen en 16:9, y el HUD y algunos efectos van a 60 por segundo. La de macOS es experimental. La 1.0.1 es del 21 de diciembre. Licencia GPL-2.0. 7 de sus 13 commits llevan a Claude como coautor."
+  en: "Project Zero is a native Windows, Linux, and macOS port of F-Zero GX (GameCube, US version) built from a functional decompilation: the disc’s program was turned into C and is built as a normal program, with nothing imitating a GameCube. Pictures, models, sounds, music, movies, courses, and the long texts come from your disc; the program contains the menu texts and number tables as decompiled code. It has the whole game: Grand Prix with every cup, class, ceremony, and interview, Story mode with its movies, Time Attack with ghosts, 2- to 4-player VS, Practice, the garage, the shop, the emblem editor, replays, every unlock, and every known secret code, with races, times, and ghosts exactly as on the console. It renders with Vulkan or OpenGL at up to 8x internal resolution, with MSAA, supersampling, FXAA, SMAA, and sharpening, 21:9 and 32:9 in races with the HUD centered or at the edges, unlocked frame rates, rebindable controls with rumble, save backups, and importing GameCube and Dolphin saves (experimental). On wide screens, machines far out at the sides have no sparks or shadow; menus and movies stay 16:9, and the HUD and some effects run at 60 per second. The macOS version is experimental. Version 1.0.1 is from December 21. GPL-2.0 license. 7 of its 13 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen del disco estadounidense de F-Zero GX (GFZE01, revisión 0) en .ciso, .iso o .gcm; otras regiones y revisiones se rechazan. Windows 11 de 64 bits, Linux x86-64 con glibc 2.39 o posterior (también Steam Deck) o macOS 14 o posterior con chip de Apple; un controlador con Vulkan 1.3 u OpenGL 4.1, una CPU con FMA3 y unos 1,4 GB libres para los datos del juego."
+  en: "Your own image of the US F-Zero GX disc (GFZE01, revision 0) as .ciso, .iso, or .gcm; other regions and revisions are refused. 64-bit Windows 11, x86-64 Linux with glibc 2.39 or later (Steam Deck too), or Apple silicon macOS 14 or later; a Vulkan 1.3 or OpenGL 4.1 driver, a CPU with FMA3, and about 1.4 GB free for the game data."
+tags:
+  - powerpc
+  - racing
+  - widescreen
+  - 60fps+
+  - multiplayer
+  - vulkan
+  - ai-assisted

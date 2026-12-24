@@ -1,0 +1,24 @@
+name: "Mortal Kombat Gold (OpenMKGold)"
+games: [mortal-kombat-gold]
+console: dreamcast
+status: playable
+repo: CodaLilitari/OpenMKGold
+author: "CodaLilitari"
+originalDeveloper: "Eurocom"
+year: 1999
+toolchain: katana-recomp
+desc:
+  es: "OpenMKGold es un port nativo en desarrollo de Mortal Kombat Gold (Eurocom y Midway, 1999) para Windows, Linux y macOS con chip de Apple, a partir del disco estadounidense V1.006 de Dreamcast: katana-recomp, del mismo autor, traduce a C el ejecutable en tu equipo, y el proyecto va sustituyendo ese código y los modelos del hardware por partes nativas. Ya son nativas las bibliotecas de archivos, partidas de la VMU y mandos, y 4168 rutinas (el 74 % del código) están reescritas en C y comparadas llamada a llamada con el original, entre ellas casi todo el combate. Ofrece más resolución, pantalla panorámica de 16:9 con el HUD en 4:3, antialiasing MSAA, packs de texturas, estados de guardado y rebobinado, teclado y mandos modernos, y combates en línea directos o por servidor intermedio, con rollback, salas y chat. Con la opción «Online & Extra Fighters» suma 25 personajes en la selección (Goro, Noob Saibot, Sektor, Smoke y Cyber Sub-Zero), el disfraz de Meat a mano, la elección de escenario y de sangre, movimientos especiales nuevos y, desde la 1.1.7, siete efectos de la recreativa de Mortal Kombat 4 que Gold había perdido, casi todos todavía en el disco sin usar. El lanzador comprueba tu disco y construye el juego; la descarga completa para Windows trae Python y el compilador. La 1.1.8, del 22 de diciembre, arregla la descarga para Linux. Licencia Apache-2.0 con un anexo que pide conservar los créditos de sus colaboradores de IA; el README declara que se desarrolla con IA."
+  en: "OpenMKGold is a native port in the making of Mortal Kombat Gold (Eurocom and Midway, 1999) for Windows, Linux, and Apple silicon macOS, from the US V1.006 Dreamcast disc: katana-recomp, by the same author, translates the executable to C on your computer, and the project is replacing that code and the hardware models with native parts in stages. The file, VMU save, and controller libraries are already native, and 4,168 routines (74% of the code) have been rewritten in C and checked call by call against the original, nearly the whole fight among them. It offers higher resolutions, 16:9 widescreen with a 4:3 HUD, MSAA anti-aliasing, texture packs, save states and rewind, keyboard and modern gamepads, and direct or relay online matches with rollback, lobbies, and chat. With the “Online & Extra Fighters” option it adds 25 portraits at character select (Goro, Noob Saibot, Sektor, Smoke, and Cyber Sub-Zero), the Meat costume on demand, arena and blood choices, new special moves and, since 1.1.7, seven effects from the Mortal Kombat 4 arcade game that Gold had lost, nearly all still unused on the disc. The launcher checks your disc and builds the game; the full Windows download includes Python and the compiler. Version 1.1.8, from December 22, fixes the Linux download. Apache-2.0 license with an addendum that asks redistributors to keep the credits of its AI collaborators; the README states that it is developed with AI."
+requirements:
+  es: "Tu propia imagen .chd o .gdi del disco estadounidense de Mortal Kombat Gold para Dreamcast (T-9701N, V1.006, Redump Rev 1); no hace falta BIOS. Windows x64 (la descarga completa trae Python y el compilador; la pequeña pide MinGW-w64 GCC), Linux x64 con glibc de Ubuntu 22.04 o posterior, o macOS con chip de Apple, con Python 3.10 o posterior y GCC o Clang, y gráficos con OpenGL 3.3."
+  en: "Your own .chd or .gdi image of the US Mortal Kombat Gold disc for Dreamcast (T-9701N, V1.006, Redump Rev 1); no BIOS needed. x64 Windows (the full download includes Python and the compiler; the smaller one needs MinGW-w64 GCC), x64 Linux with the glibc of Ubuntu 22.04 or later, or Apple silicon macOS, with Python 3.10 or later and GCC or Clang, and OpenGL 3.3 graphics."
+tags:
+  - sh-4
+  - static-recomp
+  - fighting
+  - widescreen
+  - multiplayer
+  - online
+  - netplay
+  - ai-assisted

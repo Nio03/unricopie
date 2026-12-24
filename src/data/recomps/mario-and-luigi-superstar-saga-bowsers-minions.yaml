@@ -1,0 +1,20 @@
+name: "Mario & Luigi: Superstar Saga + Bowser's Minions"
+games: [mario-and-luigi-superstar-saga-bowsers-minions]
+console: 3ds
+status: playable
+repo: meandmydawgcoco-collab/superstar-saga-pc
+author: "meandmydawgcoco-collab"
+originalDeveloper: "AlphaDream"
+year: 2017
+toolchain: 3dsrecomp
+desc:
+  es: "Mario & Luigi: Superstar Saga + Bowser’s Minions (3DS) como programa nativo para Windows, y en pruebas para Linux, por recompilación estática: 3dsrecomp, de fearkov, traduce el código del juego a código de PC en tu equipo (la primera vez tarda unos 20 minutos) y lo ejecuta una versión con un pequeño parche de Zakuro, el runtime de 3DS del mismo autor; en las pruebas, solo el 0,02 % de las instrucciones se seguía interpretando. Se hizo y se probó con la versión europea. Va a 60 fps y, como un remaster, muestra una sola pantalla: mientras exploras, luchas o ves escenas, la pantalla superior ocupa la ventana y los botones de la táctil (saltar, guardar, menú, saltar escenas, el mapa y el tablero de los ataques hermanos) se dibujan encima y se pulsan con el ratón; las dos pantallas vuelven solas cuando la inferior muestra más, como en el menú, las tiendas o Bowser’s Minions. Escala la imagen a 3 veces la resolución de la 3DS (hasta 8), tiene avance rápido, estados guardados y copia de seguridad de la partida en cada arranque. Según su registro de pruebas, se jugó el comienzo, la primera batalla y unos 30 minutos sin cuelgues, y con una partida terminada se comprobaron el mapa, los ataques hermanos y las tiendas. La v0.1.12 es del 23 de diciembre. El README dice que Claude escribió el lanzador, el parche y las notas e hizo las pruebas de juego, y sus 20 commits lo llevan como coautor."
+  en: "Mario & Luigi: Superstar Saga + Bowser’s Minions (3DS) as a native Windows program, and an untested Linux one, by static recompilation: fearkov’s 3dsrecomp turns the game’s code into PC code on your machine (about 20 minutes the first time), and a lightly patched build of Zakuro, the same author’s 3DS runtime, runs it; in testing, only 0.02% of the instructions were still interpreted. It was made and tested with the European version. It runs at 60 fps and, like a remaster, shows a single screen: while you explore, fight, or watch scenes, the top screen fills the window and the touch screen’s buttons (Jump, Save, Menu, scene skip, the map, and the board of Bros. moves) are drawn over it and clicked with the mouse; both screens come back by themselves when the bottom one shows more, as in the menu, shops, or Bowser’s Minions. It upscales to 3x the 3DS resolution (up to 8x) and has fast-forward, save states, and a save backup on every start. According to its playtest log, the opening, the first battle, and about 30 minutes were played without crashes, and the map, Bros. moves, and shops were checked with a finished save. Version 0.1.12 is from December 23. The README says Claude wrote the launcher, the patch, and the notes and did the playtesting, and all 20 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia descifrada del juego (.cia, .3ds, .cci o .cxi), volcada de tu 3DS con GodMode9; se probó con la europea (título 00040000001B9000). Windows o Linux x86-64; si no tienes compilador de C, el lanzador baja Zig (unos 50 MB) la primera vez."
+  en: "Your own decrypted copy of the game (.cia, .3ds, .cci, or .cxi), dumped from your 3DS with GodMode9; it was tested with the European one (title 00040000001B9000). Windows or x86-64 Linux; if you have no C compiler, the launcher downloads Zig (about 50 MB) the first time."
+tags:
+  - arm11
+  - rpg
+  - widescreen
+  - ai-assisted

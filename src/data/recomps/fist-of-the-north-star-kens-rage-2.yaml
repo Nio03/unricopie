@@ -1,0 +1,21 @@
+name: "Fist of the North Star: Ken's Rage 2"
+games: [fist-of-the-north-star-kens-rage-2]
+console: x360
+status: playable
+repo: scaryghost666/kr2-recomp
+author: "scaryghost666"
+originalDeveloper: "Koei Tecmo / Omega Force"
+year: 2012
+toolchain: ReXGlue
+desc:
+  es: "Ken's Rage 2: Recompiled es un port nativo no oficial para Windows y Linux de Fist of the North Star: Ken's Rage 2 (Xbox 360), hecho por recompilación estática con ReXGlue: el código PowerPC del juego se traduce a C++ y se compila en un programa normal, sin emulador. Su lanzador instala el juego desde tu imagen de disco (comprueba la versión y extrae unos 8 GB) y tiene una ventana de ajustes de PC: pantalla completa, sin bordes o en ventana, resolución (1080p por defecto en lugar de los 720p de la Xbox), supermuestreo de 2x a 4x, filtrado 16x, DirectX 12 o Vulkan, volumen, vibración y teclado y ratón como mando. Va a los 60 fps del propio juego, instala los nueve DLC si los tienes, carga mods que reemplazan archivos del juego y trae activado un arreglo para las partes de los personajes que faltaban. Según el README arranca y se juega, probado hasta la primera fase; la versión de Linux y Steam Deck (con Vulkan) no se ha probado en hardware real. La v1.2.0, del 22 de diciembre, baja el uso del procesador y la temperatura. Licencia BSD-3-Clause."
+  en: "Ken’s Rage 2: Recompiled is an unofficial native Windows and Linux port of Fist of the North Star: Ken’s Rage 2 (Xbox 360), made by static recompilation with ReXGlue: the game’s PowerPC code is translated to C++ and compiled into a normal program, with no emulator. Its launcher installs the game from your disc image (it checks the version and extracts about 8 GB) and has a PC settings window: fullscreen, borderless, or windowed, resolution (1080p by default instead of the Xbox’s 720p), 2x to 4x supersampling, 16x filtering, DirectX 12 or Vulkan, volume, vibration, and keyboard and mouse as a controller. It runs at the game’s own 60 fps, installs all nine DLC packs if you own them, loads mods that replace game files, and has a fix for missing character parts turned on. According to the README it boots and plays, tested through the first stage; the Linux and Steam Deck build (Vulkan) hasn’t been tested on real hardware. v1.2.0, from December 22, lowers CPU usage and heat. BSD-3-Clause license."
+requirements:
+  es: "Una imagen de disco de tu propio Fist of the North Star: Ken's Rage 2 para Xbox 360, la versión de EE. UU. y Europa (ID de título 4B5607E3); otras versiones se rechazan. Windows 10 u 11 de 64 bits con una tarjeta gráfica con DirectX 12 y el Visual C++ Redistributable, o Linux y Steam Deck con Vulkan; unos 8 GB libres."
+  en: "A disc image of your own Fist of the North Star: Ken’s Rage 2 for Xbox 360, the US and European release (title ID 4B5607E3); other versions are refused. 64-bit Windows 10 or 11 with a DirectX 12 graphics card and the Visual C++ Redistributable, or Linux and the Steam Deck with Vulkan; about 8 GB free."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - vulkan
+  - mods

@@ -1,0 +1,20 @@
+name: "Yu Yu Hakusho"
+games: [yu-yu-hakusho]
+console: snes
+status: playable
+repo: q8fft/YuYu-Hakusho-Recomp
+homepage: "https://athbistudio.pages.dev"
+author: "AthbiStudio"
+originalDeveloper: "Namco"
+year: 1993
+desc:
+  es: "Versión nativa para Windows de Yu Yu Hakusho (Super Famicom, 1993, Japón), de AthbiStudio: la primera vez que arranca, lee tu cartucho, comprueba que sea el juego correcto, escribe su lógica en C por recompilación estática y la compila con el compilador que trae el programa, en uno a tres minutos. La imagen, el sonido, los controles y la ventana son de un motor propio en C, sin intérprete de CPU ni emulación de los chips gráficos o de sonido; algunas rutinas del juego (el controlador de sonido, el descompresor de imágenes y los formatos de música, texto y gráficos) están reescritas a mano. El método y la grabación de referencia salen de SNESRecomp, con el que se recompiló primero el juego, aunque no se distribuye ni se enlaza. Tiene dos modos: Mejorado, sin ralentizaciones ni límite de sprites y con los luchadores a más resolución, y Clásico, que en las rutas grabadas coincide fotograma a fotograma y byte a byte con la referencia (una grabación hecha en una consola emulada que no cubre todo el juego). Añade paquetes de contenido con luchadores, movimientos, escenarios, combates, capítulos y música nuevos junto a los originales, un estudio de mods en el navegador (en inglés y árabe, con ayudantes de IA opcionales), dos jugadores con mando y ajustes en un archivo de texto. La 1.3, del 18 de diciembre, es la única versión publicada; AthbiStudio da el desarrollo por terminado y deja la lista de problemas abiertos para quien quiera seguir. El código propio tiene licencia PolyForm Noncommercial 1.0.0 (gratis para uso no comercial), salvo el mezclador de sonido, que deriva de snes_spc y es LGPL 2.1."
+  en: "A native Windows version of Yu Yu Hakusho (Super Famicom, 1993, Japan), by AthbiStudio: on first start it reads your cartridge, checks that it’s the right game, writes its logic as C by static recompilation, and compiles it with the compiler that ships with the program, in one to three minutes. Picture, sound, input, and window come from its own engine in C, with no CPU interpreter and no emulation of the graphics or sound chips; some of the game’s routines (the sound driver, the picture decompressor, and the music, text, and picture formats) are rewritten by hand. The method and the reference recording come from SNESRecomp, which the game was first recompiled with, though it isn’t distributed or linked. It has two modes: Enhanced, with no slowdown or sprite limit and fighters drawn at a higher resolution, and Classic, which on the recorded routes matches the reference frame by frame and byte by byte (a recording made on an emulated console that doesn’t cover the whole game). It adds content packs with new fighters, moves, scenes, stages, battles, story chapters, and music beside the originals, a modding studio in the browser (in English and Arabic, with optional AI helpers), two players with gamepads, and settings in one text file. Version 1.3, from December 18, is the only release; AthbiStudio has ended development and leaves the list of open problems for anyone who wants to carry on. The project’s own code is licensed under the PolyForm Noncommercial License 1.0.0 (free for noncommercial use), except the sound mixer, which derives from snes_spc and is LGPL 2.1."
+requirements:
+  es: "Tu propio cartucho japonés de Yu Yu Hakusho para Super Famicom sin modificar (.smc o .sfc de 2 MiB; SHA-1 629090E5F085848548DD085DE79952249E1FCAEC, la entrada «Yu Yu Hakusho (Japan)» de No-Intro); no sirven Tokubetsu-hen ni los juegos posteriores, ni las traducciones. Windows 10 (versión 1903) o posterior de 64 bits."
+  en: "Your own unmodified Japanese Yu Yu Hakusho cartridge for the Super Famicom (2 MiB .smc or .sfc; SHA-1 629090E5F085848548DD085DE79952249E1FCAEC, No-Intro’s “Yu Yu Hakusho (Japan)”); Tokubetsu-hen and the later games aren’t supported, and neither are translations. 64-bit Windows 10 (version 1903) or later."
+tags:
+  - "65816"
+  - fighting
+  - static-recomp
+  - mods

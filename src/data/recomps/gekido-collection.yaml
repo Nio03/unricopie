@@ -1,0 +1,23 @@
+name: "Gekido Collection"
+games: [gekido-urban-fighters, gekido-advance-kintaros-revenge]
+console: ps1
+status: playable
+repo: kingpinzero/Gekido-Collection
+author: "kingpinzero"
+originalDeveloper: "NAPS team"
+year: 2000
+toolchain: psxrecomp
+desc:
+  es: "Los dos beat ’em up del estudio italiano NAPS team, Gekido: Urban Fighters (PS1) y Gekido Advance: Kintaro’s Revenge (GBA), recompilados estáticamente como programas nativos de Windows: el de PlayStation con PSXRecomp y el de Game Boy Advance con gbarecomp, bajo un mismo launcher hecho con recomp-ui. El instalador baja un MSYS2 portátil con las herramientas (unos 3 GB) y recompila los juegos en tu PC a partir de tu disco y tu volcado, en 30 a 60 minutos; comprueba tus archivos contra volcados conocidos. Gekido: Urban Fighters admite hasta cuatro jugadores en el mismo PC y juego en línea experimental (por LAN o internet, con el servidor de salas de PSXRecomp), idioma prefijado, saltar la introducción, trucos y un marco de televisión de los noventa. Gekido Advance ofrece modelos de color, filtros HQx y de líneas de barrido y un marco de consola, y corre sobre la BIOS libre de GBA de Normmatt. Como extras al estilo de los ports japoneses de PlayStation de los noventa, trae una historia de NAPS team y de los dos juegos, una galería con tus propias fotos de tus copias y un tocadiscos con las pistas de audio de tu disco. Desde la 1.0.2, del 24 de diciembre, ya no baja carátulas oficiales. Interfaz en inglés e italiano. El código del proyecto es MIT, pero PSXRecomp y gbarecomp tienen la licencia PolyForm Noncommercial 1.0.0. 2 de sus 12 commits llevan a Claude como coautor."
+  en: "NAPS team’s two beat ’em ups, Gekido: Urban Fighters (PS1) and Gekido Advance: Kintaro’s Revenge (GBA), statically recompiled into native Windows programs: the PlayStation one with PSXRecomp and the Game Boy Advance one with gbarecomp, under one launcher made with recomp-ui. The setup downloads a portable MSYS2 with the build tools (about 3 GB) and recompiles the games on your PC from your disc and your dump, in 30 to 60 minutes; it checks your files against known good dumps. Gekido: Urban Fighters supports up to four players on one PC and experimental online play (over LAN or the internet, with PSXRecomp’s lobby server), a preset language, intro skipping, cheats, and a 90s TV frame. Gekido Advance offers color models, HQx and scanline filters, and a console frame, and runs on Normmatt’s open-source GBA BIOS. As extras in the style of the 90s Japanese PlayStation ports, it includes a history of NAPS team and both games, a gallery with your own photos of your copies, and a jukebox with your disc’s CD audio tracks. Since 1.0.2, from December 24, it no longer downloads official cover art. English and Italian interface. The project’s code is MIT, but PSXRecomp and gbarecomp are under the PolyForm Noncommercial License 1.0.0. 2 of its 12 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco europeo de Gekido: Urban Fighters para PlayStation (SLES-01241, PAL multilingüe, 7 pistas), como BIN/CUE, y tu ROM europea de Gekido Advance: Kintaro’s Revenge; se puede instalar solo uno de los dos. Para el de GBA, la BIOS libre (el instalador la baja) o la tuya original. Windows, unos 3 GB para las herramientas y conexión a internet en la instalación."
+  en: "Your own European Gekido: Urban Fighters disc for PlayStation (SLES-01241, multi-language PAL, 7 tracks), as BIN/CUE, and your European Gekido Advance: Kintaro’s Revenge ROM; you can install just one of the two. For the GBA game, the open-source BIOS (the setup downloads it) or your original one. Windows, about 3 GB for the build tools, and an internet connection during install."
+tags:
+  - mips
+  - arm7
+  - action
+  - multiplayer
+  - online
+  - netplay
+  - ai-assisted

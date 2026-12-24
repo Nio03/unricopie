@@ -1,0 +1,20 @@
+name: "Tenchu: Shadow Assassins (ReShadows)"
+games: [tenchu-shadow-assassins]
+console: psp
+status: playable
+repo: gomualbe/reshadows
+author: "gomualbe"
+originalDeveloper: "Acquire"
+year: 2008
+toolchain: PSPRecomp
+desc:
+  es: "ReShadows es una recompilación estática de Tenchu: Shadow Assassins de PSP (edición europea) para Windows, Linux, Steam Deck y Mac con Apple Silicon, hecha con psprecomp de sp00nznet: el código del juego se traduce a C y se compila en tu equipo a partir de tu ISO la primera vez que abres el launcher, en menos de un minuto en un PC rápido. Los paquetes no traen datos ni código del juego. Es un launcher a pantalla completa que arranca el juego dentro de sí mismo y se maneja con mando, teclado, ratón, panel táctil o pantalla táctil; admite cualquier mando con todos los botones reasignables (también los traseros de la Steam Deck), muestra los iconos de tu mando, sube la resolución interna, ofrece pantalla panorámica (16:9 y 21:9) y está en inglés, francés, alemán, español e italiano. Es un trabajo en curso: según la 0.1.0 (22 de diciembre), la primera misión se ha jugado de principio a fin en Steam Deck y Windows y el guardado funciona, pero el resto de misiones no se ha comprobado, y en Mac solo se probó el comienzo. Licencia MIT. Sus 63 commits llevan a Claude como coautor."
+  en: "ReShadows is a static recompilation of Tenchu: Shadow Assassins for the PSP (European release) for Windows, Linux, the Steam Deck, and Apple silicon Macs, made with sp00nznet’s psprecomp: the game’s code is translated to C and compiled on your computer from your ISO the first time you open the launcher, in under a minute on a fast PC. The packages contain no game data or code. It’s a full-screen launcher that starts the game inside itself and works with a controller, keyboard, mouse, trackpad, or touch screen; it supports any controller with every button remappable (the Steam Deck’s back buttons too), shows your controller’s icons, raises the internal resolution, offers widescreen (16:9 and 21:9), and comes in English, French, German, Spanish, and Italian. It’s a work in progress: according to 0.1.0 (December 22), the first mission has been played from start to finish on the Steam Deck and Windows and saving works, but the other missions haven’t been checked, and on the Mac only the start has been tried. MIT license. All 63 of its commits list Claude as a co-author."
+requirements:
+  es: "Una ISO de tu propio UMD europeo de Tenchu: Shadow Assassins (ULES01237); otras regiones no funcionan. Windows 10 (1903 o posterior), Linux o Steam Deck con glibc 2.38 o posterior (SteamOS 3.7, Ubuntu 24.04), o un Mac con Apple Silicon y macOS 11 o posterior."
+  en: "An ISO of your own European Tenchu: Shadow Assassins UMD (ULES01237); other regions don’t work. Windows 10 (1903 or later), Linux or the Steam Deck with glibc 2.38 or later (SteamOS 3.7, Ubuntu 24.04), or an Apple silicon Mac with macOS 11 or later."
+tags:
+  - mips
+  - action
+  - widescreen
+  - ai-assisted

@@ -1,0 +1,22 @@
+name: "Fire Emblem: Path of Radiance (Cenzo239)"
+games: [fire-emblem-path-of-radiance]
+category: decomp-port
+console: gamecube
+status: fully
+repo: Cenzo239/fe9-port
+author: "Cenzo239"
+originalDeveloper: "Intelligent Systems"
+year: 2005
+desc:
+  es: "Port nativo de Fire Emblem: Path of Radiance (GameCube, versión estadounidense GFEE01) para Mac con Apple silicon, Linux y Windows, sin emulador: el código del juego sale de la decompilación de Path of Radiance del mismo autor y se compila como un programa normal sobre Aurora, con gráficos, sonido y mandos modernos. Según el README se juega de principio a fin, del prólogo al final. La primera vez eliges tu disco, que lee en cada arranque, y puedes generar extras a partir de él: los modelos de combate en el mapa, una fuente más nítida e iconos de botones de Xbox, PlayStation y Switch. Desde su menú de mods (F1) añade rebobinar un turno o una acción con un registro de lo ocurrido, reiniciar un capítulo también tras un Game Over, modo turbo y combates, fases enemigas, subidas de nivel y texto más rápidos, control con ratón y teclado reasignable, zona de peligro con el alcance enemigo, más resolución, MSAA, 16:9 que amplía la vista, packs de texturas HD en formato de Dolphin, subidas de nivel aleatorias, medias o máximas, y partidas en el formato de tarjeta de memoria de GameCube que se intercambian con Dolphin. Con todo desactivado se juega como el original. Desde la 0.3.0 se actualiza desde el propio menú; la 0.4.0 es del 24 de diciembre. Su código propio tiene licencia CC0. El README dice que buena parte se escribió con agentes de IA y se comprobó contra el juego en Dolphin, y 68 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "A native port of Fire Emblem: Path of Radiance (GameCube, US release GFEE01) for Apple silicon Macs, Linux, and Windows, with no emulator: the game’s code comes from the same author’s Path of Radiance decompilation and is compiled into a regular program on top of Aurora, with modern graphics, sound, and controller support. According to the README it’s playable from start to finish, from the prologue to the ending. On first start you pick your disc, which it reads at every launch, and you can build extras from it: battle models on the map, a sharper font, and Xbox, PlayStation, and Switch button icons. From its mod menu (F1) it adds rewinding a turn or an action with a log of what happened, restarting a chapter even after a Game Over, a turbo mode and faster battles, enemy phases, level-ups, and text, mouse control and remappable keyboard controls, a danger zone for enemy ranges, higher resolution, MSAA, true 16:9, Dolphin-format HD texture packs, random, average, or maximum level-ups, and saves in the GameCube memory card format that can be swapped with Dolphin. With everything off it plays like the original. Since 0.3.0 it updates itself from that menu; version 0.4.0 is from December 24. Its own code is licensed CC0. The README says much of it was written with AI coding agents and checked against the game in Dolphin, and 68 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Fire Emblem: Path of Radiance para GameCube, versión estadounidense (GFEE01), como imagen (.iso, .gcm, NKit, .ciso, .gcz, .rvz o .wia) o como carpeta extraída. macOS 13 o posterior en un Mac con Apple silicon, Linux x86-64 con Vulkan o Windows de 64 bits."
+  en: "Your own disc of Fire Emblem: Path of Radiance for the GameCube, US release (GFEE01), as an image (.iso, .gcm, NKit, .ciso, .gcz, .rvz, or .wia) or an extracted folder. macOS 13 or later on an Apple silicon Mac, x86-64 Linux with Vulkan, or 64-bit Windows."
+tags:
+  - powerpc
+  - rpg
+  - decomp
+  - widescreen
+  - mods
+  - ai-assisted

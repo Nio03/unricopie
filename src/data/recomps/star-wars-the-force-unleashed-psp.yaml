@@ -1,0 +1,22 @@
+name: "Star Wars: The Force Unleashed (PSP)"
+games: [star-wars-the-force-unleashed-psp]
+console: psp
+status: playable
+repo: philippberk3l-ops/force-unleashed-psp-pc-port
+author: "philippberk3l-ops"
+originalDeveloper: "Krome Studios"
+year: 2008
+toolchain: psp2c
+desc:
+  es: "Port nativo no oficial para Windows de la versión de PSP de Star Wars: The Force Unleashed, hecho por recompilación estática con psp2c.py, el mismo traductor del port de Lethal Alliance del autor: el código MIPS (Allegrex) del juego, leído directamente de tu ISO, pasa a C y un entorno en C sustituye a la PSP; el compilador Zig, que va dentro del ejecutable, lo compila en tu equipo en unos minutos, y el código que el juego encuentra sin traducir se incorpora después. Ofrece hasta cuatro veces la resolución de la PSP, 16:9, texturas suavizadas, pantalla completa, vídeos con sonido, mandos de Xbox y DualSense o DualShock 4 por USB o Bluetooth sin Steam, un interruptor que desbloquea todos los personajes, arenas, misiones, trajes y poderes y permite empezar cualquier nivel de la historia, logotipos saltados y cargas más cortas (se pueden desactivar), un menú de inicio, informes de errores con F12 y paquetes de texturas HD hechos desde tu copia. La imagen la dibuja el procesador, así que puede ir lenta; los procesadores de 64 bits sin AVX2 reciben una compilación propia, más lenta. Según el README es un trabajo en curso y no se han recorrido todas las partes de todos los niveles. La 0.2.2 es del 22 de diciembre. El repositorio no declara licencia. Sus 4 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the PSP version of Star Wars: The Force Unleashed, made by static recompilation with psp2c.py, the same translator as the author’s Lethal Alliance port: the game’s MIPS (Allegrex) code, read straight from your ISO, is turned into C and a C runtime stands in for the PSP; the Zig compiler, carried inside the exe, builds it on your PC in a few minutes, and code the game reaches untranslated is built in afterward. It offers up to four times the PSP’s resolution, 16:9, smoothed textures, full screen, movies with sound, Xbox controllers and DualSense or DualShock 4 over USB or Bluetooth without Steam, a switch that unlocks every character, arena, mission, costume, and Force power and lets you start any story level, skipped logos and shorter loading (both can be turned off), a start menu, F12 bug reports, and HD texture packs made from your copy. The processor draws the picture, so it can be slow; 64-bit processors without AVX2 get their own, slower build. According to the README it’s a work in progress and not every part of every level has been played through. 0.2.2 is from December 22. The repository declares no license. All 4 of its commits list Claude as a co-author."
+requirements:
+  es: "Una ISO de tu propio UMD de Star Wars: The Force Unleashed para PSP, la versión europea (ULES00981). Windows de 64 bits; mejor con un procesador con AVX2 (Intel Core de cuarta generación o posterior, AMD desde 2015)."
+  en: "An ISO of your own Star Wars: The Force Unleashed UMD for PSP, the European release (ULES00981). 64-bit Windows; best with a processor with AVX2 (4th-generation Intel Core or newer, AMD from 2015 on)."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - widescreen
+  - software-rendering
+  - ai-assisted

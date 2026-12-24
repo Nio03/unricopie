@@ -1,0 +1,20 @@
+name: "Friday the 13th"
+games: [friday-the-13th]
+console: nes
+status: playable
+repo: fredwurd/Friday13thRecomp
+author: "fredwurd"
+originalDeveloper: "Atlus"
+year: 1989
+toolchain: nesrecomp
+desc:
+  es: "Port nativo para Windows de Friday the 13th (NES, versión estadounidense), hecho por recompilación estática con NESRecomp: el código 6502 del cartucho se traduce a C y se compila, y el PPU, el APU y el mapeador CNROM salen del motor de NESRecomp. En las rutas probadas todo el código corre nativo, y lo que no alcanzaron pasa por el intérprete del motor con el mismo resultado. Ofrece hasta 4K a 60 FPS en pantalla completa sin bordes (con la imagen 4:3 centrada), ventana de 2x a 8x, escalado entero y filtros, mandos de Xbox, DualSense y Switch Pro, controles reasignables, un menú dentro del juego, estados guardados, rebobinado, avance rápido y un menú de trucos (salud infinita, armas y objetos). El juego original es para un solo jugador. La 1.2.0 es del 21 de diciembre. 22 de sus 28 commits llevan como coautor a Codebuff o a Freebuff, asistentes de programación con IA."
+  en: "A native Windows port of Friday the 13th (NES, US release), made by static recompilation with NESRecomp: the cartridge’s 6502 code is translated to C and compiled, and the PPU, APU, and CNROM mapper come from the NESRecomp engine. On the tested routes all of the code runs natively, and anything they didn’t reach goes through the engine’s interpreter with the same result. It offers up to 4K at 60 FPS in borderless fullscreen (with the 4:3 picture centered), 2x to 8x windows, integer scaling and filters, Xbox, DualSense, and Switch Pro controllers, remappable controls, an in-game menu, save states, rewind and fast-forward, and a cheat menu (infinite health, weapons, and items). The original game is single-player. Version 1.2.0 is from December 21. 22 of its 28 commits list Codebuff or Freebuff, AI coding assistants, as a co-author."
+requirements:
+  es: "Tu propio volcado del cartucho estadounidense, Friday the 13th (USA).nes, con su cabecera iNES de 16 bytes: 65.552 bytes, CRC32 DF4D7414 (sin cabecera, BEB15855; SHA-256 7e94b4fe8c33439779bb653d007ba4678dd589636ffbc87d1535629578a64d5e). Windows 10 u 11 de 64 bits."
+  en: "Your own dump of the US cartridge, Friday the 13th (USA).nes, with its 16-byte iNES header: 65,552 bytes, CRC32 DF4D7414 (without the header, BEB15855; SHA-256 7e94b4fe8c33439779bb653d007ba4678dd589636ffbc87d1535629578a64d5e). 64-bit Windows 10 or 11."
+tags:
+  - "6502"
+  - static-recomp
+  - horror
+  - ai-assisted

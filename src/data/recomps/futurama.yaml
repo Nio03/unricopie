@@ -1,0 +1,20 @@
+name: "Futurama (sanyokkua)"
+games: [futurama]
+console: xbox
+status: experimental
+repo: sanyokkua/futurama-xbox-port
+author: "sanyokkua"
+originalDeveloper: "Unique Development Studios"
+year: 2003
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo para los Mac con Apple Silicon de la versión de Xbox de Futurama: el instalador traduce en tu Mac el programa del juego a C/C++ con el traductor de xboxrecomp y lo compila, y un entorno propio sustituye al núcleo, al chip gráfico, al sonido (con el chip de audio de xemu) y a los mandos de la consola; ni el repositorio ni el DMG traen nada del juego. Añade de 1x a 8x la resolución de 640×480 de la Xbox, 16:9 o la forma de tu pantalla (experimentales: los personajes de los lados pueden quedarse quietos, porque el juego solo mueve lo que ve en 4:3), antialiasing, filtrado anisótropo, tres niveles de brillo, un menú de ajustes sobre el juego, mando o teclado reasignable y opciones para saltar los logos y las escenas. Según las notas de la 0.1.1, el motor, el menú de ajustes y el instalador salen de una base de código común a todos los ports de Xbox del autor, como el de FlatOut. Su autor jugó el primer nivel y el comienzo del segundo, con una partida guardada entre ellos, sin fallos graves; el resto del juego, el final y la vibración no se han probado, y puede haber tirones pequeños la primera vez que el juego muestra algo. La 0.1.1, del 24 de diciembre, es la segunda versión; el README lo presenta como experimental y sin soporte activo."
+  en: "A native port of the Xbox version of Futurama for Apple silicon Macs: the installer translates the game’s program into C/C++ on your Mac with xboxrecomp’s translator and compiles it, and its own runtime stands in for the console’s kernel, graphics chip, audio (with xemu’s audio chip), and controllers; neither the repository nor the DMG contains anything of the game. It adds 1x to 8x the Xbox’s 640×480 resolution, 16:9 or your screen’s shape (experimental: characters at the far sides can stand still, since the game only runs what its 4:3 view shows), anti-aliasing, anisotropic filtering, three brightness looks, a settings menu over the game, a controller or rebindable keyboard, and options to skip the logos and cutscenes. According to the 0.1.1 notes, the engine, settings menu, and installer come from one code base shared by all the author’s Xbox ports, such as FlatOut. Its author played the first level and the start of the second, with a save between them, without serious faults; the rest of the game, the ending, and vibration are untested, and small stutters can happen the first time the game shows something. Version 0.1.1, from December 24, is the second release; the README calls it experimental and not actively supported."
+requirements:
+  es: "Una imagen ISO de tu propio disco estadounidense de Futurama para Xbox (los demás se rechazan). Un Mac con Apple Silicon (M1 o posterior) y macOS 15 o posterior, las Command Line Tools de Apple para compilar el juego y unos 1,6 GB libres durante la instalación."
+  en: "An ISO image of your own US Xbox disc of Futurama (others are refused). An Apple silicon Mac (M1 or newer) with macOS 15 or newer, Apple’s Command Line Tools to build the game, and about 1.6 GB free while installing."
+tags:
+  - x86
+  - action
+  - widescreen
+  - metal

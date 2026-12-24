@@ -1,0 +1,20 @@
+name: "Linda³ Again"
+games: [linda-cube-again]
+console: ps1
+status: playable
+repo: Mcm190/Linda3Recomp
+author: "Mcm190"
+originalDeveloper: "Alfa System"
+year: 1997
+toolchain: psxrecomp
+desc:
+  es: "Recompilación estática de Linda³ Again (PlayStation, 1997) en inglés, como programa nativo para Linux y Windows: todo el código del juego, y el de su traducción al inglés hecha por fans, se traduce de antemano a C y se compila en tu PC a partir de tu imagen del disco japonés ya traducido, en cerca de un minuto. Solo cuatro instrucciones que el juego escribe en el manejador de interrupciones mientras corre se interpretan (un 0,01 % del total); los chips de gráficos, sonido, CD y vídeo de la consola los imita PSXRecomp, y el juego lee sus imágenes, sonidos y vídeos de tu imagen del disco. Ofrece hasta 4K, ventana o pantalla completa, sincronía vertical, teclado y mando reasignables, guardados rápidos además de la tarjeta de memoria y una opción para estirar la imagen a 16:9. Una herramienta visitó las 413 zonas del juego sacando imágenes de cada sala, y se jugaron los comienzos de los tres escenarios, el primer pueblo, batallas y guardar y cargar; nadie lo ha jugado de principio a fin, y en Windows solo se probó con Proton. La 1.0.0 es del 22 de diciembre. No trae código ni datos del juego. 13 de sus 16 commits llevan a Claude como coautor."
+  en: "A static recompilation of Linda³ Again (PlayStation, 1997) in English, as a native program for Linux and Windows: all of the game’s code, and that of its English fan translation, is translated to C ahead of time and compiled on your PC from your image of the already translated Japanese disc, in about a minute. Only four instructions the game writes into the interrupt handler while it runs are interpreted (about 0.01% of all instructions); the console’s graphics, sound, CD, and movie chips are imitated by PSXRecomp, and the game reads its pictures, sounds, and movies from your disc image. It offers up to 4K, windowed or fullscreen, VSync, rebindable keyboard and controller, quick saves on top of the memory card, and an option to stretch the picture to 16:9. A tool visited all 413 of the game’s areas taking pictures of each room, and the openings of all three scenarios, the first town, battles, and saving and loading have been played; nobody has played it from start to end, and on Windows it has only been tested under Proton. Version 1.0.0 is from December 22. It includes no game code or data. 13 of its 16 commits list Claude as a co-author."
+requirements:
+  es: "Tu propia imagen del disco japonés de Linda³ Again para PlayStation (SCPS-10039) con la traducción al inglés de fans v0.95.9 ya aplicada, en .bin y .cue de una pista a 2352 bytes por sector (733 026 672 bytes, SHA-1 31a56875d449c0ed89cf0d766d7777a5b95b7219); el disco sin traducir y otras versiones de la traducción no sirven. Linux x86-64 con glibc 2.38 o posterior, o Windows de 64 bits."
+  en: "Your own image of the Japanese Linda³ Again disc for PlayStation (SCPS-10039) with the English fan translation v0.95.9 already applied, as a single-track .bin and .cue at 2,352 bytes a sector (733,026,672 bytes, SHA-1 31a56875d449c0ed89cf0d766d7777a5b95b7219); the untranslated disc and other versions of the translation won’t work. x86-64 Linux with glibc 2.38 or later, or 64-bit Windows."
+tags:
+  - mips
+  - static-recomp
+  - rpg
+  - ai-assisted

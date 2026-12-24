@@ -1,0 +1,20 @@
+name: "MX Unleashed"
+games: [mx-unleashed]
+console: xbox
+status: experimental
+repo: jeremybris/MXUnleashed-Recompiled
+author: "jeremybris"
+originalDeveloper: "Rainbow Studios"
+year: 2004
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de la Xbox original de MX Unleashed (edición estadounidense), por recompilación estática con Xbox XBE Recomp: la primera vez que lo abres compila el código del juego en tu equipo. Es un trabajo en curso comprobado con entradas automáticas: funcionan el arranque, los vídeos, los menús y los vídeos de entrenamiento, y las pruebas Nationals, Supercross y Freestyle empiezan y se juegan, pero la partida más larga fue una carrera de unos dos minutos y ninguna carrera ni vuelta se ha terminado; el modo carrera y la pantalla dividida están sin comprobar. Va a los 30 fps del juego, usa su propio modo panorámico de 16:9, guarda y carga desde las opciones, y añade la resolución del escritorio, escala de renderizado, HDR, Direct3D 12, Direct3D 11 o Vulkan, MSAA, filtrado anisotrópico, paquetes y volcado de texturas y mandos de Xbox, PlayStation y Switch. La 1.0.2 es del 24 de diciembre. El repositorio no indica licencia. Sus 7 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the original Xbox version of MX Unleashed (US release), by static recompilation with Xbox XBE Recomp: the first time you open it, it compiles the game’s code on your computer. It’s a work in progress checked with scripted input: boot, movies, menus, and the training videos work, and Nationals, Supercross, and Freestyle start and play, but the longest run was a race of about two minutes and no race or lap has been finished; career mode and split screen are unchecked. It runs at the game’s own 30 fps, uses its own 16:9 widescreen mode, saves and loads from the options, and adds the desktop resolution, render scale, HDR, Direct3D 12, Direct3D 11, or Vulkan, MSAA, anisotropic filtering, texture packs and dumping, and Xbox, PlayStation, and Switch controllers. Version 1.0.2 is from December 24. The repository states no license. All 7 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia estadounidense de MX Unleashed para la Xbox original, como imagen de disco (.iso) o con los archivos extraídos, en la carpeta assets. Windows 10 de 64 bits o posterior y una tarjeta gráfica con Direct3D 12, Direct3D 11 o Vulkan 1.3."
+  en: "Your own US copy of MX Unleashed for the original Xbox, as a disc image (.iso) or extracted files, in the assets folder. 64-bit Windows 10 or later and a graphics card with Direct3D 12, Direct3D 11, or Vulkan 1.3."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - ai-assisted

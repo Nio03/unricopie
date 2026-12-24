@@ -1,0 +1,21 @@
+name: "Tales of Symphonia (Competing Worlds)"
+games: [tales-of-symphonia]
+console: gamecube
+status: playable
+repo: MolotovMan1263/competingworlds-recomp
+author: "MolotovMan1263"
+originalDeveloper: "Namco Tales Studio"
+year: 2003
+toolchain: DolRecomp
+desc:
+  es: "Competing Worlds es una recompilación no oficial de Tales of Symphonia (GameCube, versión estadounidense) para Windows y Android: extrae tus dos discos, une los módulos de campo y de combate al programa principal, traduce el código PowerPC a C con DolRecomp, añade código propio en unas 20 direcciones y lo compila con Clang para ejecutarlo sobre ModernGekko, un entorno basado en Dolphin. En PC el juego se construye una vez desde el lanzador en unos 11 minutos, y en Android la app lo construye en el propio dispositivo en unos 15. Añade pantalla panorámica de 16:9, 60 fps opcionales en el mapa del mundo (30 en el original), más resolución, 120 fps en beta en algunos Android con Qualcomm, cargas mucho más cortas con cambio automático al disco 2, bonificaciones de la Grade Shop desde el principio, trucos, avance rápido, saltar las películas, un editor de partidas, botones de PlayStation, Xbox o Nintendo dentro del juego, packs de texturas HD que bajes aparte y, en los Android de doble pantalla, un mapa y la vida del grupo y los enemigos en la pantalla inferior. Está en una fase temprana: según el README, en PC se probaron en sesiones cortas escenas, pueblos, el mapa, combates, el guardado y el cambio de disco, y en Android se jugó en una AYN Odin 2 Portal y una AYN Thor, pero nadie lo ha jugado de principio a fin. Todas sus versiones son previas: la 0.4.0 es del 24 de diciembre. Licencia GPL-3.0 o posterior."
+  en: "Competing Worlds is an unofficial recompilation of Tales of Symphonia (GameCube, US version) for Windows and Android: it extracts your two discs, links the field and battle modules into the main program, translates the PowerPC code to C with DolRecomp, adds its own code at about 20 addresses, and compiles it with Clang to run on ModernGekko, a Dolphin-based runtime. On PC the game is built once from the launcher in about 11 minutes, and on Android the app builds it on the device in about 15. It adds 16:9 widescreen, an optional 60 fps overworld (30 in the original), higher resolution, beta 120 fps on some Qualcomm Android devices, much shorter loading with an automatic switch to disc 2, Grade Shop bonuses from the start, cheats, fast forward, skippable movies, a save editor, PlayStation, Xbox, or Nintendo button prompts in the game, HD texture packs you download separately, and, on dual-screen Android devices, a map and party and enemy HP on the lower screen. It is at an early stage: according to the README, story scenes, towns, the overworld, battles, saving, and the disc change were tested on PC in short sessions, and on Android it has been played on an AYN Odin 2 Portal and an AYN Thor, but nobody has played it from start to finish yet. All its releases are previews: 0.4.0 is from December 24. Licensed under GPL-3.0 or later."
+requirements:
+  es: "Tus dos discos estadounidenses de Tales of Symphonia (GQSEAF, revisión 0) como ISO (en Android también RVZ). Windows 10 u 11 de 64 bits con una GPU con Vulkan y 2 GB libres, o un dispositivo ARM de 64 bits con Android 10 o posterior."
+  en: "Your two US Tales of Symphonia discs (GQSEAF, revision 0) as ISO files (RVZ also works on Android). 64-bit Windows 10 or 11 with a Vulkan GPU and 2 GB free, or a 64-bit ARM device with Android 10 or newer."
+tags:
+  - powerpc
+  - rpg
+  - widescreen
+  - "60fps+"
+  - build-android

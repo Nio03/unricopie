@@ -1,0 +1,25 @@
+name: "Tales of the Abyss (Karma Edition)"
+games: [tales-of-the-abyss]
+console: ps2
+status: playable
+repo: Azzulin/tales-of-the-abyss-karma-edition
+author: "Azzulin"
+forkOf:
+  label: "LostTheCodeInside/tales-of-the-abyss-rebirth-pc (Rebirth PC)"
+  url: https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc
+originalDeveloper: "Namco Tales Studio"
+year: 2005
+toolchain: PS2Recomp
+desc:
+  es: "Karma Edition es una bifurcación de Tales of the Abyss: Rebirth PC, el port nativo de LostTheCodeInside del juego de PS2 (versión estadounidense), recompilado a C++ por adelantado, sin emulador ni BIOS; parte de su versión 0.7.0. De Rebirth PC hereda el renderizador Vulkan (también se puede elegir el de PCSX2), de 1x a 8x la resolución interna, 60 fps con fotogramas intermedios hasta 240, panorámica 16:9, 21:9 y 32:9, escalado y paquetes de texturas, autoguardado, Nueva partida+, saltar escenas, la importación de partidas de PCSX2 y los trucos. Karma Edition añade, todo opcional: el grupo entero en cada combate (con L2 entra un reserva), carrera libre con el stick izquierdo, un arte nuevo para Luke (Mirror Resonance) con su misión secundaria, dos historias secundarias de fans en inglés y sin voces, jugadas como Asch y como Legretta (todavía en desarrollo), marcadores de la historia y de las misiones secundarias, un diario con las 109 misiones secundarias, tu propia música en MP3, Ogg, FLAC o WAV, logros de RetroAchievements y un menú rápido. Es una versión temprana: se probó en un solo PC con Windows 11 y no se ha jugado entera; la versión para Linux y Steam Deck (sin Proton) es experimental y solo se arrancó en una máquina virtual. La 0.7.0-karma.2 es del 23 de diciembre. 65 de sus 79 commits llevan a Claude como coautor."
+  en: "Karma Edition is a fork of Tales of the Abyss: Rebirth PC, LostTheCodeInside’s native port of the PS2 game (US release), recompiled to C++ ahead of time, with no emulator or BIOS; it is based on its version 0.7.0. From Rebirth PC it inherits the Vulkan renderer (PCSX2’s can also be chosen), 1x to 8x internal resolution, 60 fps with in-between frames up to 240, 16:9, 21:9, and 32:9 widescreen, texture upscaling and texture packs, autosave, New Game+, cutscene skipping, PCSX2 save import, and cheats. Karma Edition adds, all of it optional: the whole party in every battle (L2 brings a reserve in), free run on the left stick, a new arte for Luke (Mirror Resonance) with its side quest, two fan-made side stories in English without voice acting, played as Asch and as Legretta (still in development), markers for the story and side quests, a journal with the 109 side quests, your own music in MP3, Ogg, FLAC, or WAV, RetroAchievements achievements, and a quick menu. It is an early version: it was tested on a single Windows 11 PC and hasn’t been played through; the Linux and Steam Deck build (no Proton) is experimental and was only started on a virtual machine. 0.7.0-karma.2 is from December 23. 65 of its 79 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso hecha de tu propio disco estadounidense de Tales of the Abyss para PS2 (SLUS-21386); también sirve una sin doblaje hecha a partir de ese disco. Los discos europeos y japoneses no funcionan con el paquete publicado. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Vulkan, o Linux y Steam Deck (experimental)."
+  en: "An .iso image made from your own US Tales of the Abyss disc for PS2 (SLUS-21386); an undubbed image made from that disc also works. European and Japanese discs don’t work with the released package. 64-bit Windows 10 or 11 with a Vulkan graphics card, or Linux and Steam Deck (experimental)."
+tags:
+  - emotion-engine
+  - rpg
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

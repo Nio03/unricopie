@@ -1,0 +1,23 @@
+name: "Crazy Taxi (Dreamcast, Mcm190)"
+games: [crazy-taxi]
+console: dreamcast
+status: playable
+repo: Mcm190/CrazyTaxiRecomp
+author: "Mcm190"
+originalDeveloper: "Hitmaker"
+year: 1999
+toolchain: dreamcomp
+desc:
+  es: "Recompilación estática de Crazy Taxi para Dreamcast como programa nativo de Windows y Linux: el código SH-4 del juego se traduce a C++ y se compila en tu PC a partir de tu disco, una sola vez (unos 40 segundos con 16 hilos). Los chips de gráficos y sonido de la consola se emulan alrededor del código nativo, con un renderizador Vulkan; está hecha sobre dreamcomp y dream-recomp, con partes de Flycast. Ofrece de 1x a 12x la resolución, pantalla panorámica y ultrapanorámica hasta 32:9 sin perder nada en los bordes (los menús y las pantallas 2D siguen en 4:3), el HUD en el centro o en los bordes, los 60 fps del juego o 120 con fotogramas intermedios mezclados, el doble o el triple de distancia de dibujado con el tráfico y la gente donde siempre, un contador de fps, salida por Vulkan o DirectX 12 en Windows, perfiles de mando, vibración, teclado y partidas en la tarjeta de memoria. La 1.0.2, del 24 de diciembre, corrige las texturas que parpadeaban con franjas negras tras conducir un rato. Hasta ahora se ha probado sobre todo con conducción automática en los tres modos, más de hora y media de juego, y no se han jugado todas las fases de Crazy Box; la versión de Windows se probó con el juego en Proton, pero no en un PC con Windows real. No trae código ni datos del juego. 12 de sus 13 commits llevan a Claude como coautor."
+  en: "A static recompilation of Crazy Taxi for the Dreamcast as a native Windows and Linux program: the game’s SH-4 code is translated to C++ and compiled on your PC from your disc, once (about 40 seconds with 16 threads). The console’s graphics and sound chips are emulated around the native code, with a Vulkan renderer; it is built on dreamcomp and dream-recomp, with parts of Flycast. It offers 1x to 12x resolution, widescreen and ultrawide up to 32:9 with nothing missing at the old 4:3 edges (menus and 2D screens stay 4:3), the HUD in the middle or at the edges, the game’s own 60 fps or 120 with blended in-between frames, 2x or 3x draw distance with traffic and people where they always were, an FPS counter, output through Vulkan or DirectX 12 on Windows, controller profiles, rumble, keyboard, and memory card saves. Version 1.0.2, from December 24, fixes textures flickering with black stripes after driving for a while. So far it has mostly been tested by scripted driving in all three modes, over an hour and a half of game time, and not every Crazy Box stage has been played; the Windows version was tested with the game under Proton, but not on a real Windows PC. It includes no game code or data. 12 of its 13 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio volcado de exactamente este disco: Crazy Taxi de EE. UU. para Dreamcast, MK-51035, V1.004 (SHA-1 de 1ST_READ.BIN 8b5bd2a2380799e4e1de46cf801c352fd90c2f3e), en .cue, .gdi, .chd o .cdi; las demás versiones no funcionan. Windows de 64 bits o Linux x86-64 (AppImage), una tarjeta gráfica con Vulkan y 1,5 GB libres para construir el juego."
+  en: "Your own dump of exactly this disc: Crazy Taxi (USA) for the Dreamcast, MK-51035, V1.004 (1ST_READ.BIN SHA-1 8b5bd2a2380799e4e1de46cf801c352fd90c2f3e), as .cue, .gdi, .chd, or .cdi; other versions don’t work. 64-bit Windows or x86-64 Linux (AppImage), a Vulkan graphics card, and 1.5 GB free to build the game."
+tags:
+  - sh-4
+  - static-recomp
+  - racing
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

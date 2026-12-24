@@ -1,0 +1,21 @@
+name: "A Nightmare on Elm Street"
+games: [a-nightmare-on-elm-street]
+console: nes
+status: playable
+repo: fredwurd/NightmareOnElmStreetRecomp
+author: "fredwurd"
+originalDeveloper: "Rare"
+year: 1990
+toolchain: nesrecomp
+desc:
+  es: "Recompilación estática de A Nightmare on Elm Street (NES, versión estadounidense) a un programa nativo de Windows, hecha con NESRecomp y la interfaz recomp-ui. 4.722 puntos de entrada cubren todas las rutas probadas (título, menús, la primera casa y el mundo de los sueños): ahí todas las instrucciones del cartucho corren como código nativo, y en total lo hace cerca del 98,7 % de los ciclos de CPU (el resto es código que el juego copia a la RAM y el trabajo del PPU y el APU). Ofrece hasta 4K a 60 FPS en pantalla completa sin bordes, ventana de 2x a 8x, escalado entero y filtros, mandos de Xbox, DualSense y Switch Pro, el modo de cuatro jugadores del juego, siete trucos al estilo de Game Genie, 10 logros, estados guardados en 12 ranuras con miniaturas y rebobinado. La 1.0.2 es del 21 de diciembre. 10 de sus 11 commits llevan como coautor a Freebuff, un asistente de programación con IA."
+  en: "A static recompilation of A Nightmare on Elm Street (NES, US release) into a native Windows program, made with NESRecomp and the recomp-ui front end. 4,722 code seeds cover every tested route (title, menus, the first house, and the Dream World): there every cartridge instruction runs as native code, and about 98.7% of all CPU cycles do overall (the rest is code the game copies to RAM and PPU and APU work). It offers up to 4K at 60 FPS in borderless fullscreen, 2x to 8x windows, integer scaling and filters, Xbox, DualSense, and Switch Pro controllers, the game’s four-player mode, seven Game Genie–style cheats, 10 achievements, save states in 12 slots with thumbnails, and rewind. Version 1.0.2 is from December 21. 10 of its 11 commits list Freebuff, an AI coding assistant, as a co-author."
+requirements:
+  es: "Tu propia ROM de A Nightmare on Elm Street (USA) para NES: un .nes de 131.088 bytes, cabecera iNES 4E 45 53 1A 08 00 70 08, CRC32 sin cabecera DA2CB59A y SHA-256 del archivo 7d441bd193d45216c4ca40b5b83c2ab05a4652ef0aa1061de631b17d626e2695. Windows 10 u 11 de 64 bits."
+  en: "Your own A Nightmare on Elm Street (USA) ROM for the NES: a 131,088-byte .nes file, iNES header 4E 45 53 1A 08 00 70 08, headerless CRC32 DA2CB59A, and full-file SHA-256 7d441bd193d45216c4ca40b5b83c2ab05a4652ef0aa1061de631b17d626e2695. 64-bit Windows 10 or 11."
+tags:
+  - "6502"
+  - static-recomp
+  - horror
+  - multiplayer
+  - ai-assisted

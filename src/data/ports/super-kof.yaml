@@ -1,0 +1,20 @@
+name: "Super Kof"
+games: [super-kof]
+category: decomp-port
+console: dos
+status: playable
+repo: GeReV/superkof-recomp
+author: "GeReV"
+originalDeveloper: "Udi Aharoni / Yuval Aharoni"
+year: 1991
+desc:
+  es: "Reimplementación en C de Super Kof («Súper Mono» en hebreo), el juego de acción de 1991 para MS-DOS de Udi y Yuval Aharoni publicado por BUG Multisystem, que sigue la reconstrucción exacta byte a byte en Pascal del juego que hizo el mismo autor (superkof-decomp). Corre en Windows, Linux, macOS y DOS de 32 bits (386 con VGA y 4 MB; en DOS solo se ha probado en DOSBox-X). Tiene dos modos que se cambian con F9: el original, que se mueve y se ve como en 1991, a unos 9 pasos por segundo y de 8 en 8 píxeles, y el mejorado, con el que arranca, que mueve al jugador de 2 en 2 píxeles 36 veces por segundo, desliza todo con suavidad y va a 30, 60 o los fotogramas por segundo que elijas (de 10 a 500); en este modo los lances ajustados pueden acabar distinto que en el original. El primer arranque extrae el arte del archivo del juego a una carpeta donde puedes editarlo (los niveles son texto), e incluye un visor de niveles. Los récords se guardan en el formato del original y el nombre se escribe en hebreo, como en un teclado israelí. La v2026.12 es del 17 de diciembre. Licencia MIT. 80 de sus 82 commits llevan a Claude como coautor."
+  en: "A reimplementation in C of Super Kof (Hebrew for “Super Monkey”), the 1991 MS-DOS action game by Udi and Yuval Aharoni published by BUG Multisystem, following the byte-exact Pascal reconstruction of the game by the same author (superkof-decomp). It runs on Windows, Linux, macOS, and 32-bit DOS (a 386 with VGA and 4 MB; on DOS it has only been tried in DOSBox-X). It has two modes, switched with F9: the original, which moves and looks as in 1991, about 9 steps a second in 8-pixel steps, and the improved one it starts in, which moves the player in 2-pixel steps 36 times a second, slides everything smoothly, and runs at 30, 60, or any frame rate you pick (10 to 500); in this mode close calls can turn out differently than in the original. The first start extracts the art from the game’s file into a folder where you can edit it (levels are text), and it includes a level viewer. High scores are kept in the original’s format and names are typed in Hebrew, as on an Israeli keyboard. v2026.12 is from December 17. MIT license. 80 of its 82 commits list Claude as a co-author."
+requirements:
+  es: "El archivo MONKEY.RSC de tu propia copia de Super Kof (solo el original, SHA-256 1f4cd6138edd51f6a53f088ee43038a800698c2f44cc5c5b4fe2a198e0b2f58f). Windows, Linux, macOS o DOS de 32 bits (DOSBox o DOSBox-X)."
+  en: "The MONKEY.RSC file from your own copy of Super Kof (the original only, SHA-256 1f4cd6138edd51f6a53f088ee43038a800698c2f44cc5c5b4fe2a198e0b2f58f). Windows, Linux, macOS, or 32-bit DOS (DOSBox or DOSBox-X)."
+tags:
+  - decomp
+  - action
+  - 60fps+
+  - ai-assisted

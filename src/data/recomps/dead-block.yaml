@@ -1,0 +1,22 @@
+name: "Dead Block"
+games: [dead-block]
+console: x360
+status: playable
+repo: DevBummer/DeadBlockRecomp
+author: "DevBummer"
+originalDeveloper: "Candygun Games"
+year: 2011
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática de Dead Block (Candygun Games, 2011), el juego de Xbox Live Arcade para Xbox 360, a un programa nativo de Windows de 64 bits, hecha con ReXGlue SDK 0.15.0: el código PowerPC del juego (default.xex) se traduce y se compila, sin emulador, y dibuja con Direct3D 12. Va a 60 fps desde el principio (también a 30, 120, 144 o sin límite), con el tiempo de Unreal Engine 3 ajustado para que el juego no se acelere; activa el juego completo, así que no aparecen los avisos de compra de la versión de prueba, e instala y monta el contenido descargable opcional More Dead to Block Map Pack. Trae un menú de ajustes (F1) con resolución interna de hasta 4K, filtrado anisótropo, pantalla completa o ventana, varias relaciones de aspecto y volumen; un contador de fps (F2); un menú de trucos (F3) con la velocidad del juego de 0,25x a 3x, el desbloqueo de los 12 logros y un buscador de memoria para cambiar o congelar la madera, la piedra, el metal y la salud; y un cooperativo en línea de 2 a 4 jugadores (F4), en el que el anfitrión retransmite la imagen y los demás envían su mando, con el código del servidor de enlace en Python (carpeta server) para que montes el tuyo. La primera vez, un lanzador propio te pide los archivos del juego y del contenido descargable. El repositorio trae la portada oficial del juego, que usa como icono del ejecutable y, con el logotipo, como fondo de ese lanzador. La v1.0.0 es del 20 de diciembre. Licencia GPL-2.0."
+  en: "A static recompilation of Dead Block (Candygun Games, 2011), the Xbox Live Arcade game for Xbox 360, into a native 64-bit Windows program, made with ReXGlue SDK 0.15.0: the game’s PowerPC code (default.xex) is translated and compiled, with no emulator, and it renders with Direct3D 12. It runs at 60 fps out of the box (or at 30, 120, 144, or unlimited), with Unreal Engine 3’s timing adjusted so the game doesn’t speed up; it unlocks the full game, so the trial’s purchase prompts never appear, and it installs and mounts the optional More Dead to Block Map Pack DLC. It has a settings menu (F1) with internal resolution up to 4K, anisotropic filtering, fullscreen or windowed modes, several aspect ratios, and volume; an FPS counter (F2); a cheat menu (F3) with game speed from 0.25x to 3x, an unlock for all 12 achievements, and a memory scanner to change or freeze wood, stone, metal, and health; and 2–4 player online co-op (F4), where the host streams the picture and the others send their controller input, with the relay server’s code in Python (the server folder) so you can run your own. The first time, a launcher of its own asks for the game and DLC files. The repository includes the game’s official cover art, which it uses as the executable’s icon and, with the logo, as that launcher’s background. Version 1.0.0 is from December 20. GPL-2.0 license."
+requirements:
+  es: "Tu propia copia de Dead Block para Xbox 360 (Xbox Live Arcade, id de título 58410B48): el paquete STFS de la carpeta 58410B48/000D0000 o una carpeta extraída con default.xex. Opcional: el contenido descargable More Dead to Block Map Pack (el paquete de 58410B48/00000002). Windows de 64 bits con Direct3D 12."
+  en: "Your own copy of Dead Block for Xbox 360 (Xbox Live Arcade, title ID 58410B48): the STFS package from the 58410B48/000D0000 folder or an extracted folder with default.xex. Optional: the More Dead to Block Map Pack DLC (the package from 58410B48/00000002). 64-bit Windows with Direct3D 12."
+tags:
+  - powerpc
+  - action
+  - "60fps+"
+  - multiplayer
+  - online
+  - cheats

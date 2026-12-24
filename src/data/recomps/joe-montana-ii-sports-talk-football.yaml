@@ -1,0 +1,19 @@
+name: "Joe Montana II: Sports Talk Football"
+games: [joe-montana-ii-sports-talk-football]
+console: megadrive
+status: playable
+repo: dirtyjobs/joemontana2-recomp
+author: "dirtyjobs"
+originalDeveloper: "BlueSky Software"
+year: 1991
+toolchain: segagenesisrecomp
+desc:
+  es: "Port nativo para Linux de Joe Montana II: Sports Talk Football (Mega Drive, 1991), versión estadounidense, hecho con segagenesisrecomp: el código 68000 del juego se traduce a C y se compila, sin emulador, y el controlador de sonido del Z80 también se recompila. En los recorridos probados, el 100 % de las instrucciones del 68000 corre como código nativo y el 99,98 % de las del Z80. Arranca, muestra el título y la demo, y se juega GAME SELECT, el saque inicial, la elección de jugadas, el snap y la jugada con el comentarista hablando; la música, el comentarista y los efectos se han comprobado de oído. Solo se ha jugado el primer partido de exhibición: el partido completo, la temporada, el equipo de ensueño y el modo para dos jugadores están sin probar. Sin pantalla panorámica (va a 320x224 en una ventana de 640x448); trae estados guardados, pantalla completa y detección de mandos. El repositorio trae la carátula del juego (boxart.tga) y arte para el lanzador. La release 0.1.0, del 15 de diciembre, es una AppImage para Linux. Su código tiene licencia MIT, y segagenesisrecomp, la PolyForm Noncommercial."
+  en: "A native Linux port of Joe Montana II: Sports Talk Football (Mega Drive/Genesis, 1991), US release, made with segagenesisrecomp: the game’s 68000 code is translated to C and compiled, with no emulator, and the Z80 sound driver is recompiled too. On the tested routes, 100% of the 68000’s instructions run as native code, and 99.98% of the Z80’s. It boots, shows the title and attract mode, and plays through GAME SELECT, kickoff, play-calling, the snap, and the play with the announcer talking; the music, announcer, and sound effects have been checked by ear. Only the first exhibition game has been played: a full game, a season, the dream team, and the two-player mode are untested. There’s no widescreen (it runs at 320x224 in a 640x448 window); it has save states, full screen, and controller detection. The repository includes the game’s box art (boxart.tga) and launcher art. Release 0.1.0, from December 15, is a Linux AppImage. Its code is MIT-licensed, and segagenesisrecomp is under the PolyForm Noncommercial."
+requirements:
+  es: "Tu propio volcado del cartucho estadounidense de Joe Montana II: Sports Talk Football (GM MK-1209 -00, 1 MB, CRC32 F2363A4A). Linux x86_64 con glibc 2.35 o posterior (Ubuntu 22.04, Debian 12, Fedora 36, Mint 21 o más recientes)."
+  en: "Your own dump of the US Joe Montana II: Sports Talk Football cartridge (GM MK-1209 -00, 1 MB, CRC32 F2363A4A). Linux x86_64 with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36, Mint 21, or later)."
+tags:
+  - "68000"
+  - static-recomp
+  - sports

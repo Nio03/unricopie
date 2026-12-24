@@ -1,0 +1,21 @@
+name: "Dragon Warrior Monsters (DQM-DWM Recomp)"
+games: [dragon-warrior-monsters]
+category: game-engine
+console: gbc
+status: playable
+repo: peepums-de/dqm-dwm-recomp
+author: "peepums-de"
+originalDeveloper: "Tose"
+year: 1998
+desc:
+  es: "DQM-DWM Recomp juega Dragon Warrior Monsters (Dragon Quest Monsters, Game Boy Color, versión estadounidense) en Android y Windows con las rutinas del propio juego pasadas a C: 3560 de ellas, sacadas de la decompilación DWM Decomp del mismo autor, se comprueban fotograma a fotograma contra el original y corren nativas, y un pequeño núcleo de Game Boy Color propio ejecuta lo que sigue siendo código original. Ofrece tres pantallas: la original, con los bordes de Super Game Boy; HD Enhanced, panorámica y con el mapa entero cargado; y HD-2D, con el mundo como un diorama en 3D y efectos de combate nuevos. Añade una ventana de mensajes ancha, menús rediseñados, combates panorámicos, movimiento suavizado, controles configurables, avance rápido con la música a su velocidad, combate automático, minimapa, estados de guardado, rebobinado, filtros de pantalla, RetroAchievements (modo casual) y actualizaciones desde la app; en los Android de doble pantalla, un panel inferior con el grupo, la granja, la biblioteca y un planificador de cría. Son versiones de prueba tempranas, con fallos sobre todo en HD-2D; macOS y Linux están anunciados. La v0.2.2 es del 24 de diciembre. El README declara que la mayor parte del código, las herramientas y la documentación las escribió Claude, con Claude Code, bajo la dirección y revisión del autor."
+  en: "DQM-DWM Recomp plays Dragon Warrior Monsters (Dragon Quest Monsters, Game Boy Color, US version) on Android and Windows with the game’s own routines turned into C: 3,560 of them, taken from the same author’s DWM Decomp decompilation, are checked frame for frame against the original and run natively, and a small Game Boy Color core of its own runs whatever is still the original code. It offers three displays: the original, with the Super Game Boy borders; HD Enhanced, widescreen with the whole map loaded at once; and HD-2D, with the world as a 3D diorama and new battle effects. It adds a wide message window, restyled menus, widescreen battles, smooth movement, remappable controls, fast forward with the music at normal speed, auto battle, a minimap, save states, rewind, screen filters, RetroAchievements (casual mode), and in-app updates; on dual-screen Android devices, a lower panel with the party, the farm, the library, and a breeding planner. These are early tester builds, with rough edges especially in HD-2D; macOS and Linux are announced. v0.2.2 is from December 24. The README states that most of its code, tools, and documentation were written by Claude, through Claude Code, under the maintainer’s direction and review."
+requirements:
+  es: "Tu propio volcado de Dragon Warrior Monsters (EE. UU.) en .gbc (MD5 1ca6579359f21d8e27b446f865bf6b83, SHA-1 728e458d4b13cdc8a0026dc28c5a14f1d72d9da4). Windows (HD-2D necesita OpenGL 3.3) o Android."
+  en: "Your own dump of Dragon Warrior Monsters (USA) as .gbc (MD5 1ca6579359f21d8e27b446f865bf6b83, SHA-1 728e458d4b13cdc8a0026dc28c5a14f1d72d9da4). Windows (HD-2D needs OpenGL 3.3) or Android."
+tags:
+  - sm83
+  - rpg
+  - widescreen
+  - build-android
+  - ai-assisted

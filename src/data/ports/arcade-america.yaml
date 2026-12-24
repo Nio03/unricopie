@@ -1,0 +1,19 @@
+name: "Arcade America (Arcade America Native)"
+games: [arcade-america]
+category: fan-remake
+console: pc
+status: fully
+repo: joehonko/arcade-america-native
+author: "joehonko"
+originalDeveloper: "7th Level"
+year: 1996
+desc:
+  es: "Arcade America Native es un motor nativo para Windows de Arcade America (7th Level, 1996), escrito en C# con MonoGame: lee tu copia del juego y ejecuta sus propios scripts con un intérprete del original, así que el juego se juega como siempre en el Windows de hoy, sin DOSBox, otvdm ni otros apaños. El repositorio no contiene archivos del juego, ni arte, sonido, texto, scripts o desensamblado del original. Según el README está el juego entero: todos los lugares, los bonus ocultos, el mapa, las contraseñas, las partidas guardadas y los tres finales, comparado milisegundo a milisegundo con el original bajo otvdm; las pruebas lo juegan hasta el final bueno y para la 1.0 también se jugó entero a mano. Los extras están desactivados al principio: cualquier tamaño de ventana y pantalla completa, mandos tipo Xbox, controles reasignables, guardado en cualquier momento (ocho ranuras) e importación de las partidas del original, arte al doble de tamaño generado en tu equipo con waifu2x y movimiento suavizado, ayudas (cuenta atrás, vidas, munición, salud, sin villanos, cualquier lugar, velocidad, saltos más suaves) y accesibilidad (filtros para daltonismo, menos destellos, voces más altas, consejos y subtítulos generados en tu equipo con whisper.cpp). Solo se ha estudiado la versión de 1996 en CD para Windows. La 1.0.0 es del 24 de diciembre; licencia MIT. El README dice que se hizo con agentes de IA, y 4 de sus 6 commits llevan a Claude como coautor."
+  en: "Arcade America Native is a native Windows engine for Arcade America (7th Level, 1996), written in C# with MonoGame: it reads your copy of the game and runs the game’s own scripts with an interpreter of the original, so the game plays as it always did on today’s Windows, without DOSBox, otvdm, or other helpers. The repository holds no game files, and no art, sound, text, scripts, or disassembly of the original. According to the README the whole game is there: every location, the hidden bonuses, the map, passwords, saves, and the three endings, compared millisecond by millisecond with the original running under otvdm; the tests play it through to the good ending, and for 1.0 it was also played through by hand. The extras are all off at first: any window size and fullscreen, Xbox-style gamepads, rebindable controls, save anywhere (eight slots) and importing the original’s saves, art at twice the size made on your computer with waifu2x and smoothed movement, easier play (countdown, lives, ammunition, health, villains off, any location, game speed, gentler jumping), and accessibility (color-blind filters, reduced flashing, louder speech, tips, and captions made on your computer with whisper.cpp). Only the 1996 Windows CD version has been examined. Version 1.0.0 is from December 24; MIT license. The README says it was made with AI coding agents, and 4 of its 6 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio CD de Arcade America (o su ISO, o el juego instalado), versión de 1996 para Windows; las demás dan un aviso. Windows 10 u 11 de 64 bits, sin instalar .NET. Opcionales: waifu2x-ncnn-vulkan para el arte HD y whisper.cpp con un modelo de Whisper para los subtítulos."
+  en: "Your own Arcade America CD (or its ISO, or the installed game), the 1996 Windows version; others get a warning. 64-bit Windows 10 or 11, no .NET install needed. Optional: waifu2x-ncnn-vulkan for HD art and whisper.cpp with a Whisper model for captions."
+tags:
+  - platformer
+  - csharp
+  - ai-assisted

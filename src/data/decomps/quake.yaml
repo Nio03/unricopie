@@ -1,0 +1,13 @@
+name: "Quake (Saturn, LobotomizedQuake)"
+games: [quake]
+console: saturn
+repo: JPang102024/LobotomizedQuake
+desc:
+  es: "Decompilación no oficial de Quake para Sega Saturn, la versión de Lobotomy Software (disco estadounidense MK-081066, V1.019): con el compilador original de 1996 (GCC 2.7 de Cygnus), el código vuelve a dar un programa idéntico byte a byte al del disco. 726 de las 733 funciones del juego ya están en C (el 99,55 % del código); quedan en ensamblador siete rutinas pequeñas, casi todas escritas así desde el principio, y las bibliotecas de Sega. Aparte, en otra carpeta, trae una modificación con vista con ratón, pasos laterales, punto de mira y 60 fps (el juego original no pasa de 30, y los monstruos siguen moviéndose a 30), probada solo en el primer nivel. La release 0.0.1, del 23 de diciembre, es un lanzador para Windows que aplica la modificación a tu imagen del disco, sin cambiarla, y la abre en el emulador Ymir con la BIOS de tu Saturn; el propio autor la llama prueba de concepto. El repositorio no trae código ni datos del juego, y para compilar hacen falta tus archivos del juego y el compilador original. No tiene licencia. El README avisa de que se usó Claude."
+  en: "An unofficial decompilation of Quake for the Sega Saturn, the Lobotomy Software version (US disc MK-081066, V1.019): with the original 1996 compiler (Cygnus GCC 2.7), the code builds a program identical byte for byte to the one on the disc. 726 of the game’s 733 functions are already in C (99.55% of the code); seven small routines, mostly hand-written in assembly to begin with, and Sega’s libraries remain in assembly. Separately, in its own folder, it carries a mod with mouse look, side steps, a crosshair, and 60 fps (the original game never goes above 30, and monsters still move at 30), tested only in the first level. Release 0.0.1, from December 23, is a Windows launcher that applies the mod to your disc image without changing it and opens it in the Ymir emulator with your Saturn’s BIOS; the author calls it a proof of concept. The repository includes no game code or data, and building it needs your game files and the original compiler. It has no license. The README warns that Claude was used."
+tags:
+  - sh-2
+  - matching
+  - fps
+  - mods
+  - ai-assisted

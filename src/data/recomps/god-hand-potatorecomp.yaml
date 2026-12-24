@@ -1,0 +1,24 @@
+name: "God Hand (PotatoRecomp)"
+games: [god-hand]
+console: ps2
+status: playable
+repo: PotatoRecomp/GodHand-PS2Recomp
+author: "PotatoRecomp"
+originalDeveloper: "Clover Studio"
+year: 2006
+toolchain: PS2-ELFRecomp
+desc:
+  es: "Port nativo no oficial de God Hand (PS2, versión estadounidense) para Windows x64 y Android ARM64, hecho por recompilación estática con PS2-ELFRecomp, el SDK propio de PotatoRecomp. En Windows, la primera vez que lo abres compila GodHand.dll en tu PC. Según el README funcionan el juego, los menús, las películas, el sonido y el guardado, aunque todavía puede haber fallos gráficos menores y casos raros del GS y del SPU2. Muchas opciones salen de God Hand: Rearmed (GPL-3.0): 60 fps opcionales con ritmo adaptativo, pantalla panorámica con el HUD adaptado, cambio de estilo de lucha, controles modernos, cámara libre, preajustes de cámara y trucos, integrados en el propio menú OPTIONS del juego. Dibuja con Direct3D 12 o Vulkan en Windows y con Vulkan en Android, con más resolución interna, FXAA, SMAA, MSAA y FSR 1, un filtro que aligera el humo y el polvo en móviles modestos, sustitución y volcado de texturas, parches .pnach, mandos, teclado y controles táctiles. También acepta discos estadounidenses modificados. La v1.0.3 es del 21 de diciembre. 2 de sus 63 commits llevan a Claude como coautor."
+  en: "An unofficial native port of God Hand (PS2, US version) for Windows x64 and Android ARM64, made by static recompilation with PS2-ELFRecomp, PotatoRecomp’s own SDK. On Windows, the first launch compiles GodHand.dll on your PC. According to the README, gameplay, menus, movies, audio, and saves work, though minor graphical glitches and GS and SPU2 edge cases may still occur. Many options come from God Hand: Rearmed (GPL-3.0): optional 60 fps with adaptive pacing, widescreen with an adapted HUD, a fighting-style switcher, modern controls, a free camera, camera presets, and cheats, built into the game’s own OPTIONS menu. It renders with Direct3D 12 or Vulkan on Windows and Vulkan on Android, with higher internal resolution, FXAA, SMAA, MSAA, and FSR 1, a filter that trims smoke and dust on modest phones, texture replacement and dumping, .pnach patches, controllers, keyboard, and touch controls. It also accepts modified US discs. v1.0.3 is from December 21. 2 of its 63 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio God Hand estadounidense para PS2 (SLUS_215.03), como imagen .iso o .chd o el archivo SLUS_215.03; las demás regiones no sirven. Windows 10 de 64 bits con una GPU con Direct3D 12 o Vulkan 1.1, 4 GB de memoria y 5 GB libres, o Android 10 o posterior (ARM64) con Vulkan 1.1 y 5 GB libres."
+  en: "Your own US God Hand for PS2 (SLUS_215.03), as an .iso or .chd image or the SLUS_215.03 file; other regions don’t work. 64-bit Windows 10 with a Direct3D 12 or Vulkan 1.1 GPU, 4 GB of memory, and 5 GB free, or Android 10 or later (ARM64) with Vulkan 1.1 and 5 GB free."
+tags:
+  - emotion-engine
+  - action
+  - fighting
+  - widescreen
+  - 60fps+
+  - vulkan
+  - build-android
+  - ai-assisted

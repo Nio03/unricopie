@@ -1,0 +1,21 @@
+name: "FlatOut / FlatOut 2"
+games: [flatout, flatout-2]
+console: xbox
+status: playable
+repo: sanyokkua/flatout-xbox-port
+author: "sanyokkua"
+originalDeveloper: "Bugbear Entertainment"
+year: 2005
+toolchain: xboxrecomp
+desc:
+  es: "Port nativo para los Mac con Apple Silicon de las versiones de Xbox de FlatOut (Bugbear Entertainment, 2005) y FlatOut 2 (2006), con un solo instalador para los dos. El traductor de xboxrecomp convierte en tu Mac el código x86 del default.xbe (10.047 funciones en FlatOut y 11.540 en FlatOut 2) a C, que el compilador de Apple pasa a ARM, y un entorno propio hace con macOS lo que el juego pide al núcleo de la Xbox; los gráficos se dibujan con Metal a partir de las listas de comandos del chip gráfico de la Xbox, y el chip de sonido se emula con código de xemu. Ni el repositorio ni el DMG traen nada del juego. Mantiene la velocidad y la física de la Xbox a 30 fps (60 fps es un ajuste opcional que cambia un poco la carrera) y añade 16:9 o la forma de tu pantalla con el HUD en los bordes, hasta 8 veces la resolución de la Xbox, antialiasing, filtrado de texturas 16x, gamma y bloom opcional, un menú de ajustes sobre el juego, cualquier mando que reconozca macOS y teclado reasignable, y un instalador que comprueba el disco y reconstruye o quita cada juego conservando las partidas. Su autor jugó en los dos la carrera, las pruebas y las tiendas, y comprobó los guardados; no hay red (ni Xbox Live ni System Link), el sonido no tiene reverberación y la pantalla dividida no se ha probado en carrera. La 0.1.3, del 24 de diciembre, es la última de cuatro versiones; el README lo presenta como experimental y sin soporte activo."
+  en: "A native port of the Xbox versions of FlatOut (Bugbear Entertainment, 2005) and FlatOut 2 (2006) for Apple silicon Macs, with one installer for both. xboxrecomp’s translator turns the x86 code of default.xbe (FlatOut’s 10,047 functions and FlatOut 2’s 11,540) into C on your Mac, which Apple’s compiler turns into ARM code, and its own runtime does with macOS what the game asks of the Xbox kernel; graphics are drawn with Metal from the Xbox graphics chip’s command lists, and the audio chip is emulated with xemu’s code. Neither the repository nor the DMG contains anything of the game. It keeps the Xbox’s speed and physics at 30 fps (60 fps is an optional tweak that changes the race a little) and adds 16:9 or your screen’s shape with the race HUD at the edges, up to 8x the Xbox’s resolution, anti-aliasing, 16x texture filtering, gamma and optional bloom, a settings menu over the game, any controller macOS knows and a rebindable keyboard, and an installer that checks the disc and rebuilds or removes each game while keeping the saves. Its author played Career races, events, and the shops in both and checked saving; there’s no network (neither Xbox Live nor System Link), the sound has no reverb, and split-screen races haven’t been tested. Version 0.1.3, from December 24, is the latest of four releases; the README calls it experimental and not actively supported."
+requirements:
+  es: "Una imagen ISO de tu propio disco de Xbox de FlatOut (Estados Unidos) o de FlatOut 2 (Estados Unidos y Europa, ID de título 454D0020). Un Mac con Apple Silicon (M1 o posterior) y macOS 15 o posterior, las Command Line Tools de Apple para compilar el juego y unos 3,5 GB libres durante la instalación."
+  en: "An ISO image of your own Xbox disc of FlatOut (USA) or FlatOut 2 (USA/Europe, title ID 454D0020). An Apple silicon Mac (M1 or newer) with macOS 15 or newer, Apple’s Command Line Tools to build the game, and about 3.5 GB free while installing."
+tags:
+  - x86
+  - racing
+  - widescreen
+  - "60fps+"
+  - metal

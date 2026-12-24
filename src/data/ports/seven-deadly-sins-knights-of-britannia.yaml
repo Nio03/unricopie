@@ -1,0 +1,20 @@
+name: "The Seven Deadly Sins: Knights of Britannia"
+games: [the-seven-deadly-sins-knights-of-britannia]
+category: native-layer
+console: ps4
+status: playable
+repo: Everton30/seven-deadly-sins-knights-of-britannia-pc-port
+author: "Everton30"
+originalDeveloper: "Natsume Atari"
+year: 2018
+desc:
+  es: "Port nativo no oficial para Windows de la versión de PS4 de The Seven Deadly Sins: Knights of Britannia (CUSA08054), el primer port de Everton1989, construido sobre ps4_core, el núcleo común de los ports de PS4 de HayatoG: el código x86-64 del juego corre directamente en el procesador, las llamadas del sistema caen en el entorno en C del núcleo y la GPU queda en la capa derivada de shadPS4, que la traduce a Vulkan. Ofrece resolución de 720p a 4K, AMD FSR 1, mandos de Xbox, DualShock y DualSense además de teclado y ratón, un lanzador que muestra el arte y el nombre leídos de tu volcado sin copiarlos, un menú de ajustes dentro del juego y la carga de la caché de sombreadores antes de jugar; en la primera partida prepara el juego a partir de tu volcado en uno o dos minutos. Según sus notas de desarrollo, en Windows con una RTX 3060 Ti se comprobaron el sonido, el vídeo de apertura, los menús, el juego, el mando y un trofeo desbloqueado, y después se corrigieron cierres al cargar fases en una gráfica integrada de AMD. La 2.1 es del 24 de diciembre; licencia GPL-2.0. 43 de sus 54 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of the PS4 version of The Seven Deadly Sins: Knights of Britannia (CUSA08054), Everton1989’s first port, built on ps4_core, the shared core of HayatoG’s PS4 ports: the game’s x86-64 code runs directly on the CPU, the system calls land in the core’s C runtime, and the GPU is handled by the layer derived from shadPS4, which translates it to Vulkan. It offers 720p to 4K resolution, AMD FSR 1, Xbox, DualShock, and DualSense controllers plus keyboard and mouse, a launcher that shows the art and name read from your dump without copying them, an in-game settings menu, and shader cache loading before play; on the first run it prepares the game from your dump in a minute or two. According to its development notes, on Windows with an RTX 3060 Ti the audio, opening movie, menus, gameplay, controller, and an unlocked trophy were confirmed, and crashes while loading stages on integrated AMD graphics were fixed afterwards. Version 2.1 is from December 24; GPL-2.0 license. 43 of its 54 commits list Claude as a co-author."
+requirements:
+  es: "Un volcado completo de tu propia copia de The Seven Deadly Sins: Knights of Britannia para PS4: la carpeta CUSA08054, con eboot.bin, sce_module, sce_sys y Media. Windows de 64 bits y una gráfica con Vulkan."
+  en: "A complete dump of your own copy of The Seven Deadly Sins: Knights of Britannia for PS4: the CUSA08054 folder, with eboot.bin, sce_module, sce_sys, and Media. 64-bit Windows and a Vulkan GPU."
+tags:
+  - x86
+  - action
+  - vulkan
+  - ai-assisted

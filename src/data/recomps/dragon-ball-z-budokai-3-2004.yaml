@@ -1,0 +1,22 @@
+name: "Dragon Ball Z: Budokai 3"
+games: [dragon-ball-z-budokai-3-2004]
+console: ps2
+status: playable
+repo: xxDFWxx/Budokai-3-Recomp
+author: "xxDFWxx"
+originalDeveloper: "Dimps"
+year: 2004
+toolchain: PS2Recomp
+desc:
+  es: "Port nativo no oficial de Dragon Ball Z: Budokai 3 (PS2) para Linux y Steam Deck hecho con PS2Recomp: el instalador comprueba tu imagen de disco, la extrae, genera el código del juego en C++ y lo compila en tu máquina (de 60 a 90 minutos en una Steam Deck), y el dibujo corre a cargo del renderizador de PCSX2 integrado en el port. Según el README, va a 60 fps en los combates en la Steam Deck, incluso en los escenarios más pesados, y se probaron Dragon Universe (el modo historia), Duelo, Torneo Mundial y Práctica, con los vídeos y su sonido, incluidos la introducción y el final. Ofrece pantalla panorámica de 16:10, 16:9 o automática (el HUD se estira y los vídeos siguen en 4:3) y escalado de resolución de 1x a 3x, ambos desactivados de serie, controles de la Steam Deck con los dos sticks y una entrada para añadirlo a Steam. Es una alfa: aún no se pueden reasignar botones, cargar Dragon Universe y guardar provocan bajones, y solo se ha probado en la Steam Deck; no hay versión para Windows. La alpha-1, una prerrelease del 23 de diciembre, es solo código. Licencia GPL-3.0. 6 de sus 11 commits llevan a Claude como coautor."
+  en: "An unofficial native port of Dragon Ball Z: Budokai 3 (PS2) for Linux and the Steam Deck built with PS2Recomp: the installer checks your disc image, extracts it, generates the game code in C++, and compiles it on your machine (60 to 90 minutes on a Steam Deck), and rendering is handled by PCSX2’s renderer built into the port. According to the README, fights run at 60 fps on the Steam Deck, even on the heaviest stages, and Dragon Universe (the story mode), Duel, World Tournament, and Practice have been tested, with the movies and their sound, including the opening and the ending. It offers 16:10, 16:9, or automatic widescreen (the HUD is stretched and movies stay 4:3) and 1x to 3x resolution scaling, both off by default, Steam Deck controls with both sticks, and an entry to add it to Steam. It’s an alpha: buttons can’t be remapped yet, loading Dragon Universe and saving cause slowdowns, and it has only been tested on the Steam Deck; there’s no Windows version. alpha-1, a pre-release from December 23, is source only. GPL-3.0 license. 6 of its 11 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de tu propio disco estadounidense Greatest Hits de Dragon Ball Z: Budokai 3 (SLUS-20998); el instalador rechaza la edición estadounidense original y la europea. Steam Deck, o un PC con Linux y CPU x86-64 con AVX2 (Ubuntu 24.04 instalado o en un contenedor), unos 15 GB libres y conexión a internet para bajar las herramientas, PS2Recomp y el renderizador de PCSX2."
+  en: "An image of your own US Greatest Hits disc of Dragon Ball Z: Budokai 3 (SLUS-20998); the installer refuses the original US release and the European one. A Steam Deck, or a Linux PC with an x86-64 AVX2 CPU (Ubuntu 24.04 installed or in a container), about 15 GB free, and an internet connection to download the build tools, PS2Recomp, and PCSX2’s renderer."
+tags:
+  - emotion-engine
+  - fighting
+  - dragon-ball
+  - widescreen
+  - steam-deck
+  - ai-assisted

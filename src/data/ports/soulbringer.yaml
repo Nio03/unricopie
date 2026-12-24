@@ -1,0 +1,20 @@
+name: "Soulbringer (OpenSoulbringer)"
+games: [soulbringer]
+category: fan-remake
+console: pc
+status: experimental
+repo: drLemis/OpenSoulbringer
+author: "drLemis"
+originalDeveloper: "Gremlin Interactive"
+year: 2000
+desc:
+  es: "OpenSoulbringer: reimplementación en sala limpia, escrita en Rust, del motor de Soulbringer (Gremlin Interactive, 2000), que carga sin cambios una instalación original del juego y busca reproducir fielmente su jugabilidad, sus datos y su aspecto. La 0.2.0, del 19 de diciembre, es la segunda versión de prueba jugable: se juega el comienzo (partida nueva, la introducción del ferri, el muelle, diálogos, combate, inventario, ficha del personaje, puertas y partidas guardadas), y los 267 comandos del guion original necesarios para el juego normal ya funcionan. Todavía no alcanza la paridad de imagen con el original, faltan el epílogo y los créditos y hay que pulir la magia, el comercio y el diario. Funciona en Windows x64 (Direct3D 12 o Vulkan, el único con sonido de momento), Linux x64 (Vulkan) y macOS universal (Metal), con un launcher para elegir la carpeta del juego; las películas Bink necesitan FFmpeg. Licencia MIT."
+  en: "OpenSoulbringer: a clean-room Rust reimplementation of the Soulbringer (Gremlin Interactive, 2000) engine, which loads an original installation of the game unchanged and aims to reproduce its gameplay, data, and visuals faithfully. Version 0.2.0, from December 19, is the second playable preview: the opening is playable (new game, the ferry intro, the pier, dialogue, combat, inventory, the character screen, doors, and saves), and all 267 original script commands needed for normal play are handled. It doesn’t yet reach visual parity with the original, the epilogue and credits are missing, and magic, trading, and the journal need polish. It runs on Windows x64 (Direct3D 12 or Vulkan, the only one with sound for now), Linux x64 (Vulkan), and universal macOS (Metal), with a launcher to pick the game folder; the Bink movies need FFmpeg. MIT license."
+requirements:
+  es: "Tu propia instalación de Soulbringer, sin cambios. Windows 10 u 11 x64, Linux x64 con glibc 2.31 o posterior y Vulkan, o macOS 12 o posterior; FFmpeg para las películas."
+  en: "Your own unmodified Soulbringer installation. Windows 10 or 11 x64, Linux x64 with glibc 2.31 or later and Vulkan, or macOS 12 or later; FFmpeg for the movies."
+tags:
+  - x86
+  - rpg
+  - clean-room
+  - reverse-engineering

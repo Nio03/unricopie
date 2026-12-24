@@ -1,0 +1,21 @@
+name: "Namco x Capcom"
+games: [namco-x-capcom]
+console: ps2
+status: playable
+repo: Sakamichisubs/namco-x-capcom-pc
+author: "Sakamichisubs"
+originalDeveloper: "Monolith Soft"
+year: 2005
+toolchain: ps2-native-recomp
+desc:
+  es: "Proyecto no oficial que convierte Namco x Capcom (PS2, 2005) en un programa nativo de Windows con ps2-native-recomp: el instalador toma tu imagen del disco, traduce el código del juego y lo compila en tu equipo con las herramientas portátiles que trae el paquete, sin instalar Python aparte. Admite la edición japonesa original (SLPS-25505) o la imagen ya traducida al inglés por los fans que reconoce el instalador, y puede aplicar a la ISO japonesa el parche PPF de la traducción al inglés de TransGen, que se consigue aparte. Ofrece 4:3 o panorámico 16:9 (con parches de la comunidad de PCSX2), un menú de opciones (F1), guardado, teclado y mando, un instalador en inglés y en español y compatibilidad con el paquete de texturas HD de behonArt, todavía en desarrollo, que también se consigue aparte y se activa con F3. En la beta privada se probaron los menús, las cinemáticas, el sonido, el guardado y las primeras misiones; el juego completo no se ha comprobado. La 0.7 beta es del 17 de diciembre."
+  en: "An unofficial project that turns Namco x Capcom (PS2, 2005) into a native Windows program with ps2-native-recomp: the installer takes your disc image, translates the game’s code, and compiles it on your PC with the portable tools that come in the package, with no separate Python install. It accepts the original Japanese release (SLPS-25505) or the fan-translated English image the installer recognizes, and can apply TransGen’s English translation PPF patch, obtained separately, to the Japanese ISO. It offers 4:3 or 16:9 widescreen (with PCSX2 community patches), an options menu (F1), saving, keyboard and controller, an installer in English and Spanish, and support for behonArt’s work-in-progress HD texture pack, also obtained separately and toggled with F3. The private beta tested the menus, cutscenes, audio, saves, and early missions; the full game hasn’t been checked. Version 0.7 beta is from December 17."
+requirements:
+  es: "Tu propia imagen ISO de Namco x Capcom para PS2: la edición japonesa (SLPS-25505) o la imagen traducida al inglés que reconoce el instalador. Windows x64 y conexión a internet en la primera instalación si hay que bajar dependencias. Opcionales: el parche PPF de TransGen y el paquete de texturas HD de behonArt."
+  en: "Your own ISO image of Namco x Capcom for PS2: the Japanese release (SLPS-25505) or the English-translated image the installer recognizes. Windows x64 and an internet connection on the first install if dependencies have to be downloaded. Optional: TransGen’s PPF patch and behonArt’s HD texture pack."
+tags:
+  - emotion-engine
+  - static-recomp
+  - rpg
+  - widescreen
+  - hd-assets

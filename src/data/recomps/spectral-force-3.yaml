@@ -1,0 +1,21 @@
+name: "Spectral Force 3 (SF3-Recomp)"
+games: [spectral-force-3]
+console: x360
+status: playable
+repo: freeze-man-1/sf3-recomp
+author: "freeze-man-1"
+originalDeveloper: "Idea Factory"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "SF3-Recomp es una recompilación estática de Spectral Force 3, el RPG de estrategia de Idea Factory para Xbox 360 (2008), como juego nativo de Windows y Linux, hecha con el SDK de ReXGlue: el código máquina del juego se traduce a C++ y se compila en tu PC desde tu disco, con el compilador que trae la release (unos 10 minutos). Dibuja con un renderizador Vulkan propio (el de ReXGlue que emula la GPU también está) hasta 3x de resolución interna (4K), con MSAA 4x en las batallas, filtrado anisótropo, sincronía vertical y límite de fps; la música y los vídeos del disco se decodifican en nativo. Tiene un lanzador y un menú en el juego con pestañas y controles reasignables para mando y teclado, los 40 logros del juego, copias de las partidas y una pestaña de mejoras para las batallas: atravesar aliados, mover con un clic o eligiendo la casilla, turnos enemigos acelerados, previsión del daño y alcance de amenaza del enemigo. La 0.1.5, del 23 de diciembre, pasa a código nativo reescrito el 82 % del código propio del juego, comparado en marcha con el original; algunas partes poco usadas, como las curas en batalla y el final, todavía no se han visto en una partida completa, y en las pruebas se colgó una vez al unirse Cassius al grupo. No trae código ni datos del juego. Sus 91 commits llevan a Claude como coautor."
+  en: "SF3-Recomp is a static recompilation of Spectral Force 3, Idea Factory’s strategy RPG for Xbox 360 (2008), as a native Windows and Linux game, made with the ReXGlue SDK: the game’s machine code is translated to C++ and compiled on your PC from your disc, with the compiler the release carries (about 10 minutes). It renders with its own Vulkan renderer (ReXGlue’s emulated GPU is there too) at up to 3x internal resolution (4K), with 4x MSAA in battles, anisotropic filtering, VSync, and a frame-rate target; the disc’s music and movies are decoded natively. It has a launcher and an in-game menu with tabs and rebindable controller and keyboard controls, the game’s 40 achievements, save backups, and a tab of battle improvements: walking through allies, moving with a click or by picking a tile, fast-forwarded enemy turns, a damage forecast, and the enemies’ threat range. Version 0.1.5, from December 23, moves 82% of the game’s own code to rewritten native code, compared with the original as it ran; some rarely used parts, such as healing in battle and the ending, haven’t been seen in a full game yet, and in testing it froze once when Cassius joined the party. It includes no game code or data. All 91 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Spectral Force 3 norteamericano para Xbox 360 (AT-2003, ID de título 415407D3), como imagen .iso o carpeta con los archivos del disco; también vale el disco de desarrollo. Windows 10 u 11 de 64 bits o Linux x86-64 con glibc 2.35 o posterior, un controlador con Vulkan 1.2, unos 2 GB de disco y hasta 2 GB de memoria por núcleo mientras se construye."
+  en: "Your own North American Spectral Force 3 for Xbox 360 (AT-2003, title ID 415407D3), as an .iso image or a folder with the disc’s files; the devkit disc works too. 64-bit Windows 10 or 11 or x86-64 Linux with glibc 2.35 or later, a Vulkan 1.2 driver, about 2 GB of disk space, and up to 2 GB of memory per core while building."
+tags:
+  - powerpc
+  - static-recomp
+  - rpg
+  - vulkan
+  - ai-assisted

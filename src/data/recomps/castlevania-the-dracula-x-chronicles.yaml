@@ -1,0 +1,23 @@
+name: "Castlevania: The Dracula X Chronicles (AljibaXC)"
+games: [castlevania-the-dracula-x-chronicles]
+console: psp
+status: playable
+repo: GreenStrangerJr/AljibaXC-Recomp
+author: "GreenStrangerJr"
+originalDeveloper: "Konami"
+year: 2007
+toolchain: PSPRecomp
+desc:
+  es: "AljibaXC es una recompilación estática de Castlevania: The Dracula X Chronicles (PSP, 2007) para Windows, Linux y Android: traduce a C++ el código del juego de PSP y lo compila para tu equipo, sin emulador, con un renderizador Vulkan propio. Se apoya en el recompilador PSPRecomp y el renderizador de Yakumo. Trae los tres juegos del disco: el remake, Rondo of Blood y Symphony of the Night. Ofrece 60 fps reales (los fotogramas de más son estados del juego, no imágenes mezcladas), hasta 8 veces la resolución con antialiasing y filtrado anisotrópico, los ajustes dentro de la pantalla OPTIONS del juego, voces en inglés o japonés para cada juego y, con la versión europea, el texto en inglés, francés, alemán, italiano o español. Acepta los packs de texturas HD hechos para PPSSPP, carga las partidas de una PSP real y corrige fallos del original en Rondo of Blood, como la música que se cortaba de golpe o el prólogo que se adelantaba a la música. La 1.03, del 23 de diciembre, añadió un truco que desbloquea los juegos originales y un Boss Rush experimental para dos jugadores en el mismo PC, solo con el disco europeo. Algunos enemigos y efectos todavía se mueven a 30 fps en el modo de 60, el rendimiento en Android se sigue ajustando y las versiones de EE. UU. y Corea están menos probadas que la europea. Sus descargas no traen datos del juego. El README declara que el motor de la recompilación se desarrolló sobre todo con agentes de IA."
+  en: "AljibaXC is a static recompilation of Castlevania: The Dracula X Chronicles (PSP, 2007) for Windows, Linux, and Android: it translates the game’s PSP code to C++ and builds it for your device, with no emulator and its own Vulkan renderer. It builds on the PSPRecomp recompiler and Yakumo’s renderer. It includes all three games on the disc: the remake, Rondo of Blood, and Symphony of the Night. It offers true 60 fps (the extra frames are real game states, not blended images), up to 8x resolution with anti-aliasing and anisotropic filtering, settings inside the game’s own OPTIONS screen, English or Japanese voices for each game and, with the European release, text in English, French, German, Italian, or Spanish. It takes HD texture packs made for PPSSPP, loads saves from a real PSP, and fixes bugs of the original in Rondo of Blood, such as music that cut out abruptly or a prologue that ran ahead of its music. Version 1.03, from December 23, added a cheat that unlocks the original games and an experimental two-player Boss Rush on one PC, with the European disc only. Some enemies and effects still move at 30 fps in 60 fps mode, Android performance is still being tuned, and the USA and Korean releases are less tested than the European one. Its downloads contain no game data. The README states that the recompilation’s backend was developed primarily with AI agents."
+requirements:
+  es: "Tu propia imagen de Castlevania: The Dracula X Chronicles, del UMD o de PSN: la europea (ULES00841, versión 1.03), la estadounidense (ULUS10277, 1.02) o la coreana (ULKS46155, 2.00, solo UMD); las demás se rechazan. Windows 10 u 11 de 64 bits, Linux x86-64 con glibc 2.31 o posterior (probado en la Steam Deck OLED) o Android 10 o posterior en ARM de 64 bits, siempre con Vulkan."
+  en: "Your own image of Castlevania: The Dracula X Chronicles, from the UMD or PSN: the European release (ULES00841, version 1.03), the US release (ULUS10277, 1.02), or the Korean release (ULKS46155, 2.00, UMD only); other versions are refused. 64-bit Windows 10 or 11, x86-64 Linux with glibc 2.31 or later (tested on the Steam Deck OLED), or Android 10 or later on 64-bit ARM, all with Vulkan."
+tags:
+  - mips
+  - static-recomp
+  - action
+  - 60fps+
+  - vulkan
+  - build-android
+  - ai-assisted

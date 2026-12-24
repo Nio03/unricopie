@@ -1,0 +1,22 @@
+name: "Need for Speed: High Stakes"
+games: [need-for-speed-high-stakes-pc]
+console: pc
+status: playable
+repo: Buyukcaglar/nfs4
+author: "Buyukcaglar"
+originalDeveloper: "EA Canada"
+year: 1999
+desc:
+  es: "Port nativo de la versión de PC de Need for Speed: High Stakes (1999; Road Challenge en Europa), con el Modern Patch v0.1.0 de la comunidad, para Windows, PlayStation 3 y PS Vita. El recompilador estático propio del proyecto traduce a C cada una de las unas 7300 funciones x86 del nfs4.exe del Modern Patch, con los accesos a memoria independientes del orden de bytes para que el mismo código corra en la PS3; un entorno propio sustituye las 224 funciones de Windows que usa el juego y unos módulos nativos reemplazan su controlador de gráficos y su DLL de sonido, sin emulador ni capa de compatibilidad. La carrera va a 1920×1080 en PS3, a 960×544 en PS Vita y a la resolución de la pantalla en Windows, con la vista ensanchada (Hor+) y el HUD en 4:3. Añade antialiasing, mipmaps y filtrado anisótropo, mandos con acelerador y freno analógicos y vibración, volantes con force feedback (en PS3, los Logitech por USB), el sonido 3D con EAX del juego en Windows, pantalla dividida y carreras en red local entre Windows, PS3 y PS Vita (la red IPX del juego, sobre UDP). La 1.0.1, del 22 de diciembre, arregla la velocidad del menú de pausa en Windows. El README dice que se hizo con ayuda de Claude, y sus 3 commits lo llevan como coautor."
+  en: "A native port of the PC version of Need for Speed: High Stakes (1999; Road Challenge in Europe), with the community Modern Patch v0.1.0, for Windows, PlayStation 3, and PS Vita. The project’s own static recompiler translates each of the roughly 7,300 x86 functions in the Modern Patch’s nfs4.exe to C, with every memory access byte-order neutral so the same code runs on the PS3; its own runtime stands in for the 224 Windows functions the game calls, and native modules replace its renderer driver and sound DLL, with no emulator or compatibility layer. Races run at 1920×1080 on PS3, 960×544 on PS Vita, and the screen’s own resolution on Windows, with the view widened (Hor+) and the HUD kept at 4:3. It adds anti-aliasing, mipmaps, and anisotropic filtering, controllers with analog gas and brake and rumble, force-feedback steering wheels (Logitech wheels on USB on PS3), the game’s EAX 3D sound on Windows, split screen, and LAN races between Windows, PS3, and PS Vita (the game’s IPX network, carried over UDP). Version 1.0.1, from December 22, fixes the pause menu speed on Windows. The README says it was made with Claude’s assistance, and its 3 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de PC de Need for Speed: High Stakes (las ediciones estadounidenses: la primera, la OEM y las reediciones de 2000 y 2002) o de Road Challenge europeo, o su imagen (CloneCD, .cue/.bin, .iso o un .7z), y el Modern Patch v0.1.0 de VEG, gratis en veg.by; import_disc.py (con Python 3 y 7-Zip) arma con ellos la carpeta del juego. Windows 10 o posterior de 64 bits con OpenGL 2.1, una PS3 con firmware que admita homebrew (CFW o HEN) o una PS Vita con HENkaku o Ensō."
+  en: "Your own PC disc of Need for Speed: High Stakes (the US releases: the first, the OEM, and the 2000 and 2002 re-releases) or of the European Road Challenge, or its image (CloneCD, .cue/.bin, .iso, or a .7z), and VEG’s free Modern Patch v0.1.0 from veg.by; import_disc.py (with Python 3 and 7-Zip) builds the game folder from them. 64-bit Windows 10 or later with OpenGL 2.1, a PS3 with homebrew-enabled firmware (CFW or HEN), or a PS Vita with HENkaku or Ensō."
+tags:
+  - x86
+  - static-recomp
+  - racing
+  - widescreen
+  - multiplayer
+  - build-vita
+  - ai-assisted

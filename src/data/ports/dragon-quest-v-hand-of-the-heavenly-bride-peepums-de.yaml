@@ -1,0 +1,23 @@
+name: "Dragon Quest V: Hand of the Heavenly Bride (peepums-de)"
+games: [dragon-quest-v-hand-of-the-heavenly-bride]
+category: decomp-port
+console: nds
+status: playable
+repo: peepums-de/dqv-recomp
+author: "peepums-de"
+originalDeveloper: "ArtePiazza"
+year: 2008
+desc:
+  es: "Dragon Quest V Recompiled juega la versión europea de Dragon Quest V para DS en Windows y Android, sin emulador. Todo el código ARM9 del juego está decompilado a C y C++ (1.161.708 de 1.161.720 bytes) y vuelve a dar la ROM comercial byte a byte con el compilador original; ese mismo código se compila otra vez para Windows y Android, con una capa pequeña que hace de hardware de la DS, y lee los gráficos, el sonido y el texto de tu volcado del cartucho al jugar. Parte de la decompilación de Dragon Quest IV, que usa el mismo motor. Está pensado primero para la AYN Thor, con dos pantallas como la DS, y añade una vista 3D panorámica de 16:9 con ventanas y texto en HD, minimapa, agua e iluminación en HD, una barra de turnos y un panel del grupo en combate, un visor del mapa del mundo, una lista de viajes, trucos opcionales, un asistente de primer arranque que importa partidas de otros dispositivos o emuladores, RetroAchievements (solo en modo casual) y actualizaciones automáticas. Son versiones de prueba tempranas: la 0.1.2, del 24 de diciembre, arregla un cuelgue que paraba la historia en Roundbeck. El README declara que la mayor parte del código, las herramientas y la documentación las escribió Claude, con Claude Code, bajo la dirección y revisión del autor."
+  en: "Dragon Quest V Recompiled plays the European DS release of Dragon Quest V on Windows and Android, with no emulator. All of the game’s ARM9 code is decompiled to C and C++ (1,161,708 of 1,161,720 bytes) and rebuilds the retail ROM byte for byte with the original compiler; that same code is compiled again for Windows and Android, with a small layer standing in for the DS hardware, and it reads the graphics, sound, and text from your cartridge dump at run time. It starts from the Dragon Quest IV decompilation, which runs on the same engine. It is built first for the AYN Thor, with two screens like the DS, and adds a 16:9 widescreen 3D view with HD windows and text, a minimap, HD water and lighting, a turn order bar and a party panel in battle, a world map viewer, a travel list, optional cheats, a first-start wizard that imports saves from other devices or emulators, RetroAchievements (casual mode only), and automatic updates. These are early tester builds: 0.1.2, from December 24, fixes a crash that stopped the story in Roundbeck. The README states that most of its code, tools, and documentation were written by Claude, through Claude Code, under the maintainer’s direction and review."
+requirements:
+  es: "Tu propio volcado de la versión europea de Dragon Quest V: Hand of the Heavenly Bride (código YV5P, .nds con SHA-1 2b9c82283776026d931075de8b87994cd0ee948e). Windows 10 u 11 de 64 bits con OpenGL 4.3, o Android 8.0 o posterior con soporte de apps de 32 bits, OpenGL ES 3.2 y un mando."
+  en: "Your own dump of the European Dragon Quest V: Hand of the Heavenly Bride (game code YV5P, .nds with SHA-1 2b9c82283776026d931075de8b87994cd0ee948e). 64-bit Windows 10 or 11 with OpenGL 4.3, or Android 8.0 or newer with 32-bit app support, OpenGL ES 3.2, and a controller."
+tags:
+  - arm9
+  - decomp
+  - matching
+  - rpg
+  - widescreen
+  - build-android
+  - ai-assisted

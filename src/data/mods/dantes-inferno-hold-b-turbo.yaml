@@ -1,0 +1,19 @@
+name: "Hold-B turbo (Dante's Inferno)"
+games: [dantes-inferno]
+kind: mod
+console: x360
+game:
+  es: "Hell's Gate, la recompilación de Dante's Inferno (Xbox 360) de florinp93"
+  en: "Hell’s Gate, florinp93’s Dante’s Inferno (Xbox 360) recompilation"
+base: recomps/dantes-inferno
+repo: Sildarul/dantes-inferno-mods
+author: "Sildarul"
+status: usable
+desc:
+  es: "Pequeño mod para Hell's Gate, el port de Dante's Inferno para PC: te deja mantener pulsado B en lugar de machacarlo en puertas, fuentes y cofres y al absolver a un enemigo; el resto del tiempo B funciona como siempre, y castigar a un enemigo y librarse de algunos agarres sigue pidiendo machacar. Se instala copiando un xinput1_4.dll y un turbo.ini junto al ejecutable del juego, y se apaga o se enciende durante la partida con BACK y el clic de la palanca derecha (una vibración, apagado; dos, encendido). Lee posiciones fijas de la memoria del juego, así que solo se ha probado con el disco estadounidense y con una compilación propia basada en la 0.8.8-beta; con otras versiones puede no hacer nada. La 1.0 es del 22 de diciembre y el zip trae el código fuente e instrucciones en inglés y francés. El repositorio no declara licencia. Su único commit lleva a Claude como coautor."
+  en: "A small mod for Hell’s Gate, the PC port of Dante’s Inferno: it lets you hold B instead of mashing it on doors, fountains, and chests and when you absolve an enemy; the rest of the time B works as usual, and punishing an enemy and escaping some grabs still need mashing. You install it by copying an xinput1_4.dll and a turbo.ini next to the game’s executable, and switch it off or on while playing with BACK and a right stick click (one vibration means off, two mean on). It reads fixed places in the game’s memory, so it has only been tested with the US disc and the author’s own build based on 0.8.8-beta; with other versions it may do nothing. 1.0 is from December 22, and the zip includes the source code and instructions in English and French. The repository declares no license. Its only commit lists Claude as a co-author."
+requirements:
+  es: "Hell's Gate con tu propio disco estadounidense de Dante's Inferno para Xbox 360, un mando XInput (tipo Xbox) y la opción «Use SDL controller backend» del lanzador desmarcada."
+  en: "Hell’s Gate with your own US Dante’s Inferno disc for Xbox 360, an XInput (Xbox-style) controller, and the launcher’s “Use SDL controller backend” option unticked."
+tags:
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Marc Ecko's Getting Up: Contents Under Pressure"
+games: [marc-eckos-getting-up]
+console: xbox
+status: playable
+repo: BuiiBuii1/GettingUp-Recomp
+author: "BuiiBuii1"
+originalDeveloper: "The Collective"
+year: 2006
+toolchain: XboxXBE-Recomp
+desc:
+  es: "Port no oficial para PC de la versión de la Xbox original de Marc Ecko’s Getting Up: Contents Under Pressure, por recompilación estática con Xbox XBE Recomp (el repositorio guarda una copia con arreglos para este juego): el launcher comprueba tu imagen de disco o tu carpeta, la coloca y compila el juego en tu equipo la primera vez, en unos minutos. Ofrece pantalla panorámica de verdad con la interfaz sin estirar, cualquier resolución con escala del 50 al 300 %, HDR, fotogramas hasta los de tu monitor con Direct3D 12, Direct3D 11 o Vulkan, campo de visión y distancia de cámara ajustables, mandos de Xbox, PlayStation y Switch con vibración y sus iconos, tus propias canciones en el iPod del juego (sin tocar sus archivos), copias de las partidas, opción de saltar los logos y estado en Discord. Hay versiones para Linux y Steam Deck con Wine o Proton, todavía en beta y sin probar en un equipo real. La 1.3.0 es del 22 de diciembre. El repositorio no indica licencia. Sus 17 commits llevan a Claude como coautor."
+  en: "An unofficial PC port of the original Xbox version of Marc Ecko’s Getting Up: Contents Under Pressure, by static recompilation with Xbox XBE Recomp (the repository keeps a copy with fixes for this game): the launcher checks your disc image or folder, puts it in place, and builds the game on your computer the first time, in a few minutes. It offers true widescreen with an unstretched HUD, any resolution with a 50–300% render scale, HDR, frame rates up to your monitor’s with Direct3D 12, Direct3D 11, or Vulkan, adjustable field of view and camera distance, Xbox, PlayStation, and Switch controllers with rumble and matching prompts, your own songs on the in-game iPod (without touching its files), save backups, an option to skip the startup logos, and Discord status. There are Linux and Steam Deck builds through Wine or Proton, still in beta and untested on real hardware. Version 1.3.0 is from December 22. The repository states no license. All 17 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Getting Up para la Xbox original, como imagen .iso o carpeta con los archivos extraídos; el launcher avisa si es otra versión. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 12, Direct3D 11 o Vulkan 1.3 y hasta unos 8 GB libres; en Linux o Steam Deck, Wine o Proton."
+  en: "Your own copy of Getting Up for the original Xbox, as an .iso image or a folder with the extracted files; the launcher warns you if it’s a different release. 64-bit Windows 10 or 11, a graphics card with Direct3D 12, Direct3D 11, or Vulkan 1.3, and up to about 8 GB free; on Linux or the Steam Deck, Wine or Proton."
+tags:
+  - x86
+  - action
+  - widescreen
+  - 60fps+
+  - ai-assisted

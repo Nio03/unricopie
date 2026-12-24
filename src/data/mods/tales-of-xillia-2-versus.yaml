@@ -1,0 +1,20 @@
+name: "Xillia 2 Versus (Tales of Xillia 2)"
+games: [tales-of-xillia-2]
+kind: mod
+console: ps3
+game:
+  es: "TOX2-recomp, la recompilación de Tales of Xillia 2 (PS3) de yuias"
+  en: "TOX2-recomp, yuias’s Tales of Xillia 2 (PS3) recompilation"
+repo: RaeveinFG/tox2-pvp-duel
+author: "RaeveinFG"
+status: beta
+desc:
+  es: "Lanzador y mod para Tales of Xillia 2 sobre TOX2-recomp, la recompilación de yuias: el lanzador vuelve a compilar el juego a partir de tu copia, con un parche al entorno de ejecución de la recomp, y lo deja en una carpeta aparte sin tocar la instalación normal. Añade un modo versus de dos jugadores con dos mandos: cualquier miembro del grupo contra otro, a dos o tres rondas ganadas, con una tecla (F3) que vuelve hostil al segundo jugador, congela a los enemigos y aparta al resto del grupo, un panel dentro del combate para las reglas (vida y daño igualados, PT infinitos, reglas de AC equilibradas o las del juego) y un menú (F2) para elegir luchadores, guardar sus equipos, subirles el nivel o darles todo el equipo. Desde la 1.2.0 tiene una pantalla de inicio para elegir entre el juego normal y el versus, lee ISO y puede montar el juego con el texto en inglés: toma el texto de tu copia estadounidense y lo mezcla en la japonesa en tu equipo (el 84 % de las frases, con las voces japonesas), y trae la traducción al inglés de las 76 líneas del DLC, que no existían en inglés, hecha por Raven para el proyecto. Para recompilar, descarga del proyecto RPCS3 las claves con las que descifra el ejecutable del juego y un módulo del firmware. No incluye partidas guardadas. El README dice que es un trabajo en curso; los combates van a 30 fps, como en el juego. La 1.4.0 es del 19 de diciembre. Licencia 0BSD. 9 de sus 10 commits llevan a Claude como coautor."
+  en: "A launcher and mod for Tales of Xillia 2 on TOX2-recomp, yuias’s recompilation: the launcher rebuilds the game from your copy, with a patch to the recomp’s runtime, into a separate folder without touching the normal install. It adds a two-player versus mode with two controllers: any party member against another, best of three or five rounds, with one key (F3) that turns player 2 hostile, freezes the enemies, and moves the rest of the party aside, an in-fight panel for the rules (even HP and damage, infinite TP, balanced AC rules or the game’s own), and a menu (F2) to pick fighters, save their builds, level them up, or hand out all the gear. Since 1.2.0 it has a start screen to choose between the normal game and versus, reads ISOs, and can build the game with English text: it takes the text from your US copy and merges it into the Japanese one on your PC (84% of the lines, with the Japanese voices), and it carries Raven’s English translation of the DLC’s 76 lines, which never existed in English, made for the project. To recompile, it downloads from the RPCS3 project the keys it uses to decrypt the game’s executable and one firmware module. It ships no saves. The README calls it a work in progress; battles run at 30 fps, as in the game. 1.4.0 is from December 19. 0BSD license. 9 of its 10 commits list Claude as a co-author."
+requirements:
+  es: "Una copia descifrada hecha por ti de tu disco japonés de Tales of Xillia 2 (BLJS10188), en carpeta o ISO; para el texto en inglés, también la de tu disco estadounidense (BLUS31397), y para el DLC en inglés, tu DLC ya descifrado. El archivo oficial de actualización del sistema de PS3 (PS3UPDAT.PUP, comprobado con la 4.93), descargado de la web de Sony. Windows y dos mandos."
+  en: "A decrypted copy you made of your own Japanese Tales of Xillia 2 disc (BLJS10188), as a folder or ISO; for English text, also one of your US disc (BLUS31397), and for English DLC, your already decrypted DLC. The official PS3 system software update file (PS3UPDAT.PUP, verified with 4.93), downloaded from Sony’s site. Windows and two controllers."
+tags:
+  - multiplayer
+  - rpg
+  - ai-assisted

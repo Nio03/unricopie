@@ -1,0 +1,22 @@
+name: "Pokémon Channel"
+games: [pokemon-channel]
+console: gamecube
+status: experimental
+repo: GameRecomp/PkmnChannelRecomp
+author: "GameRecomp"
+originalDeveloper: "Ambrella"
+year: 2003
+desc:
+  es: "Recompilación estática de la versión europea de Pokémon Channel (GameCube) como programa nativo para Windows, Linux (x86-64 y ARM64) y macOS, y también para Android, iOS, homebrew de Switch y el navegador: el código PowerPC del juego se traduce de antemano a código máquina con Cranelift, o a WebAssembly para el navegador, y corre sobre un sustituto del hardware de la consola escrito entero en Rust, con wgpu para la imagen y SDL3 para la ventana, los mandos y el sonido; un intérprete se ocupa de los pocos trozos que el sistema copia a otro sitio y de instrucciones raras. Desde su página web eliges tu sistema y tu imagen de disco y te construye el juego sin subir nada, o bajas solo el programa, que traduce el código la primera vez. Añade panorámico hasta 32:9 sin estirar, la resolución de la ventana o hasta ocho veces la original, el ratón o el dedo como la mano del juego, ajustes encima del juego, saltar vídeos, siempre 60 Hz y la hora del sistema. Según el README, se jugó en Linux por el título, la introducción, el primer día, guardar y cargar, y hasta el segundo día; nadie lo ha terminado y en los demás sistemas solo se construyó y se probó sin el juego. La 1.0.0 es del 21 de diciembre. Licencia MIT."
+  en: "A static recompilation of the European version of Pokémon Channel (GameCube) into a native program for Windows, Linux (x86-64 and ARM64), and macOS, as well as Android, iOS, Switch homebrew, and the browser: the game’s PowerPC code is translated ahead of time into machine code with Cranelift, or into WebAssembly for the browser, and runs on a replacement for the console’s hardware written entirely in Rust, with wgpu for the picture and SDL3 for the window, input, and sound; an interpreter handles the few pieces the system copies elsewhere and rare instructions. On its web page you pick your system and your disc image and it builds the game for you without uploading anything, or you download just the program, which translates the code the first time. It adds widescreen up to 32:9 without stretching, the window’s resolution or up to eight times the original, the mouse or a finger as the game’s hand, settings over the game, skippable videos, always 60 Hz, and the system clock. According to the README, it was played on Linux through the title, the opening, the first day, saving and loading, and into the second day; nobody has finished it, and on the other systems it was only built and tested without the game. Version 1.0.0 is from December 21. MIT license."
+requirements:
+  es: "Tu propia copia europea de Pokémon Channel para GameCube (GPAP01), como imagen .iso, .gcm o .gcz (las .rvz hay que pasarlas antes a ISO). Windows, Linux o macOS de 64 bits, Android, iOS, una Switch con homebrew o un navegador."
+  en: "Your own European copy of Pokémon Channel for GameCube (GPAP01), as an .iso, .gcm, or .gcz image (.rvz has to be converted to ISO first). 64-bit Windows, Linux, or macOS, Android, iOS, a Switch running homebrew, or a browser."
+tags:
+  - powerpc
+  - pokemon
+  - widescreen
+  - build-android
+  - build-ios
+  - build-switch
+  - build-web

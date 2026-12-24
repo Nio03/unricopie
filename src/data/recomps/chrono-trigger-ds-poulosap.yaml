@@ -1,0 +1,20 @@
+name: "Chrono Trigger (DS, Project Scars of Time)"
+games: [chrono-trigger]
+console: nds
+status: fully
+repo: poulosap/scars-of-time
+author: "poulosap"
+originalDeveloper: "Square Enix"
+year: 2008
+toolchain: "Project Scars of Time"
+desc:
+  es: "Project Scars of Time (antes Project Time Egg) es un constructor que convierte la versión de Nintendo DS de Chrono Trigger en un programa nativo de Windows a partir de tu ROM: recompila de forma estática el código de los dos procesadores de la DS (el ARM9 del juego y el ARM7 del sonido) a Rust, unas 670.000 instrucciones, y lo compila en tu equipo en unos 25 minutos; lo que no vio de antemano pasa a un intérprete, y una partida recompilada y otra interpretada con la misma entrada acaban en estados idénticos byte a byte. Es una edición conservada: el juego va exactamente como en una DS, sin saltarse fotogramas, y los ajustes solo cambian cómo se ve, se oye y se controla: las dos pantallas apiladas, lado a lado, una dentro de otra o separadas, ventana de 1x a 8x, escalado nítido o suave, los colores de las pantallas de DS, DS Lite, DSi o 3DS, teclado y ratón (el ratón hace de pantalla táctil) o mandos de Xbox, PlayStation 4 y 5 y Switch Pro, gestor de partidas guardadas e informes de fallos con una repetición exacta de la sesión. Según el README, Chrono Trigger DS se ha jugado y comprobado de principio a fin; el recompilador lee cualquier ROM de DS, pero otros juegos son experimentos. Las releases no traen ejecutables: el constructor se compila con Rust. La 1.0.1 es del 22 de diciembre. Licencia MIT o Apache-2.0, a tu elección. El README dice que se hizo con Claude, y sus 5 commits llevan a Claude como coautor."
+  en: "Project Scars of Time (formerly Project Time Egg) is a builder that turns the Nintendo DS version of Chrono Trigger into a native Windows program from your ROM: it statically recompiles the code of both DS processors (the ARM9 game code and the ARM7 sound processor) into Rust, about 670,000 instructions, and compiles it on your PC in about 25 minutes; anything it didn’t see ahead of time falls back to an interpreter, and a recompiled run and an interpreted run of the same input end in byte-identical states. It’s a preserved edition: the game plays exactly as on a DS, with no frames skipped, and settings only change how it’s shown, heard, and controlled: both screens stacked, side by side, picture-in-picture, or detached, window sizes from 1x to 8x, sharp or smooth scaling, DS, DS Lite, DSi, or 3DS screen colors, keyboard and mouse (the mouse is the touch screen) or Xbox, PlayStation 4 and 5, and Switch Pro controllers, a saves manager, and bug reports with an exact replay of the session. According to the README, Chrono Trigger DS has been played and checked from start to finish; the recompiler reads any DS ROM, but other games are experiments. The releases carry no executables: you build the builder with Rust. 1.0.1 is from December 22. MIT or Apache-2.0 license, at your option. The README says it was made with Claude, and all 5 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia ROM de Chrono Trigger para Nintendo DS (.nds), la versión estadounidense (inglés y francés); las de Japón y Europa no se han probado. Windows 10 (1607) o posterior con un dispositivo de sonido; para compilar, Rust y las herramientas de compilación de C++ de Visual Studio. Para jugar basta un procesador de doble núcleo de 2012."
+  en: "Your own Chrono Trigger ROM for the Nintendo DS (.nds), the US release (English and French); the Japanese and European ones are untested. Windows 10 (1607) or later with a sound device; to build, Rust and the Visual Studio C++ build tools. To play, a dual-core processor from 2012 is enough."
+tags:
+  - arm
+  - static-recomp
+  - rpg
+  - ai-assisted

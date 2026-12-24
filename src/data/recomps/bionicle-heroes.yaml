@@ -1,0 +1,23 @@
+name: "BIONICLE Heroes"
+games: [bionicle-heroes]
+console: gamecube
+status: playable
+repo: thebabyhippo303/Bionicle-heros-recomp
+homepage: https://nimbusrecomp.org
+author: "thebabyhippo303"
+originalDeveloper: "Traveller’s Tales"
+year: 2006
+toolchain: Nimbus Lifter
+desc:
+  es: "Recompilación estática de BIONICLE Heroes (GameCube, 2006), versión estadounidense, a un programa nativo para Linux, Windows y Android, hecha con el método TNRP del proyecto Nimbus: Nimbus Lifter traduce de antemano el código PowerPC del juego a C, un anfitrión propio con licencia GPL-3.0 pone la memoria, los registros del hardware, los mandos, la tarjeta de memoria, el disco y el sonido, y Eye of Providence dibuja con Vulkan, sin emulador. Cada versión es un único lanzador que lee el disco en ISO, GCM, NKit, RVZ, WIA, CISO o GCZ, o dentro de un ZIP, 7Z o RAR, y ofrece de 1x a 6x la resolución interna, partidas en la tarjeta de memoria, estados guardados (F5 y F7), paquetes de texturas HD que añades tú y una tabla de 132 sombreadores que se preparan antes de jugar. Según el proyecto es «casi del todo jugable», aunque nadie lo ha terminado; lo comprobado a fondo es el primer nivel, Piraka Bluff en Vezok’s Coastline, con sus primeros enemigos, el sonido y el guardado. 6 de sus 30 commits llevan a Claude como coautor."
+  en: "A static recompilation of BIONICLE Heroes (GameCube, 2006), US release, into a native program for Linux, Windows, and Android, made with the Nimbus project’s TNRP method: Nimbus Lifter translates the game’s PowerPC code to C ahead of time, a GPL-3.0 host of its own provides the memory, hardware registers, controllers, memory card, disc, and audio, and Eye of Providence renders with Vulkan, with no emulator. Each build is a single launcher that reads the disc as ISO, GCM, NKit, RVZ, WIA, CISO, or GCZ, or inside a ZIP, 7Z, or RAR, and offers 1x to 6x internal resolution, memory card saves, save states (F5 and F7), HD texture packs you add yourself, and a table of 132 shaders prepared before play. According to the project it is “mostly playable,” though nobody has finished it; what has been checked in depth is the first level, Piraka Bluff in Vezok’s Coastline, with its first enemies, the audio, and saving. 6 of its 30 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de BIONICLE Heroes para GameCube, versión estadounidense (GVHE4F): el lanzador comprueba el ID del juego y el SHA-256 de main.dol. Windows x64 o Linux x86-64 con una gráfica Vulkan, o Android arm64."
+  en: "Your own BIONICLE Heroes disc for GameCube, US release (GVHE4F): the launcher checks the game ID and the SHA-256 of main.dol. Windows x64 or Linux x86-64 with a Vulkan GPU, or Android arm64."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - vulkan
+  - build-android
+  - ai-assisted

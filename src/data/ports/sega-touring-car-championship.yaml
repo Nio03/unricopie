@@ -1,0 +1,22 @@
+name: "Sega Touring Car Championship (Supra)"
+games: [sega-touring-car-championship]
+category: decomp-port
+console: saturn
+status: fully
+repo: danisandoval/Supra
+author: "danisandoval"
+originalDeveloper: "Sega AM Annex"
+year: 1996
+desc:
+  es: "Supra es una versión nativa para Windows de Sega Touring Car Championship de Saturn: el programa SH-2 del juego se decompiló con Ghidra y se portó a mano, función por función, a C++ nuevo, y cada modo y cada pantalla se comparó, fotograma a fotograma y memoria a memoria, con el juego original en un emulador. Según la 1.0.0 (21 de diciembre) está el juego entero: el campeonato en sus versiones de Saturn y de recreativa, contrarreloj, carreras a dos jugadores, el ajuste del coche, récords, opciones, el modo de demostración, las repeticiones, las partidas guardadas y los extras desbloqueables. No emula ningún chip de la consola ni necesita BIOS: lee los modelos, las texturas, los circuitos y el sonido de tu imagen de disco mientras juegas, la música sale de sus pistas de audio y el controlador de sonido está reimplementado. Ofrece la imagen original idéntica a 4:3, una versión en alta definición con Direct3D 12 (hasta 8 veces la resolución de la Saturn, pantalla panorámica con Hor+, más distancia de dibujo, los coches siempre con todo su detalle y sombras nítidas), un modo CRT propio y la lógica del juego a 60 Hz de verdad, sin interpolar. Es portable y tiene licencia GPL-3.0. Es del mismo autor que Stratos (Sega Rally Championship) y Kamata (Ridge Racer V), de los que toma el motor. El README declara que se hizo con agentes de programación de IA (Claude de Anthropic) bajo comprobaciones automáticas."
+  en: "Supra is a native Windows version of Sega Touring Car Championship for the Saturn: the game’s SH-2 program was decompiled with Ghidra and hand-ported, function by function, to new C++, and every mode and screen was compared, frame by frame and by memory, against the original game running in an emulator. According to 1.0.0 (December 21) the whole game is there: the championship in its Saturn and arcade versions, time attack, two-player races, car setup, records, options, the attract mode, replays, saves, and the unlockable extras. It emulates no console chip and needs no BIOS: it reads the models, textures, courses, and sound from your disc image while you play, the music comes from its audio tracks, and the sound driver is reimplemented. It offers the original picture, identical at 4:3, an HD version with Direct3D 12 (up to 8x the Saturn’s resolution, Hor+ widescreen, a longer draw distance, cars always at full detail, and crisp shadows), its own CRT mode, and the game logic at a true 60 Hz, not interpolated. It’s portable and licensed under GPL-3.0. It’s by the same author as Stratos (Sega Rally Championship) and Kamata (Ridge Racer V), whose engine it reuses. The README states that it was built with AI coding agents (Anthropic’s Claude) under automated checks."
+requirements:
+  es: "Una imagen .chd de tu propio disco estadounidense de Sega Touring Car Championship para Saturn; no se admiten otras regiones. Windows 10 u 11 de 64 bits y una tarjeta gráfica con Direct3D 12 y Shader Model 6.5."
+  en: "A .chd image of your own US Sega Touring Car Championship disc for the Saturn; other regions aren’t supported. 64-bit Windows 10 or 11 and a graphics card with Direct3D 12 and Shader Model 6.5."
+tags:
+  - sh-2
+  - decomp
+  - racing
+  - widescreen
+  - 60fps+
+  - ai-assisted

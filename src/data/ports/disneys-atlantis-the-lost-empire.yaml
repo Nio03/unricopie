@@ -1,0 +1,23 @@
+name: "Disney's Atlantis: The Lost Empire (Atlantis: ReSurfaced)"
+games: [disneys-atlantis-the-lost-empire]
+category: decomp-port
+console: ps1
+status: playable
+repo: BTTFForever/atlantis-resurfaced
+author: "BTTFForever"
+originalDeveloper: "Eurocom"
+year: 2001
+desc:
+  es: "Atlantis: ReSurfaced es un port nativo para Windows de Disney’s Atlantis: The Lost Empire de PlayStation (Eurocom, 2001): el código del propio juego reescrito en C++, con renderizador Vulkan, sonido y controles propios. Empezó sobre psxrecomp, con el que el juego corrió mientras sus funciones se reescribían una a una y se comparaban paso a paso con el original; hoy no queda código de psxrecomp y todas las funciones del juego son C++ nativo. Admite las versiones estadounidense y europea. Según el README corren los 14 niveles de ambas, pero aún no se ha jugado de principio a fin y solo se ha probado en un PC. Dibuja la escena a la resolución de tu pantalla con geometría estable, búfer de profundidad, antialiasing y movimiento fluido a cualquier tasa de refresco sin cambiar la velocidad del juego, con panorámico (16:9, 16:10, 21:9) o formatos altos que muestran más; acepta cualquier mando por SDL3 o teclado con asignaciones por tipo de acción, con vibración y la barra de luz y los gatillos del DualSense; reproduce música, efectos, voces y vídeos con su propio código, carga mucho más rápido y trae extras con los trucos, todos los niveles, arte conceptual, modelos y lo que se quedó en el disco. Las partidas son imágenes de tarjeta de memoria normales. Copia el juego desde tu disco o lo juega directamente de él. La v0.2.0 es del 23 de diciembre; licencia GPL 3.0. El README dice que el código y los documentos los escribió Claude bajo la dirección del autor, y 30 de sus 32 commits lo llevan como coautor."
+  en: "Atlantis: ReSurfaced is a native Windows port of the PlayStation’s Disney’s Atlantis: The Lost Empire (Eurocom, 2001): the game’s own code rewritten in C++, with its own Vulkan renderer, sound, and controls. It started from psxrecomp, on which the game ran while its functions were rewritten one by one and compared step by step with the original; no psxrecomp code is left and all of the game’s functions are native C++. It supports both the US and European releases. According to the README all 14 levels of both run, but it hasn’t been played from start to end yet and has only run on one PC. It draws the scene at your screen’s resolution with steady geometry, a depth buffer, anti-aliasing, and smooth motion at any refresh rate without changing the game’s speed, with widescreen (16:9, 16:10, 21:9) or tall shapes that show more; it takes any controller through SDL3 or the keyboard, with bindings per kind of action, rumble, and the DualSense’s light bar and triggers; it plays music, effects, speech, and movies with its own code, loads much faster, and has extras with the cheats, every level, concept art, models, and what the developers left on the disc. Saves are ordinary memory card images. It copies the game from your disc or plays straight from it. Version 0.2.0 is from December 23; GPL 3.0 license. The README says the code and documents were written by Claude under the author’s direction, and 30 of its 32 commits list it as a co-author."
+requirements:
+  es: "Tu propia copia de Disney’s Atlantis: The Lost Empire para PlayStation, versión estadounidense (SCUS-94636) o europea (SCES-03533): el disco en una unidad de CD o DVD o una imagen .chd, .cue/.bin, .img o .iso (a una .iso le falta parte de las voces y del sonido de los vídeos). Windows 10 u 11 de 64 bits y una tarjeta gráfica con Vulkan 1.3."
+  en: "Your own copy of Disney’s Atlantis: The Lost Empire for PlayStation, US (SCUS-94636) or European (SCES-03533) release: the disc in a CD or DVD drive, or a .chd, .cue/.bin, .img, or .iso image (an .iso lacks part of the speech and film sound). 64-bit Windows 10 or 11 and a graphics card with Vulkan 1.3."
+tags:
+  - mips
+  - action
+  - vulkan
+  - widescreen
+  - 60fps+
+  - reverse-engineering
+  - ai-assisted

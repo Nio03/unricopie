@@ -1,0 +1,22 @@
+name: "Hellboy: The Science of Evil (B.P.R.D. Edition)"
+games: [hellboy-the-science-of-evil]
+console: x360
+status: playable
+repo: linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition
+author: "linkssy2"
+originalDeveloper: "Krome Studios"
+year: 2008
+toolchain: Xbox360XEXRecomp
+desc:
+  es: "B.P.R.D. Edition es un port nativo no oficial para Windows y Linux de Hellboy: The Science of Evil (Xbox 360), hecho por recompilación estática con Xbox360XEXRecomp de TGP482: su lanzador comprueba tu disco y compila el juego en tu equipo en unos minutos, y las descargas no traen datos jugables. Se juega con ratón y teclado, con puntería directa (la ayuda de apuntado viene apagada) y acciones reasignables, o con mando. Las opciones del juego cambian la resolución, la escala de renderizado, el límite de fotogramas, la sincronía vertical, el filtrado, el antialiasing, las sombras y el campo de visión, con pantallas de hasta 32:9 (los menús, la interfaz y los vídeos conservan su forma), y el sonido en mono, estéreo, 5.1 o 7.1. El lanzador también instala los capítulos prototipo Disposable Army y Out of Gas si tienes sus paquetes, y busca y aplica actualizaciones. Con RexLiveless (F10) hay 31 logros y un cooperativo en línea entre dos PC, probado solo con dos clientes locales y sin chat de voz. En Windows dibuja con Direct3D 12, Direct3D 11 o Vulkan, y en Linux con Vulkan 1.3. La 0.1.1 es del 24 de diciembre. El repositorio no declara licencia. Sus créditos dicen que OpenAI Codex ayudó con el desarrollo, las pruebas y la documentación."
+  en: "B.P.R.D. Edition is an unofficial native Windows and Linux port of Hellboy: The Science of Evil (Xbox 360), made by static recompilation with TGP482’s Xbox360XEXRecomp: its launcher checks your disc and builds the game on your PC in a few minutes, and the downloads contain no playable game data. It plays with mouse and keyboard, with direct aiming (aim assist is off by default) and rebindable actions, or with a controller. The in-game options set resolution, render scale, frame cap, VSync, filtering, anti-aliasing, shadows, and field of view, with displays up to 32:9 (menus, HUD, and movies keep their shape), and mono, stereo, 5.1, or 7.1 sound. The launcher also installs the prototype chapters Disposable Army and Out of Gas if you have their packages, and finds and applies updates. With RexLiveless (F10) there are 31 achievements and online co-op between two PCs, tested only with two local clients and without voice chat. On Windows it renders with Direct3D 12, Direct3D 11, or Vulkan, and on Linux with Vulkan 1.3. 0.1.1 is from December 24. The repository declares no license. Its credits say that OpenAI Codex assisted with development, testing, and documentation."
+requirements:
+  es: "Tu propio disco de Hellboy: The Science of Evil para Xbox 360, la versión de Estados Unidos y Europa (ID de medio 67B56283), como ISO o extraído; no hace falta actualización ni contenido descargable. Windows x64 con .NET Framework 4.8, o Linux x86-64 con Vulkan 1.3 y Python 3.10 o posterior."
+  en: "Your own Hellboy: The Science of Evil disc for Xbox 360, the USA/Europe release (media ID 67B56283), as an ISO or extracted; no title update or DLC is needed. x64 Windows with .NET Framework 4.8, or x86-64 Linux with Vulkan 1.3 and Python 3.10 or later."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - widescreen
+  - multiplayer
+  - ai-assisted

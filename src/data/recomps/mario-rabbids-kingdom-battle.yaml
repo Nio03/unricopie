@@ -1,0 +1,18 @@
+name: "Mario + Rabbids Kingdom Battle (XRabbids)"
+games: [mario-rabbids-kingdom-battle]
+console: switch
+status: playable
+repo: MobiusRJ/XRabbids
+author: "MobiusRJ"
+originalDeveloper: "Ubisoft"
+year: 2017
+desc:
+  es: "XRabbids es una recompilación no oficial de Mario + Rabbids Kingdom Battle (Switch, 2017) a un programa nativo de Windows x86-64 con Vulkan, construida sobre TotK Recomp, y pensada para la versión 1.9.589692 del juego. Su instalador acepta el juego base y la actualización en NSP o XCI con tus claves, o las carpetas ExeFS y RomFS ya extraídas, además de cuatro DLC opcionales, y conserva partidas, ajustes, mods y traducciones al actualizar o reparar. Ofrece el modo original de 30 fps y uno experimental de 60 fps con el parche de 60 fps que ya existía, y botones de Nintendo, Xbox o PlayStation en pantalla, que el instalador genera en tu equipo a partir de tus archivos del juego. La 0.2.0, del 21 de diciembre, mejoró el rendimiento y redujo los tirones en las zonas que se volvieron a probar, aunque todavía hay bajones ocasionales. Problema conocido: al volver al menú principal después de Versus o de Donkey Kong Adventure, la cámara del título puede quedar mal encuadrada. Las descargas no traen datos del juego, claves ni partidas."
+  en: "XRabbids is an unofficial recompilation of Mario + Rabbids Kingdom Battle (Switch, 2017) into a native Windows x86-64 program with Vulkan, built on TotK Recomp and aimed at version 1.9.589692 of the game. Its setup takes the base game and the update as NSP or XCI with your keys, or the already extracted ExeFS and RomFS folders, plus four optional DLCs, and it keeps saves, settings, mods, and translations when updating or repairing. It offers the original 30 fps mode and an experimental 60 fps mode that uses the existing 60 fps patch, and Nintendo, Xbox, or PlayStation button prompts, which the setup generates on your PC from your game files. Version 0.2.0, from December 21, improved performance and reduced stuttering in the areas that were retested, though occasional frame drops remain. Known issue: going back to the main menu after Versus or Donkey Kong Adventure can leave the title camera wrongly framed. The downloads include no game data, keys, or saves."
+requirements:
+  es: "Tu propia copia de Mario + Rabbids Kingdom Battle para Switch: el juego base y la actualización a la versión 1.9.589692 (NSP o XCI con tus claves, o las carpetas ExeFS y RomFS extraídas); los DLC son opcionales. Windows x86-64 con AVX2 y FMA, y una tarjeta gráfica con Vulkan 1.3."
+  en: "Your own copy of Mario + Rabbids Kingdom Battle for Switch: the base game and the update to version 1.9.589692 (NSP or XCI with your keys, or the extracted ExeFS and RomFS folders); the DLCs are optional. x86-64 Windows with AVX2 and FMA, and a Vulkan 1.3 graphics card."
+tags:
+  - arm64
+  - 60fps+
+  - vulkan

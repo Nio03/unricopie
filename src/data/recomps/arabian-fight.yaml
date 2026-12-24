@@ -1,0 +1,20 @@
+name: "Arabian Fight"
+games: [arabian-fight]
+console: arcade
+status: fully
+repo: LUCKYnWILD/Arabian-Fight-Static-Recompilation
+author: "LUCKYnWILD"
+originalDeveloper: "Sega AM2"
+year: 1992
+desc:
+  es: "Recompilación estática para Windows de Arabian Fight, el beat ’em up de Sega para la placa System 32. El código NEC V60 del juego se sigue desde su dirección de inicio (más las direcciones vistas en una partida en MAME y las que el juego echa en falta mientras juegas), cada instrucción se convierte en un trozo de C y un pequeño modelo de la placa (vídeo, entradas, interrupciones y temporizadores) lo ejecuta; el programa de sonido del Z80 se interpreta y mueve modelos de los dos chips YM3438 y del RF5C68. El juego se construye en tu equipo a partir de tu ROM, y la primera vez puede cerrarse y volver a abrirse sola mientras encuentra código nuevo. Se ha jugado de la primera fase hasta «The End» con un jugador, con música, efectos y voces. Ofrece pantalla completa, opciones de imagen con líneas de barrido, controles reasignables y hasta cuatro mandos, y desde la 0.2.1, del 20 de diciembre, un modo panorámico 16:9 experimental (F11). Los tiempos son aproximados, el chip de protección está simulado, el modo de cuatro jugadores y los cuatro personajes apenas se han probado y no hay estados guardados. Se apoya en el port de SegaSonic the Hedgehog de cheviman, para la misma placa. Licencia BSD-3-Clause."
+  en: "A static recompilation for Windows of Arabian Fight, Sega’s beat ’em up for the System 32 board. The game’s NEC V60 code is followed from its start address (plus the addresses seen in a MAME run and any the game finds missing while you play), each instruction becomes a piece of C, and a small model of the board (video, inputs, interrupts, and timers) runs it; the Z80 sound program is interpreted and drives models of the two YM3438 chips and the RF5C68. The game is built on your PC from your ROM, and the first time it may close and reopen by itself while it finds new code. It has been played from the first stage to “The End” with one player, with music, effects, and voices. It offers fullscreen, picture options with scanlines, remappable controls, and up to four controllers, and since 0.2.1, from December 20, an experimental 16:9 widescreen mode (F11). Timing is approximate, the protection chip is faked, four-player mode and all four characters have had little testing, and there are no save states. It builds on cheviman’s SegaSonic the Hedgehog port for the same board. BSD-3-Clause license."
+requirements:
+  es: "Tu propio archivo de MAME arabfgt.zip (la versión mundial es la probada), que se comprueba con las sumas de MAME. Windows 10 u 11, Python 3 y Visual Studio con «Desarrollo para el escritorio con C++»; SDL2 se baja solo. MAME es opcional, para grabar una vez dónde está el código del juego."
+  en: "Your own MAME file arabfgt.zip (the World version is the one tested), checked against MAME’s checksums. Windows 10 or 11, Python 3, and Visual Studio with “Desktop development with C++”; SDL2 downloads by itself. MAME is optional, to record once where the game’s code is."
+tags:
+  - v60
+  - static-recomp
+  - action
+  - multiplayer
+  - widescreen

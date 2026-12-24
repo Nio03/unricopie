@@ -1,0 +1,22 @@
+name: "Emergency Call Ambulance (Siren603)"
+games: [emergency-call-ambulance]
+console: arcade
+status: playable
+repo: robotdevl1/Siren603
+author: "robotdevl1"
+originalDeveloper: "Sega"
+year: 1999
+desc:
+  es: "Siren603 recompila en tu equipo el programa PowerPC de Emergency Call Ambulance, la recreativa de 1999 para la placa Model 3 de Sega, a código nativo para Linux, Windows y Android, y lo ejecuta dentro de un modelo de la placa escrito desde cero (core603, compartido con Cab603 y Reel603, del mismo autor); lo compilado se guarda para los siguientes arranques. La imagen sale de un renderizador Vulkan nuevo, no de una copia del chip Real3D, con cualquier resolución y proporción de 4:3 a 32:9 (el marcador se va a los bordes), la escala del 3D aparte, MSAA, iluminación por píxel, bloom, oclusión ambiental y HDR opcionales, sombras en vivo de los coches o las de la recreativa, y un aspecto de CRT con líneas de barrido. La placa de sonido funciona como en la recreativa, con un control propio para las sirenas, y acepta mandos, teclado y volantes con fuerza en el volante calculada por el propio juego y caja de cuatro marchas. El menú arma el logotipo, las letras y la imagen del título a partir de tus ROM. Según el autor, el juego entero (cuatro casos) se ha recorrido por guion y comparado con Supermodel, pero lo han probado pocas personas: la versión de Windows solo se ha probado con Wine, la fuerza en un volante real no se ha sentido, y la de Android, experimental, solo ha hecho el primer caso por guion en un Pixel 3. La 0.1.0 es del 23 de diciembre; licencia MIT. Sus 37 commits llevan a Claude como coautor."
+  en: "Siren603 recompiles the PowerPC program of Emergency Call Ambulance, the 1999 arcade game for Sega’s Model 3 board, into native code on your machine for Linux, Windows, and Android, and runs it inside a model of the board written from scratch (core603, shared with Cab603 and Reel603 by the same author); what was compiled is kept for later starts. The picture comes from a new Vulkan renderer, not a copy of the Real3D chip, at any resolution and shape from 4:3 to 32:9 (the HUD moves to the edges), with a separate 3D scale, MSAA, per-pixel lighting, optional bloom, ambient occlusion, and HDR, live car shadows or the arcade’s own, and a CRT look with scanlines. The sound board runs as it does in the arcade, with a slider of its own for the sirens, and it takes pads, keyboard, and wheels, with force feedback worked out by the game itself and a 4-speed gate. The menu builds the logo, lettering, and title picture from your ROMs. According to the author, the whole game (four cases) has been driven through by script and compared with Supermodel, but few people have tried it yet: the Windows build has only been tested under Wine, the force feedback hasn’t been felt on a real wheel, and the experimental Android build has only had its first case driven by script on a Pixel 3. Version 0.1.0 is from December 23; MIT license. All 37 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio eca.zip, el juego de MAME Emergency Call Ambulance (Export). Linux x64 con glibc 2.38 o posterior, o Windows 10 u 11 de 64 bits, con un controlador Vulkan 1.1; o, de forma experimental, Android 12 o posterior en ARM64 con Vulkan 1.1 y un mando."
+  en: "Your own eca.zip, MAME’s Emergency Call Ambulance (Export) set. Linux x64 with glibc 2.38 or newer, or 64-bit Windows 10 or 11, with a Vulkan 1.1 driver; or, experimentally, Android 12 or later on ARM64 with Vulkan 1.1 and a game pad."
+tags:
+  - powerpc
+  - static-recomp
+  - racing
+  - widescreen
+  - vulkan
+  - build-android
+  - ai-assisted

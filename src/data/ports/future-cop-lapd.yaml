@@ -1,0 +1,19 @@
+name: "Future Cop: L.A.P.D. (re-futurecop)"
+games: [future-cop-lapd]
+category: fan-remake
+console: pc
+status: experimental
+repo: maluramichael/re-futurecop
+author: "maluramichael"
+originalDeveloper: "EA Redwood Shores"
+year: 1998
+desc:
+  es: "re-futurecop es un motor hecho desde cero en C++ para la versión de PC de Future Cop: L.A.P.D. (1998), que lee los archivos de tu copia del juego; el repositorio no contiene código original, archivos del juego ni imágenes de disco. Se pueden ganar las cuatro primeras misiones de Crime War (Griffith Park, Zuma Beach, La Brea Tar Pits y Venice Beach), con sus mensajes de radio, enemigos y jefes, y el modo Precinct Assault contra Sky Captain en los cinco mapas, con diez niveles por mapa. El arranque es como el del original, con vídeos, mapa de la ciudad, dificultad, elección de arma y sesiones informativas; el X1-Alpha camina, salta, se agacha y se transforma en aerodeslizador; están las quince armas, las tres secretas incluidas, los secretos y los trucos de la versión de PC. Además trae radar, mapa, guardado, controles modernos o los originales, cualquier tamaño de ventana, pantalla completa sin bordes, mando (poco probado), un lanzador y un instalador por usuario. Faltan las otras seis misiones, la música, algunos sonidos, el juego a dos y en red, y algunos disparos y efectos se dibujan aún como formas simples. Hay compilación para macOS para desarrollo. La 0.3.0 es del 23 de diciembre; licencia Apache 2.0."
+  en: "re-futurecop is a from-scratch C++ engine for the PC version of Future Cop: L.A.P.D. (1998) that reads the files of your copy of the game; the repository holds no original code, game files, or disc images. The first four Crime War missions (Griffith Park, Zuma Beach, La Brea Tar Pits, and Venice Beach) can be won, with their radio messages, enemies, and bosses, and so can Precinct Assault against Sky Captain on the five maps, with ten levels per map. It starts like the original, with films, the city map, difficulty, weapon choice, and briefings; the X1-Alpha walks, jumps, ducks, and transforms into the hover; all fifteen weapons are there, the three secret ones included, along with the secrets and the PC version’s cheats. It also has the radar, map, saving, modern or original controls, any window size, borderless fullscreen, gamepad (little tested), a launcher, and a per-user setup. The other six missions, the music, some sounds, two-player and network play are missing, and some shots and effects are still drawn as plain shapes. There’s a macOS build for development. Version 0.3.0 is from December 23; Apache 2.0 license."
+requirements:
+  es: "Tu propio CD de Future Cop: L.A.P.D. para PC, o una instalación con FCopLAPD\\missions y FCopLAPD.exe (los vídeos salen de la carpeta Video del CD). Windows XP SP3 o posterior con Direct3D 9."
+  en: "Your own Future Cop: L.A.P.D. CD for PC, or an install with FCopLAPD\\missions and FCopLAPD.exe (the films come from the CD’s Video folder). Windows XP SP3 or later with Direct3D 9."
+tags:
+  - x86
+  - shooter
+  - action

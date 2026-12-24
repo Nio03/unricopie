@@ -1,0 +1,22 @@
+name: "God of War (almost-drowned-rat)"
+games: [god-of-war]
+console: ps2
+status: playable
+repo: almost-drowned-rat/God-of-War-Recompiled
+author: "almost-drowned-rat"
+originalDeveloper: "Santa Monica Studio"
+year: 2005
+toolchain: ps2-port-engine
+desc:
+  es: "God of War Recompiled es una recompilación estática de God of War (PS2, versión europea SCES-53133) a código nativo de PC: en el primer arranque, unos 10 minutos, traduce a C++ el programa de tu disco, también las unidades vectoriales y el procesador de sonido, y lo compila en tu equipo, sin emular la CPU. Usa Option-P, el fork del autor de ps2-port-engine, el mismo de sus recomps de God of War II y Zone of the Enders. Dibuja con Vulkan e incluye un menú RECOMP OPTIONS dentro de las opciones del juego, con su mismo estilo: más resolución, pantalla de 16:9, 16:10, 21:9 o 32:9 ensanchada sin estirar (los menús y el HUD conservan el 4:3), FXAA o SMAA, filtro anisotrópico, escalado con AMD FSR 1, el juego PAL a 60 Hz o su lógica a 120 por segundo, y mejoras que se activan una a una, como los controles de God of War II, saltar escenas, mejores sombras o pulsar en lugar de machacar en los QTE. Admite mando con vibración y teclado con controles configurables, y genera un informe tras un cuelgue. La v0.4.0, del 21 de diciembre, es una beta abierta: el juego se puede jugar, pero cabe esperar errores. Hay versiones para Windows y Linux. El README declara ayuda de IA (Claude Code)."
+  en: "God of War Recompiled is a static recompilation of God of War (PS2, European version SCES-53133) into native PC code: on first start, in about 10 minutes, it translates your disc’s program to C++, including the vector units and the sound processor, and compiles it on your PC, with no CPU emulation. It uses Option-P, the author’s fork of ps2-port-engine, the same one behind their God of War II and Zone of the Enders recomps. It renders with Vulkan and adds a RECOMP OPTIONS menu inside the game’s own options, drawn in its style: higher resolutions, 16:9, 16:10, 21:9, or 32:9 widescreen widened rather than stretched (the menus and HUD keep their 4:3 shape), FXAA or SMAA, anisotropic filtering, AMD FSR 1 upscaling, the PAL game at 60 Hz or its logic at 120 per second, and enhancements toggled one by one, such as God of War II controls, skippable cutscenes, better shadows, or single presses instead of button mashing in QTEs. It supports a controller with rumble and a keyboard with button mapping, and creates a report after a crash. v0.4.0, from December 21, is an open beta: the game is playable, but bugs are expected. There are builds for Windows and Linux. The README discloses AI assistance (Claude Code)."
+requirements:
+  es: "Una imagen ISO o CHD de tu propio disco europeo de God of War (SCES-53133). Un procesador con AVX2, una GPU con Vulkan 1.3 y unos 8 GB de espacio (16 GB libres durante el primer arranque)."
+  en: "An ISO or CHD image of your own European God of War disc (SCES-53133). A CPU with AVX2, a Vulkan 1.3 GPU, and about 8 GB of space (16 GB free during the first start)."
+tags:
+  - emotion-engine
+  - action
+  - widescreen
+  - 60fps+
+  - vulkan
+  - ai-assisted

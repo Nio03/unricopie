@@ -1,0 +1,14 @@
+name: "Flatlift"
+kind: recompiler
+consoles:
+  - pc
+repo: mitigd/flatlift
+author: "mitigd"
+status: experimental
+desc:
+  es: "Recompilador estático que convierte juegos de Windows de 32 bits en ejecutables nativos x86_64 para Windows y Linux, sin emulador, sin prefijo de Wine y sin instalador. Carga el ejecutable del juego y las DLL de Wine que usa en un mismo espacio de direcciones de 32 bits, descubre las funciones y emite C11 portable; las instrucciones que no entiende se convierten en trampas visibles, nunca en conjeturas. Su atajo es compilar como DLL de Windows corrientes las de Wine por encima del límite de NT (kernel32, advapi32, winmm, dsound, dinput y otras) y recompilarlas junto al juego, de modo que el entorno propio solo tiene que aportar ntdll, gráficos, entrada y sonido (user32, gdi32, DirectDraw, Direct3D 8 y 9 sobre SDL3, Vulkan y DXVK); así el juego llega a sus menús antes, y cada port sustituye después subsistemas enteros por código nativo mediante reemplazos de funciones. Monta imágenes de disco CUE/BIN o ISO como D:, tiene un menú de mejoras dentro del juego y un lanzador con la marca de cada juego que baja herramientas fijadas, compila el port y lo abre. Su primer port es Fable (1996, Telstar), en mitigd/fable-1996-recomp. La 0.1.0 del entorno es del 22 de diciembre; licencia MIT, con Wine bajo LGPL y DXVK bajo zlib."
+  en: "A static recompiler that turns 32-bit Windows games into native x86_64 executables for Windows and Linux, with no emulator, Wine prefix, or installer. It loads the game’s executable and the Wine DLLs it uses into one 32-bit address space, discovers functions, and emits portable C11; instructions it doesn’t handle become loud traps, never guesses. Its shortcut is building Wine’s DLLs above the NT boundary (kernel32, advapi32, winmm, dsound, dinput, and others) as ordinary Windows DLLs and recompiling them together with the game, so its own runtime only has to provide ntdll, graphics, input, and audio (user32, gdi32, DirectDraw, and Direct3D 8 and 9 on SDL3, Vulkan, and DXVK); that way a game reaches its menus sooner, and each port then replaces whole subsystems with native code through function overrides. It mounts CUE/BIN or ISO disc images as D:, has an in-game enhancement menu, and a game-branded launcher that downloads pinned build tools, builds the port, and runs it. Its first port is Fable (1996, Telstar), in mitigd/fable-1996-recomp. Runtime version 0.1.0 is from December 22; MIT license, with Wine under the LGPL and DXVK under zlib."
+tags:
+  - x86
+  - static-recomp
+  - vulkan

@@ -1,0 +1,23 @@
+name: "Super Naruto: Clash of Ninja 4 (Rōnin IV)"
+games: [super-naruto-clash-of-ninja-4]
+category: decomp-port
+console: gamecube
+status: playable
+repo: reikoayanami/Ronin-IV
+author: "reikoayanami"
+originalDeveloper: "Eighting"
+desc:
+  es: "Rōnin IV (antes SCON4-PC) es un port nativo no oficial para PC de Naruto: Gekitō Ninja Taisen! 4 (GameCube) con Super Clash of Ninja 4 (SCON4) 2.1.0, el mod de la comunidad, construido a partir de una decompilación en C, no de un emulador. La decompilación reconstruye byte a byte los main.dol del juego original y de SCON4, y el port lee los archivos del juego de tu ISO al arrancar. Según sus notas se juega el juego entero a 60 fps con sonido, música y tarjeta de memoria, en 4:3 o 16:9, con mandos, un menú propio (F10) y un visor de entrenamiento con cajas de golpe, historial de entradas y datos de fotogramas. Tiene juego en red local por retardo entre Windows, Linux y la Steam Deck, con las partidas de tu red listadas solas; el rollback es la siguiente fase, así que todavía no sirve para jugar por internet. Se comprobó con 75 escenarios grabados que dan exactamente el mismo estado de juego, fotograma a fotograma, que el original. Hay una compilación para PS Vita, aparcada porque no llega a 60 fps. No está afiliado al equipo de SCON4, y pide que los fallos se le comuniquen al port, no a ese equipo. La v0.1.0 es del 17 de diciembre. Licencia GPL-3.0 o posterior."
+  en: "Rōnin IV (formerly SCON4-PC) is an unofficial native PC port of Naruto: Gekitō Ninja Taisen! 4 (GameCube) running Super Clash of Ninja 4 (SCON4) 2.1.0, the community mod, built from a decompilation in C, not an emulator. The decompilation rebuilds the main.dol of both the original game and SCON4 byte for byte, and the port reads the game files from your ISO at startup. According to its notes the whole game plays at 60 fps with sound, music, and the memory card, in 4:3 or 16:9, with controllers, its own menu (F10), and a training viewer with hitboxes, input history, and frame data. It has delay-based LAN play between Windows, Linux, and the Steam Deck, with games on your network listed automatically; rollback is the next phase, so it isn’t meant for internet play yet. It was checked with 75 recorded scenarios that produce exactly the same game state, frame by frame, as the original. A PS Vita build exists but is parked because it doesn’t reach 60 fps. It isn’t affiliated with the SCON4 team, and asks that problems be reported to the port, not to that team. v0.1.0 is from December 17. GPL-3.0-or-later license."
+requirements:
+  es: "Tu propio disco japonés de Naruto: Gekitō Ninja Taisen! 4 (G4NJDA) con el parche oficial de SCON4 2.1.0 aplicado (la ISO parcheada tiene el identificador SG4JDA). Windows 10 u 11 de 64 bits (con el Visual C++ Redistributable), Linux x86-64 o Steam Deck, y una tarjeta gráfica con Vulkan."
+  en: "Your own Japanese Naruto: Gekitō Ninja Taisen! 4 disc (G4NJDA) patched with the official SCON4 2.1.0 patch (the patched ISO has the disc ID SG4JDA). 64-bit Windows 10 or 11 (with the Visual C++ Redistributable), x86-64 Linux, or the Steam Deck, and a GPU with Vulkan."
+tags:
+  - decomp
+  - matching
+  - powerpc
+  - fighting
+  - multiplayer
+  - netplay
+  - widescreen
+  - vulkan

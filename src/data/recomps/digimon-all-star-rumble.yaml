@@ -1,0 +1,20 @@
+name: "Digimon All-Star Rumble"
+games: [digimon-all-star-rumble]
+console: ps3
+status: playable
+repo: abdellahberrada28-source/digimon-asr-pc-port
+author: "abdellahberrada28-source"
+originalDeveloper: "Prope"
+year: 2014
+toolchain: ps3recomp
+desc:
+  es: "Port nativo para Windows de la versión estadounidense de PS3 de Digimon All-Star Rumble, por recompilación estática con una versión modificada de ps3recomp: el código PowerPC del juego se traduce de antemano a C++ y se compila como un programa normal de Windows, sin emulador. Dibuja con Direct3D 12 hasta 1440p, con FXAA y enfoque, y el sonido CRI del juego se ejecuta de forma nativa. Admite hasta cuatro jugadores con mandos de Xbox, PlayStation y Switch Pro o con teclado, con controles reasignables e iconos de botones a juego, y juego en línea: creas una sala y pasas el código a tus amigos (con UPnP y STUN, o en red local); para unirte a una sala no te hace falta el juego. El launcher tiene ajustes gráficos, controles, cuatro ranuras de partida con nombre y una partida al 100 % incluida. La descarga trae el juego ya recompilado. La 1.0 es del 19 de diciembre. El repositorio no indica licencia."
+  en: "A native Windows port of the US PS3 version of Digimon All-Star Rumble, by static recompilation with a modified ps3recomp: the game’s PowerPC code is translated ahead of time into C++ and compiled into a normal Windows program, with no emulator. It renders with Direct3D 12 at up to 1440p, with FXAA and sharpening, and the game’s CRI audio runs natively. It supports up to four players on Xbox, PlayStation, and Switch Pro controllers or keyboard, with remappable controls and matching button icons, and online play: you host a room and send your friends the code (with UPnP and STUN, or over LAN); you don’t need the game to join a room. The launcher has graphics settings, controls, four named save slots, and a bundled 100% save. The download ships the game already recompiled. Version 1.0 is from December 19. The repository states no license."
+requirements:
+  es: "Tu propia copia estadounidense de Digimon All-Star Rumble para PS3 (BLUS31441, versión 1.00, sin actualizaciones): la carpeta PS3_GAME del disco y su EBOOT.BIN descifrado a EBOOT.elf con RPCS3. Windows de 64 bits."
+  en: "Your own US copy of Digimon All-Star Rumble for PS3 (BLUS31441, version 1.00, no updates): the disc’s PS3_GAME folder and its EBOOT.BIN decrypted to EBOOT.elf with RPCS3. 64-bit Windows."
+tags:
+  - powerpc
+  - fighting
+  - multiplayer
+  - online

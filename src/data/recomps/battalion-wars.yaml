@@ -1,0 +1,23 @@
+name: "Battalion Wars"
+games: [battalion-wars]
+console: gamecube
+status: playable
+repo: thebabyhippo303/Batallion-Wars-recomp
+homepage: https://nimbusrecomp.org
+author: "thebabyhippo303"
+originalDeveloper: "Kuju Entertainment"
+year: 2005
+toolchain: Nimbus Lifter
+desc:
+  es: "Recompilación estática de Battalion Wars (GameCube, 2005), versión estadounidense, a un programa nativo para Linux, Windows y Android, hecha con el método TNRP del proyecto Nimbus: Nimbus Lifter traduce de antemano el código PowerPC del juego a C, un anfitrión propio con licencia GPL-3.0 (Kami-No-Shinden) pone la memoria, los registros del hardware, los mandos, la tarjeta de memoria, el disco y la mezcla de sonido, y Eye of Providence dibuja con Vulkan, sin emulador ni intérprete. Cada versión es un único lanzador que lee el disco en ISO, GCM, NKit, RVZ, WIA, CISO o GCZ, o dentro de un ZIP, 7Z o RAR, y ofrece una resolución interna de 1x a 6x, sincronía vertical, partidas en la tarjeta de memoria, estados guardados (F5 y F7), paquetes de texturas HD y una tabla de 102 sombreadores que se preparan antes de jugar. Según el proyecto es «casi del todo jugable», aunque nadie lo ha terminado todavía; da de 60 a 90 FPS en 4K con una gráfica integrada Intel Arc y de 35 a 45 en 1080p en una Retroid Pocket 5. 4 de sus 31 commits llevan a Claude como coautor."
+  en: "A static recompilation of Battalion Wars (GameCube, 2005), US release, into a native program for Linux, Windows, and Android, made with the Nimbus project’s TNRP method: Nimbus Lifter translates the game’s PowerPC code to C ahead of time, a GPL-3.0 host of its own (Kami-No-Shinden) provides the memory, hardware registers, controllers, memory card, disc, and audio mixing, and Eye of Providence renders with Vulkan, with no emulator or interpreter. Each build is a single launcher that reads the disc as ISO, GCM, NKit, RVZ, WIA, CISO, or GCZ, or inside a ZIP, 7Z, or RAR, and offers 1x to 6x internal resolution, vertical sync, memory card saves, save states (F5 and F7), HD texture packs, and a table of 102 shaders prepared before play. According to the project it is “mostly playable,” though nobody has finished it yet; it runs at 60 to 90 FPS in 4K on integrated Intel Arc graphics and at 35 to 45 in 1080p on a Retroid Pocket 5. 4 of its 31 commits list Claude as a co-author."
+requirements:
+  es: "Tu propio disco de Battalion Wars para GameCube, versión estadounidense (G8WE01): el lanzador comprueba el ID del juego y el SHA-256 de main.dol. Windows x64 o Linux x86-64 (también procesadores anteriores a AVX2) con una gráfica Vulkan, o Android arm64."
+  en: "Your own Battalion Wars disc for GameCube, US release (G8WE01): the launcher checks the game ID and the SHA-256 of main.dol. Windows x64 or Linux x86-64 (pre-AVX2 processors included) with a Vulkan GPU, or Android arm64."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - vulkan
+  - build-android
+  - ai-assisted
