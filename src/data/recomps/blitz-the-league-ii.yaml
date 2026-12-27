@@ -1,0 +1,22 @@
+name: "Blitz: The League II"
+games: [blitz-the-league-ii]
+console: x360
+status: playable
+repo: nacholuver1/Blitz-TheLeague-II-Recomp
+author: "nacholuver1"
+originalDeveloper: "Midway"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "Port nativo no oficial para Windows y Linux de Blitz: The League II (Xbox 360, 2008), hecho por recompilación estática con ReXGlue: el código PowerPC del juego se traduce a C++ de antemano y se compila en un programa x64 normal, sin emulador, y dibuja con Vulkan (Direct3D 12 también funciona, pero mucho más lento). Es el compañero de la recompilación del primer Blitz: The League, del mismo autor, de la que hereda casi todo. El repositorio no trae datos del juego ni el C++ generado; la versión publicada lleva el código del juego ya traducido y compilado, y la primera vez comprueba tu imagen de disco y la desempaqueta junto al programa (unos 6,7 GB). Va a 60 fps a resolución 2x (1440p) con FXAA y filtrado de texturas; 3x y 4x quedan para la línea de órdenes, porque el juego va a cámara lenta por debajo de 60 fps. Lleva un lanzador y un menú dentro del juego (F1) con AMD FSR 1 o CAS al escalar a tu pantalla, vista ultrapanorámica de 21:9 o 32:9, saltar el vídeo de inicio, una opción que muestra como desbloqueados todos los extras sin tocar tu partida, un modo de espera que usa menos CPU, copias automáticas de las partidas, capturas con F12 e informes de errores; se actualiza solo desde GitHub. En Windows, y desactivado por defecto, tiene juego en red local, también por VPN (Radmin VPN, ZeroTier), a través de los menús de Xbox LIVE del propio juego, con código del fork de isothetwink; solo se ha probado con dos copias en un mismo PC. La versión para Linux solo se ha probado en WSL2, con renderizado por software. La 1.3.0 es del 20 de diciembre. Licencia MIT. El README declara que el código, los scripts, la depuración y la documentación los escribió Claude (con Claude Code), dirigido y probado por nacholuver1, y sus 48 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows and Linux port of Blitz: The League II (Xbox 360, 2008), made by static recompilation with ReXGlue: the game’s PowerPC code is translated to C++ ahead of time and compiled into a normal x64 program, with no emulator, and it renders with Vulkan (Direct3D 12 also works, but much slower). It’s the companion to the same author’s recompilation of the first Blitz: The League, from which it inherits almost everything. The repository holds no game data or generated C++; the published release ships the game’s code already translated and compiled, and on first run it checks your disc image and unpacks it next to the program (about 6.7 GB). It runs at 60 FPS at 2x resolution (1440p) with FXAA and texture filtering; 3x and 4x are left to the command line, because the game runs in slow motion below 60 FPS. It has a launcher and an in-game menu (F1) with AMD FSR 1 or CAS when scaling to your screen, 21:9 or 32:9 ultrawide view, intro video skipping, an option that shows every extra as unlocked without touching your save, a wait mode that uses less CPU, automatic save backups, F12 screenshots, and bug reports; it updates itself from GitHub. On Windows, and off by default, it has local network play, also over a VPN (Radmin VPN, ZeroTier), through the game’s own Xbox LIVE menus, with code from isothetwink’s fork; it has only been tested with two copies on one PC. The Linux build has only been tested under WSL2, with software rendering. Version 1.3.0 is from December 20. MIT license. The README states that the code, build scripts, debugging, and documentation were written by Claude (via Claude Code), directed and play-tested by nacholuver1, and all 48 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio disco de Blitz: The League II para Xbox 360 (la edición de Estados Unidos y Europa, id de título 4D5707E8; solo vale ese ejecutable exacto), y unos 7 GB libres para los archivos del juego. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Vulkan, o Linux x86-64 con glibc 2.38, libstdc++ de GCC 13 y Vulkan."
+  en: "An .iso image of your own Blitz: The League II disc for Xbox 360 (the US and European release, title ID 4D5707E8; only that exact executable works), and about 7 GB free for the game files. 64-bit Windows 10 or 11 with a Vulkan graphics card, or x86-64 Linux with glibc 2.38, GCC 13’s libstdc++, and Vulkan."
+tags:
+  - powerpc
+  - sports
+  - widescreen
+  - multiplayer
+  - cheats
+  - ai-assisted

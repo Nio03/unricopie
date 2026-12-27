@@ -1,0 +1,20 @@
+name: "Hotel Dusk: Room 215"
+games: [hotel-dusk-room-215]
+console: nds
+status: playable
+repo: ygtefemir/hotel_dusk-recomp
+author: "ygtefemir"
+originalDeveloper: "Cing"
+year: 2007
+desc:
+  es: "Port nativo no oficial para Windows y Android de Hotel Dusk: Room 215 (Cing, 2007, Nintendo DS). Es una recompilación estática: el código ARM9 del juego se traduce a C y se compila para tu equipo, y un entorno de ejecución escrito en Rust hace lo que hacía la consola. La descarga no trae código ni archivos del juego: la primera vez que arrancas, el programa traduce tu ROM y la compila con TinyCC. Las dos pantallas son las páginas de un libro, como en la consola, y el lápiz se maneja con el ratón, el teclado o el mando, con teclas que puedes cambiar y pantalla completa; los puzles que piden dos dedos, cerrar la consola o soplar al micrófono tienen sus propias teclas. Las escenas 3D se dibujan al tamaño de la ventana, y a los personajes y demás dibujos los redibuja para pantallas grandes una pequeña red neuronal de Anime4K. Añade avance rápido de hasta tres veces, un historial con las últimas 300 frases, una copia de la partida antes de cada guardado (guarda las 20 últimas), parches .bps o .ips, como una traducción, que no tocan tu ROM, los cinco idiomas de la versión europea y un botón para saltarte un puzle si te atascas. Linux y la Steam Deck no se han probado, y los controles no se han probado todavía con un mando real; la versión de Android, sin la red neuronal, se ha probado en una tableta y en unos pocos teléfonos. La 0.1.10 es del 27 de diciembre. El repositorio no tiene licencia."
+  en: "An unofficial native Windows and Android port of Hotel Dusk: Room 215 (Cing, 2007, Nintendo DS). It is a static recompilation: the game’s ARM9 code is translated to C and compiled for your device, and a runtime written in Rust does what the console did. The download carries no game code or files: on first start, the program translates your ROM and compiles it with TinyCC. The two screens are the pages of a book, as on the console, and the stylus is handled with the mouse, the keyboard, or a gamepad, with rebindable keys and full screen; the puzzles that need two fingers, a closed lid, or blowing into the microphone have their own keys. The 3D scenes are drawn at the size of the window, and the characters and other drawings are redrawn for large screens by a small Anime4K neural network. It adds fast forward of up to three times, a log of the last 300 lines of dialogue, a copy of your save before each save (the last 20 are kept), .bps or .ips patches, such as a translation, that leave your ROM untouched, the European release’s five languages, and a button to skip a puzzle if you’re stuck. Linux and the Steam Deck haven’t been tried, and the controls haven’t been tested with a real gamepad yet; the Android version, without the neural network, has been tried on one tablet and a few phones. Version 0.1.10 is from December 27. The repository has no license."
+requirements:
+  es: "Tu propia ROM europea de Hotel Dusk: Room 215 (código de juego AWIP), como .nds o .zip; otras versiones no funcionan. Windows 10 u 11 de 64 bits, o Android 8 o posterior con un procesador ARM de 64 bits y gráficos con Vulkan."
+  en: "Your own European Hotel Dusk: Room 215 ROM (game code AWIP), as an .nds or .zip file; other releases don’t work. 64-bit Windows 10 or 11, or Android 8 or later with a 64-bit ARM processor and Vulkan graphics."
+tags:
+  - arm9
+  - static-recomp
+  - adventure
+  - rust
+  - build-android

@@ -1,0 +1,24 @@
+name: "JoJo's Bizarre Adventure: Eyes of Heaven (Heaven's Requiem)"
+games: [jojos-bizarre-adventure-eyes-of-heaven]
+category: native-layer
+console: ps4
+status: playable
+repo: screambl00dyg0re/eoh-pc-releases
+author: "screambl00dyg0re"
+originalDeveloper: "CyberConnect2"
+year: 2015
+desc:
+  es: "Heaven's Requiem es un port nativo no oficial para Windows de la versión de PS4 de JoJo's Bizarre Adventure: Eyes of Heaven (CyberConnect2, 2015): como la PS4 usa el mismo tipo de procesador que un PC, el código del propio juego corre directamente, y solo se sustituyen el software de sistema y los gráficos de la consola, sin emulador. Se basa en SpartanPort, el port de God of War III, que a su vez sale de los ports nativos de Bloodborne, y dibuja con Vulkan a partir del núcleo de vídeo de shadPS4. Va a 60 fps con los tiempos del juego corregidos para que combates, cronómetro, voces y escenas mantengan su ritmo (o a los 30 originales), de 720p a 4K, con NVIDIA DLSS, AMD FSR 4 y FSR 3.1, SMAA o FXAA, y tiene un modo para equipos modestos. Añade juego en línea con rollback, individual o por parejas y hasta cuatro jugadores, con amigos, invitaciones y un servidor de relevo para los routers que no conectan directamente; un modo de práctica; teclado y ratón, con una tecla por habilidad; un menú propio dentro del juego (F1) en diez idiomas; un modo foto; mods en .cpk desde una carpeta aparte, sin tocar tu copia; trucos; y la opción de añadirlo a Steam. También corrige los cortes de las voces y dos cuelgues al arrancar. El lanzador comprueba tu carpeta del juego y se actualiza solo. Es una beta: el modo historia, la batalla libre, el juego en línea y los menús se pueden jugar, pero solo se ha probado en unos pocos equipos, casi todos con NVIDIA. El lanzador trae el logotipo del juego, su imagen promocional y una imagen hecha con el modo foto. La v0.1.0-beta.7 es del 25 de diciembre. Licencia GPL-2.0 o posterior, y cada versión adjunta su código. El README declara que usa un agente de IA como ayuda, y 14 de sus 25 commits llevan a Claude como coautor."
+  en: "Heaven’s Requiem is an unofficial native Windows port of the PS4 version of JoJo’s Bizarre Adventure: Eyes of Heaven (CyberConnect2, 2015): since the PS4 uses the same kind of processor as a PC, the game’s own code runs directly, and only the console’s system software and graphics are replaced, with no emulator. It builds on SpartanPort, the God of War III port, which in turn comes from the native Bloodborne ports, and renders with Vulkan through shadPS4’s video core. It runs at 60 FPS with the game’s timing fixed so fights, the match timer, voice lines, and cutscenes keep their pace (or at the original 30), from 720p up to 4K, with NVIDIA DLSS, AMD FSR 4 and FSR 3.1, SMAA, or FXAA, and has a mode for low-end PCs. It adds rollback online play, in Singles or Doubles with up to four players, with friends, invites, and a relay server for routers that can’t connect directly; a practice mode; keyboard and mouse, with one key per skill; its own in-game menu (F1) in ten languages; a Photo Mode; .cpk mods from a separate folder, without touching your copy; cheats; and an option to add it to Steam. It also fixes the voice lines that cut out and two start-up freezes. The launcher checks your game folder and updates itself. It is a beta: Story Mode, Free Battle, online play, and the menus are playable, but it has only been tested on a few PCs, mostly with NVIDIA cards. The launcher includes the game’s logo, its promotional picture, and one picture taken in Photo Mode. Version 0.1.0-beta.7 is from December 25. GPL-2.0-or-later license, and each release has its source code attached. The README states that an AI agent assists with the work, and 14 of its 25 commits list Claude as a co-author."
+requirements:
+  es: "Un volcado de tu propia copia europea de Eyes of Heaven para PS4 (CUSA04909, versión 01.00, sin actualizaciones), como carpeta extraída con eboot.bin, data, sce_sys y sce_module; un .pkg, la versión japonesa o la estadounidense no sirven. Windows 10 (1903 o posterior) u 11 de 64 bits, una tarjeta gráfica con Vulkan 1.3 (como mínimo razonable, una NVIDIA GTX 900, AMD RX 400 o Intel Arc), un procesador con AVX y un mando, o teclado y ratón."
+  en: "A dump of your own European copy of Eyes of Heaven for PS4 (CUSA04909, version 01.00, no update), as an extracted folder with eboot.bin, data, sce_sys, and sce_module; a .pkg, the Japanese release, or the US release won’t work. 64-bit Windows 10 (1903 or later) or 11, a graphics card with Vulkan 1.3 (an NVIDIA GTX 900, AMD RX 400, Intel Arc, or newer as a sensible minimum), a processor with AVX, and a controller or a keyboard and mouse."
+tags:
+  - x86
+  - fighting
+  - vulkan
+  - "60fps+"
+  - online
+  - mods
+  - cheats
+  - ai-assisted

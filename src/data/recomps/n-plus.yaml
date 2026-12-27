@@ -1,0 +1,20 @@
+name: "N+ (N(#)+ Overclocked)"
+games: [n-plus]
+console: x360
+status: playable
+repo: HawKDesigns/n-Overclocked
+author: "HawKDesigns"
+originalDeveloper: "Slick Entertainment"
+year: 2008
+toolchain: ReXGlue
+desc:
+  es: "N(#)+ Overclocked es una recompilación estática de N+ (Slick Entertainment, 2008), el juego de Xbox Live Arcade para Xbox 360, a un programa nativo de Windows, hecha con ReXGlue SDK: el código PowerPC del juego (default.xex v0.0.1.4) se traduce a C++ y se compila en tu equipo, sin emulador. Su lanzador baja el código de su versión, comprueba su SHA-256, ofrece instalar las Build Tools de C++ de Microsoft con Clang si faltan y compila el juego a partir de tu paquete (la primera vez tarda de 20 a 60 minutos; después solo recompila lo que cambia); también instala los paquetes de niveles opcionales, que aparecen como N+ LEVELPACK 1 a 3. Tiene dos renderizadores: uno nativo, con Plume (Direct3D 12 o Vulkan), que convierte los efectos del propio juego en sombreadores al compilar y dibuja a la resolución de salida con MSAA, suavizado de bordes, nitidez, filtrado anisótropo y HDR, todavía en puesta a punto, aunque ya dibuja el menú principal y las partidas; y el de Xenos de ReXGlue, que ya corre el juego entero. Con el nativo añade páginas de ajustes de gráficos, pantalla y controles con el estilo del juego, una página de logros con avisos al desbloquearlos, la opción de salir a Windows, una pantalla de título nueva, 30 combinaciones de colores para los niveles, 41 estelas para el ninja, 20 estilos de muerte, 25 aspectos y 17 disfraces temáticos nuevos, fantasmas de tus intentos fallidos en la repetición y un modo para grabar tráileres; con los dos renderizadores, la partida se guarda en cuanto el juego guarda, en vez de cada cinco minutos. La v1.0 es del 23 de diciembre. Licencia MIT."
+  en: "N(#)+ Overclocked is a static recompilation of N+ (Slick Entertainment, 2008), the Xbox Live Arcade game for Xbox 360, into a native Windows program, made with the ReXGlue SDK: the game’s PowerPC code (default.xex v0.0.1.4) is translated to C++ and compiled on your PC, with no emulator. Its launcher downloads the source of its release, checks its SHA-256, offers to install Microsoft’s C++ Build Tools with Clang if they’re missing, and compiles the game from your package (the first build takes 20 to 60 minutes; later ones only rebuild what changed); it also installs the optional level packs, which show up as N+ LEVELPACK 1 to 3. It has two renderers: a native one, with Plume (Direct3D 12 or Vulkan), which converts the game’s own effects into shaders at build time and draws at the output resolution with MSAA, edge smoothing, sharpening, anisotropic filtering, and HDR, still being brought up, though it already draws the main menu and gameplay; and ReXGlue’s Xenos renderer, which already runs the whole game. With the native one it adds graphics, display, and control settings pages in the game’s style, an achievements page with unlock pop-ups, an Exit to Windows option, a new title screen, 30 level color schemes, 41 ninja trails, 20 death styles, 25 new appearances and 17 themed skins, ghosts of your failed attempts in the replay, and a trailer recording mode; with either renderer, progress is saved as soon as the game saves, instead of every five minutes. Version 1.0 is from December 23. MIT license."
+requirements:
+  es: "Tu propia copia de N+ de Xbox Live Arcade (id de título 5841085C), como ZIP con el paquete STFS de 5841085C\\000D0000; opcional: los ZIP de los paquetes de niveles (tipo 00000002). Windows 11, con las Build Tools de C++ de Microsoft y Clang 20 o posterior (el lanzador ofrece instalarlas; ocupan unos cuantos GB)."
+  en: "Your own copy of N+ from Xbox Live Arcade (title ID 5841085C), as a ZIP with the STFS package from 5841085C\\000D0000; optional: the level pack ZIPs (type 00000002). Windows 11, with Microsoft’s C++ Build Tools and Clang 20 or later (the launcher offers to install them; they take a few GB)."
+tags:
+  - powerpc
+  - static-recomp
+  - platformer
+  - vulkan

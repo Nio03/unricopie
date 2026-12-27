@@ -1,0 +1,25 @@
+name: "Kingdom Under Fire: Circle of Doom"
+games: [kingdom-under-fire-circle-of-doom]
+console: x360
+status: playable
+repo: randomize6711/KUF-Circle-of-Doom-Recomp
+author: "randomize6711"
+originalDeveloper: "Blueside"
+year: 2007
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática no oficial de Kingdom Under Fire: Circle of Doom (Xbox 360, 2007), hecha con ReXGlue: el ejecutable PowerPC del juego se traduce a C++ y los servicios de la consola se sustituyen por un entorno de ejecución nativo. Las versiones publicadas no traen archivos ni código del juego: el instalador (un AppImage en Linux, y un instalador o una edición portátil en Windows) comprueba tu copia, genera el código nativo y lo compila en tu equipo con las herramientas que lleva, en unos minutos. Si tu default.xex es el cifrado de un disco comercial, el instalador lo descifra en tu equipo con la clave de la consola, como otros instaladores de recompilaciones de Xbox 360. En Linux se juega, con menús, combates, partidas guardadas y avance en la campaña; la versión nativa de Windows, nueva en la 0.9, es experimental, y en una Steam Deck de verdad todavía no se ha probado. Trae una cámara moderna con vista libre y ratón (la original sigue disponible), resoluciones nativas, pantalla panorámica y ultrapanorámica, modo ventana, sin bordes o pantalla completa, de 30 a 240 fps o sin límite interpolando entre los 30 pasos por segundo del juego, teclas y botones reasignables con los iconos del mando que usas, y todos los ajustes dentro de los propios menús del juego. Tiene un modo cooperativo experimental por salas en la red local (o por internet, abriendo puertos), que todavía no se ha probado entre dos equipos reales, y se actualiza desde el juego con paquetes firmados. No admite la actualización de título (solo el ejecutable base) ni traduce los textos propios del port. La 0.9.0-rc.3, del 16 de noviembre, es una versión preliminar, como todas las que ha publicado. Licencia MIT. Sus 9 commits llevan a Claude como coautor."
+  en: "An unofficial static recompilation of Kingdom Under Fire: Circle of Doom (Xbox 360, 2007), made with ReXGlue: the game’s PowerPC executable is translated to C++ and the console’s services are replaced by a native runtime. The published releases carry no game files or code: the installer (an AppImage on Linux, and a setup program or a portable edition on Windows) checks your copy, generates the native code, and compiles it on your computer with the tools it brings along, in a few minutes. If your default.xex is the encrypted one from a retail disc, the installer decrypts it on your computer with the console’s key, as other Xbox 360 recompilation installers do. On Linux it is playable, with menus, combat, saves, and campaign progress; the native Windows build, new in 0.9, is experimental, and it hasn’t been tried on a physical Steam Deck yet. It brings a modern camera with free look and mouse look (the original one is still available), native resolutions, widescreen and ultrawide, windowed, borderless, or fullscreen modes, 30 to 240 fps or unlimited by interpolating between the game’s 30 ticks per second, rebindable keys and buttons with prompts for the device in use, and every setting inside the game’s own menus. It has an experimental lobby-based co-op mode on the local network (or over the internet, with forwarded ports), not yet tested between two real computers, and it updates itself from the game with signed packages. It doesn’t support the title update (only the base executable), and the port’s own texts aren’t translated. 0.9.0-rc.3, from November 16, is a pre-release, like every release it has published. MIT license. All 9 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de Kingdom Under Fire: Circle of Doom para Xbox 360, la versión base sin actualizaciones, como carpeta con default.xex o como imagen .iso; también sirve el default.xex cifrado de una copia comercial. Linux x86-64 con glibc 2.31 o posterior, o Windows 10 (versión 1809) u 11 de 64 bits, con un controlador Vulkan, y unos 5,5 GB libres, de los que quedan ocupados unos 4,5 GB."
+  en: "Your own copy of Kingdom Under Fire: Circle of Doom for Xbox 360, the base version with no updates, as a folder with default.xex or an .iso image; the encrypted default.xex from a retail copy also works. x86-64 Linux with glibc 2.31 or later, or 64-bit Windows 10 (version 1809) or 11, with a Vulkan driver, and about 5.5 GB free, of which about 4.5 GB stays in use."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - rpg
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - auto-update
+  - ai-assisted

@@ -1,0 +1,21 @@
+name: "Blitz: The League"
+games: [blitz-the-league]
+console: x360
+status: playable
+repo: nacholuver1/Blitz-TheLeague-Recomp
+author: "nacholuver1"
+originalDeveloper: "Midway"
+year: 2006
+toolchain: ReXGlue
+desc:
+  es: "Port nativo no oficial para Windows y Linux de Blitz: The League, de Xbox 360, hecho por recompilación estática con ReXGlue: el código PowerPC del juego se traduce a C++ de antemano y se compila en un programa x64 normal, sin emulador, y dibuja con Direct3D 12 o Vulkan. El repositorio no trae datos del juego ni el C++ generado; la versión publicada lleva el código del juego ya traducido y compilado, y la primera vez comprueba tu imagen de disco y la desempaqueta junto al programa. Lleva un lanzador y un menú dentro del juego (F1) con resolución de render hasta 3x, FXAA, filtrado de texturas, AMD FSR 1 o CAS al escalar a tu pantalla, vista ultrapanorámica de 21:9 o 32:9 (el HUD se estira), una opción que muestra como desbloqueados todos los extras (modos, códigos, animadoras, arte y vídeos) sin tocar tu partida y un modo de espera que usa menos CPU (ayuda en portátiles y consolas portátiles); se actualiza solo desde GitHub. Deja guardar en la campaña los equipos creados sin Xbox Live. Quedan un trozo de casco que a veces se queda en la frente al quitárselo y tirones breves al compilar sombreadores; el juego va a cámara lenta por debajo de 60 fps. La versión para Linux solo se ha probado hasta la pantalla de título, en WSL2. La 1.2.7 es del 28 de noviembre. Licencia MIT. El README declara que el código, los scripts, la depuración y la documentación los escribió Claude (con Claude Code), dirigido y probado por nacholuver1, y sus 43 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows and Linux port of Blitz: The League, from the Xbox 360, made by static recompilation with ReXGlue: the game’s PowerPC code is translated to C++ ahead of time and compiled into a normal x64 program, with no emulator, and it renders with Direct3D 12 or Vulkan. The repository holds no game data or generated C++; the published release ships the game’s code already translated and compiled, and on first run it checks your disc image and unpacks it next to the program. It has a launcher and an in-game menu (F1) with render resolution up to 3x, FXAA, texture filtering, AMD FSR 1 or CAS when scaling to your screen, 21:9 or 32:9 ultrawide view (the HUD is stretched), an option that shows every extra (modes, codes, cheerleaders, art, and videos) as unlocked without touching your save, and a wait mode that uses less CPU (which helps laptops and handhelds); it updates itself from GitHub. It lets you save created teams in the campaign without Xbox Live. A piece of helmet sometimes stays on a player’s forehead when it comes off, and there are brief stutters while shaders compile; the game runs in slow motion below 60 FPS. The Linux build has only been tested up to the title screen, under WSL2. Version 1.2.7 is from November 28. MIT license. The README states that the code, build scripts, debugging, and documentation were written by Claude (via Claude Code), directed and play-tested by nacholuver1, and all 43 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio disco de Blitz: The League para Xbox 360 (la edición de Estados Unidos y Europa; solo vale ese ejecutable exacto), y unos 7 GB libres para los archivos del juego. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Direct3D 12 o Vulkan, o Linux x86-64 con glibc 2.38 y Vulkan."
+  en: "An .iso image of your own Blitz: The League disc for Xbox 360 (the US and European release; only that exact executable works), and about 7 GB free for the game files. 64-bit Windows 10 or 11 with a Direct3D 12 or Vulkan graphics card, or x86-64 Linux with glibc 2.38 and Vulkan."
+tags:
+  - powerpc
+  - sports
+  - widescreen
+  - cheats
+  - ai-assisted

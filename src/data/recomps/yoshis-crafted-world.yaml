@@ -1,0 +1,19 @@
+name: "Yoshi's Crafted World (CraftedRecomp)"
+games: [yoshis-crafted-world]
+console: switch
+status: playable
+repo: kirianL/CraftedRecomp
+author: "kirianL"
+originalDeveloper: "Good-Feel"
+year: 2019
+desc:
+  es: "CraftedRecomp es una recompilación estática de Yoshi's Crafted World (Good-Feel, 2019), de Switch, a un programa nativo de Windows x86-64: el código ARM64 del juego se traduce a C y se compila en tu equipo, sin emulador, con un traductor y un entorno de ejecución que parten de TotK Recomp, y dibuja con Vulkan 1.3. Su lanzador toma tu juego base, la actualización 1.0.1 y tus prod.keys, baja de las versiones del proyecto un paquete de herramientas de compilación (unos 190 MB) y comprueba su SHA-256, extrae tu volcado y compila el juego; también avisa de las versiones nuevas y las instala. Va a 60 fps por defecto y, de forma experimental, a 120, 144, 165 o 240, a la frecuencia de la pantalla o sin límite, con el ritmo del juego corregido; ofrece la escena en 3D a 1080p, 1440p o 4K, AMD FSR 1 y FSR 3.1, NVIDIA DLSS experimental (el lanzador ofrece bajar la biblioteca del GitHub de NVIDIA), sonido continuo a 48 kHz, partidas con copias automáticas, los 14 idiomas del juego y un menú propio (F1), en inglés o español, de imagen, gráficos, sonido y controles reasignables. Es una alfa jugable: se han comprobado las escenas iniciales, el primer mundo (Sunshine Station) y su primer nivel a 60 y 120 fps, y falta probar el resto de la campaña; por ahora solo admite 16:9. El lanzador trae de fondo una imagen del juego, sin decir de dónde sale. La 0.2.3 es del 27 de diciembre. Licencia MIT."
+  en: "CraftedRecomp is a static recompilation of Yoshi’s Crafted World (Good-Feel, 2019), from the Switch, into a native Windows x86-64 program: the game’s ARM64 code is translated to C and compiled on your PC, with no emulator, using a translator and runtime that start from TotK Recomp, and it renders with Vulkan 1.3. Its launcher takes your base game, the 1.0.1 update, and your prod.keys, downloads a build toolchain package (about 190 MB) from the project’s releases and checks its SHA-256, extracts your dump, and compiles the game; it also flags new versions and installs them. It runs at 60 FPS by default and, experimentally, at 120, 144, 165, or 240, at the display’s refresh rate, or unlocked, with the game’s pacing corrected; it offers the 3D scene at 1080p, 1440p, or 4K, AMD FSR 1 and FSR 3.1, experimental NVIDIA DLSS (the launcher offers to download the library from NVIDIA’s GitHub), continuous 48 kHz audio, saves with automatic backups, all 14 of the game’s languages, and its own menu (F1), in English or Spanish, for display, graphics, audio, and remappable controls. It is a playable alpha: the opening cutscenes, the first world (Sunshine Station), and its first stage have been checked at 60 and 120 FPS, and the rest of the campaign is still untested; for now it only supports 16:9. The launcher uses an image from the game as its background, without saying where it comes from. Version 0.2.3 is from December 27. MIT license."
+requirements:
+  es: "Tu propio Yoshi's Crafted World para Switch: el juego base (01006000040C2000) en NSP o XCI y la actualización 1.0.1 (01006000040C2800, v65536) en NSP, salvo que ya venga incluida, y tus prod.keys sacadas de tu consola. Windows 10 u 11 de 64 bits con un procesador x86-64, una tarjeta gráfica con Vulkan 1.3 y al menos 4 GB de VRAM, 8 GB de RAM (4 GB libres al compilar) y unos 20 GB libres en el disco."
+  en: "Your own Yoshi’s Crafted World for Switch: the base game (01006000040C2000) as NSP or XCI and the 1.0.1 update (01006000040C2800, v65536) as NSP, unless it’s already merged, plus your prod.keys dumped from your own console. 64-bit Windows 10 or 11 with an x86-64 processor, a Vulkan 1.3 graphics card with at least 4 GB of VRAM, 8 GB of RAM (4 GB free while compiling), and about 20 GB of free disk space."
+tags:
+  - arm64
+  - platformer
+  - vulkan
+  - "60fps+"

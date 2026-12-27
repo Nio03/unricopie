@@ -1,0 +1,22 @@
+name: "Kingdom Under Fire: Heroes"
+games: [kingdom-under-fire-heroes]
+console: xbox
+status: experimental
+repo: apexJCL/kuf-recomp
+author: "apexJCL"
+originalDeveloper: "Blueside / Phantagram"
+year: 2005
+toolchain: xboxrecomp
+desc:
+  es: "Recompilación estática no oficial de Kingdom Under Fire: Heroes (Xbox original, 2005), que convierte tu propia copia en un programa nativo para Windows, Mac con Apple Silicon o Linux y Steam Deck, sin emulador. El código x86 del juego se pasa a C con xboxrecomp, a través del fork y de la herramienta xboxrecomp-cli del autor, y se compila junto con un núcleo de Xbox, una GPU y un audio de sustitución; el audio usa código de xemu. Un asistente para cada sistema, de 12 a 24 MB, comprueba tu copia, baja las herramientas de compilación y construye un instalador: un programa de instalación para Windows, una app de Mac que dibuja con Metal o un paquete para Steam Deck que corre la versión de Windows con Proton y la añade a Steam. Dibuja hasta a 4 veces los 640x480 de la Xbox, con vista panorámica 16:9, 16:10 o 21:9 y la interfaz de combate llevada a los bordes, filtrado anisótropo, recorte del sobrebarrido, varios filtros de escalado y shaders de televisor CRT o FSR, todo desde un menú dentro del juego (F10) que tiene también páginas de controles, partidas y mods. Además puede hacer en tu equipo, a partir de tus propios archivos del juego, un pack con la interfaz, las letras y las ilustraciones ampliadas 4 veces con xBR; el proyecto no reparte ninguno. Por ahora funcionan la pantalla de título, los menús y la primera batalla, con sonido; las batallas siguientes no se han comprobado, y en 16:9 los objetos de los lados pueden desaparecer antes de tiempo. La última versión es la v2026.11.2, del 5 de noviembre. Licencia MIT."
+  en: "An unofficial static recompilation of Kingdom Under Fire: Heroes (original Xbox, 2005) that turns your own copy into a native program for Windows, an Apple silicon Mac, or Linux and the Steam Deck, with no emulator. The game’s x86 code is lifted to C with xboxrecomp, through the author’s fork and xboxrecomp-cli tool, and compiled together with a replacement Xbox kernel, GPU, and audio; the audio uses code from xemu. A wizard for each system, 12 to 24 MB, checks your copy, fetches the build tools, and builds an installer: a Windows setup program, a Mac app that renders with Metal, or a Steam Deck bundle that runs the Windows build under Proton and adds it to Steam. It renders at up to 4x the Xbox’s 640x480, with a 16:9, 16:10, or 21:9 widescreen view and the battle HUD moved out to the edges, anisotropic filtering, overscan cropping, several scaling filters, and CRT or FSR shaders, all from an in-game menu (F10) that also has pages for controls, saves, and mods. It can also make, on your machine and from your own game files, a pack with the HUD, fonts, and illustrations upscaled 4x with xBR; the project doesn’t distribute one. For now the title screen, the menus, and the first battle work, with sound; later battles haven’t been checked, and at 16:9 objects at the sides may vanish early. The latest version is v2026.11.2, from November 5. MIT license."
+requirements:
+  es: "Tu propia copia de Kingdom Under Fire: Heroes para la Xbox original, la versión 1 sin región (ID de título 504C0006, default.xbe con SHA-256 45ae177a0550afd08c69edefce2bd8782360578a0de7bad9c843b3206f400815), como imagen .iso o carpeta extraída; con otra versión o una copia modificada avisa, y el juego puede fallar. Para construirlo, un PC con Windows 10 u 11, un Mac con Apple Silicon o Linux (la Steam Deck, en modo escritorio), unos 15 GB libres y conexión a internet la primera vez; el pack de texturas ocupa unos 2,5 GB más."
+  en: "Your own copy of Kingdom Under Fire: Heroes for the original Xbox, the region-free version 1 (title ID 504C0006, default.xbe with SHA-256 45ae177a0550afd08c69edefce2bd8782360578a0de7bad9c843b3206f400815), as an .iso image or an extracted folder; another release or a modded copy gets a warning, and the game may misbehave. To build it, a Windows 10 or 11 PC, an Apple silicon Mac, or Linux (the Steam Deck in Desktop Mode), about 15 GB free, and an internet connection the first time; the texture pack takes about 2.5 GB more."
+tags:
+  - x86
+  - static-recomp
+  - action
+  - rts
+  - widescreen
+  - metal

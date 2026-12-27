@@ -1,0 +1,20 @@
+name: "Ninety-Nine Nights"
+games: [ninety-nine-nights]
+console: x360
+status: experimental
+repo: djultra64/Ninety-Nine-Nights-Recomp
+author: "djultra64"
+originalDeveloper: "Q Entertainment / Phantagram"
+year: 2006
+toolchain: ReXGlue
+desc:
+  es: "Recompilación estática no oficial de Ninety-Nine Nights (Xbox 360, 2006) para Windows y Linux, hecha con ReXGlue 0.15.0: el código PowerPC del juego se traduce a código nativo, y las descargas traen esa traducción ya compilada, sin el ejecutable original, los archivos del juego ni sus shaders. La primera vez importa tu ISO o tu carpeta extraída, comprueba la copia y añade un menú de vídeo a una copia local, sin tocar tus archivos. Dibuja con Direct3D 12 en Windows y con Vulkan en Linux, en 720p, 1080p, 1440p o 4K, con FXAA o supermuestreo hasta 1440p, sincronía vertical, filtrado anisótropo de hasta 16x y modo ventana o pantalla completa. Mantiene las 40 actualizaciones por segundo del combate original, trae los cinco idiomas del juego y se juega con mando o con teclado. Es experimental: la primera misión de Inphyy se ha jugado en Windows y en Linux, pero la campaña completa no está comprobada, las misiones y escenas siguientes pueden fallar y los fotogramas pueden bajar en las batallas con mucha gente, sobre todo en ventana en Windows. La 0.1.1 es del 26 de diciembre. El código propio tiene licencia BSD de 3 cláusulas. El README declara que asistentes de IA ayudaron con el código, la depuración, el empaquetado, la documentación y el cartel que lo encabeza."
+  en: "An unofficial static recompilation of Ninety-Nine Nights (Xbox 360, 2006) for Windows and Linux, made with ReXGlue 0.15.0: the game’s PowerPC code is translated into native code, and the downloads carry that translation already compiled, without the original executable, the game’s files, or its shaders. On first start it imports your ISO or extracted folder, verifies the copy, and adds a video menu to a local copy, leaving your files untouched. It renders with Direct3D 12 on Windows and Vulkan on Linux, at 720p, 1080p, 1440p, or 4K, with FXAA or supersampling up to 1440p, VSync, up to 16x anisotropic filtering, and windowed or fullscreen modes. It keeps the original combat’s 40 updates per second, includes the game’s five languages, and plays with a gamepad or the keyboard. It is experimental: Inphyy’s opening mission has been played on Windows and Linux, but the full campaign hasn’t been verified, later missions and cutscenes may have issues, and the frame rate can drop in crowded battles, especially in windowed mode on Windows. Version 0.1.1 is from December 26. The project’s own code is under the BSD 3-Clause license. The README states that AI assistants helped with the code, debugging, packaging, documentation, and the banner at its top."
+requirements:
+  es: "Tu propia copia sin modificar de Ninety-Nine Nights para Xbox 360, de EE. UU. o Europa (ID de título 4D5307DB, ID de medio 5D48689C), como ISO o como carpeta extraída con default.xex y la carpeta data; los ejecutables parcheados y las actualizaciones de título pueden hacer fallar la comprobación. 6 GiB libres más el espacio de la caché de gráficos, una CPU x86-64-v2 y Windows 10 (versión 1903) o posterior con Direct3D 12 y el runtime de Visual C++, o Linux con glibc 2.38 o posterior y un controlador Vulkan."
+  en: "Your own unmodified copy of Ninety-Nine Nights for Xbox 360, USA or Europe (title ID 4D5307DB, media ID 5D48689C), as an ISO or an extracted folder with default.xex and the data folder; patched executables and title updates can make verification fail. 6 GiB free plus room for the graphics cache, an x86-64-v2 CPU, and Windows 10 (version 1903) or later with Direct3D 12 and the Visual C++ runtime, or Linux with glibc 2.38 or later and a Vulkan driver."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - ai-assisted

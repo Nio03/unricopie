@@ -1,0 +1,23 @@
+name: "Far Cry Instincts: Predator"
+games: [far-cry-instincts-predator]
+console: x360
+status: playable
+repo: TGP482/FCIP-XEXRecomp
+author: "TGP482"
+originalDeveloper: "Ubisoft Montreal"
+year: 2006
+toolchain: Xbox360XEXRecomp
+desc:
+  es: "Port nativo no oficial para Windows de la versión de Xbox 360 de Far Cry Instincts: Predator (Ubisoft Montreal, 2006), hecho por recompilación estática con Xbox 360 XEX Recomp, la herramienta de su propio autor. La descarga no trae el juego: pones tu ISO o tus archivos en la carpeta assets y, la primera vez que arrancas, el código del juego se compila para tu equipo con el compilador que trae; si añades también la actualización de título 1 de tu copia, que es opcional, el código se vuelve a construir con ella. Cambia los 1280x720 originales por cualquier resolución del monitor, con resolución de renderizado del 20 al 200 %, campo de visión de 45 a 140 grados, HDR10 y sin el límite de 30 fps, y deja cambiar en marcha entre DirectX 12, DirectX 11 y Vulkan. Añade oclusión ambiental (SSAO, GTAO o por trazado de rayos), iluminación global y sombras por trazado de rayos, sombras de hasta 8192x8192 y PCSS, niebla y nubes volumétricas, cáusticas bajo el agua, el reflejo del océano de la Xbox original como opción, hasta 32 veces más distancia de dibujado, MSAA, TAA, SMAA y FSR 3 con generación de fotogramas de 2x a 4x, y compila los shaders en las pantallas de carga para que no haya tirones. Tiene teclado y ratón con entrada directa, mando con SDL3 y apuntado con giroscopio, sonido mono, estéreo o 5.1, cinco idiomas, opción de saltar las introducciones, modos para daltonismo, sustitución y volcado de texturas, y System Link en la red local o por internet conectando a la IP del anfitrión, sin programas de terceros. Los ajustes están en el menú de opciones del juego o en un panel que se abre con F10. La V2 es del 27 de noviembre. Licencia MIT."
+  en: "An unofficial native Windows port of the Xbox 360 version of Far Cry Instincts: Predator (Ubisoft Montreal, 2006), made by static recompilation with Xbox 360 XEX Recomp, its author’s own tool. The download doesn’t include the game: you put your ISO or your game files in the assets folder and, the first time you start it, the game’s code is compiled for your PC with the compiler it brings along; if you also add Title Update 1 from your copy, which is optional, the code is rebuilt with it. It replaces the original 1280x720 with any resolution your monitor reports, with a 20 to 200% render resolution, a 45 to 140 degree field of view, HDR10, and no 30 fps cap, and lets you switch between DirectX 12, DirectX 11, and Vulkan while the game runs. It adds ambient occlusion (SSAO, GTAO, or ray-traced), ray-traced global illumination and shadows, sun shadows of up to 8192x8192 and PCSS, volumetric fog and clouds, underwater caustics, the original Xbox’s ocean reflection as an option, up to 32x draw distance, MSAA, TAA, SMAA, and FSR 3 with 2x to 4x frame generation, and it compiles shaders on loading screens so gameplay doesn’t stutter. It has keyboard and mouse with raw input, SDL3 controllers with gyro aiming, mono, stereo, or 5.1 sound, five languages, intro skipping, colorblind modes, texture replacement and dumping, and System Link over LAN or over the internet by connecting to the host’s IP, with no third-party programs. The settings are in the game’s options menu or in an overlay opened with F10. V2 is from November 27. MIT license."
+requirements:
+  es: "Tu propia copia de Far Cry Instincts: Predator para Xbox 360, como ISO o como archivos extraídos con default.xex; la actualización de título 1, también de tu copia, es opcional. Windows 10 de 64 bits o posterior, una CPU con SSE4.2 y POPCNT, una tarjeta gráfica con Direct3D 12 y Shader Model 6.0, 4 GB de RAM y unos 6 GB libres."
+  en: "Your own copy of Far Cry Instincts: Predator for Xbox 360, as an ISO or extracted files with default.xex; Title Update 1, also from your copy, is optional. 64-bit Windows 10 or later, a CPU with SSE4.2 and POPCNT, a Direct3D 12 and Shader Model 6.0 graphics card, 4 GB of RAM, and about 6 GB free."
+tags:
+  - powerpc
+  - static-recomp
+  - fps
+  - "60fps+"
+  - ray-tracing
+  - multiplayer
+  - online

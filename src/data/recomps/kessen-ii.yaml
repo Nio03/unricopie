@@ -1,0 +1,21 @@
+name: "Kessen II"
+games: [kessen-ii]
+console: ps2
+status: playable
+repo: nacholuver1/Kessen2-Recomp
+author: "nacholuver1"
+originalDeveloper: "Koei"
+year: 2001
+toolchain: PS2Recomp
+desc:
+  es: "Kessen II PC: port nativo para Windows de Kessen II (Koei, PS2, 2001), la versión estadounidense, hecho con una recompilación estática del ejecutable del juego con PS2Recomp y un runtime reimplementado; los gráficos, las unidades vectoriales y el chip de sonido de la PS2 corren con código de PCSX2, a través de las librerías derivadas de KillzoneRecomp. La descarga no trae código del juego: en el primer arranque traduce el juego a partir de tu disco con el recompilador y el compilador (Clang/LLD) que vienen en el zip, sin bajar nada (unos 4 o 5 minutos con 16 hilos y unos 2 GB libres, una sola vez). Ofrece panorámica de 16:9, 16:10, 21:9 y 32:9 con el HUD, el mapa y los nombres de lugares recolocados, resolución interna de 1x a 8x, FXAA o SMAA, filtrado anisótropo, más precisión de profundidad (sin el parpadeo de las armaduras), Direct3D 11, Direct3D 12 o Vulkan, más soldados en las batallas (hasta 9.000) y Smooth 60, que dibuja imágenes intermedias de soldados, generales y barcos para llegar a 60 por segundo mientras el juego sigue a su velocidad, unos 30. De forma opcional, y en tu PC a partir de tu disco, crea texturas en HD, mapas y HUD más nítidos y reescala con IA las 85 películas (Real-ESRGAN; el programa de reescalado se baja aparte, unos 45 MB). Tiene voces japonesas si además tienes el disco japonés (sin subtítulos en inglés), teclado y ratón como mando, iconos de Xbox o PlayStation, copias de la tarjeta de memoria en cada arranque, importación de partidas de PS2 o PCSX2, un lanzador y actualizaciones desde GitHub. Queda un tirón breve al final del ataque Meteor Shower. En Steam Deck y Linux (con Proton) está sin probar. La 1.0.3, del 13 de diciembre, añade la importación de partidas. Licencia GPL-3.0. El README declara que se escribió con Claude, con revisión de otras herramientas de IA, y sus 248 commits llevan a Claude como coautor."
+  en: "Kessen II PC: a native Windows port of Kessen II (Koei, PS2, 2001), the US release, made by statically recompiling the game’s executable with PS2Recomp and a reimplemented runtime; the PS2’s graphics, vector units, and sound chip run on PCSX2 code, through the libraries derived from KillzoneRecomp. The download holds no game code: on first start it translates the game from your disc with the recompiler and compiler (Clang/LLD) included in the zip, with nothing downloaded (about 4 to 5 minutes on 16 threads and about 2 GB free, once). It offers 16:9, 16:10, 21:9, and 32:9 widescreen with the HUD, map, and place names moved to match, 1x to 8x internal resolution, FXAA or SMAA, anisotropic filtering, finer depth (no armor flicker), Direct3D 11, Direct3D 12, or Vulkan, more soldiers in battles (up to 9,000), and Smooth 60, which draws in-between pictures of soldiers, generals, and ships to reach 60 per second while the game keeps its own speed, about 30. Optionally, and on your PC from your disc, it makes HD textures and sharper maps and HUD and AI-upscales all 85 movies (Real-ESRGAN; the upscaler is downloaded separately, about 45 MB). It has Japanese voices if you also own the Japanese disc (no English subtitles), keyboard and mouse as a controller, Xbox or PlayStation button icons, memory card backups at every start, PS2 or PCSX2 save import, a launcher, and updates from GitHub. A short hitch remains at the end of the Meteor Shower attack. It’s untested on the Steam Deck and Linux (with Proton). Version 1.0.3, from December 13, adds save import. GPL-3.0 license. The README states that it was written with Claude, with review by other AI tools, and all 248 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio disco estadounidense de Kessen II (SLUS-20275); para las voces japonesas, también tu disco japonés (SLPM-65015). Windows 10 u 11 de 64 bits con un procesador con AVX2 y una tarjeta gráfica con Direct3D 11."
+  en: "An .iso image of your own US Kessen II disc (SLUS-20275); for the Japanese voices, your Japanese disc as well (SLPM-65015). 64-bit Windows 10 or 11 with an AVX2 CPU and a Direct3D 11 graphics card."
+tags:
+  - emotion-engine
+  - strategy
+  - widescreen
+  - "60fps+"
+  - ai-assisted

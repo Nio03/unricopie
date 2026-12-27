@@ -1,0 +1,22 @@
+name: "Majin and the Forsaken Kingdom (Majistic)"
+games: [majin-and-the-forsaken-kingdom]
+console: x360
+status: experimental
+repo: kelvynzucco/majistic-recomp
+author: "kelvynzucco"
+originalDeveloper: "Game Republic"
+year: 2010
+toolchain: ReXGlue
+desc:
+  es: "Majistic Recomp es una recompilación estática no oficial de Majin and the Forsaken Kingdom (Game Republic, 2010, Xbox 360) para Windows: el código PowerPC del juego se traduce a C++23 con ReXGlue y se dibuja con Vulkan a través de ReIGlue, el fork de ReXGlue de Forza Horizon 1: ReImagined. Su lanzador extrae los archivos de tu ISO, descifra el ejecutable en tu equipo y rehace los shaders del juego a partir de tus archivos para precompilarlos para tu tarjeta gráfica. La descarga trae los ejecutables ya compilados para la versión estadounidense y la europea y, además, el código C++ generado del juego (unos 340 MB). Ofrece salida a 720p, 1080p, 1440p o 4K con escala interna de hasta 3x, 30 o 60 fps o sin límite, con arreglos para que la física y las animaciones no se aceleren, FSR 1.0, CAS, FXAA, un filtro que quita el tramado, sombras más finas, más distancia de dibujado, campo de visión ajustable y profundidad de campo, niebla y resplandor regulables. Tiene un menú superpuesto (F1), mando o teclado y ratón con iconos de botones en alta definición (de Kenney, de dominio público), idiomas de texto y de voces por separado, avance rápido de diálogos y escenas, perfiles de partidas y actualizaciones desde el lanzador. Es un prototipo temprano: los sistemas principales, el dibujo y partes del juego funcionan, pero hay que esperar errores gráficos, fallos de sonido y cierres. Direct3D 12 ya no se mantiene. La 0.1.6 es del 30 de noviembre. Licencia GPL-3.0. El repositorio trae el logotipo y los iconos de Majistic, sin decir de dónde sale el arte."
+  en: "Majistic Recomp is an unofficial static recompilation of Majin and the Forsaken Kingdom (Game Republic, 2010, Xbox 360) for Windows: the game’s PowerPC code is translated to C++23 with ReXGlue and rendered with Vulkan through ReIGlue, Forza Horizon 1: ReImagined’s fork of ReXGlue. Its launcher extracts the files from your ISO, decrypts the executable on your computer, and rebuilds the game’s shaders from your files to precompile them for your graphics card. The download carries the executables already compiled for the US and European releases and, on top of that, the game’s generated C++ code (about 340 MB). It offers 720p, 1080p, 1440p, or 4K output with internal scaling of up to 3x, 30 or 60 fps or unlimited, with fixes that keep physics and animations from speeding up, FSR 1.0, CAS, FXAA, a de-dithering filter, finer shadows, longer draw distance, an adjustable field of view, and adjustable depth of field, fog, and bloom. It has an overlay menu (F1), gamepad or keyboard and mouse with HD button prompts (Kenney’s, public domain), separate text and voice languages, fast forward for dialogue and cutscenes, save profiles, and updates from the launcher. It is an early prototype: the core systems, rendering, and parts of the game work, but expect graphical glitches, audio problems, and crashes. Direct3D 12 is no longer maintained. Version 0.1.6 is from November 30. GPL-3.0 license. The repository carries the Majistic logo and icons, without saying where the art comes from."
+requirements:
+  es: "Tu propia imagen ISO de Majin and the Forsaken Kingdom para Xbox 360 (ID de título 4E4D0816): la estadounidense (versión 0.0.0.2, ID de medio 76FDB642) o la europea (versión 0.0.0.3, ID de medio 67BD87EF). Windows 10 u 11 de 64 bits, una tarjeta gráfica con Vulkan y una CPU x86-64-v3, con AVX2, FMA y BMI2 (Intel Haswell o AMD Zen en adelante)."
+  en: "Your own ISO image of Majin and the Forsaken Kingdom for Xbox 360 (title ID 4E4D0816): the US release (version 0.0.0.2, media ID 76FDB642) or the European one (version 0.0.0.3, media ID 67BD87EF). 64-bit Windows 10 or 11, a Vulkan graphics card, and an x86-64-v3 CPU, with AVX2, FMA, and BMI2 (Intel Haswell or AMD Zen and later)."
+tags:
+  - powerpc
+  - static-recomp
+  - action
+  - adventure
+  - "60fps+"
+  - auto-update
