@@ -1,0 +1,20 @@
+name: "Crash Tag Team Racing (PS2, xhimeneaaa)"
+games: [crash-tag-team-racing]
+console: ps2
+status: playable
+repo: xhimeneaaa/CTTR_port
+author: "xhimeneaaa"
+originalDeveloper: "Radical Entertainment"
+year: 2005
+desc:
+  es: "Port nativo para Windows de Crash Tag Team Racing (PS2, 2005), la edición europea y australiana, hecho por recompilación estática: el código principal del juego se tradujo a C de antemano y se compila como un programa de Windows de 64 bits. Los programas de geometría de la VU1 también van traducidos, con un intérprete para los bloques que falten, y los gráficos los dibuja el procesador con un renderizador por software propio, que reparte el trabajo en varios hilos. Se recorre el parque a pie y se corre en las pistas a 50 fps como objetivo, según tu equipo y la escena, y desde la 0.1.3 dos personas pueden jugar a pantalla partida en el mismo PC, con teclado y mando o con dos mandos compatibles. Admite mandos de Xbox y DualShock 4 con vibración, los seis idiomas del disco, imagen en 4:3 o estirada, filtro suave o pixelado, contador de fps y copia de seguridad de las partidas. El lanzador copia tu ISO, extrae el ejecutable y elige la versión para AVX2 si tu procesador la admite. El repositorio y la descarga traen el juego ya compilado, y el repositorio, además, el código C generado, pero no el disco: sin tu ISO no arranca. El repositorio trae un icono para el lanzador, sin decir de dónde sale. La 0.1.3 es del 27 de diciembre. Sin licencia. Uno de sus commits acredita a Claude como coautor y cinco van firmados por Antigravity, el entorno de programación con IA de Google."
+  en: "A native Windows port of Crash Tag Team Racing (PS2, 2005), the European and Australian release, made by static recompilation: the game’s main code was translated to C ahead of time and is compiled as a 64-bit Windows program. The VU1 geometry programs are translated too, with an interpreter for any missing blocks, and the graphics are drawn by the CPU with the project’s own software renderer, which splits the work across several threads. You explore the park on foot and race on the tracks at a 50 fps target, depending on your PC and the scene, and since 0.1.3 two people can play in split screen on the same PC, with a keyboard and a controller or with two compatible controllers. It supports Xbox and DualShock 4 controllers with rumble, the disc’s six languages, a 4:3 or stretched picture, a smooth or pixelated filter, an fps counter, and save backups. The launcher copies your ISO, extracts the executable, and picks the AVX2 version if your CPU supports it. The repository and the download carry the game already compiled, and the repository also has the generated C code, but not the disc: it won’t start without your ISO. The repository carries an icon for the launcher, without saying where it comes from. Version 0.1.3 is from December 27. No license. One of its commits credits Claude as a co-author, and five are signed by Antigravity, Google’s AI coding environment."
+requirements:
+  es: "Tu propia ISO de Crash Tag Team Racing para PS2, la edición de Europa y Australia (SLES-53439), y espacio para una segunda copia de la imagen. Windows de 64 bits; un procesador con AVX2 ayuda, pero no es obligatorio."
+  en: "Your own ISO of Crash Tag Team Racing for PS2, the Europe and Australia release (SLES-53439), and room for a second copy of the image. 64-bit Windows; a CPU with AVX2 helps but isn’t required."
+tags:
+  - emotion-engine
+  - racing
+  - multiplayer
+  - software-rendering
+  - ai-assisted
