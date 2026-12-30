@@ -1,0 +1,22 @@
+name: "NieR"
+games: [nier]
+console: x360
+status: playable
+repo: techman771/nier-recomp
+author: "techman771"
+originalDeveloper: "Cavia"
+year: 2010
+toolchain: XenonRecomp
+desc:
+  es: "NieR Gestalt Recompiled: port nativo para Windows de NieR (Xbox 360, 2010) por recompilación estática con XenonRecomp: el código PowerPC del juego se traduce a C++ antes de jugar y se enlaza con un runtime que sustituye a la consola en las llamadas al sistema, la GPU (dibujada con Direct3D 12), el audio, los controles y el almacenamiento. La descarga no trae archivos ni código del juego: el instalador copia tu juego (una carpeta extraída o una imagen de disco), recompila tu default.xex y compila el resultado en tu PC con un compilador que baja para eso y borra después (llvm-mingw, 191 MB), en uno o dos minutos. Se ha jugado en Windows hasta el final A; los finales siguientes y el contenido descargable apenas se han probado. Ofrece 40, 60, 120, 144 o 240 fps o sin límite (la consola iba a 30), resoluciones de salida de 720p a 2880p con escalado FSR 1, FSR 3.1 o DLSS, sombras con más resolución, mandos de Xbox, PlayStation y Steam Deck con sus iconos (a través de SDL3), teclado y ratón, una página de ajustes de PC dentro del menú de opciones del juego y tu contenido descargable, si lo tienes. Para DLSS, un script baja de NVIDIA el SDK Streamline (276 MB) y se queda solo con sus cuatro archivos. Funciona en la Steam Deck con Proton: un script prepara allí el juego y lo añade a Steam. Desde la 0.7.1 busca versiones nuevas al arrancar y pregunta antes de actualizar. La 0.7.2 es del 1 de diciembre. Licencia GPL-3.0. Sus 85 commits llevan a Claude como coautor."
+  en: "NieR Gestalt Recompiled: a native Windows port of NieR (Xbox 360, 2010) by static recompilation with XenonRecomp: the game’s PowerPC code is translated to C++ ahead of time and linked against a runtime that stands in for the console’s kernel calls, GPU (drawn with Direct3D 12), audio, input, and storage. The download holds no game files or code: the setup program copies your game (an extracted folder or a disc image), recompiles your default.xex, and compiles the result on your PC with a compiler it downloads for that and removes afterwards (llvm-mingw, 191 MB), in a minute or two. It has been played through to Ending A on Windows; the later endings and the downloadable content have had little testing. It offers 40, 60, 120, 144, or 240 fps or uncapped (the console ran at 30), output resolutions from 720p to 2880p with FSR 1, FSR 3.1, or DLSS upscaling, higher-resolution shadows, Xbox, PlayStation, and Steam Deck controllers with matching button icons (through SDL3), keyboard and mouse, a PC Settings page in the game’s own options menu, and your downloadable content, if you own it. For DLSS, a script downloads NVIDIA’s Streamline SDK (276 MB) and keeps only its four files. It runs on the Steam Deck through Proton: a script sets the game up there and adds it to Steam. Since 0.7.1 it looks for new versions at startup and asks before updating. Version 0.7.2 is from December 1. GPL-3.0 license. All 85 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propia copia de NieR para Xbox 360, sacada de un disco tuyo, como carpeta extraída (default.xex y la carpeta media) o como imagen de disco (.iso); las notas del proyecto documentan el ID de título 535107E8. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Direct3D 12, un procesador con AVX2 (Intel Haswell, AMD Excavator o Zen, o posteriores), unos 8 GB libres y conexión a internet durante la instalación; para DLSS, una tarjeta NVIDIA RTX. En la Steam Deck, SteamOS con Proton Experimental."
+  en: "Your own copy of NieR for the Xbox 360, taken from a disc you own, as an extracted folder (default.xex and the media folder) or a disc image (.iso); the project’s notes document title ID 535107E8. 64-bit Windows 10 or 11 with a Direct3D 12 graphics card, an AVX2 CPU (Intel Haswell, AMD Excavator or Zen, or later), about 8 GB free, and an internet connection while installing; for DLSS, an NVIDIA RTX card. On the Steam Deck, SteamOS with Proton Experimental."
+tags:
+  - powerpc
+  - action
+  - rpg
+  - "60fps+"
+  - auto-update
+  - ai-assisted

@@ -1,0 +1,22 @@
+name: "Fuse"
+games: [fuse]
+console: x360
+status: fully
+repo: nikolaygorb/FuseRecomp
+author: "nikolaygorb"
+originalDeveloper: "Insomniac Games"
+year: 2013
+toolchain: ReXGlue
+desc:
+  es: "FuseRecomp es una recompilación estática de Fuse (Insomniac Games, Xbox 360, 2013) a código nativo x86-64 para Windows y Linux, hecha con ReXGlue SDK. Según el README, el proyecto llegó al estado final que buscaba y se juega de principio a fin sin conexión, con vídeo, sonido, logros y partidas guardadas; las funciones en línea no funcionan. Tiene dos renderizadores: el nativo, el predeterminado, que dibuja los comandos del juego directamente con Vulkan sin emular la EDRAM y exige menos a la tarjeta gráfica, y el que emula la GPU de la Xbox 360, el más compatible, con Direct3D 12, Vulkan o un Direct3D 11 experimental. Con el nativo, en Windows, ofrece FSR 3.1 y 4, XeSS y DLSS, y generación de fotogramas FSR o DLSS, con el HUD a resolución completa. Añade una página «PC SETTINGS» dentro de los menús del propio juego (pantalla, gráficos, controles, teclas y opciones), un lanzador, 60 fps, saltar la introducción, pantallas de 21:9 y 32:9 con más campo de visión horizontal (el HUD, los menús y los vídeos quedan en 16:9), campo de visión de 0,75 a 2,2 veces el original, el ratón para mirar y en los menús, indicaciones de botones de Xbox, PlayStation o teclado y ratón según el dispositivo, pantalla partida para hasta cuatro jugadores en el mismo equipo y una lista de pipelines para preparar los gráficos al arrancar. Su autor lo mantiene como proyecto personal, en la medida de lo posible. La 2.4 es del 30 de diciembre. Licencia MIT. El repositorio trae una imagen con el logotipo y los personajes del juego, sin decir de dónde sale."
+  en: "FuseRecomp is a static recompilation of Fuse (Insomniac Games, Xbox 360, 2013) to native x86-64 code for Windows and Linux, built on the ReXGlue SDK. According to the README, the project has reached its intended final state and plays from start to finish offline, with video, audio, achievements, and saves; online features aren’t supported. It has two renderers: the native one, the default, which draws the game’s commands directly with Vulkan without emulating the EDRAM and is lighter on the graphics card, and the Xbox 360 GPU emulation, the most compatible, with Direct3D 12, Vulkan, or an experimental Direct3D 11. With the native one, on Windows, it offers FSR 3.1 and 4, XeSS, and DLSS, plus FSR or DLSS frame generation, with the HUD at full resolution. It adds a “PC SETTINGS” page inside the game’s own menus (display, graphics, controls, key bindings, and options), a launcher, 60 fps, skipping the intro, 21:9 and 32:9 screens with a wider horizontal field of view (the HUD, menus, and movies stay in 16:9), a field of view from 0.75 to 2.2 times the original, the mouse for looking and in menus, Xbox, PlayStation, or keyboard and mouse button prompts that follow the device in use, split screen for up to four players on one PC, and a pipeline list that prepares the graphics at startup. Its author maintains it as a personal project, on a best-effort basis. Version 2.4 is from December 30. MIT license. The repository carries a picture with the game’s logo and characters, without saying where it comes from."
+requirements:
+  es: "Tu propio disco de Fuse para Xbox 360, exactamente esta versión (ID de título 4541096E, EA-2414; ID de medio 566B2842; hash de default.xex 34AD8CB8A7A6A172), extraído de la imagen con extract-xiso a la carpeta assets. Windows 11 o Linux x86-64 (se probó en Ubuntu 26.04), con una tarjeta gráfica con Vulkan para el renderizador nativo."
+  en: "Your own Fuse disc for Xbox 360, this exact release (title ID 4541096E, EA-2414; media ID 566B2842; default.xex hash 34AD8CB8A7A6A172), extracted from the image with extract-xiso into the assets folder. Windows 11 or x86-64 Linux (tested on Ubuntu 26.04), with a Vulkan graphics card for the native renderer."
+tags:
+  - powerpc
+  - action
+  - vulkan
+  - widescreen
+  - "60fps+"
+  - multiplayer

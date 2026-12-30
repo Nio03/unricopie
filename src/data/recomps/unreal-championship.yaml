@@ -1,0 +1,21 @@
+name: "Unreal Championship (Gunfight Championship)"
+games: [unreal-championship]
+console: xbox
+status: playable
+repo: AsukaNeo/gunfight-championship
+author: "AsukaNeo"
+originalDeveloper: "Digital Extremes"
+year: 2002
+toolchain: xboxrecomp
+desc:
+  es: "Gunfight Championship es una recompilación estática de Unreal Championship (Digital Extremes y Epic Games, Xbox original, 2002) a un programa nativo de Windows de 64 bits, hecha con xboxrecomp: el código del juego se traduce a C y se compila, sin emulador. Las escaleras de torneo, el modo Survival y todos los modos (combate a muerte, captura de la bandera, Bombing Run y doble dominación) se juegan contra bots a 60 fps, con armas, efectos, muertes con física de muñeco de trapo, música y sonido. Trae controles modernos por defecto (disparo en los gatillos, armas en los botones superiores) o los originales, todas las escaleras y Survival abiertos desde el principio, apuntado con ratón para quien juega con teclado, resoluciones más altas, ventana o pantalla completa, mandos de Xbox y PlayStation o teclado y ratón, un menú de ajustes (F10) y un aviso de versiones nuevas en la pantalla de título. Una sombra puede verse mal en algunos sitios, no todos los mapas se han jugado de principio a fin, la pantalla partida no se ha probado y el juego en línea (Xbox Live) no está disponible; Vulkan es el renderizador y la alternativa de Direct3D 11 está poco probada. Solo se ha probado con una NVIDIA GeForce RTX 5080. La 1.1.0 es del 30 de diciembre. Licencia MIT. El logotipo de Gunfight Championship se hizo para el proyecto. El README declara que usó IA (Claude Opus 5.5) como ayuda en el desarrollo, y sus 45 commits llevan a Claude como coautor."
+  en: "Gunfight Championship is a static recompilation of Unreal Championship (Digital Extremes and Epic Games, original Xbox, 2002) into a native 64-bit Windows program, made with xboxrecomp: the game’s code is translated to C and compiled, with no emulator. The ladders, Survival, and every mode (deathmatch, capture the flag, bombing run, and double domination) play against bots at 60 fps, with weapons, effects, ragdoll deaths, music, and sound. It has modern controls by default (fire on the triggers, weapons on the bumpers) or the original layout, every ladder and Survival open from the start, mouse aim for keyboard players, higher resolutions, windowed or fullscreen, Xbox and PlayStation pads or keyboard and mouse, a settings menu (F10), and a new-release notice on the title card. A shadow can look wrong in places, not every map has been played through end to end, split screen hasn’t been tried, and online play (Xbox Live) isn’t available; Vulkan is the renderer and the Direct3D 11 fallback has had little testing. It has only been tested on an NVIDIA GeForce RTX 5080. Version 1.1.0 is from December 30. MIT license. The Gunfight Championship logo was made for the project. The README states that AI (Claude Opus 5.5) assisted the development, and all 45 of its commits list Claude as a co-author."
+requirements:
+  es: "Tu propio Unreal Championship para la Xbox original, la versión estadounidense (ID de título 49470024, versión 1285, default.xbe con SHA-1 033ca51236732b6357919e0b7814ff6496689b8a), como imagen .iso o con sus archivos; solo funciona esa versión. Windows 10 u 11 de 64 bits con una tarjeta gráfica con Vulkan (o Direct3D 11), y 1 GB libre si partes de la imagen de disco; se recomienda un mando de tipo Xbox."
+  en: "Your own Unreal Championship for the original Xbox, the US release (title ID 49470024, version 1285, default.xbe with SHA-1 033ca51236732b6357919e0b7814ff6496689b8a), as an .iso image or its files; only that release works. 64-bit Windows 10 or 11 with a Vulkan (or Direct3D 11) graphics card, and 1 GB free if you start from the disc image; an Xbox-style controller is recommended."
+tags:
+  - x86
+  - static-recomp
+  - fps
+  - vulkan
+  - ai-assisted

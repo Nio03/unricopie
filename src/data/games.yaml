@@ -2299,6 +2299,18 @@ dragons-crown-pro:
   year: 2018
   platforms: [ps4]
 
+drakengard:
+  name: Drakengard
+  igdb: 11635
+  year: 2003
+  platforms: [ps2]
+
+drakengard-2:
+  name: Drakengard 2
+  igdb: 11663
+  year: 2005
+  platforms: [ps2]
+
 drakengard-3:
   name: Drakengard 3
   igdb: 8576
@@ -2968,6 +2980,12 @@ friday-the-13th:
   igdb: 8530
   year: 1989
   platforms: [nes]
+
+fuse:
+  name: Fuse
+  igdb: 1828
+  year: 2013
+  platforms: [x360]
 
 futurama:
   name: Futurama
@@ -3999,6 +4017,12 @@ kessen-ii:
   year: 2001
   platforms: [ps2]
 
+kessen-iii:
+  name: Kessen III
+  igdb: 20200
+  year: 2004
+  platforms: [ps2]
+
 kileak-the-dna-imperative:
   name: "Kileak: The DNA Imperative"
   igdb: 20255
@@ -4662,6 +4686,24 @@ mdk:
   year: 1997
   platforms: [pc]
 
+mechassault:
+  name: MechAssault
+  igdb: 5910
+  year: 2002
+  platforms: [xbox]
+
+mechassault-2-lone-wolf:
+  name: "MechAssault 2: Lone Wolf"
+  igdb: 5911
+  year: 2004
+  platforms: [xbox]
+
+mechcommander:
+  name: MechCommander
+  igdb: 19193
+  year: 1998
+  platforms: [pc]
+
 mechcommander-2:
   name: MechCommander 2
   igdb: 19194
@@ -5167,6 +5209,12 @@ ms-pac-man:
   year: 1991
   platforms: [megadrive]
 
+murakumo-renegade-mech-pursuit:
+  name: "Murakumo: Renegade Mech Pursuit"
+  igdb: 5936
+  year: 2002
+  platforms: [xbox]
+
 mutant-rampage-bodyslam:
   name: "Mutant Rampage: Bodyslam"
   igdb: 45912
@@ -5387,6 +5435,12 @@ need-for-speed-most-wanted:
   year: 2005
   platforms: [gamecube, pc, x360]
 
+need-for-speed-most-wanted-2012:
+  name: "Need for Speed: Most Wanted (2012)"
+  igdb: 3193
+  year: 2012
+  platforms: [x360]
+
 need-for-speed-porsche-unleashed:
   name: "Need for Speed: Porsche Unleashed"
   igdb: 94
@@ -5505,6 +5559,12 @@ nhl-legacy-edition:
   name: NHL Legacy Edition
   igdb: 36848
   year: 2015
+  platforms: [x360]
+
+nier:
+  name: NieR
+  igdb: 7120
+  year: 2010
   platforms: [x360]
 
 night-warriors-darkstalkers-revenge:
@@ -9501,6 +9561,12 @@ unreal:
   year: 1998
   platforms: [pc]
 
+unreal-championship:
+  name: Unreal Championship
+  igdb: 6220
+  year: 2002
+  platforms: [xbox]
+
 unreal-championship-2-the-liandri-conflict:
   name: "Unreal Championship 2: The Liandri Conflict"
   igdb: 6221
@@ -9572,6 +9638,12 @@ vampire-hunter-2:
   igdb: 39697
   year: 1997
   platforms: [arcade]
+
+vampire-rain:
+  name: Vampire Rain
+  igdb: 7231
+  year: 2007
+  platforms: [x360]
 
 vampire-savior-2:
   name: Vampire Savior 2

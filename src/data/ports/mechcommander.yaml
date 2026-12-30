@@ -1,0 +1,20 @@
+name: "MechCommander Gold"
+games: [mechcommander]
+category: decomp-port
+console: pc
+status: playable
+repo: RevenantBob/MechCommanderRedux
+author: "RevenantBob"
+originalDeveloper: "FASA Interactive"
+year: 1999
+desc:
+  es: "MechCommander Redux: recreación no oficial de MechCommander Gold (FASA Interactive y MicroProse, 1999) para sistemas de 64 bits. Reconstruye en C++ moderno, función por función, el código del juego original, con sus clases, funciones y lógica, y cambia la capa de Windows y DirectX (DirectDraw, DirectSound, DirectPlay y el vídeo Smacker) por SDL3; no es un emulador ni un parche del ejecutable, y lee los datos de tu instalación sin modificarla. Las misiones se dibujan a la resolución de tu ventana (los menús siguen siendo de 640x480, escalados), el juego en red va por TCP/UDP en lugar de DirectPlay, con partidas en red local que se encuentran solas y partidas por internet con dirección y puerto, y se corrigen muchos errores del original que colgaban el juego o corrompían la memoria; los que cambian cómo se juega se mantienen y están en una lista. Trae también una recreación de 64 bits del editor de misiones del CD, que funciona en los Windows actuales sin MFC 4.2, Jet/DAO ni el runtime de Visual Basic. Sigue dibujando por software en un búfer, como el original; entre lo previsto están el dibujo completo por hardware, los menús a otras resoluciones y una versión para Linux. Hay versiones para Windows de 64 bits y para Mac con Apple Silicon (el editor es solo para Windows). La 0.2.1.61 es del 4 de noviembre. El repositorio no tiene licencia. Trae los recursos del editor original sacados de su programa (la pantalla de inicio, los iconos y los mapas de bits de la barra de herramientas) y un icono con arte de 'Mechs, sin decir de dónde sale."
+  en: "MechCommander Redux: an unofficial recreation of MechCommander Gold (FASA Interactive and MicroProse, 1999) for 64-bit systems. It rebuilds the original game’s code function by function in modern C++, keeping its classes, functions, and logic, and replaces the Windows and DirectX layer (DirectDraw, DirectSound, DirectPlay, and Smacker video) with SDL3; it isn’t an emulator or a patch to the executable, and it reads the data from your installation without changing it. Missions render at your window’s resolution (the menus are still 640x480, scaled), multiplayer runs over TCP/UDP instead of DirectPlay, with LAN games found automatically and internet games joined by address and port, and many bugs in the original that crashed the game or corrupted its memory are fixed; those that change how the game plays are kept and listed. It also includes a 64-bit recreation of the Mission Editor from the CD, which runs on current Windows without MFC 4.2, Jet/DAO, or the Visual Basic runtime. It still renders in software to a buffer, as the original did; planned work includes full hardware rendering, menus at other resolutions, and a Linux version. There are builds for 64-bit Windows and for Apple silicon Macs (the editor is Windows only). Version 0.2.1.61 is from November 4. The repository has no license. It carries the original editor’s resources, taken from its program (the splash screen, icons, and toolbar bitmaps), and an icon with ’Mech art, without saying where it comes from."
+requirements:
+  es: "Tu propia instalación de MechCommander Gold para PC (la carpeta con SYSTEM.CFG y MCX.EXE). Para el editor de misiones, solo la primera vez, el CD de MechCommander Gold, una imagen .iso del disco o una carpeta donde estuviera instalado el editor original. Windows de 64 bits, o macOS 14 o posterior en un Mac con Apple Silicon."
+  en: "Your own installation of MechCommander Gold for PC (the folder with SYSTEM.CFG and MCX.EXE). For the Mission Editor, the first time only, the MechCommander Gold CD, an .iso image of the disc, or a folder where the original editor was installed. 64-bit Windows, or macOS 14 or later on an Apple silicon Mac."
+tags:
+  - x86
+  - reverse-engineering
+  - rts
+  - multiplayer

@@ -1,0 +1,26 @@
+name: "Rumble Roses XX (360recomper)"
+games: [rumble-roses-xx]
+console: x360
+status: playable
+repo: 360recomper/RumbleRosesReX
+author: "360recomper"
+originalDeveloper: "Yuke’s"
+year: 2006
+toolchain: ReXGlue
+forkOf:
+  label: wowjinxy/RumbleRosesReX
+  url: https://github.com/wowjinxy/RumbleRosesReX
+desc:
+  es: "Rumble Roses XX Recomp es un port nativo no oficial para Windows de Rumble Roses XX (Xbox 360), hecho por recompilación estática con ReXGlue: el código original del juego corre nativo, sin emulador. Parte de la configuración de recompilación de wowjinxy y lo dirige YucaGuapo; la versión 1.8.0 incorporó el trabajo de Vholf (fjdiazt), publicado antes en su propia copia. Admite los discos estadounidense y japonés, la actualización de título 2, los trajes de DLC y, con el disco estadounidense, las voces japonesas sacadas de tu disco japonés. Su renderizador nativo de Direct3D 12 y Vulkan, con el código en otro repositorio (rrxx-native), mantiene 60 fps estables en los combates incluso con gráficos integrados como una Radeon 760M, y vuelve al renderizador emulado si falla. Ofrece resolución interna de 720p a 8K, ajustes de resplandor, desenfoque del fondo, filtrado anisótropo y nitidez, un menú rápido (F4) con ratón o mando, cámara libre con congelación de la acción y fotos sin HUD en PNG, suavizado de los modelos de las luchadoras, DLAA y DLSS 5 experimentales, cargas más rápidas, opciones de partida (límites de los deslizadores de personalización, saltar las entradas), trucos por equipo, el guardado arreglado, una carpeta de mods, huecos nuevos para trajes de la comunidad y paquetes de mods que se reconstruyen a partir de tus archivos. El lanzador busca e instala las versiones nuevas. Aparte, el proyecto ofrece su propio pack de mods, opcional y fuera de GitHub (unos 530 MB), que añade luchadoras con modelos importados de los juegos SvR (SmackDown vs. Raw) y de PS2, como Sable, Trish, Jazz o Ivory, con sus movimientos, trajes y canciones de entrada. La v1.8.1 es del 20 de diciembre. El repositorio no declara licencia; el renderizador nativo es GPL-3.0. El repositorio trae un icono para el lanzador (una rosa), sin decir de dónde sale. 4 de sus últimos 100 commits llevan a Claude como coautor."
+  en: "Rumble Roses XX Recomp is an unofficial native Windows port of Rumble Roses XX (Xbox 360), made by static recompilation with ReXGlue: the game’s original code runs natively, with no emulator. It builds on wowjinxy’s recompilation setup and is led by YucaGuapo; version 1.8.0 brought in the work of Vholf (fjdiazt), first released in their own fork. It supports the US and Japanese discs, Title Update 2, DLC costumes, and, with the US disc, Japanese voices taken from your Japanese disc. Its native Direct3D 12 and Vulkan renderer, with its code in another repository (rrxx-native), holds a steady 60 fps in matches even on integrated graphics such as a Radeon 760M, and falls back to the emulated renderer if it fails. It offers 720p to 8K internal resolution, bloom, background blur, anisotropic filtering, and sharpening settings, a quick menu (F4) with mouse or controller, a free camera with gameplay freeze and HUD-free PNG photos, smoothing of the wrestlers’ models, experimental DLAA and DLSS 5, faster loading, game options (Customize slider limits, skipping entrances), team cheats, fixed saving, a mods folder, new slots for community costumes, and mod packs rebuilt from your own files. The launcher checks for and installs new releases. Separately, the project offers its own optional mod pack, outside GitHub (about 530 MB), which adds wrestlers with models imported from the SvR (SmackDown vs. Raw) and PS2 games, such as Sable, Trish, Jazz, or Ivory, with their moves, outfits, and entrance songs. v1.8.1 is from December 20. The repository declares no license; the native renderer is GPL-3.0. The repository carries an icon for the launcher (a rose), without saying where it comes from. 4 of its last 100 commits list Claude as a co-author."
+requirements:
+  es: "Una imagen .iso de tu propio Rumble Roses XX para Xbox 360, el disco estadounidense o el japonés (la versión 2, para la que está hecho; el lanzador comprueba la versión y rechaza las demás). Opcionales, también de tu copia: la actualización de título 2 del disco que tengas (EE. UU. 1A6D4362, Japón 638D2D9F), tus paquetes de DLC y, para las voces japonesas, tu disco japonés. Windows 10 u 11 de 64 bits y una tarjeta gráfica con Direct3D 12 o Vulkan; se recomienda un mando de Xbox. Para DLSS 5, una NVIDIA RTX y la DLL del modelo, que pones tú."
+  en: "An .iso image of your own Rumble Roses XX for Xbox 360, the US or Japanese disc (version 2, which it’s built for; the launcher checks the version and refuses others). Optional, also from your own copy: Title Update 2 for your disc (US 1A6D4362, Japan 638D2D9F), your DLC packages, and, for Japanese voices, your Japanese disc. 64-bit Windows 10 or 11 and a Direct3D 12 or Vulkan graphics card; an Xbox controller is recommended. For DLSS 5, an NVIDIA RTX card and the model DLL, which you supply."
+tags:
+  - powerpc
+  - fighting
+  - sports
+  - mods
+  - cheats
+  - auto-update
+  - ai-assisted

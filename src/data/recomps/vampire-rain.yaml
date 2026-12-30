@@ -1,0 +1,25 @@
+name: "Vampire Rain"
+games: [vampire-rain]
+console: x360
+status: playable
+repo: Fuzzret/VampireRainPC
+author: "Fuzzret"
+originalDeveloper: "Artoon"
+year: 2007
+toolchain: XenonRecomp
+desc:
+  es: "Port nativo no oficial para Windows de Vampire Rain (Artoon, Xbox 360, 2007), hecho por recompilación estática con XenonRecomp: el código PowerPC del juego se traduce a C++ y corre sobre una reimplementación de las funciones del sistema de la Xbox 360 que usa, con gráficos en Direct3D 12. La descarga no trae código ni archivos del juego: el instalador lee tu imagen de disco, extrae el juego y lo recompila y compila en tu equipo con el compilador que trae. El juego sigue a 30 fps, como en la consola, y la imagen puede ir a 60, 120, 144 o sin límite mezclando imágenes intermedias (con un fotograma de retraso); hay además un modo experimental, desactivado por defecto, que pone la lógica del juego a 60. Ofrece resolución de hasta 4 veces (5120x2880), FXAA, pantallas 4:3, 16:10, 16:9, 21:9 y 32:9 sin estirar la imagen, campo de visión de hasta el doble del original, ventana, ventana sin bordes o pantalla completa, teclado y ratón con cámara directa y teclas reasignables o mandos de Xbox con vibración, sonido completo, un menú dentro del juego que se maneja también con el mando, los logros de la Xbox 360 guardados en tu PC, copias automáticas de las partidas y opciones para saltar los logos y desbloquear todas las misiones. Se juega en línea desde los menús de Xbox Live del juego, en red local o por internet (con un servidor de reenvío opcional si nadie puede abrir un puerto), con chat de voz experimental. Admite mods de texturas, sonidos y archivos del juego, y parches de datos y de código. Se actualiza desde el propio juego. En Linux y en la Steam Deck corre con Proton, aunque todavía no se ha probado en una Steam Deck. Avisa de que con la lógica a 60 algunas cosas aún van demasiado rápido, sobre todo en escenas de más adelante y con algunas armas, y de que la primera vez que ves una zona los objetos pueden tardar un instante en aparecer. La 0.3.4 es del 28 de diciembre. Licencia MIT. Sus 31 commits llevan a Claude como coautor."
+  en: "An unofficial native Windows port of Vampire Rain (Artoon, Xbox 360, 2007), made by static recompilation with XenonRecomp: the game’s PowerPC code is translated to C++ and runs on a reimplementation of the Xbox 360 system functions it uses, with Direct3D 12 graphics. The download holds no game code or files: the setup reads your disc image, extracts the game, and recompiles and builds it on your PC with the compiler it brings along. The game still runs at 30 fps, as on the console, and the display can show 60, 120, 144, or unlimited by blending in-between frames (with one frame of delay); there’s also an experimental mode, off by default, that runs the game logic at 60. It offers up to 4x resolution (5120x2880), FXAA, 4:3, 16:10, 16:9, 21:9, and 32:9 screens without stretching, a field of view up to twice the original, windowed, borderless, or fullscreen, keyboard and mouse with direct camera control and rebindable keys or Xbox controllers with rumble, full sound, an in-game menu that also works with a controller, the Xbox 360 achievements tracked on your PC, automatic save backups, and options to skip the logos and unlock all missions. It plays online through the game’s Xbox Live menus, over a LAN or the internet (with an optional relay if nobody can open a port), with experimental voice chat. It supports texture, sound, and game file mods, plus data and code patches. It updates from within the game. On Linux and the Steam Deck it runs through Proton, though it hasn’t been tried on a Steam Deck yet. It warns that with 60 fps logic some things still run too fast, mainly in later cutscenes and with some weapons, and that objects may take a moment to appear the first time you see an area. Version 0.3.4 is from December 28. MIT license. All 31 of its commits list Claude as a co-author."
+requirements:
+  es: "Una imagen de disco (.iso) de tu propio Vampire Rain para Xbox 360, la versión de Estados Unidos y Europa; el instalador lo comprueba y solo funciona esa. Windows 10 u 11 de 64 bits, una tarjeta gráfica con Direct3D 12 y vistas ordenadas del rasterizador (casi todas desde 2015), un procesador de 64 bits con SSE4.2 (usa AVX2 si lo tiene) y unos 9 GB libres. En Linux o en la Steam Deck, con Proton."
+  en: "A disc image (.iso) of your own Vampire Rain for Xbox 360, the USA and Europe release; the setup checks it and only that release works. 64-bit Windows 10 or 11, a Direct3D 12 graphics card with rasterizer ordered views (most from 2015 on), a 64-bit CPU with SSE4.2 (it uses AVX2 when available), and about 9 GB free. On Linux or the Steam Deck, through Proton."
+tags:
+  - powerpc
+  - action
+  - widescreen
+  - "60fps+"
+  - multiplayer
+  - online
+  - mods
+  - auto-update
+  - ai-assisted
