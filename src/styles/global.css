@@ -298,6 +298,23 @@ select { font-family: var(--mono); }
 }
 .empty p { margin: 0 0 16px; }
 .card.hidden { display: none; }
+/* Hasta que el script reparte las páginas, solo las 24 primeras (POR_PAGINA): así no salta. */
+.grid[data-espera] > .card:nth-of-type(n + 25) { display: none; }
+.paginas { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; min-height: 42px; margin: -22px 0 40px; font-family: var(--sans); color: var(--ink-2); }
+.paginas[hidden] { display: none; }
+.paginas button { min-width: 42px; min-height: 42px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+.paginas button:hover:not(:disabled) { border-color: var(--gold); }
+.paginas button[aria-current="page"] { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+.paginas button:disabled { opacity: 0.4; cursor: default; }
+.paginas > span { color: var(--ink-3); }
+.paginas button span { white-space: pre; }
+.paginas p { flex-basis: 100%; margin: 4px 0 0; text-align: center; }
+@media (max-width: 640px) {
+  .grid[data-espera] > .card:nth-of-type(n + 13) { display: none; }
+  .paginas { gap: 6px; }
+  .paginas button { min-width: 44px; min-height: 44px; padding: 0 9px; }
+  .paginas button span { display: none; }
+}
 
 /* Llamada al final de cada catálogo: el momento en que uno nota que falta algo. */
 .addcta {
@@ -569,6 +586,17 @@ footer h4 { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text
 }
 .estante.fila { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); column-gap: 18px; }
 /* Tendencias de la semana, encima de la lista (portada y consolas). En el móvil, dos filas de tres. */
+.apoyo { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin: 22px 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--ink-2); font-size: 15px; }
+.apoyo .btn { margin-left: auto; }
+.az { margin: 24px 0 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.az > summary { cursor: pointer; padding: 14px 18px; font-family: var(--sans); font-weight: 800; color: var(--ink); }
+.az > summary:hover { color: var(--accent); }
+.az section { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 14px; padding: 14px 18px; border-top: 1px solid var(--line); }
+.az h3 { margin: 0; font-family: var(--sans); font-size: 24px; font-weight: 800; line-height: 1.1; color: var(--accent); }
+.az ul { list-style: none; margin: 0; padding: 0; columns: 260px; column-gap: 28px; font-size: 14px; line-height: 1.4; }
+.az li { break-inside: avoid; padding: 3px 0; overflow-wrap: anywhere; }
+.az li a { color: var(--ink-2); text-decoration: none; }
+.az li a:hover, .az li a:focus-visible { color: var(--accent); text-decoration: underline; }
 .tend { margin-top: 26px; padding-bottom: 6px; }
 .tend[hidden] { display: none; }
 .tend > header { align-items: baseline; flex-wrap: wrap; row-gap: 2px; }

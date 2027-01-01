@@ -1,0 +1,16 @@
+---
+// Las tarjetas que no caben en la página de una lista larga (ver src/lib/listas.ts). No es una
+// página para visitar: la pide CatalogView, y robots.txt la deja fuera de los buscadores.
+import Card from "../../../components/Card.astro";
+import { LISTAS, restoDe } from "../../../lib/listas";
+import type { Lang } from "../../../i18n";
+
+export const partial = true;
+export function getStaticPaths() {
+  return (["es", "en"] as Lang[]).flatMap((lang) =>
+    (Object.keys(LISTAS) as (keyof typeof LISTAS)[]).map((l) => ({ params: { lang, lista: l }, props: { lang, l } })));
+}
+const { lang, l } = Astro.props as { lang: Lang; l: keyof typeof LISTAS };
+const items = await restoDe(l, lang);
+---
+{items.map((item) => <Card item={item} lang={lang} />)}

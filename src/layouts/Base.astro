@@ -6,6 +6,7 @@ import { GITHUB_URL } from "../lib/site";
 import { consolePageKeys } from "../lib/console-pages";
 import { consoleMeta } from "../lib/consoles";
 import { gamePageIds } from "../lib/games";
+import { APOYO_URL } from "../lib/apoyo";
 
 interface Props {
   lang: Lang;
@@ -183,6 +184,12 @@ function isActive(to: string, also: string[] = []) {
         <ul class="links">
           <li><a href={localePath(lang, "juegos")}>{t(lang, "footer.allGames", { n: gameCount })}</a></li>
         </ul>
+        {APOYO_URL && (
+          <p class="apoyo">
+            <span>{t(lang, "support.text")}</span>
+            <a class="btn primary" href={APOYO_URL} target="_blank" rel="noopener">{t(lang, "support.btn")} ↗</a>
+          </p>
+        )}
         <p class="legal">{t(lang, "footer.legal")}</p>
         <p class="foot-meta">{t(lang, "footer.meta")}</p>
         <p class="foot-meta foot-lic">

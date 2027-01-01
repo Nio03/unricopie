@@ -2,5 +2,8 @@
 # Permitir el rastreo completo y anunciar el sitemap (auto-descubrimiento).
 User-agent: *
 Allow: /
+# Trozos de las listas, no son páginas.
+Disallow: /es/tarjetas/
+Disallow: /en/tarjetas/
 
 Sitemap: https://recompendium.com/sitemap-index.xml

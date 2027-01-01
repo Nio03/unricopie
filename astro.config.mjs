@@ -48,10 +48,10 @@ export default defineConfig({
   trailingSlash: 'ignore',
   // Sitemap para buscadores: genera /sitemap-index.xml con todas las páginas.
   // Las páginas antiguas del español en la raíz (src/pages/[...legacy].astro) son
-  // solo redirecciones: fuera del sitemap.
+  // solo redirecciones: fuera del sitemap. Tampoco van los trozos de las listas (/es/tarjetas/).
   integrations: [
     sitemap({
-      filter: (page) => /^\/((es|en)\/.*)?$/.test(new URL(page).pathname),
+      filter: (page) => /^\/((es|en)\/(?!tarjetas\/).*)?$/.test(new URL(page).pathname),
       serialize(item) {
         const at = LASTMOD.get(new URL(item.url).pathname);
         if (at) item.lastmod = at;

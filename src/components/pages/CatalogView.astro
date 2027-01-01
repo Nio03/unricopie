@@ -8,6 +8,7 @@ import { sortItems, TYPE_COLOR, type Item } from "../../lib/catalog";
 import { t, localePath, type Lang } from "../../i18n";
 import unricopie from "../../data/unricopie.json";
 import { tendenciasDe, periodoTendencias } from "../../lib/tendencias";
+import { POR_PAGINA } from "../../lib/listas";
 
 interface Props {
   lang: Lang;
@@ -30,8 +31,12 @@ interface Props {
   lista?: boolean;
   // Cuántas fichas lleva «Tendencias de la semana», encima de la lista; sin esto no sale.
   tendencias?: number;
+  // Listas largas: el HTML lleva solo las primeras POR_PAGINA tarjetas y el resto llega de
+  // /<idioma>/tarjetas/<resto>/ al pasar de página, filtrar, ordenar o buscar. Con todas dentro, la portada
+  // pesaba 7 MB y Google solo lee los primeros 2 MB de una página.
+  resto?: "todos" | "recomps" | "ports";
 }
-const { lang, items, h1, tagline, countTmpl, guide = false, typeFilter = false, stats, why = false, title, description, jsonLd, lista = true, tendencias = 0 } = Astro.props;
+const { lang, items, h1, tagline, countTmpl, guide = false, typeFilter = false, stats, why = false, title, description, jsonLd, lista = true, tendencias = 0, resto } = Astro.props;
 
 // Unricopie (la ficha con `ours`) va primera en las listas de launchers y herramientas: la página
 // de Launchers, su estante y el filtro «Launchers y herramientas» (11-11). En el resto, en su sitio.
@@ -112,13 +117,22 @@ const cajaDe = (i: Item) => {
   return { cover: g ? coverOf(g) : null, franja, sub };
 };
 
+const enPagina = resto ? ordered.slice(0, POR_PAGINA) : ordered;
+// Sin JavaScript, y para los buscadores, el resto se alcanza desde la lista de la A a la Z.
+const az = new Map<string, Item[]>();
+if (resto)
+  for (const i of [...ordered].sort((a, b) => a.name.localeCompare(b.name, lang, { numeric: true }))) {
+    const l = i.name.normalize("NFD").match(/[a-z]/i)?.index === 0 ? i.name.normalize("NFD")[0].toUpperCase() : "#";
+    az.set(l, [...(az.get(l) ?? []), i]);
+  }
+
 const tend = tendencias ? tendenciasDe(items, tendencias) : [];
 // «RecompLauncher» no cabe en un tercio de la pantalla del móvil: que se parta entre las dos palabras.
 const conCortes = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/([a-z])(?=[A-Z][a-z])/g, "$1<wbr>");
 
-// Va en el hero, antes de las fichas, a propósito: la portada pesa casi 3 MB
-// y los lectores de las IAs la cortan mucho antes del final. Lo que no esté en
+// Va en el hero, antes de las fichas, a propósito: los lectores de las IAs
+// cortan las páginas largas mucho antes del final. Lo que no esté en
 // los primeros KB no lo leen, y en octubre de 2026 un asistente dejó fuera el
 // sitio porque «solo vi su página de inicio».
 const whyItems = (["curated", "copy", "status", "ai", "live", "open"] as const).map((k) => ({
@@ -190,7 +204,7 @@ const guideCards = [
 
   {/* Sin JavaScript se ve «Ver todos» con la cuadrícula entera: así la leen igual los
       buscadores, y ninguna ficha queda solo dentro de un estante. */}
-  <noscript><style>.explorar .inicio {display: none !important} .explorar .todos {display: grid !important} .filtros {display: none !important}</style></noscript>
+  <noscript><style>.explorar .inicio {display: none !important} .explorar .todos {display: grid !important} .filtros {display: none !important} .grid[data-espera] > .card {display: flex !important}</style></noscript>
   <main class="wrap explorar" id="explorar" data-vista={lista ? "todos" : "inicio"}>
     {!lista && (<section class="inicio" aria-label={t(lang, "ctl.shelves")}>
       <p class="ver-todo"><button class="ver-todos" type="button" data-sort="">{t(lang, "ctl.seeAllN", { n: ordered.length })}</button></p>
@@ -311,8 +325,8 @@ const guideCards = [
             </select>
           </label>
         </div>
-        <section class="grid" id="grid">
-          {ordered.map((item) => <Card item={item} lang={lang} />)}
+        <section class="grid" id="grid" data-espera data-por={POR_PAGINA} data-total={ordered.length} data-resto={resto ? localePath(lang, `tarjetas/${resto}`) : undefined} data-cargando={t(lang, "ctl.loading")} data-fallo={t(lang, "ctl.loadFail")}>
+          {enPagina.map((item) => <Card item={item} lang={lang} />)}
           {/* Callejón sin salida hasta ahora: este buscador solo filtra la sección
               actual, así que buscar "Jak" o "Strikers" en la home daba cero (están
               en ports) y la gente concluía que faltaban del catálogo. Dos quejas de
@@ -322,8 +336,21 @@ const guideCards = [
             <button class="btn" type="button" id="empty-global">{t(lang, "empty.tryGlobal")}</button>
           </div>
         </section>
+        <nav class="paginas" id="paginas" aria-label={t(lang, "pag.label")} data-ir={t(lang, "pag.go")} data-antes={t(lang, "pag.prev")} data-sigue={t(lang, "pag.next")} hidden></nav>
       </div>
     </section>
+
+    {az.size > 0 && (
+      <details class="az">
+        <summary>{t(lang, "az.h", { n: ordered.length.toLocaleString(lang) })}</summary>
+        {[...az].map(([l, fichas]) => (
+          <section>
+            <h3>{l}</h3>
+            <ul>{fichas.map((i) => <li><a href={i.href}>{i.name}</a></li>)}</ul>
+          </section>
+        ))}
+      </details>
+    )}
 
     {/* Al final de la lista, que es donde uno se da cuenta de que falta algo.
         Hasta ahora la invitación solo estaba en /contribuir y en las fichas,
@@ -339,7 +366,7 @@ const guideCards = [
   // Filtro del catálogo. Script de módulo (deferido) → el DOM ya está listo.
   const grid = document.getElementById("grid");
   if (grid) {
-    const cards = Array.from(grid.querySelectorAll<HTMLElement>("[data-card]"));
+    let cards = Array.from(grid.querySelectorAll<HTMLElement>("[data-card]"));
     const emptyEl = document.getElementById("empty")!;
     const countEl = document.getElementById("count")!;
     const tmpl = countEl.dataset.tmpl || "{shown} / {total}";
@@ -350,7 +377,41 @@ const guideCards = [
     const limpiarEl = document.getElementById("limpiar");
     const tendEl = document.getElementById("tendencias");
     const boxes = Array.from(document.querySelectorAll<HTMLInputElement>(".filtros input[data-group]"));
-    const state = { q: "", sort: "" };
+    const state = { q: "", sort: "", p: 1 };
+    // En el móvil va una tarjeta por fila: la mitad por página.
+    const POR = (Number(grid.dataset.por) || 24) / (window.matchMedia("(max-width: 640px)").matches ? 2 : 1);
+    const pagsEl = document.getElementById("paginas")!;
+    const total = Number(grid.dataset.total) || cards.length;
+
+    // Las tarjetas que no vienen en la página. Se piden una sola vez, cuando hacen falta.
+    let falta = grid.dataset.resto && cards.length < total ? grid.dataset.resto : "";
+    let carga: Promise<void> | null = null;
+    const cargar = () => {
+      if (!falta) return Promise.resolve();
+      carga ??= fetch(falta)
+        .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
+        .then((html) => {
+          const tpl = document.createElement("template");
+          tpl.innerHTML = html;
+          grid.insertBefore(tpl.content, emptyEl);
+          cards = Array.from(grid.querySelectorAll<HTMLElement>("[data-card]"));
+          falta = "";
+          apply();
+        })
+        .catch(() => { carga = null; countEl.textContent = grid.dataset.fallo || ""; });
+      return carga;
+    };
+    // Nombre, repo, lo que no se ve (data-search) y descripción: el mismo texto de siempre.
+    const textos = new WeakMap<HTMLElement, string>();
+    const textoDe = (c: HTMLElement) => {
+      let s = textos.get(c);
+      if (s === undefined) {
+        const v = (sel: string) => c.querySelector(sel)?.textContent?.trim() || "";
+        s = [v("h3"), v(".repo"), c.dataset.search, v(".desc")].filter(Boolean).join(" ").toLowerCase();
+        textos.set(c, s);
+      }
+      return s;
+    };
     const todasHerramientas = cards.length > 0 && cards.every((c) => c.dataset.type === "tool");
     // Lo marcado en cada grupo: dentro de un grupo vale cualquiera; entre grupos, todos.
     const marcados = () => {
@@ -370,7 +431,7 @@ const guideCards = [
         if (!cs.some((x) => m.console.has(x))) return false;
       }
       if (m.uc.size && c.dataset.uc !== "1") return false;
-      if (state.q && !(c.dataset.search || "").includes(state.q)) return false;
+      if (state.q && !textoDe(c).includes(state.q)) return false;
       return true;
     };
 
@@ -384,16 +445,67 @@ const guideCards = [
       else window.scrollTo({ top: 0 });
     };
 
+    // «‹ Anterior  1 … 4 [5] 6 … 89  Siguiente ›». Con una sola página no sale.
+    const pintaPaginas = (n: number) => {
+      pagsEl.hidden = n < 2;
+      pagsEl.textContent = "";
+      if (n < 2) return;
+      const boton = (texto: string, p: number, clase: string, nombre?: string) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = clase;
+        if (clase === "num") b.textContent = texto;
+        else b.innerHTML = texto; // la palabra va en <span>: en el móvil queda solo la flecha
+        if (nombre) b.setAttribute("aria-label", nombre);
+        if (p < 1 || p > n) b.disabled = true;
+        if (clase === "num" && p === state.p) b.setAttribute("aria-current", "page");
+        b.addEventListener("click", () => irA(p));
+        pagsEl.appendChild(b);
+      };
+      boton(`‹<span> ${pagsEl.dataset.antes}</span>`, state.p - 1, "paso", pagsEl.dataset.antes);
+      const medio = Math.max(2, Math.min(state.p, n - 1)); // siempre tres números seguidos
+      const nums = [...new Set([1, medio - 1, medio, medio + 1, n])].filter((x) => x >= 1 && x <= n).sort((a, b) => a - b);
+      let previo = 0;
+      for (const x of nums) {
+        // Un hueco de una sola página se rellena con ella: «1 2 3», no «1 … 3».
+        if (x - previo === 2) boton(String(x - 1), x - 1, "num", (pagsEl.dataset.ir || "").replace("{n}", String(x - 1)));
+        else if (x - previo > 2) { const s = document.createElement("span"); s.textContent = "…"; pagsEl.appendChild(s); }
+        boton(String(x), x, "num", (pagsEl.dataset.ir || "").replace("{n}", String(x)));
+        previo = x;
+      }
+      boton(`<span>${pagsEl.dataset.sigue} </span>›`, state.p + 1, "paso", pagsEl.dataset.sigue);
+    };
+    const irA = async (p: number) => {
+      const antes = state.p;
+      state.p = p;
+      if (falta) {
+        // El aviso va aquí, que es donde se ha pulsado: el contador queda fuera de la vista.
+        pagsEl.textContent = grid.dataset.cargando || "";
+        await cargar();
+        if (falta) {
+          state.p = antes;
+          pintaPaginas(Math.ceil(total / POR));
+          const s = document.createElement("p");
+          s.textContent = grid.dataset.fallo || "";
+          pagsEl.appendChild(s);
+          return;
+        }
+      } else apply();
+      syncUrl();
+      todosEl.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+    // Otra búsqueda, filtro u orden empieza en la primera página.
+    const cambia = () => { state.p = 1; syncUrl(); apply(); };
+
     const apply = () => {
       const m = marcados();
       if (limpiarEl) limpiarEl.hidden = !boxes.some((b) => b.checked);
       // Al buscar o filtrar, los resultados quedan arriba: las tendencias se apartan.
       if (tendEl) tendEl.hidden = !!state.q || boxes.some((b) => b.checked);
-      let shown = 0;
-      for (const c of cards) {
-        const ok = matches(c, m);
-        c.classList.toggle("hidden", !ok);
-        if (ok) shown++;
+      // Con un filtro, una búsqueda, otro orden u otra página, las primeras no bastan: se traen todas.
+      if (falta && (state.p > 1 || state.q || state.sort || boxes.some((b) => b.checked))) {
+        countEl.textContent = grid.dataset.cargando || "";
+        cargar();
+        return;
       }
       // El orden: el elegido o el de la página; Unricopie primera si la lista es solo de launchers
       // y herramientas. Se recoloca todo (también lo oculto) para que, al quitar el filtro, cada
@@ -409,9 +521,16 @@ const guideCards = [
       if (todasHerramientas || (m.type.size === 1 && m.type.has("tool"))) {
         orden = [...orden.filter((c) => c.dataset.ours === "1"), ...orden.filter((c) => c.dataset.ours !== "1")];
       }
-      for (const c of orden) grid.appendChild(c);
+      const salen = orden.filter((c) => matches(c, m));
+      const shown = falta ? total : salen.length;
+      const paginas = Math.max(1, Math.ceil(shown / POR));
+      state.p = Math.min(Math.max(1, state.p), paginas);
+      const ahora = new Set(salen.slice((state.p - 1) * POR, state.p * POR));
+      for (const c of orden) { c.classList.toggle("hidden", !ahora.has(c)); grid.appendChild(c); }
       grid.appendChild(emptyEl);
-      countEl.textContent = tmpl.replace("{shown}", String(shown)).replace("{total}", String(cards.length));
+      delete grid.dataset.espera;
+      pintaPaginas(paginas);
+      countEl.textContent = tmpl.replace("{shown}", String(shown)).replace("{total}", String(total));
       emptyEl.style.display = shown ? "none" : "";
     };
 
@@ -419,19 +538,20 @@ const guideCards = [
       const u = new URL(window.location.href);
       if (state.q) u.searchParams.set("q", state.q);
       else u.searchParams.delete("q");
+      if (state.p > 1) u.searchParams.set("p", String(state.p));
+      else u.searchParams.delete("p");
       window.history.replaceState(null, "", u);
     };
 
     // Buscar lleva a «Ver todos».
     qEl?.addEventListener("input", (e) => {
       state.q = (e.target as HTMLInputElement).value.trim().toLowerCase();
-      syncUrl();
-      apply();
+      cambia();
       if (state.q && explorarEl.dataset.vista !== "todos") vista("todos");
     });
-    sortEl?.addEventListener("change", (e) => { state.sort = (e.target as HTMLSelectElement).value; apply(); });
-    for (const b of boxes) b.addEventListener("change", apply);
-    limpiarEl?.addEventListener("click", () => { for (const b of boxes) b.checked = false; apply(); });
+    sortEl?.addEventListener("change", (e) => { state.sort = (e.target as HTMLSelectElement).value; cambia(); });
+    for (const b of boxes) b.addEventListener("change", cambia);
+    limpiarEl?.addEventListener("click", () => { for (const b of boxes) b.checked = false; cambia(); });
     // «Ver todos ›» de un estante: la cuadrícula con su filtro marcado (o su orden).
     for (const btn of document.querySelectorAll<HTMLButtonElement>(".ver-todos")) {
       btn.addEventListener("click", () => {
@@ -446,11 +566,23 @@ const guideCards = [
     const det = document.querySelector<HTMLDetailsElement>("details.filtros");
     if (det && window.matchMedia("(max-width: 860px)").matches) det.open = false;
 
-    // deep-link: /?q=mario  → prefiltra y abre «Ver todos»
+    // deep-link: /?q=mario&p=2  → prefiltra y abre «Ver todos» en esa página
+    state.p = Number(new URLSearchParams(window.location.search).get("p")) || 1;
     const q0 = new URLSearchParams(window.location.search).get("q");
     if (q0 && qEl) { qEl.value = q0; state.q = q0.trim().toLowerCase(); explorarEl.dataset.vista = "todos"; }
     if (window.location.hash === "#todos") explorarEl.dataset.vista = "todos";
     apply();
+
+    // Al volver «Atrás» a una página que no es la primera, sus fichas aún no están: se vuelve al
+    // mismo punto cuando llegan.
+    const clave = `lista:${window.location.pathname}`;
+    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    if (falta && state.p > 1 && nav?.type === "back_forward") {
+      let y = 0;
+      try { y = Number(sessionStorage.getItem(clave)) || 0; } catch {}
+      if (y) cargar().then(() => window.scrollTo({ top: y, behavior: "instant" }));
+    }
+    window.addEventListener("pagehide", () => { try { sessionStorage.setItem(clave, String(Math.round(window.scrollY))); } catch {} });
 
     // Desde el vacío, saltar al buscador global llevándose lo que ya escribió.
     document.getElementById("empty-global")?.addEventListener("click", () => {

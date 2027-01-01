@@ -13,4 +13,4 @@ const { lang } = Astro.props;
 const items = await getAllItems(lang);
 ---
 
-<CatalogView lang={lang} items={items} h1={t(lang, "projects.h1")} tagline={t(lang, "projects.lead", { n: items.length })} countTmpl={t(lang, "count.of")} typeFilter lista />
+<CatalogView lang={lang} items={items} h1={t(lang, "projects.h1")} tagline={t(lang, "projects.lead", { n: items.length })} countTmpl={t(lang, "count.of")} typeFilter lista resto="todos" />
