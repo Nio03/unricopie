@@ -9,34 +9,37 @@ const lang = "es" as const;
   <main class="wrap detail texto">
     <div class="crumb"><a href={localePath(lang, "")}>← Catálogo</a></div>
     <h1>Política de privacidad</h1>
-    <p class="lead">Recompendium es un sitio estático: no tiene cuentas ni base de datos de usuarios, y no recopila datos personales.</p>
+    <p class="lead">Recompendium es un sitio estático, sin cuentas. Lo único que guardamos son los votos de «Los más pedidos», sin nombre ni correo.</p>
 
     <div class="prose">
       <h2>1. Resumen</h2>
-      <p>No recopilamos, almacenamos ni vendemos datos personales. El sitio no tiene inicio de sesión ni formularios que guarden información en servidores propios.</p>
+      <p>No pedimos ni vendemos datos personales, y el sitio no tiene inicio de sesión. Solo se guarda algo en un servidor nuestro si votas en <a href={localePath(lang, "pedidos")}>Los más pedidos</a>: el apartado 3 explica qué.</p>
 
       <h2>2. Cookies y almacenamiento local</h2>
-      <p>Recompendium <b>no instala cookies</b> ni usa píxeles de seguimiento o publicidad. Solo guarda dos cosas en el almacenamiento local de tu navegador (localStorage): el idioma, si lo cambias con el selector, para recordarlo la próxima vez que entres por la portada, y el tema (Noche, Día o Alto contraste), si eliges uno con su botón. Esos datos no salen de tu navegador, y puedes borrarlos cuando quieras desde su configuración.</p>
+      <p>Recompendium <b>no instala cookies</b> ni usa píxeles de seguimiento o publicidad. En el almacenamiento local de tu navegador (localStorage) guarda el idioma, si lo cambias con el selector, para recordarlo la próxima vez que entres por la portada, y el tema (Noche, Día o Alto contraste), si eliges uno con su botón. Esos datos no salen de tu navegador. Si votas en «Los más pedidos», guarda también la lista de tus votos y un número al azar que los identifica. Puedes borrarlo todo cuando quieras desde la configuración del navegador.</p>
 
-      <h2>3. Estadísticas de visitas (Cloudflare Web Analytics)</h2>
+      <h2>3. Votos en «Los más pedidos»</h2>
+      <p>Votar no pide cuenta, nombre ni correo. Por cada voto guardamos, en una base de datos en <b>Cloudflare</b>, el juego, la fecha y el número al azar de tu navegador. Para que nadie vote miles de veces, guardamos también un resumen cifrado de tu dirección IP, nunca la dirección, y lo borramos a los 30 días. En el sitio solo se ve cuántos votos lleva cada juego. Al quitar un voto, se borra. Si borras los datos del navegador, tus votos siguen contando, pero ya no podrás cambiarlos.</p>
+
+      <h2>4. Estadísticas de visitas (Cloudflare Web Analytics)</h2>
       <p>Para saber cuántas personas visitan el sitio y qué páginas leen, usamos <b>Cloudflare Web Analytics</b>. En cada página, un pequeño script envía a Cloudflare la dirección de la página, la página desde la que llegaste, tu navegador, tu sistema, tu país y cuánto tardó en cargar. No usa cookies ni almacenamiento local, no te identifica ni te sigue entre sitios, y nosotros solo vemos totales. Cloudflare trata esos datos según su <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política de privacidad</a>.</p>
 
-      <h2>4. Alojamiento (GitHub Pages)</h2>
+      <h2>5. Alojamiento (GitHub Pages)</h2>
       <p>El sitio se sirve desde <b>GitHub Pages</b>. Como cualquier servidor web, GitHub puede registrar datos técnicos (por ejemplo, tu dirección IP y tu navegador) en sus registros de acceso, según la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Declaración de privacidad de GitHub</a>.</p>
 
-      <h2>5. Tipografías (Google Fonts)</h2>
+      <h2>6. Tipografías (Google Fonts)</h2>
       <p>Las tipografías se cargan desde <b>Google Fonts</b>. Al abrir el sitio, tu navegador pide esos archivos a los servidores de Google, que pueden recibir tu dirección IP, según la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad de Google</a>.</p>
 
-      <h2>6. Enlaces y contribuciones</h2>
+      <h2>7. Enlaces y contribuciones</h2>
       <p>Al seguir enlaces a GitHub o a los sitios de los proyectos, o al abrir un issue o un pull request para contribuir, tratas directamente con esos terceros, bajo sus propias políticas. El formulario de Contribuir no envía nada a ningún servidor nuestro: abre un issue en GitHub con tus datos ya completados, y eres tú quien decide publicarlo. Nosotros solo vemos la información pública que muestra GitHub.</p>
 
-      <h2>7. Datos de terceros que mostramos</h2>
+      <h2>8. Datos de terceros que mostramos</h2>
       <p>Las estrellas, las versiones y las fechas que ves vienen de las API públicas de los repositorios enlazados, de decomp.dev y de ByteMatch: son datos públicos sobre proyectos, no sobre ti.</p>
 
-      <h2>8. Cambios</h2>
+      <h2>9. Cambios</h2>
       <p>Podemos actualizar esta política. La fecha de vigencia indica la última revisión. ¿Tienes dudas? <a href={`${GITHUB_URL}/issues`} target="_blank" rel="noopener">Abre un issue</a>.</p>
 
-      <p class="upd">Vigente desde el 11 de noviembre de 2026.</p>
+      <p class="upd">Vigente desde el 1 de enero de 2027.</p>
     </div>
   </main>
 </Base>

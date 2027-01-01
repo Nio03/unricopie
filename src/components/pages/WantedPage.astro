@@ -1,0 +1,231 @@
+---
+import Base from "../../layouts/Base.astro";
+import { consoleMeta, inkOn } from "../../lib/consoles";
+import { getPedidos, MAX_VOTOS, PORTADAS, VOTOS_URL } from "../../lib/pedidos";
+import { POR_PAGINA } from "../../lib/listas";
+import { COVER_W, COVER_H } from "../../lib/games";
+import { t, localePath, type Lang } from "../../i18n";
+
+interface Props {
+  lang: Lang;
+}
+// El HTML lleva la primera página; la lista entera va en #datos y la pinta el script, que clona
+// la primera caja. El estante «Tus votos» se queda a la vista mientras se recorre la lista.
+const { lang } = Astro.props;
+const juegos = await getPedidos();
+const usadas = [...new Set(juegos.flatMap((g) => g.c))];
+const consolas = usadas
+  .map((k) => ({ key: k, label: consoleMeta(k, lang).label, tag: consoleMeta(k, lang).tag, color: consoleMeta(k, lang).color, ink: inkOn(consoleMeta(k, lang).color), n: juegos.filter((g) => g.c.includes(k)).length }))
+  .sort((a, b) => a.label.localeCompare(b.label, lang, { numeric: true }));
+const de = Object.fromEntries(consolas.map((c) => [c.key, c]));
+const datos = JSON.stringify({ juegos: juegos.map(({ id, n, y, c }) => ({ id, n, y, c })), consolas: Object.fromEntries(consolas.map((c) => [c.key, [c.tag, c.color, c.ink]])) }).replace(/</g, "\\u003c");
+const lead = t(lang, "want.lead", { n: MAX_VOTOS });
+---
+
+<Base lang={lang} title={`${t(lang, "want.seoTitle")} — Recompendium`} description={lead}>
+  <main class="wrap detail explorar pedidos" id="pedidos" data-vista="todos" data-url={VOTOS_URL} data-max={MAX_VOTOS} data-por={POR_PAGINA} data-portadas={PORTADAS}
+    data-votar={t(lang, "want.vote")} data-votado={t(lang, "want.voted")} data-quitar={t(lang, "want.remove")} data-fallo={t(lang, "want.fail")} data-cerrado={t(lang, "want.off")}
+    data-quedan={t(lang, "want.left")} data-queda1={t(lang, "want.left1")} data-queda0={t(lang, "want.left0")} data-vacio={t(lang, "want.empty")}>
+    <h1>{t(lang, "want.h1")}</h1>
+    <p class="lead">{lead}</p>
+    <p class="nota">{t(lang, "want.note")}</p>
+
+    <section class="mis-votos" aria-labelledby="mis-votos-t">
+      <div>
+        <h2 id="mis-votos-t">{t(lang, "want.mine")}</h2>
+        <p id="quedan" role="status">{t(lang, "want.left", { n: MAX_VOTOS })}</p>
+      </div>
+      <ol id="huecos">{Array.from({ length: MAX_VOTOS }, () => <li />)}</ol>
+    </section>
+
+    <section class="todos" id="todos">
+      <details class="filtros" open>
+        <summary>{t(lang, "ctl.filters")}</summary>
+        <div class="filtros-cab">
+          <b>{t(lang, "ctl.filters")}</b>
+          <button class="limpiar" type="button" id="limpiar" hidden>{t(lang, "ctl.clear")}</button>
+        </div>
+        <fieldset class="grupo">
+          <legend>{t(lang, "ctl.gConsole")}</legend>
+          {consolas.map((c) => (
+            <label><input type="checkbox" value={c.key} /><span class="sw" style={`--c:${c.color}`} /><span class="nm">{c.label}</span><span class="ct">{c.n}</span></label>
+          ))}
+        </fieldset>
+      </details>
+
+      <div class="resultados">
+        <input class="busca-pedido" id="q" type="search" placeholder={t(lang, "want.search")} aria-label={t(lang, "want.search")} autocomplete="off" />
+        <div class="res-barra">
+          <div class="meta" id="count" data-tmpl={t(lang, "games.count")}>{t(lang, "games.count").replace("{shown}", String(juegos.length)).replace("{total}", String(juegos.length))}</div>
+          <label class="orden">{t(lang, "ctl.sort")}
+            <select id="sort">
+              <option value="votos">{t(lang, "want.byVotes")}</option>
+              <option value="nombre">{t(lang, "ctl.byName")}</option>
+              <option value="anio">{t(lang, "want.byYear")}</option>
+            </select>
+          </label>
+        </div>
+        <ul class="estante" id="lista">
+          {juegos.slice(0, POR_PAGINA).map((g) => (
+            <li>
+              <div class="caja-j">
+                <span class="caja" style={`--c:${de[g.c[0]].color};--ci:${de[g.c[0]].ink}`}>
+                  <span class="franja">{de[g.c[0]].tag}</span>
+                  <img src={`${PORTADAS}${g.id}.webp`} width={COVER_W} height={COVER_H} alt="" loading="lazy" decoding="async" />
+                </span>
+                <span class="t">{g.n}</span>
+                <span class="s"><span>{g.c.map((c) => de[c].tag).join(" · ")}</span><span>{g.y}</span></span>
+              </div>
+              <button class="voto" type="button" aria-pressed="false" disabled><span>{t(lang, "want.vote")}</span><b></b></button>
+            </li>
+          ))}
+        </ul>
+        <p class="sin-pedido" id="vacio" hidden><span></span> <a href={localePath(lang, "proyectos")}>{t(lang, "want.inCatalog")}</a>.</p>
+        <nav class="paginas" id="paginas" aria-label={t(lang, "pag.label")} data-ir={t(lang, "pag.go")} data-antes={t(lang, "pag.prev")} data-sigue={t(lang, "pag.next")} hidden></nav>
+        <p class="nota">{t(lang, "want.tie")}</p>
+      </div>
+    </section>
+    <script type="application/json" id="datos" set:html={datos} />
+  </main>
+</Base>
+
+<script>
+  import { pintaPaginas } from "../../lib/paginas";
+
+  interface Juego { id: number; n: string; y: number; c: string[]; orden: number; busca: string }
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const raiz = $("pedidos"), d = raiz.dataset;
+  const lista = $("lista"), huecos = $("huecos"), pags = $("paginas"), cuenta = $("count"), quedan = $("quedan"), vacio = $("vacio"), limpiar = $("limpiar");
+  const q = $<HTMLInputElement>("q"), orden = $<HTMLSelectElement>("sort");
+  const filtros = [...document.querySelectorAll<HTMLInputElement>(".filtros input")];
+  const lee = JSON.parse($("datos").textContent!) as { juegos: Juego[]; consolas: Record<string, [string, string, string]> };
+  const llano = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const juegos = lee.juegos.map((g, i) => ({ ...g, orden: i, busca: llano(g.n) }));
+  const porId = new Map(juegos.map((g) => [g.id, g]));
+  const MAX = Number(d.max);
+  const POR = Number(d.por) / (window.matchMedia("(max-width: 640px)").matches ? 2 : 1);
+  const molde = lista.querySelector("li")!.cloneNode(true) as HTMLLIElement;
+
+  // Sin cuenta: un número al azar, guardado en este navegador, dice de quién es cada voto.
+  const guarda = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} };
+  const recuerda = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const quien = recuerda("votante") ?? crypto.randomUUID();
+  let mios: number[] = JSON.parse(recuerda("votos") ?? "[]");
+  let votos: Record<string, number> = {};
+  let abierta = false;
+  let pagina = 1;
+
+  const aviso = (texto = "") => {
+    const n = MAX - mios.length;
+    quedan.textContent = texto || (n === 0 ? d.queda0! : n === 1 ? d.queda1! : d.quedan!.replace("{n}", String(n)));
+    quedan.classList.toggle("ojo", !!texto);
+  };
+  const pintaVoto = (li: HTMLElement, g: Juego) => {
+    const b = li.querySelector<HTMLButtonElement>(".voto")!;
+    const si = mios.includes(g.id);
+    const n = votos[g.id] ?? 0;
+    b.setAttribute("aria-pressed", String(si));
+    b.setAttribute("aria-label", `${si ? d.votado : d.votar}: ${g.n}${n ? ` (${n})` : ""}`);
+    b.disabled = !abierta;
+    b.firstElementChild!.textContent = (si ? d.votado : d.votar)!;
+    b.lastElementChild!.textContent = n ? n.toLocaleString(document.documentElement.lang) : "";
+  };
+  const pintaMios = () => {
+    huecos.replaceChildren(...Array.from({ length: MAX }, (_, i) => {
+      const li = document.createElement("li");
+      const g = porId.get(mios[i]);
+      if (!g) return li;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.title = d.quitar!.replace("{name}", g.n);
+      b.setAttribute("aria-label", b.title);
+      b.style.setProperty("--c", lee.consolas[g.c[0]][1]);
+      const img = new Image(264, 374);
+      img.src = `${d.portadas}${g.id}.webp`;
+      img.alt = "";
+      b.append(img);
+      b.addEventListener("click", () => vota(g));
+      li.append(b);
+      return li;
+    }));
+    aviso();
+  };
+
+  const visibles = () => {
+    const consolas = new Set(filtros.filter((f) => f.checked).map((f) => f.value));
+    limpiar.hidden = consolas.size === 0;
+    const palabras = llano(q.value).split(/\s+/).filter(Boolean);
+    const salen = juegos.filter((g) => (!consolas.size || g.c.some((c) => consolas.has(c))) && palabras.every((p) => g.busca.includes(p)));
+    if (orden.value === "nombre") salen.sort((a, b) => a.n.localeCompare(b.n, document.documentElement.lang, { numeric: true }));
+    else if (orden.value === "anio") salen.sort((a, b) => a.y - b.y || a.orden - b.orden);
+    else salen.sort((a, b) => (votos[b.id] ?? 0) - (votos[a.id] ?? 0) || a.orden - b.orden);
+    return salen;
+  };
+  const pinta = () => {
+    const salen = visibles();
+    const n = Math.max(1, Math.ceil(salen.length / POR));
+    pagina = Math.min(pagina, n);
+    lista.replaceChildren(...salen.slice((pagina - 1) * POR, pagina * POR).map((g) => {
+      const li = molde.cloneNode(true) as HTMLLIElement;
+      const [tag, color, tinta] = lee.consolas[g.c[0]];
+      li.dataset.id = String(g.id);
+      const caja = li.querySelector<HTMLElement>(".caja")!;
+      caja.style.setProperty("--c", color);
+      caja.style.setProperty("--ci", tinta);
+      li.querySelector(".franja")!.textContent = tag;
+      li.querySelector("img")!.src = `${d.portadas}${g.id}.webp`;
+      li.querySelector(".t")!.textContent = g.n;
+      const s = li.querySelectorAll(".s > span");
+      s[0].textContent = g.c.map((c) => lee.consolas[c][0]).join(" · ");
+      s[1].textContent = String(g.y);
+      li.querySelector(".voto")!.addEventListener("click", () => vota(g));
+      pintaVoto(li, g);
+      return li;
+    }));
+    cuenta.textContent = cuenta.dataset.tmpl!.replace("{shown}", String(salen.length)).replace("{total}", String(juegos.length));
+    vacio.hidden = salen.length > 0;
+    vacio.firstElementChild!.textContent = q.value ? d.vacio!.replace("{q}", q.value.trim()) : "";
+    const enlace = vacio.querySelector("a")!;
+    enlace.search = q.value ? `?q=${encodeURIComponent(q.value.trim())}` : "";
+    pintaPaginas(pags, pagina, n, (p) => { pagina = p; pinta(); $("todos").scrollIntoView({ block: "start", behavior: "instant" }); });
+  };
+  const cambia = () => { pagina = 1; pinta(); };
+
+  // El voto se ve al instante; si no se pudo guardar, vuelve atrás y lo dice.
+  const aplica = (g: Juego, si: boolean) => {
+    mios = si ? [...mios, g.id] : mios.filter((x) => x !== g.id);
+    votos[g.id] = Math.max(0, (votos[g.id] ?? 0) + (si ? 1 : -1));
+    pintaMios();
+    const li = lista.querySelector<HTMLElement>(`li[data-id="${g.id}"]`);
+    if (li) pintaVoto(li, g);
+  };
+  const vota = async (g: Juego) => {
+    if (!abierta) return;
+    const si = !mios.includes(g.id);
+    if (si && mios.length >= MAX) return aviso(d.queda0);
+    aplica(g, si);
+    try {
+      const r = await fetch(`${d.url}/votos`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ quien, juego: g.id, voto: si }) });
+      if (!r.ok) throw new Error(String(r.status));
+      guarda("votante", quien);
+      guarda("votos", JSON.stringify(mios));
+    } catch {
+      aplica(g, !si);
+      aviso(d.fallo);
+    }
+  };
+
+  q.addEventListener("input", cambia);
+  orden.addEventListener("change", cambia);
+  for (const f of filtros) f.addEventListener("change", cambia);
+  limpiar.addEventListener("click", () => { for (const f of filtros) f.checked = false; cambia(); });
+  const det = document.querySelector<HTMLDetailsElement>("details.filtros");
+  if (det && window.matchMedia("(max-width: 860px)").matches) det.open = false;
+  q.value = new URLSearchParams(location.search).get("q") ?? "";
+
+  pintaMios();
+  pinta();
+  (d.url ? fetch(`${d.url}/votos`).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }) : Promise.reject())
+    .then((r) => { votos = r; abierta = true; pinta(); })
+    .catch(() => aviso(d.cerrado));
+</script>

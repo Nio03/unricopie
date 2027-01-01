@@ -597,6 +597,42 @@ footer h4 { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text
 .az li { break-inside: avoid; padding: 3px 0; overflow-wrap: anywhere; }
 .az li a { color: var(--ink-2); text-decoration: none; }
 .az li a:hover, .az li a:focus-visible { color: var(--accent); text-decoration: underline; }
+/* «Los más pedidos»: el estante con tus votos queda a la vista y se llena con las portadas. */
+.by-game { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.pedidos .nota { color: var(--ink-3); font-size: 14px; max-width: 72ch; margin: 10px 0 0; }
+.mis-votos { position: sticky; top: 67px; z-index: 5; display: flex; align-items: center; gap: 12px 22px; margin: 22px 0 0; padding: 12px 18px; border: var(--bw) solid var(--line-2); border-radius: var(--radius); background: var(--panel); box-shadow: 0 0 0 4px var(--bg); /* tapa lo que asoma por las esquinas */ }
+.mis-votos h2 { margin: 0; font-family: var(--sans); font-size: 17px; font-weight: 800; color: var(--ink); }
+.mis-votos p { margin: 2px 0 0; font-size: 14px; color: var(--ink-2); }
+.mis-votos p.ojo { color: var(--bad); font-weight: 700; }
+.mis-votos ol { list-style: none; display: flex; gap: 10px; margin: 0 0 0 auto; padding: 0; }
+.mis-votos li { width: 52px; aspect-ratio: 264 / 394; border-radius: 4px; box-shadow: inset 0 0 0 var(--bw) var(--line-2); background: var(--bg); }
+.mis-votos li button { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; border-top: 4px solid var(--c); border-radius: 4px; overflow: hidden; background: var(--panel-2); cursor: pointer; }
+.mis-votos li img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mis-votos li button::after { content: "×"; position: absolute; inset: 0; display: grid; place-items: center; background: rgb(0 0 0 / 0.62); color: #fff; font: 800 24px/1 var(--sans); opacity: 0; }
+.mis-votos li button:hover::after, .mis-votos li button:focus-visible::after { opacity: 1; }
+.pedidos .todos { scroll-margin-top: 178px; }
+.pedidos .filtros { top: 190px; max-height: calc(100vh - 206px); }
+.busca-pedido { width: 100%; margin-bottom: 14px; padding: 12px 14px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+.pedidos .estante { margin-bottom: 52px; }
+.pedidos .estante li { display: flex; flex-direction: column; gap: 9px; }
+.pedidos .caja-j { flex: 1; }
+.pedidos .caja-j:hover .caja { box-shadow: 0 0 0 var(--bw) var(--line); }
+.voto { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 38px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--panel); color: var(--ink); font-family: var(--sans); font-size: 14px; font-weight: 700; cursor: pointer; }
+.voto:hover:not(:disabled) { border-color: var(--gold); background: var(--panel-2); }
+.voto[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+.voto[aria-pressed="true"]:hover:not(:disabled) { background: var(--gold-2); }
+.voto:disabled { cursor: default; color: var(--ink-3); }
+.sin-pedido { margin: 26px 0 40px; color: var(--ink-2); }
+@media (max-width: 640px) {
+  .mis-votos { padding: 10px 12px; gap: 12px; }
+  .mis-votos h2 { font-size: 15px; }
+  .mis-votos p { font-size: 12.5px; line-height: 1.3; }
+  .mis-votos ol { gap: 6px; }
+  .mis-votos li { width: 38px; }
+  .pedidos .todos { scroll-margin-top: 150px; }
+  .pedidos .estante { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .voto { min-height: 44px; }
+}
 .tend { margin-top: 26px; padding-bottom: 6px; }
 .tend[hidden] { display: none; }
 .tend > header { align-items: baseline; flex-wrap: wrap; row-gap: 2px; }

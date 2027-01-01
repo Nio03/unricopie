@@ -173,7 +173,7 @@ const guideCards = [
           </div>
         )
       }
-      {why && (<p class="by-game"><a href={localePath(lang, "juegos")}>{t(lang, "home.byGame")}</a></p>)}
+      {why && (<p class="by-game"><a href={localePath(lang, "juegos")}>{t(lang, "home.byGame")}</a><a href={localePath(lang, "pedidos")}>{t(lang, "want.link")}</a></p>)}
       {
         why && (
           <section class="why" aria-labelledby="why-title">
@@ -363,6 +363,7 @@ const guideCards = [
 </Base>
 
 <script>
+  import { pintaPaginas } from "../../lib/paginas";
   // Filtro del catálogo. Script de módulo (deferido) → el DOM ya está listo.
   const grid = document.getElementById("grid");
   if (grid) {
@@ -445,35 +446,6 @@ const guideCards = [
       else window.scrollTo({ top: 0 });
     };
 
-    // «‹ Anterior  1 … 4 [5] 6 … 89  Siguiente ›». Con una sola página no sale.
-    const pintaPaginas = (n: number) => {
-      pagsEl.hidden = n < 2;
-      pagsEl.textContent = "";
-      if (n < 2) return;
-      const boton = (texto: string, p: number, clase: string, nombre?: string) => {
-        const b = document.createElement("button");
-        b.type = "button"; b.className = clase;
-        if (clase === "num") b.textContent = texto;
-        else b.innerHTML = texto; // la palabra va en <span>: en el móvil queda solo la flecha
-        if (nombre) b.setAttribute("aria-label", nombre);
-        if (p < 1 || p > n) b.disabled = true;
-        if (clase === "num" && p === state.p) b.setAttribute("aria-current", "page");
-        b.addEventListener("click", () => irA(p));
-        pagsEl.appendChild(b);
-      };
-      boton(`‹<span> ${pagsEl.dataset.antes}</span>`, state.p - 1, "paso", pagsEl.dataset.antes);
-      const medio = Math.max(2, Math.min(state.p, n - 1)); // siempre tres números seguidos
-      const nums = [...new Set([1, medio - 1, medio, medio + 1, n])].filter((x) => x >= 1 && x <= n).sort((a, b) => a - b);
-      let previo = 0;
-      for (const x of nums) {
-        // Un hueco de una sola página se rellena con ella: «1 2 3», no «1 … 3».
-        if (x - previo === 2) boton(String(x - 1), x - 1, "num", (pagsEl.dataset.ir || "").replace("{n}", String(x - 1)));
-        else if (x - previo > 2) { const s = document.createElement("span"); s.textContent = "…"; pagsEl.appendChild(s); }
-        boton(String(x), x, "num", (pagsEl.dataset.ir || "").replace("{n}", String(x)));
-        previo = x;
-      }
-      boton(`<span>${pagsEl.dataset.sigue} </span>›`, state.p + 1, "paso", pagsEl.dataset.sigue);
-    };
     const irA = async (p: number) => {
       const antes = state.p;
       state.p = p;
@@ -483,7 +455,7 @@ const guideCards = [
         await cargar();
         if (falta) {
           state.p = antes;
-          pintaPaginas(Math.ceil(total / POR));
+          pintaPaginas(pagsEl, state.p, Math.ceil(total / POR), irA);
           const s = document.createElement("p");
           s.textContent = grid.dataset.fallo || "";
           pagsEl.appendChild(s);
@@ -529,7 +501,7 @@ const guideCards = [
       for (const c of orden) { c.classList.toggle("hidden", !ahora.has(c)); grid.appendChild(c); }
       grid.appendChild(emptyEl);
       delete grid.dataset.espera;
-      pintaPaginas(paginas);
+      pintaPaginas(pagsEl, state.p, paginas, irA);
       countEl.textContent = tmpl.replace("{shown}", String(shown)).replace("{total}", String(total));
       emptyEl.style.display = shown ? "none" : "";
     };
