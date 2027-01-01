@@ -33,14 +33,22 @@ jobs:
         run: npm run refresh-launchers
         continue-on-error: true
 
+      # «Tendencias de la semana»: compara con el stats.json de hace siete días, que está en el
+      # historial. El checkout trae solo el último commit, así que primero baja los de esos días.
+      - name: Calcular las tendencias de la semana
+        run: |
+          git fetch --shallow-since="10 days ago" origin main
+          npm run refresh-trending
+        continue-on-error: true
+
       - name: Commit si hubo cambios
         run: |
-          if [[ -n "$(git status --porcelain src/data/stats.json src/data/launchers.json)" ]]; then
+          if [[ -n "$(git status --porcelain src/data/stats.json src/data/launchers.json src/data/tendencias.json)" ]]; then
             git config user.name "recompendium-bot"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add src/data/stats.json src/data/launchers.json
+            git add src/data/stats.json src/data/launchers.json src/data/tendencias.json
             git commit -m "chore: refresh GitHub stats [skip ci]"
             git push
           else
-            echo "Sin cambios en stats.json ni en launchers.json."
+            echo "Sin cambios en los datos."
           fi

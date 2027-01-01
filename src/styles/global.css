@@ -568,6 +568,23 @@ footer h4 { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text
   clip-path: inset(0 0 2px 0);
 }
 .estante.fila { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); column-gap: 18px; }
+/* Tendencias de la semana, encima de la lista (portada y consolas). En el móvil, dos filas de tres. */
+.tend { margin-top: 26px; padding-bottom: 6px; }
+.tend[hidden] { display: none; }
+.tend > header { align-items: baseline; flex-wrap: wrap; row-gap: 2px; }
+.tend .n { font-weight: 400; }
+.tend .gana { color: var(--accent); font-weight: 800; }
+/* Aire arriba y abajo de cada caja: con el borde de 2 px de «Alto contraste», el de la segunda
+   fila (la que queda fuera) asomaba como una raya. */
+.tend .estante.fila { margin-top: -10px; }
+.tend .estante.fila > li { padding: 4px 0 2px; }
+@media (max-width: 640px) {
+  .tend .estante.fila { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto; column-gap: 12px; row-gap: 16px; }
+  .tend li:nth-child(n + 7) { display: none; }
+  /* Un nombre largo de una sola palabra («RecompLauncher») no cabe en un tercio de pantalla. */
+  .tend .caja-j .t { font-size: 13px; overflow-wrap: anywhere; }
+  .tend .sin-portada { padding: 6px; font-size: 12px; overflow-wrap: anywhere; }
+}
 .todos { display: grid; grid-template-columns: 272px minmax(0, 1fr); gap: 32px; align-items: start; padding: 22px 0 0; scroll-margin-top: 67px; }
 /* Pegada justo debajo de la barra de arriba (67 px). */
 .filtros { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; padding-right: 4px; }
